@@ -1,0 +1,57 @@
+{
+  "last_updated": "2026-11-17T05:55:29.843006+00:00",
+  "rolling_brier_score": 0.238,
+  "accuracy_percentage": 55.6,
+  "total_evaluated": 9,
+  "rules": [
+    {
+      "rule_id": "R-001",
+      "category": "Diplomatic vs. Kinetic Bias",
+      "rule": "Reduce confidence by 10-15% when forecasting kinetic military actions based solely on diplomatic rhetoric or verbal threats. Verbal escalation rarely translates to immediate military action without observable force posture changes.",
+      "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercises.",
+      "active": true
+    },
+    {
+      "rule_id": "R-002",
+      "category": "Ceasefire Durability",
+      "rule": "Active ceasefire agreements have higher durability than political rhetoric suggests. Weight historical ceasefire compliance rates above 70% and discount seasonal or holiday-period escalation fears.",
+      "learned_from": "FC-20261103-003: India-Pakistan LoC ceasefire held despite predicted Diwali-period tensions.",
+      "active": true
+    },
+    {
+      "rule_id": "R-003",
+      "category": "Institutional Decision Lag",
+      "rule": "NATO and multilateral organizations operate on bureaucratic timelines. Permanent force structure decisions require ministerial-level approval and typically take 3-6 months from trigger event to announcement. Reduce confidence for 7-day windows.",
+      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred to ministerial meeting despite operational triggers.",
+      "active": true
+    },
+    {
+      "rule_id": "R-004",
+      "category": "IAEA Reporting Cadence",
+      "rule": "IAEA enrichment reports follow scheduled quarterly inspection cycles. Unexpected enrichment announcements are rare outside of this cadence. Cross-reference IAEA Board of Governors meeting dates before forecasting enrichment milestones.",
+      "learned_from": "FC-20261030-003: Predicted rapid enrichment increase that did not align with IAEA reporting schedule.",
+      "active": true
+    },
+    {
+      "rule_id": "R-005",
+      "category": "Sahel Junta Pattern Recognition",
+      "rule": "West African military juntas that have undergone anti-French sentiment cycles follow a predictable 3-step pattern: diplomatic recall → security partnership pivot → formal alliance announcement. Forecast each stage individually with moderate confidence.",
+      "learned_from": "FC-20261103-001: Niger junta followed the Mali/Burkina Faso precedent faster than expected.",
+      "active": true
+    },
+    {
+      "rule_id": "R-006",
+      "category": "Russian Winter Offensive Pattern",
+      "rule": "Russia consistently escalates infrastructure strikes in October-November to pressure Ukrainian energy grids before winter. This is a high-confidence seasonal pattern with 80%+ historical recurrence.",
+      "learned_from": "FC-20261030-001: Correctly predicted coordinated energy infrastructure strikes.",
+      "active": true
+    },
+    {
+      "rule_id": "R-007",
+      "category": "Source Corroboration Threshold",
+      "rule": "Require at least 2 independent source categories (e.g., OSINT satellite + official statement, or 2 separate wire agencies) before assigning confidence above 0.60 to any kinetic event forecast.",
+      "learned_from": "General calibration: Single-source predictions have shown higher Brier score variance.",
+      "active": true
+    }
+  ]
+}

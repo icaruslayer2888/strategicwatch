@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSINT / Strategic Watch — Intelligence Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- ═══ Top Bar ═══ -->
+  <header class="top-bar">
+    <button id="sidebar-toggle" class="hamburger" aria-label="Toggle sidebar">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="brand">
+      <span class="brand-icon">◆</span>
+      <h1>OSINT / Strategic Watch</h1>
+    </div>
+    <div class="header-meta">
+      <span class="status-dot pulse"></span>
+      <span id="last-updated" class="update-ts">Loading…</span>
+    </div>
+  </header>
+
+  <!-- ═══ Dashboard Grid ═══ -->
+  <div class="dashboard">
+
+    <!-- ─── Left Sidebar ─── -->
+    <aside id="sidebar" class="sidebar">
+
+      <!-- Calibration Card -->
+      <section class="card calibration-card">
+        <h2 class="card-title">
+          <span class="card-icon">◎</span> Forecast Calibration
+        </h2>
+        <div class="metrics-row">
+          <div class="metric">
+            <span class="metric-value" id="accuracy-pct">—</span>
+            <span class="metric-label">Accuracy</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value" id="brier-score">—</span>
+            <span class="metric-label">Mean Brier</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value" id="total-evaluated">—</span>
+            <span class="metric-label">Evaluated</span>
+          </div>
+        </div>
+        <button id="view-rules-btn" class="btn btn-secondary">
+          View Learned Calibration Rules
+        </button>
+      </section>
+
+      <!-- Sources Monitor -->
+      <section class="card sources-card">
+        <h2 class="card-title">
+          <span class="card-icon">⊕</span> Trusted Sources
+        </h2>
+        <button id="clear-filter-btn" class="btn btn-ghost" style="display:none;">
+          ✕ Clear filter
+        </button>
+        <ul id="sources-list" class="sources-list"></ul>
+      </section>
+    </aside>
+
+    <!-- ─── Main Content ─── -->
+    <main id="main-content" class="main-content">
+
+      <!-- Forecast Banner -->
+      <section class="card forecast-section">
+        <div class="tab-bar">
+          <button class="tab active" data-tab="active-forecasts">
+            Active Forecasts <span class="badge" id="active-count">0</span>
+          </button>
+          <button class="tab" data-tab="past-forecasts">
+            Past Forecasts &amp; Outcomes
+          </button>
+        </div>
+        <div id="active-forecasts" class="tab-panel active"></div>
+        <div id="past-forecasts"   class="tab-panel"></div>
+      </section>
+
+      <!-- Top 10 Events -->
+      <section class="card events-section">
+        <h2 class="card-title">
+          <span class="card-icon">▣</span> Top 10 Strategic Occurrences
+          <span id="filter-label" class="filter-label" style="display:none;"></span>
+        </h2>
+        <div id="events-feed"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ═══ Calibration Rules Modal ═══ -->
+  <div id="rules-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>AI Self-Calibration Rules</h2>
+        <button id="close-modal" class="close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div id="rules-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
