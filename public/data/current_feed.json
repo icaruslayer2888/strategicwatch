@@ -1,108 +1,108 @@
 {
-  "last_updated": "2026-11-20T12:52:32.628141+00:00",
+  "last_updated": "2026-11-20T18:49:30.852145+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "U.S. and Iran Resume Direct Kinetic Strikes After Two-Month Lull",
-      "region": "Middle East / Gulf",
+      "title": "Trump-Xi-Putin Trilateral Summit in Shenzhen",
+      "region": "East Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "President Trump, President Xi, and President Putin held historic trilateral talks in Shenzhen focusing on UN reform, nuclear risks, and the war in Ukraine. Despite the high-profile nature of the meeting, analysts report the summit produced little of substance and few tangible wins. The event is characterized as symbolic ideological alignment rather than a functional new world order.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
+        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-summit-shenzhen-apec/",
+        "https://thediplomat.com/2026/11/china-russia-us-talk-un-reform-nuclear-risks-and-ukraine-at-trilateral-summit/"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "US-Iran Kinetic Escalation and Blockade Expansion",
+      "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "Following an approximately two-month pause in hostilities, the U.S. and Iran have returned to active trading of kinetic strikes across the Gulf region. In response to ongoing maritime attacks, the U.S. military has significantly expanded its naval blockade of Iranian ports and coastlines to target any vessels engaging in ship-to-ship cargo transfers intended to evade restrictions.",
+      "synthesis": "The US and Iran have resumed trading strikes, ending a roughly two-month lull in hostilities. In response to continued ship attacks, the US expanded its blockade of Iranian ports to include any vessel receiving cargo via ship-to-ship transfers. This move is designed to close loopholes used by Iran to evade US maritime restrictions.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
         "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue"
       ]
     },
     {
-      "rank": 2,
-      "title": "Trump, Xi, and Putin Hold Historic Trilateral Summit in Shenzhen",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Presidents Donald Trump, Xi Jinping, and Vladimir Putin convened for a high-profile trilateral summit hosted in Shenzhen during the APEC meetings. While framed around major global concerns such as nuclear arms control, UN reform, and the war in Ukraine, diplomatic analysts confirmed the summit yielded few substantive policy breakthroughs, functioning primarily as a high-stakes diplomatic photo-op.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
-        "https://thediplomat.com/2026/11/china-russia-us-talk-un-reform-nuclear-risks-and-ukraine-at-trilateral-summit/"
-      ]
-    },
-    {
       "rank": 3,
-      "title": "ICJ Delivers Landmark Verdict Finding Myanmar Guilty of Rohingya Genocide",
+      "title": "ICJ Verdict on Myanmar Genocide",
       "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice (ICJ) delivered a historic legal verdict ruling that Myanmar's military junta and security forces committed genocide against the Rohingya minority. The ruling details widespread atrocities including mass killings, sexual violence, and extreme harm against children, triggering immediate regional fallout as Myanmar's military-backed government threatened to review its ties with ASEAN.",
+      "synthesis": "The International Court of Justice (ICJ) delivered a landmark ruling finding Myanmar guilty of genocide against the Rohingya Muslims. The court documented widespread sexual violence and extreme violence against children committed by security forces. The ruling establishes a legal precedent, though enforcement remains a significant challenge.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/18/icj-myanmar-rohingya-genocide-case-landmark-verdict-israel-gaza/",
-        "https://thediplomat.com/2026/11/myanmars-military-backed-government-to-review-relationship-with-asean/"
+        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
+        "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/"
       ]
     },
     {
       "rank": 4,
-      "title": "Suspected Russian Aircraft Violate Japanese Airspace Prompting High-Level Talks",
-      "region": "East Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Japanese airspace was reportedly violated by suspected Russian military aircraft near regional flashpoints, intensifying security concerns in Tokyo. The incident immediately preceded a diplomatic meeting between Japanese leadership and Russian officials, underscoring friction regarding Moscow's regional posturing alongside Beijing.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Ukrainian Forces Cripple Crimean Bridge Amid Logistics Strain",
+      "title": "Ukrainian Strike on Crimean Bridge",
       "region": "Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian military operations successfully inflicted severe structural damage on the Crimean Bridge, dealing a major symbolic and operational blow to Russian logistics in occupied territories. However, Ukrainian exploitation of this success is reportedly constrained by restrictions on satellite communication and logistics access via Starshield.",
+      "synthesis": "Ukrainian forces successfully crippled the Crimean Bridge, dealing a significant blow to Russian logistics and a symbolic defeat to the occupation. However, reports indicate that restrictions on Starshield access are currently hampering Ukraine's ability to fully exploit the disruption of Russian supply routes.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/ukraine-cripples-crimean-bridge-but-starshield-restrictions-hamper-squeeze-on-russian-logistics.php"
       ]
     },
     {
-      "rank": 6,
-      "title": "U.S. Administration Imposes Rigorous AI Export Controls Targeting Southeast Asian Hubs",
-      "region": "Southeast Asia / Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Washington has implemented sweeping new restrictions aimed at closing export control loopholes concerning advanced AI computing power and semiconductor access. The measures explicitly target the rental of high-end processing capacity by Chinese entities through intermediary data center operations in nations like Singapore, Malaysia, and the Gulf states.",
+      "rank": 5,
+      "title": "US Initiation of Autonomous Warfare Command",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Secretary of Defense Pete Hegseth has directed the creation of a new combatant command (CCMD) through 'Project Agincourt'. This initiative, led by the Direct Reporting Portfolio Manager for Unmanned Systems, aims to centralize and optimize the employment of autonomous warfare capabilities.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/nvidia-huang-scandal-ai-security-chips-export-controls-gulf-saudi-uae/",
-        "https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/"
+        "https://news.usni.org/2026/11/19/report-to-congress-on-the-creation-of-an-autonomous-warfare-command"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "US-Philippine Radar Deployment in Palawan",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "US and Philippine Marines have deployed a Ground Based Maritime Systems-Light coastal surveillance radar in Aporawan, Palawan. The radar is positioned to monitor the South China Sea, enhancing the combined maritime domain awareness of both nations in a contested region.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan"
       ]
     },
     {
       "rank": 7,
-      "title": "EU Finalizes Comprehensive Economic Partnership Agreement with Indonesia",
-      "region": "Europe / Southeast Asia",
-      "threat_level": "LOW",
-      "synthesis": "European Union governments officially signed off on the long-negotiated Comprehensive Economic Partnership Agreement (CEPA) with Indonesia. The pact establishes a major institutional trade bridge between the EU and Southeast Asia's most populous nation, navigating complex industrial and resource supply chains.",
+      "title": "Major US Navy Shipbuilding Budget Cuts",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Senate appropriators have cut nearly $20 billion from the US Navy's shipbuilding request in the draft FY2027 defense spending bill. The cuts target several high-profile programs, reflecting a significant legislative pushback against the Navy's long-term fleet plans.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
+        "https://news.usni.org/2026/11/18/senate-appropriators-cut-20b-from-navy-shipbuilding-request"
       ]
     },
     {
       "rank": 8,
-      "title": "U.S. Navy Proposes Foreign-Funded Domestic Shipyard Initiative for Small Surface Combatants",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "During congressional testimony, Department of Defense civilian nominees revealed that the U.S. Navy is seeking the establishment of a new domestic shipyard dedicated to constructing small surface combatants, financed directly by foreign shipbuilders. The novel proposal aims to rapidly expand domestic frigate construction capacity without direct U.S. public outlay.",
+      "title": "Political Instability and Protests in India",
+      "region": "South Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "India is facing a surge of political discontent, with widespread protests against Prime Minister Modi's government. The unrest is driven by allegations of election fraud, corruption, and student-led grievances, signaling a period of heightened internal volatility.",
       "source_urls": [
-        "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder/"
+        "https://foreignpolicy.com/2026/11/19/india-protests-election-fraud-modi-corruption-education-students/"
       ]
     },
     {
       "rank": 9,
-      "title": "Mongolian President Steps Down Amid Escalating Corruption Protests and Investigations",
-      "region": "Central Asia",
+      "title": "US AI Chip Restrictions in Southeast Asia",
+      "region": "Southeast Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Mongolia's political landscape faced sharp turbulence as the country's president formally stepped down amid deep-seated corruption allegations and public discontent. The sudden leadership transition underscores persistent factional governance vulnerabilities and institutional fragility in the resource-rich Central Asian state.",
+      "synthesis": "The US is implementing new export controls targeting the rental of advanced AI computing capacity to Chinese companies. These restrictions specifically target infrastructure in Singapore, Malaysia, Thailand, and Indonesia to prevent the bypass of US chip sanctions.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
+        "https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/"
       ]
     },
     {
       "rank": 10,
-      "title": "FBI Arrests Georgia Resident Over Long-Term Islamic State Financial Network Support",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Federal law enforcement arrested a Georgia resident following a multi-year investigation into international terrorist financing. The suspect is accused of funneling tens of thousands of dollars through cryptocurrency networks to individuals and entities linked to the Islamic State between 2021 and late 2026.",
+      "title": "Resignation of Mongolian President",
+      "region": "Central Asia",
+      "threat_level": "LOW",
+      "synthesis": "The President of Mongolia has stepped down following allegations of corruption. The resignation highlights ongoing factional struggles and a perceived lack of accountability mechanisms within the Mongolian political system.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/georgia-man-arrested-for-allegedly-sending-26000-to-islamic-state-linked-recipients.php"
+        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
       ]
     }
   ],
