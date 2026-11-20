@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-20T12:33:27.646337+00:00",
+  "last_updated": "2026-11-20T12:52:32.628141+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US and Iran Resume Direct Kinetic Strikes After Two-Month Lull",
+      "title": "U.S. and Iran Resume Direct Kinetic Strikes After Two-Month Lull",
       "region": "Middle East / Gulf",
       "threat_level": "CRITICAL",
-      "synthesis": "The roughly two-month lull in military hostilities between the United States and Iran has ended, with both nations trading direct strikes. Concurrently, the U.S. has expanded its maritime blockade of Iranian ports and coastlines to target any vessels engaging in ship-to-ship cargo transfers designed to evade sanctions. These developments mark a severe escalation in regional naval and air engagements.",
+      "synthesis": "Following an approximately two-month pause in hostilities, the U.S. and Iran have returned to active trading of kinetic strikes across the Gulf region. In response to ongoing maritime attacks, the U.S. military has significantly expanded its naval blockade of Iranian ports and coastlines to target any vessels engaging in ship-to-ship cargo transfers intended to evade restrictions.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
         "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue"
@@ -15,9 +15,9 @@
     {
       "rank": 2,
       "title": "Trump, Xi, and Putin Hold Historic Trilateral Summit in Shenzhen",
-      "region": "East Asia / China",
+      "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin convened for a high-profile trilateral summit in Shenzhen during the APEC meetings. While framed as a major diplomatic milestone addressing nuclear risks, UN reform, and the war in Ukraine, the summit produced few substantive policy breakthroughs or binding agreements, serving primarily as a strategic photo opportunity.",
+      "synthesis": "Presidents Donald Trump, Xi Jinping, and Vladimir Putin convened for a high-profile trilateral summit hosted in Shenzhen during the APEC meetings. While framed around major global concerns such as nuclear arms control, UN reform, and the war in Ukraine, diplomatic analysts confirmed the summit yielded few substantive policy breakthroughs, functioning primarily as a high-stakes diplomatic photo-op.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
         "https://thediplomat.com/2026/11/china-russia-us-talk-un-reform-nuclear-risks-and-ukraine-at-trilateral-summit/"
@@ -26,9 +26,9 @@
     {
       "rank": 3,
       "title": "ICJ Delivers Landmark Verdict Finding Myanmar Guilty of Rohingya Genocide",
-      "region": "Southeast Asia / Myanmar",
+      "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice (ICJ) issued a historic ruling finding Myanmar's military government guilty of genocide against the Rohingya minority, citing mass killings, widespread sexual violence, and extreme abuse against children. In response to mounting international pressure and exclusion from ASEAN summits, Myanmar's military-backed leadership announced it would formally review its relationship with the 11-nation bloc.",
+      "synthesis": "The International Court of Justice (ICJ) delivered a historic legal verdict ruling that Myanmar's military junta and security forces committed genocide against the Rohingya minority. The ruling details widespread atrocities including mass killings, sexual violence, and extreme harm against children, triggering immediate regional fallout as Myanmar's military-backed government threatened to review its ties with ASEAN.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/18/icj-myanmar-rohingya-genocide-case-landmark-verdict-israel-gaza/",
         "https://thediplomat.com/2026/11/myanmars-military-backed-government-to-review-relationship-with-asean/"
@@ -36,72 +36,73 @@
     },
     {
       "rank": 4,
-      "title": "Suspected Russian Aircraft Violate Japanese Airspace Ahead of High-Level Talks",
-      "region": "East Asia / Japan",
-      "threat_level": "HIGH",
-      "synthesis": "Suspected Russian military aircraft violated Japanese airspace, prompting immediate regional security concerns. The airspace breach occurred just days before Japanese political leadership met with Russian officials, highlighting Moscow's assertive military posture and complex signaling toward both Tokyo and Beijing.",
+      "title": "Suspected Russian Aircraft Violate Japanese Airspace Prompting High-Level Talks",
+      "region": "East Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Japanese airspace was reportedly violated by suspected Russian military aircraft near regional flashpoints, intensifying security concerns in Tokyo. The incident immediately preceded a diplomatic meeting between Japanese leadership and Russian officials, underscoring friction regarding Moscow's regional posturing alongside Beijing.",
       "source_urls": [
         "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
       ]
     },
     {
       "rank": 5,
-      "title": "U.S. Navy Proposes Foreign-Funded Shipyard for Frigate Production",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "During congressional testimony, Department of Defense civilian nominees revealed that the U.S. Navy is seeking to establish a new, foreign-owned shipyard within the United States dedicated to building small surface combatants, with the capital development costs absorbed entirely by foreign shipbuilders to overcome domestic capacity bottlenecks.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "EU Governments Formally Sign Off on Comprehensive Trade Agreement with Indonesia",
-      "region": "Europe / Southeast Asia",
-      "threat_level": "LOW",
-      "synthesis": "European Union member governments have officially signed off on the long-negotiated Comprehensive Economic Partnership Agreement (CEPA) with Indonesia. The milestone deal deepens institutional and economic integration between the EU and Southeast Asia's most populous nation amidst broader global supply chain realignment.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Mongolian President Steps Down Amid Escalating Corruption Allegations",
-      "region": "Central Asia / Mongolia",
-      "threat_level": "MODERATE",
-      "synthesis": "Mongolia's political stability faced fresh turbulence as the country's president resigned amid mounting corruption allegations and intense factional infighting. The abrupt leadership turnover underscores ongoing governance vulnerabilities and accountability deficits within the country's political system.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Pentagon Advances Project Agincourt with Congressional Briefing on Autonomous Command",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "The Congressional Research Service released a detailed background report concerning the Department of Defense's creation of an Autonomous Warfare Command. Under Defense Secretary Pete Hegseth, Project Agincourt has moved forward to establish a dedicated combatant command structure overseeing unmanned systems and autonomous combat capabilities.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/19/report-to-congress-on-the-creation-of-an-autonomous-warfare-command"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Ukrainian Strikes Impair Crimean Bridge While Starshield Constraints Hinder Logistics Squeeze",
-      "region": "Eastern Europe / Ukraine",
+      "title": "Ukrainian Forces Cripple Crimean Bridge Amid Logistics Strain",
+      "region": "Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces executed successful kinetic strikes crippling sections of the Crimean Bridge, dealing a major symbolic and logistical blow to Russian occupation infrastructure. However, operational restrictions on commercial satellite communications platforms such as Starshield continue to impede broader Ukrainian efforts to fully sever alternative Russian ground lines of communication in southern Ukraine.",
+      "synthesis": "Ukrainian military operations successfully inflicted severe structural damage on the Crimean Bridge, dealing a major symbolic and operational blow to Russian logistics in occupied territories. However, Ukrainian exploitation of this success is reportedly constrained by restrictions on satellite communication and logistics access via Starshield.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/ukraine-cripples-crimean-bridge-but-starshield-restrictions-hamper-squeeze-on-russian-logistics.php"
       ]
     },
     {
-      "rank": 10,
-      "title": "US Expands Export Controls to Target Southeast Asian AI Cloud Rental Loopholes",
-      "region": "Southeast Asia / United States",
-      "threat_level": "MEDIUM",
-      "synthesis": "Washington enacted rigorous new export control regulations targeting the leasing of advanced AI computing capacity through third-party data centers in Singapore, Malaysia, Thailand, and Indonesia. The measures aim to close critical enforcement loopholes allowing Chinese entities to access high-end artificial intelligence hardware remotely.",
+      "rank": 6,
+      "title": "U.S. Administration Imposes Rigorous AI Export Controls Targeting Southeast Asian Hubs",
+      "region": "Southeast Asia / Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Washington has implemented sweeping new restrictions aimed at closing export control loopholes concerning advanced AI computing power and semiconductor access. The measures explicitly target the rental of high-end processing capacity by Chinese entities through intermediary data center operations in nations like Singapore, Malaysia, and the Gulf states.",
       "source_urls": [
+        "https://foreignpolicy.com/2026/11/19/nvidia-huang-scandal-ai-security-chips-export-controls-gulf-saudi-uae/",
         "https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "EU Finalizes Comprehensive Economic Partnership Agreement with Indonesia",
+      "region": "Europe / Southeast Asia",
+      "threat_level": "LOW",
+      "synthesis": "European Union governments officially signed off on the long-negotiated Comprehensive Economic Partnership Agreement (CEPA) with Indonesia. The pact establishes a major institutional trade bridge between the EU and Southeast Asia's most populous nation, navigating complex industrial and resource supply chains.",
+      "source_urls": [
+        "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "U.S. Navy Proposes Foreign-Funded Domestic Shipyard Initiative for Small Surface Combatants",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "During congressional testimony, Department of Defense civilian nominees revealed that the U.S. Navy is seeking the establishment of a new domestic shipyard dedicated to constructing small surface combatants, financed directly by foreign shipbuilders. The novel proposal aims to rapidly expand domestic frigate construction capacity without direct U.S. public outlay.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder/"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Mongolian President Steps Down Amid Escalating Corruption Protests and Investigations",
+      "region": "Central Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Mongolia's political landscape faced sharp turbulence as the country's president formally stepped down amid deep-seated corruption allegations and public discontent. The sudden leadership transition underscores persistent factional governance vulnerabilities and institutional fragility in the resource-rich Central Asian state.",
+      "source_urls": [
+        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "FBI Arrests Georgia Resident Over Long-Term Islamic State Financial Network Support",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Federal law enforcement arrested a Georgia resident following a multi-year investigation into international terrorist financing. The suspect is accused of funneling tens of thousands of dollars through cryptocurrency networks to individuals and entities linked to the Islamic State between 2021 and late 2026.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/11/georgia-man-arrested-for-allegedly-sending-26000-to-islamic-state-linked-recipients.php"
       ]
     }
   ],
