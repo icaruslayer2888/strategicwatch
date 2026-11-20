@@ -208,5 +208,50 @@
     "actual_outcome": 0,
     "brier_score": 0.3025,
     "post_mortem": "Superseded: legacy seed forecast retired to allow initial forward-looking generation with rationale."
+  },
+  {
+    "forecast_id": "FC-20261120-016",
+    "created_at": "2026-11-20T12:24:38.954773+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-21",
+    "target_region": "Middle East",
+    "prediction": "U.S. Central Command will announce additional defensive deployments or retaliatory strike packages targeting Iranian proxy infrastructure following the recent escalation in Gulf maritime clashes.",
+    "rationale": "Given the sudden resumption of direct U.S.-Iran kinetic exchanges and the expansion of the maritime blockade, a follow-on military posture adjustment is expected because active naval enforcement mandates immediate force protection measures against anticipated retaliatory drone or missile salvos.",
+    "metric": "Reuters or AP will confirm a CENTCOM strike announcement or force posture addition by 2026-11-21.",
+    "confidence_score": 0.65,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261120-017",
+    "created_at": "2026-11-20T12:24:38.954773+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-11-27",
+    "target_region": "East Asia",
+    "prediction": "Japan's Ministry of Defense will scramble interceptor jets in response to subsequent Russian or Chinese joint aerial patrols near Japanese air defense identification zones.",
+    "rationale": "Given the recent suspected Russian airspace violation and high-level diplomatic friction following the APEC and Shenzhen summits, coordinated air patrols between strategic competitors are expected because Moscow and Beijing frequently utilize post-summit demonstrations to test regional air defense readiness.",
+    "metric": "Reuters or The Diplomat will report a Japanese Self-Defense Force jet scramble due to airspace incursions by 2026-11-27.",
+    "confidence_score": 0.62,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261120-018",
+    "created_at": "2026-11-20T12:24:38.954773+00:00",
+    "horizon": "1-month",
+    "evaluation_date": "2026-12-20",
+    "target_region": "Eastern Europe",
+    "prediction": "Russian aerospace forces will execute a large-scale, coordinated missile and drone bombardment targeting Ukrainian electrical transmission substations and gas storage infrastructure.",
+    "rationale": "Given the historical recurrence of Russian seasonal winter infrastructure campaigns and ongoing battlefield friction around key supply lines like the Crimean Bridge, an energy grid offensive is expected because Moscow consistently leverages dropping temperatures to pressure Ukrainian civilian logistics and national morale.",
+    "metric": "AP or Reuters will report a major nationwide emergency power shutdown in Ukraine resulting from infrastructure strikes by 2026-12-20.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
   }
 ]

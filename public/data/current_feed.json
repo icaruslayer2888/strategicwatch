@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-20T12:22:32.088732+00:00",
+  "last_updated": "2026-11-20T12:24:38.954773+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Historic Trilateral Summit Held in Shenzhen Between Trump, Xi, and Putin",
+      "title": "Trump, Xi, and Putin Hold Historic Trilateral Summit in Shenzhen",
       "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin convened for a historic trilateral summit in Shenzhen on the sidelines of the APEC meetings. While framed around potential discussions on nuclear disarmament, UN reform, and Ukraine, the high-profile meeting yielded few tangible diplomatic breakthroughs or substantive agreements. Analysts noted that Beijing leveraged the summit as a showcase for its Greater Bay Area technology ambitions while managing competing U.S. and Russian priorities.",
+      "synthesis": "U.S. President Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin convened for a high-profile trilateral summit in Shenzhen on the sidelines of APEC. Framed initially as a major diplomatic opening, the meeting addressed global issues including nuclear disarmament, UN reform, and the war in Ukraine. Despite the optics—including a widely publicized interaction between Trump and Xi—analysts confirmed the summit yielded few tangible policy agreements or diplomatic breakthroughs.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
         "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-summit-shenzhen-apec/",
@@ -15,10 +15,10 @@
     },
     {
       "rank": 2,
-      "title": "U.S. and Iran Resume Direct Kinetic Strikes, Ending Two-Month Lull",
+      "title": "U.S. and Iran Resume Direct Kinetic Strikes Following Lull",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "A roughly two-month lull in direct fighting between the United States and Iran has concluded, with both nations trading direct strikes across the region. Concurrently, the U.S. military significantly expanded its naval blockade against Iranian ports and coastline to encompass any international vessels engaging in ship-to-ship cargo transfers intended to evade enforcement. The escalation underscores the failure of ongoing indirect mediation efforts and raises immediate risks to maritime commerce.",
+      "synthesis": "A two-month lull in direct military engagements between the United States and Iran has concluded, with both nations trading fresh kinetic strikes across the Gulf region. In response to ongoing maritime attacks, the U.S. military significantly expanded its naval blockade of Iranian ports and coastlines. The expanded advisory dictates that any vessel receiving cargo via ship-to-ship transfer originating from Iranian ports will be treated as a blockade runner.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
         "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue"
@@ -26,10 +26,10 @@
     },
     {
       "rank": 3,
-      "title": "ICJ Delivers Landmark Verdict Ruling Myanmar Guilty of Rohingya Genocide",
+      "title": "ICJ Delivers Landmark Ruling Declaring Myanmar Guilty of Rohingya Genocide",
       "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice (ICJ) delivered a historic and legally binding verdict finding Myanmar's military-backed government guilty of committing genocide against the Rohingya minority. The court cited systematic mass killings, widespread sexual violence against women, and extreme violence against children carried out by security forces. In response to mounting international isolation and the ICJ ruling, Myanmar's junta announced plans to review its strained relations with ASEAN.",
+      "synthesis": "The International Court of Justice (ICJ) issued a historic verdict finding Myanmar's military-backed government guilty of committing genocide against the Rohingya minority. The court cited widespread killings, systemic sexual violence against women, and extreme violence against children carried out by state security forces. In response, Myanmar's military junta announced it would review its relationship with ASEAN after the 11-nation bloc maintained its ban on junta attendance at regional summits.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/18/icj-myanmar-rohingya-genocide-case-landmark-verdict-israel-gaza/",
         "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/",
@@ -38,10 +38,10 @@
     },
     {
       "rank": 4,
-      "title": "Ukrainian Strikes Cripple Crimean Bridge Amid Logistics Bottlenecks",
+      "title": "Ukrainian Forces Cripple Crimean Bridge Amid Logistics Strain",
       "region": "Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces launched successful kinetic strikes that severely crippled the Crimean Bridge, dealing a major structural and psychological blow to Russian occupation logistics in southern Ukraine. While the attack forces Moscow to rely more heavily on alternative overland supply corridors, Ukrainian efforts to squeeze these remaining routes face operational friction due to restrictive access limitations imposed on the Starshield satellite network.",
+      "synthesis": "Ukrainian forces executed successful strikes that severely crippled the Crimean Bridge, dealing a major symbolic and logistical blow to Russian occupation forces. The successful interdiction forces Moscow into an even heavier reliance on alternative land supply routes through southern Ukraine. However, Ukrainian operational efforts to fully squeeze these alternative logistics corridors continue to face friction due to operational restrictions on Starshield access.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/ukraine-cripples-crimean-bridge-but-starshield-restrictions-hamper-squeeze-on-russian-logistics.php"
       ]
@@ -51,64 +51,109 @@
       "title": "U.S. Navy Proposes Foreign-Funded Domestic Shipyard for Frigate Production",
       "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "During congressional testimony, the U.S. Navy's civilian leadership nominee Bill Toti outlined a novel proposal to construct a new domestic shipyard dedicated to building small surface combatants, with the capital investment to be funded entirely by a foreign shipbuilder. While maintaining opposition to constructing U.S. warships in foreign yards, the service argued that innovative funding structures are urgently required to expand domestic naval industrial capacity.",
+      "synthesis": "During congressional testimony, Department of Navy civilian nominee Bill Toti revealed that the service is seeking to establish a new, foreign-owned shipyard within the United States dedicated entirely to small surface combatant production. The proposal aims to offload infrastructure capitalization costs onto international defense partners while expanding domestic warship construction capacity to meet fleet readiness goals.",
       "source_urls": [
         "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder"
       ]
     },
     {
       "rank": 6,
-      "title": "Tensions Rise Following Suspected Russian Airspace Violations Near Japan",
-      "region": "East Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Japanese Prime Minister Sanae Takaichi held high-level diplomatic talks with Russian President Vladimir Putin just one day after suspected Russian military aircraft violated Japanese airspace near Japan and Taiwan. The provocative flight path has prompted security concerns in Tokyo regarding Moscow's regional signaling and strategic messaging toward Beijing.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "EU Signs Off on Comprehensive Economic Partnership Agreement With Indonesia",
+      "title": "EU Governments Formally Sign Trade Deal With Indonesia Following Prior Agreement",
       "region": "Southeast Asia",
       "threat_level": "LOW",
-      "synthesis": "European Union member governments formally signed off on a previously negotiated Comprehensive Economic Partnership Agreement (CEPA) with Indonesia. The milestone trade pact strengthens bilateral economic integration between the EU and Southeast Asia's most populous nation amidst broader global efforts to diversify supply chains.",
+      "synthesis": "Member governments of the European Union officially signed off on the Comprehensive Economic Partnership Agreement (CEPA) with Indonesia. The milestone trade pact deepens economic integration between Brussels and Southeast Asia's most populous nation, opening up key bilateral commercial channels despite broader global supply chain fragmentation.",
       "source_urls": [
         "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
       ]
     },
     {
-      "rank": 8,
-      "title": "Congressional Report Details Creation of Pentagon Autonomous Warfare Command",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "The Congressional Research Service released an administrative report detailing the Pentagon's creation of a new combatant command under Project Agincourt. Initiated by a memorandum from Secretary of Defense Pete Hegseth, the specialized command is designed to unify and direct the portfolio of unmanned systems and autonomous warfare capabilities across the U.S. military.",
+      "rank": 7,
+      "title": "Russian Aircraft Suspected of Violating Japanese Airspace Preceding Takaichi-Putin Talks",
+      "region": "East Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Suspected Russian military aircraft violated Japanese airspace, prompting immediate diplomatic fallout in Tokyo. The provocation coincided with Japanese leadership engagements involving Russian President Vladimir Putin, raising regional security concerns regarding Moscow's signaling posture toward both Tokyo and Beijing amidst shifting Pacific alliances.",
       "source_urls": [
-        "https://news.usni.org/2026/11/19/report-to-congress-on-the-creation-of-an-autonomous-warfare-command"
+        "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
       ]
     },
     {
-      "rank": 9,
-      "title": "Mongolian President Steps Down Amid Escalating Corruption Allegations",
+      "rank": 8,
+      "title": "Mongolian President Resigns Amid Mounting Corruption Investigations",
       "region": "Central Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Mongolia's political landscape faced renewed instability as the country's president formally stepped down amidst mounting corruption allegations and factional infighting. The abrupt leadership transition underscores persistent governance challenges and a lack of institutional accountability mechanisms within the nation's political system.",
+      "synthesis": "Mongolia's political landscape faced fresh instability as the country's president stepped down amid escalating corruption allegations and factional infighting. The abrupt leadership turnover underscores persistent accountability challenges and internal political friction within the resource-rich Central Asian nation.",
       "source_urls": [
         "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
       ]
     },
     {
-      "rank": 10,
-      "title": "U.S. Expands Export Controls Targeting Southeast Asian AI Cloud Rental Loopholes",
+      "rank": 9,
+      "title": "U.S. Expands Export Controls and Tech Restrictions Targeting Southeast Asian AI Renting",
       "region": "Southeast Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Washington rolled out tighter export control regulations aimed at closing significant loopholes in advanced AI chip restrictions. The new rules specifically target actors attempting to bypass curbs by renting high-end computing capacity to Chinese entities through data centers located in Singapore, Malaysia, Thailand, and Indonesia.",
+      "threat_level": "MODERATE",
+      "synthesis": "Washington rolled out secondary restrictions aimed at closing critical regulatory loopholes in advanced AI chip controls. The new measures specifically target commercial practices involving the renting of advanced AI computing capacity to Chinese corporate entities operating through hubs in Singapore, Malaysia, Thailand, and Indonesia.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/nvidia-huang-scandal-ai-security-chips-export-controls-gulf-saudi-uae/",
         "https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Georgia Man Arrested in Multi-Year FBI Investigation Into Islamic State Financing",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "Federal law enforcement arrested a resident of Lavonia, Georgia, following a multi-year investigation into international terrorist financing. The suspect is accused of funneling thousands of dollars in cryptocurrency to overseas individuals and networks affiliated with the Islamic State while allegedly attempting to destroy digital evidence.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/11/georgia-man-arrested-for-allegedly-sending-26000-to-islamic-state-linked-recipients.php"
       ]
     }
   ],
-  "active_forecasts": [],
+  "active_forecasts": [
+    {
+      "forecast_id": "FC-20261120-016",
+      "created_at": "2026-11-20T12:24:38.954773+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-21",
+      "target_region": "Middle East",
+      "prediction": "U.S. Central Command will announce additional defensive deployments or retaliatory strike packages targeting Iranian proxy infrastructure following the recent escalation in Gulf maritime clashes.",
+      "rationale": "Given the sudden resumption of direct U.S.-Iran kinetic exchanges and the expansion of the maritime blockade, a follow-on military posture adjustment is expected because active naval enforcement mandates immediate force protection measures against anticipated retaliatory drone or missile salvos.",
+      "metric": "Reuters or AP will confirm a CENTCOM strike announcement or force posture addition by 2026-11-21.",
+      "confidence_score": 0.65,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261120-017",
+      "created_at": "2026-11-20T12:24:38.954773+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-11-27",
+      "target_region": "East Asia",
+      "prediction": "Japan's Ministry of Defense will scramble interceptor jets in response to subsequent Russian or Chinese joint aerial patrols near Japanese air defense identification zones.",
+      "rationale": "Given the recent suspected Russian airspace violation and high-level diplomatic friction following the APEC and Shenzhen summits, coordinated air patrols between strategic competitors are expected because Moscow and Beijing frequently utilize post-summit demonstrations to test regional air defense readiness.",
+      "metric": "Reuters or The Diplomat will report a Japanese Self-Defense Force jet scramble due to airspace incursions by 2026-11-27.",
+      "confidence_score": 0.62,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261120-018",
+      "created_at": "2026-11-20T12:24:38.954773+00:00",
+      "horizon": "1-month",
+      "evaluation_date": "2026-12-20",
+      "target_region": "Eastern Europe",
+      "prediction": "Russian aerospace forces will execute a large-scale, coordinated missile and drone bombardment targeting Ukrainian electrical transmission substations and gas storage infrastructure.",
+      "rationale": "Given the historical recurrence of Russian seasonal winter infrastructure campaigns and ongoing battlefield friction around key supply lines like the Crimean Bridge, an energy grid offensive is expected because Moscow consistently leverages dropping temperatures to pressure Ukrainian civilian logistics and national morale.",
+      "metric": "AP or Reuters will report a major nationwide emergency power shutdown in Ukraine resulting from infrastructure strikes by 2026-12-20.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    }
+  ],
   "accuracy_metrics": {
     "rolling_accuracy_pct": 53.3,
     "mean_brier_score": 0.2438,
