@@ -136,7 +136,7 @@
     else                accEl.style.color = "var(--accent-red)";
 
     const brier = m.mean_brier_score || 1;
-    const brEl = $("#brier-score)";
+    const brEl = $("#brier-score");
     if (brEl) {
       if (brier <= 0.15)      brEl.style.color = "var(--accent-green)";
       else if (brier <= 0.25) brEl.style.color = "var(--accent-amber)";
