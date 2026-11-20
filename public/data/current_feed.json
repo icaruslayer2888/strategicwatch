@@ -1,124 +1,110 @@
 {
-  "last_updated": "2026-11-20T06:49:44.119969+00:00",
+  "last_updated": "2026-11-20T12:10:50.161620+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russia Launches Largest Coordinated Missile-Drone Strike on Ukrainian Energy Grid This Winter",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "On November 15, Russia launched a combined strike of 140+ Shahed drones and 28 cruise missiles targeting substations across Kharkiv, Dnipro, Zaporizhzhia, and Odesa oblasts. Ukrainian air defenses intercepted approximately 65% of incoming threats, but at least 5 major substations sustained critical damage, leaving 2.3 million people without power. ISW assesses this as the largest single-wave energy infrastructure attack since the winter 2024-25 campaign, signaling a deliberate strategy to degrade Ukrainian civilian morale before potential ceasefire talks.",
+      "title": "Historic Trilateral Summit Held in Shenzhen Between Trump, Xi, and Putin",
+      "region": "East Asia",
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin convened for a historic trilateral summit in Shenzhen on the sidelines of the APEC meetings. While framed around potential discussions on nuclear disarmament, UN reform, and Ukraine, the high-profile meeting yielded few tangible diplomatic breakthroughs or substantive agreements. Analysts noted that Beijing leveraged the summit as a showcase for its Greater Bay Area technology ambitions while managing competing U.S. and Russian priorities.",
       "source_urls": [
-        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-november-2026",
-        "https://warontherocks.com/2026/11/ukraines-energy-war-enters-third-winter/",
-        "https://www.bbc.co.uk/news/world-europe-2026-energy-strike"
+        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
+        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-summit-shenzhen-apec/",
+        "https://thediplomat.com/2026/11/china-russia-us-talk-un-reform-nuclear-risks-and-ukraine-at-trilateral-summit/"
       ]
     },
     {
       "rank": 2,
-      "title": "China Deploys Coast Guard Flotilla Near Second Thomas Shoal, Philippines Reinforces Garrison",
-      "region": "South China Sea",
-      "threat_level": "HIGH",
-      "synthesis": "China Coast Guard vessels established a persistent patrol pattern within 2 nautical miles of Second Thomas Shoal (Ayungin), where the Philippines maintains a small garrison aboard the grounded BRP Sierra Madre. The Philippine Navy conducted a resupply mission escorted by two frigates and a patrol aircraft, marking the first armed escort since 2024. USNI News reports a US Navy P-8A Poseidon was conducting surveillance in the area. Diplomatic channels between Manila and Beijing remain open but tensions have escalated significantly.",
+      "title": "U.S. and Iran Resume Direct Kinetic Strikes, Ending Two-Month Lull",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "A roughly two-month lull in direct fighting between the United States and Iran has concluded, with both nations trading direct strikes across the region. Concurrently, the U.S. military significantly expanded its naval blockade against Iranian ports and coastline to encompass any international vessels engaging in ship-to-ship cargo transfers intended to evade enforcement. The escalation underscores the failure of ongoing indirect mediation efforts and raises immediate risks to maritime commerce.",
       "source_urls": [
-        "https://news.usni.org/2026/11/16/south-china-sea-standoff-intensifies",
-        "https://thediplomat.com/2026/11/philippines-military-escort-second-thomas-shoal/",
-        "https://breakingdefense.com/2026/11/indo-pacific-tensions-rise-scs/"
+        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
+        "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue"
       ]
     },
     {
       "rank": 3,
-      "title": "Iran Accelerates Enrichment at Fordow, IAEA Board Calls Emergency Session",
-      "region": "Middle East",
+      "title": "ICJ Delivers Landmark Verdict Ruling Myanmar Guilty of Rohingya Genocide",
+      "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "The IAEA confirmed in a restricted briefing that Iran has begun enriching uranium to 84% purity at the Fordow facility, up from the previously reported 60%. This level is technically only a small step from weapons-grade (90%) enrichment. The IAEA Board of Governors has called an emergency session for November 20. The US State Department issued a statement calling the development 'deeply destabilizing,' while European E3 nations are exploring snap-back sanctions mechanisms under the JCPOA framework.",
+      "synthesis": "The International Court of Justice (ICJ) delivered a historic and legally binding verdict finding Myanmar's military-backed government guilty of committing genocide against the Rohingya minority. The court cited systematic mass killings, widespread sexual violence against women, and extreme violence against children carried out by security forces. In response to mounting international isolation and the ICJ ruling, Myanmar's junta announced plans to review its strained relations with ASEAN.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/16/iran-fordow-enrichment-iaea-crisis/",
-        "https://www.chathamhouse.org/2026/11/iran-nuclear-escalation-analysis",
-        "https://www.aljazeera.com/news/2026/11/16/iaea-emergency-iran-enrichment"
+        "https://foreignpolicy.com/2026/11/18/icj-myanmar-rohingya-genocide-case-landmark-verdict-israel-gaza/",
+        "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/",
+        "https://thediplomat.com/2026/11/myanmars-military-backed-government-to-review-relationship-with-asean/"
       ]
     },
     {
       "rank": 4,
-      "title": "NATO Finalizes Plans for Permanent Arctic Brigade in Northern Norway",
-      "region": "Arctic / Northern Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "NATO Secretary General confirmed that alliance defense ministers have approved the establishment of a permanent Arctic Rapid Response Brigade headquartered in Bardufoss, Norway. The brigade will comprise 5,000 troops from Norway, the UK, Canada, and the Netherlands, with initial operational capability expected by mid-2027. The decision follows a 40% increase in Russian submarine patrols through the GIUK gap tracked over the past 12 months. RUSI analysts describe this as NATO's most significant Arctic force posture shift since the Cold War.",
+      "title": "Ukrainian Strikes Cripple Crimean Bridge Amid Logistics Bottlenecks",
+      "region": "Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian forces launched successful kinetic strikes that severely crippled the Crimean Bridge, dealing a major structural and psychological blow to Russian occupation logistics in southern Ukraine. While the attack forces Moscow to rely more heavily on alternative overland supply corridors, Ukrainian efforts to squeeze these remaining routes face operational friction due to restrictive access limitations imposed on the Starshield satellite network.",
       "source_urls": [
-        "https://www.rusi.org/explore-our-research/publications/commentary/nato-arctic-brigade",
-        "https://breakingdefense.com/2026/11/nato-arctic-brigade-norway-announcement/",
-        "https://www.defenseone.com/policy/2026/11/nato-arctic-force/"
+        "https://www.longwarjournal.org/archives/2026/11/ukraine-cripples-crimean-bridge-but-starshield-restrictions-hamper-squeeze-on-russian-logistics.php"
       ]
     },
     {
       "rank": 5,
-      "title": "Houthi Anti-Ship Missile Strikes Bulk Carrier in Red Sea, Crew Evacuated",
-      "region": "Red Sea / Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "A Houthi anti-ship ballistic missile struck the MV Prosperity Star, a Liberian-flagged bulk carrier, approximately 60 nautical miles west of Al Hudaydah. The crew of 22 was evacuated by a French naval vessel. CENTCOM confirmed a retaliatory strike package targeting Houthi missile storage sites in Sana'a province within 12 hours. This marks the 15th successful Houthi strike on commercial shipping in 2026, further disrupting Red Sea trade routes and driving insurance premiums to record highs.",
+      "title": "U.S. Navy Proposes Foreign-Funded Domestic Shipyard for Frigate Production",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "During congressional testimony, the U.S. Navy's civilian leadership nominee Bill Toti outlined a novel proposal to construct a new domestic shipyard dedicated to building small surface combatants, with the capital investment to be funded entirely by a foreign shipbuilder. While maintaining opposition to constructing U.S. warships in foreign yards, the service argued that innovative funding structures are urgently required to expand domestic naval industrial capacity.",
       "source_urls": [
-        "https://news.usni.org/2026/11/15/houthi-missile-strikes-bulk-carrier-red-sea",
-        "https://www.longwarjournal.org/archives/2026/11/houthi-red-sea-attack-november.php",
-        "https://www.aljazeera.com/news/2026/11/15/red-sea-shipping-attack-houthi"
+        "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder"
       ]
     },
     {
       "rank": 6,
-      "title": "North Korea Conducts Eighth ICBM Test of 2026, Hwasong-19 Reaches Record Altitude",
-      "region": "Korean Peninsula",
-      "threat_level": "HIGH",
-      "synthesis": "North Korea test-launched a Hwasong-19 intercontinental ballistic missile from a mobile launcher near Pyongyang, reaching an estimated altitude of 6,200 km on a lofted trajectory before splashing down in the Sea of Japan. South Korean JCS and US Indo-Pacific Command confirmed the launch. If flown on a standard trajectory, the missile could reach the US East Coast. The test coincides with the annual US-ROK Combined Joint Exercise and was accompanied by KCNA statements threatening 'overwhelming nuclear response' to allied provocations.",
+      "title": "Tensions Rise Following Suspected Russian Airspace Violations Near Japan",
+      "region": "East Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Japanese Prime Minister Sanae Takaichi held high-level diplomatic talks with Russian President Vladimir Putin just one day after suspected Russian military aircraft violated Japanese airspace near Japan and Taiwan. The provocative flight path has prompted security concerns in Tokyo regarding Moscow's regional signaling and strategic messaging toward Beijing.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/north-korea-hwasong19-icbm-test/",
-        "https://www.csis.org/analysis/north-korea-icbm-trajectory-analysis-november-2026",
-        "https://www.bbc.co.uk/news/world-asia-dprk-missile-test-2026"
+        "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
       ]
     },
     {
       "rank": 7,
-      "title": "Mali-Burkina Faso-Niger Alliance Conducts First Joint Military Operation Against Jihadist Groups",
-      "region": "Sahel / West Africa",
-      "threat_level": "ELEVATED",
-      "synthesis": "The Alliance of Sahel States (AES) — comprising military juntas in Mali, Burkina Faso, and Niger — launched its first coordinated cross-border military operation targeting JNIM and ISGS positions in the tri-border Liptako-Gourma region. The operation involves an estimated 8,000 troops with reported Russian Africa Corps advisory support. French intelligence sources indicate the operation has displaced approximately 45,000 civilians. The AU Peace and Security Council expressed 'grave concern' about civilian protection.",
+      "title": "EU Signs Off on Comprehensive Economic Partnership Agreement With Indonesia",
+      "region": "Southeast Asia",
+      "threat_level": "LOW",
+      "synthesis": "European Union member governments formally signed off on a previously negotiated Comprehensive Economic Partnership Agreement (CEPA) with Indonesia. The milestone trade pact strengthens bilateral economic integration between the EU and Southeast Asia's most populous nation amidst broader global efforts to diversify supply chains.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/sahel-alliance-joint-operation.php",
-        "https://foreignpolicy.com/2026/11/14/sahel-alliance-military-operation-wagner/",
-        "https://www.aljazeera.com/news/2026/11/14/sahel-states-launch-joint-military-operation"
+        "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
       ]
     },
     {
       "rank": 8,
-      "title": "Taiwan Begins Mass Production of Domestically Developed Anti-Ship Cruise Missile",
-      "region": "Taiwan Strait",
-      "threat_level": "ELEVATED",
-      "synthesis": "Taiwan's National Chung-Shan Institute of Science and Technology (NCSIST) announced full-rate production of the Hsiung Feng III-E extended-range anti-ship cruise missile, with a reported range exceeding 400 km. The missile is designed for coastal defense and anti-access/area-denial operations in the Taiwan Strait. Beijing's Taiwan Affairs Office condemned the development as 'provocative.' CSIS analysts note the system significantly enhances Taiwan's asymmetric deterrence posture against amphibious assault scenarios.",
+      "title": "Congressional Report Details Creation of Pentagon Autonomous Warfare Command",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "The Congressional Research Service released an administrative report detailing the Pentagon's creation of a new combatant command under Project Agincourt. Initiated by a memorandum from Secretary of Defense Pete Hegseth, the specialized command is designed to unify and direct the portfolio of unmanned systems and autonomous warfare capabilities across the U.S. military.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/taiwan-anti-ship-missile-mass-production/",
-        "https://www.twz.com/taiwan-hsiung-feng-iii-production",
-        "https://www.csis.org/analysis/taiwan-asymmetric-defense-missile-development"
+        "https://news.usni.org/2026/11/19/report-to-congress-on-the-creation-of-an-autonomous-warfare-command"
       ]
     },
     {
       "rank": 9,
-      "title": "Baltic States Attribute Largest-Ever Cyberattack to Russian GRU Unit 74455",
-      "region": "Baltic / Northern Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Estonia, Latvia, and Lithuania issued a joint attribution statement linking a coordinated cyberattack on Baltic financial infrastructure to GRU Unit 74455 (Sandworm). The attack disrupted interbank payment systems for approximately 6 hours on November 13 and targeted backup systems simultaneously. NATO's Cooperative Cyber Defence Centre of Excellence (CCDCOE) in Tallinn confirmed the sophistication exceeded previous Sandworm operations. The EU is considering cyber-specific sanctions under the EU Cyber Diplomacy Toolbox.",
+      "title": "Mongolian President Steps Down Amid Escalating Corruption Allegations",
+      "region": "Central Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Mongolia's political landscape faced renewed instability as the country's president formally stepped down amidst mounting corruption allegations and factional infighting. The abrupt leadership transition underscores persistent governance challenges and a lack of institutional accountability mechanisms within the nation's political system.",
       "source_urls": [
-        "https://www.chathamhouse.org/2026/11/baltic-cyberattack-attribution-analysis",
-        "https://www.rusi.org/explore-our-research/publications/commentary/baltic-cyber-gru",
-        "https://www.defenseone.com/technology/2026/11/baltic-cyberattack-russia-sandworm/"
+        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
       ]
     },
     {
       "rank": 10,
-      "title": "India Successfully Tests Agni-VI MIRV-Capable ICBM, Extends Nuclear Triad",
-      "region": "South Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "India's Defence Research and Development Organisation (DRDO) conducted a successful test of the Agni-VI intercontinental ballistic missile, the country's first MIRV-capable strategic system, from Abdul Kalam Island off Odisha. The missile is reported to carry 3-6 independently targetable warheads with an estimated range of 10,000+ km. Pakistan's Foreign Ministry called the test 'destabilizing,' while China's MFA issued a measured response calling for 'strategic restraint.' The test solidifies India's position as a full-spectrum nuclear power.",
+      "title": "U.S. Expands Export Controls Targeting Southeast Asian AI Cloud Rental Loopholes",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Washington rolled out tighter export control regulations aimed at closing significant loopholes in advanced AI chip restrictions. The new rules specifically target actors attempting to bypass curbs by renting high-end computing capacity to Chinese entities through data centers located in Singapore, Malaysia, Thailand, and Indonesia.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/india-agni-vi-mirv-icbm-test/",
-        "https://thediplomat.com/2026/11/india-agni-vi-mirv-nuclear-triad/",
-        "https://www.twz.com/india-agni-vi-icbm-test-2026"
+        "https://foreignpolicy.com/2026/11/19/nvidia-huang-scandal-ai-security-chips-export-controls-gulf-saudi-uae/",
+        "https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/"
       ]
     }
   ],
@@ -195,8 +181,8 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 55.6,
-    "mean_brier_score": 0.238,
+    "rolling_accuracy_pct": 70.0,
+    "mean_brier_score": 0.1791,
     "total_evaluated": 10,
     "evaluation_window": "90 days"
   }
