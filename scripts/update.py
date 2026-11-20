@@ -2,40 +2,41 @@
 """
 Geopolitics & Military Intelligence Dashboard — Update Pipeline
 ===============================================================
+Multi-model fallback chain:
+  1. Google: gemma-4-31b-it → gemma-4-4b-it → gemini-3.8-flash → gemini-3.5-flash-lite
+  2. Groq:   llama-3.3-70b-versatile → llama-3.1-8b-instant
+
 4-stage pipeline:
   1. Ingest      → Fetch RSS feeds, deduplicate, update source health
-  2. Audit       → Evaluate expired PENDING forecasts via Gemini
-  3. Recalibrate → Refine analytical rules from post-mortem analysis
-  4. Synthesize  → Generate Top-10 events + new forecasts (3 horizons)
+  2. Audit       → Evaluate expired PENDING forecasts
+  3. Recalibrate → Refine analytical rules from post-mortems
+  4. Synthesize  → Generate Top-10 events + new forecasts per horizon
 
-Forecast horizons:
-  - 1-day   (evaluation_date = today + 1)
-  - 1-week  (evaluation_date = today + 7)
-  - 1-month (evaluation_date = today + 30)
+Forecast horizons:  1-day (+1d) | 1-week (+7d) | 1-month (+30d)
 
-CRITICAL DESIGN RULE — forecast immutability:
-  Once a forecast is written to forecasts.json with status=PENDING,
-  it is NEVER modified or replaced by a subsequent pipeline run.
-  Only Stage 2 (Audit) may change a forecast's status from PENDING
-  to EVALUATED when its evaluation_date has passed.
-  Stage 4 only appends NEW forecasts, and only when the pipeline
-  does not already have enough un-evaluated forecasts for a horizon.
+IMMUTABILITY RULE:
+  Once written as PENDING, a forecast is NEVER modified or replaced.
+  Stage 2 (Audit) is the ONLY place that sets status → EVALUATED.
+  Stage 4 only APPENDS new forecasts for horizons that need them.
 
 Usage:
-  python scripts/update.py              # Full run (requires GEMINI_API_KEY)
-  python scripts/update.py --dry-run    # RSS-only, skip Gemini calls
+  python scripts/update.py              # Full run
+  python scripts/update.py --dry-run    # RSS only, no AI calls
 """
 
 import argparse
 import json
 import os
 import re
+import socket
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import feedparser
 import requests
+
+socket.setdefaulttimeout(10)
 
 # ---------------------------------------------------------------------------
 # Paths
@@ -50,11 +51,24 @@ CALIBRATION_PATH = DATA_DIR / "calibration_rules.json"
 
 NOW = datetime.now(timezone.utc)
 
-# How many PENDING forecasts per horizon we keep before generating new ones.
-# If a horizon already has this many pending, we skip generation for it.
+# ---------------------------------------------------------------------------
+# Model configuration — tried in order, first success wins
+# ---------------------------------------------------------------------------
+GOOGLE_MODELS = [
+    "gemma-4-31b-it",
+    "gemma-4-4b-it",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+]
+
+GROQ_MODELS = [
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
+]
+
+# How many PENDING forecasts per horizon before we skip generating new ones
 MIN_PENDING_PER_HORIZON = 1
 
-# Horizon definitions: label → days offset for evaluation_date
 HORIZONS = {
     "1-day":   1,
     "1-week":  7,
@@ -65,31 +79,87 @@ HORIZONS = {
 # Helpers
 # ---------------------------------------------------------------------------
 
-def load_json(path: Path):
+def load_json(path: Path, default=None):
+    if not path.exists():
+        return default if default is not None else {}
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
 def save_json(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False, default=str)
+        json.dump(data, f, indent=2, ensure_ascii=False)
 
 
-def call_gemini(client, prompt: str) -> dict:
+def extract_json(text: str) -> dict:
+    """Strip markdown fences and extract the first {...} block."""
+    cleaned = text.strip()
+    cleaned = re.sub(r"^```(?:json)?\s*\n?", "", cleaned)
+    cleaned = re.sub(r"\n?\s*```$", "", cleaned)
+    start = cleaned.find("{")
+    end   = cleaned.rfind("}")
+    if start != -1 and end != -1:
+        cleaned = cleaned[start:end + 1]
+    return json.loads(cleaned)
+
+
+# ---------------------------------------------------------------------------
+# AI call with model fallback chain
+# ---------------------------------------------------------------------------
+
+def call_google(client, model: str, prompt: str) -> dict:
     from google.genai import types
-    response = client.models.generate_content(
-        model="gemini-2.0-flash",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.3,
-        ),
+    full = prompt + "\n\nRespond ONLY with valid raw JSON. No markdown fences."
+    resp = client.models.generate_content(
+        model=model,
+        contents=full,
+        config=types.GenerateContentConfig(temperature=0.3),
     )
-    text = response.text.strip()
-    if text.startswith("```"):
-        text = re.sub(r"^```(?:json)?\s*\n?", "", text)
-        text = re.sub(r"\n?\s*```$", "", text)
-    return json.loads(text)
+    return extract_json(resp.text)
+
+
+def call_groq(groq_key: str, model: str, prompt: str) -> dict:
+    resp = requests.post(
+        "https://api.groq.com/openai/v1/chat/completions",
+        headers={"Authorization": f"Bearer {groq_key}", "Content-Type": "application/json"},
+        json={
+            "model": model,
+            "messages": [
+                {"role": "system", "content": "You are a geopolitical intelligence engine. Always respond with valid raw JSON only."},
+                {"role": "user",   "content": prompt},
+            ],
+            "response_format": {"type": "json_object"},
+            "temperature": 0.3,
+        },
+        timeout=45,
+    )
+    resp.raise_for_status()
+    return extract_json(resp.json()["choices"][0]["message"]["content"])
+
+
+def call_ai(prompt: str, google_client, groq_key: str) -> dict:
+    """
+    Try every Google model first, then every Groq model.
+    Raises RuntimeError only if ALL options are exhausted.
+    """
+    if google_client:
+        for model in GOOGLE_MODELS:
+            try:
+                print(f"  [AI] Google / {model}…")
+                return call_google(google_client, model, prompt)
+            except Exception as exc:
+                print(f"  [WARN] {model}: {str(exc)[:120]}")
+
+    if groq_key:
+        for model in GROQ_MODELS:
+            try:
+                print(f"  [AI] Groq / {model}…")
+                return call_groq(groq_key, model, prompt)
+            except Exception as exc:
+                print(f"  [WARN] Groq {model}: {str(exc)[:120]}")
+
+    raise RuntimeError("All AI models (Google + Groq) failed.")
 
 
 # ===========================================================================
@@ -97,17 +167,23 @@ def call_gemini(client, prompt: str) -> dict:
 # ===========================================================================
 
 def stage_ingest(sources: list) -> list:
-    """Fetch all RSS feeds, extract articles from last 48 h, deduplicate."""
     print("\n╔══ Stage 1: Ingest RSS Feeds ══╗")
-    cutoff = NOW - timedelta(hours=48)
+    cutoff  = NOW - timedelta(hours=48)
     articles = []
+    seen_urls: set = set()
 
     for src in sources:
+        url = src.get("url", "")
+        if not url:
+            continue
         try:
-            resp = requests.get(src["url"], timeout=15, headers={
-                "User-Agent": "GeopoliticsDashboard/1.0 (RSS Aggregator)"
+            resp = requests.get(url, timeout=15, headers={
+                "User-Agent": "GeopoliticsDashboard/2.0 (RSS Aggregator)"
             })
             feed = feedparser.parse(resp.content)
+
+            if not feed.entries and getattr(feed, "bozo", False):
+                raise ValueError(f"Feed parse error: {feed.bozo_exception}")
 
             count = 0
             for entry in feed.entries:
@@ -122,15 +198,23 @@ def stage_ingest(sources: list) -> list:
                 else:
                     dt = NOW
 
-                articles.append({
-                    "title":       (entry.get("title") or "").strip(),
-                    "url":         (entry.get("link") or "").strip(),
-                    "published":   dt.isoformat(),
-                    "summary":     (entry.get("summary") or "")[:600].strip(),
-                    "source_id":   src["id"],
-                    "source_name": src["name"],
-                })
+                link    = (entry.get("link") or "").strip()
+                title   = (entry.get("title") or "").strip()
+                summary = (entry.get("summary") or entry.get("description") or "")[:400].strip()
+
+                if not link or not title or link in seen_urls:
+                    continue
+
+                seen_urls.add(link)
                 count += 1
+                articles.append({
+                    "source_id":   src.get("id", src.get("name")),
+                    "source_name": src.get("name"),
+                    "title":       title,
+                    "summary":     summary,
+                    "url":         link,
+                    "published":   dt.isoformat(),
+                })
 
             src["status"]        = "OK"
             src["article_count"] = count
@@ -141,186 +225,149 @@ def stage_ingest(sources: list) -> list:
             src["status"]        = "ERROR"
             src["article_count"] = 0
             src["last_polled"]   = NOW.isoformat()
-            print(f"  ✗ {src['name']}: {exc}")
+            print(f"  ✗ {src['name']}: {str(exc)[:100]}")
 
-    # Deduplicate by URL
-    seen_urls = set()
-    unique = []
-    for art in articles:
-        url = art.get("url", "")
-        if url and url not in seen_urls:
-            seen_urls.add(url)
-            unique.append(art)
-
-    print(f"  ─ {len(unique)} unique articles (from {len(articles)} total)")
-    return unique
+    print(f"  ─ {len(articles)} unique articles from {len(sources)} feeds")
+    return articles
 
 
 # ===========================================================================
 # Stage 2 — Audit Expired Forecasts
 # ===========================================================================
 
-def stage_audit(forecasts: list, articles: list, client, dry_run: bool) -> list:
+def stage_audit(forecasts: list, articles: list, google_client, groq_key: str, dry_run: bool) -> list:
     """
     Evaluate PENDING forecasts whose evaluation_date <= today.
-    This is the ONLY place where a forecast's status changes.
-    Forecasts are mutated in-place inside the shared list.
+    Mutates forecasts in-place. This is the ONLY place status changes.
     """
     print("\n╔══ Stage 2: Audit Expired Forecasts ══╗")
     today = NOW.date()
-    evaluated = []
 
     pending_expired = [
         f for f in forecasts
-        if f["status"] == "PENDING"
+        if f.get("status") == "PENDING"
         and datetime.fromisoformat(f["evaluation_date"]).date() <= today
     ]
 
     if not pending_expired:
         print("  (no expired PENDING forecasts)")
-        return evaluated
+        return []
 
-    for fc in pending_expired:
-        label = fc["prediction"][:70]
-        horizon = fc.get("horizon", "unknown")
-        print(f"  ▸ Evaluating [{horizon}] {fc['forecast_id']}: {label}…")
+    print(f"  {len(pending_expired)} forecasts due for evaluation")
 
-        if dry_run:
+    if dry_run:
+        for fc in pending_expired:
             fc["status"]         = "EVALUATED"
             fc["actual_outcome"] = 0
             fc["brier_score"]    = round(fc["confidence_score"] ** 2, 4)
-            fc["post_mortem"]    = "[DRY RUN] Evaluation skipped — no Gemini API key."
-            evaluated.append(fc)
-            continue
+            fc["post_mortem"]    = "[DRY RUN] Evaluation skipped — no AI keys."
+        return pending_expired
 
-        article_digest = "\n".join(
-            f"- [{a['source_name']}] {a['title']}: {a['summary'][:200]}"
-            for a in articles[:50]
-        )
+    article_digest = json.dumps(articles[:45], indent=2)
 
-        prompt = f"""You are a rigorous geopolitical forecast auditor.
+    prompt = (
+        "You are a strict geopolitical intelligence auditor. Compare each expired forecast "
+        "against the ingested news articles. Set actual_outcome=1 if the prediction occurred, "
+        "0 if it did not. Provide a concise 2-3 sentence post_mortem citing evidence.\n\n"
+        'Return JSON: {"evaluations": [{"forecast_id": "...", "actual_outcome": 0, "post_mortem": "..."}]}\n\n'
+        f"EXPIRED FORECASTS:\n{json.dumps(pending_expired, indent=2)}\n\n"
+        f"RECENT NEWS ARTICLES:\n{article_digest}"
+    )
 
-FORECAST TO EVALUATE:
-  Forecast ID:  {fc['forecast_id']}
-  Horizon:      {fc.get('horizon', 'unknown')}
-  Created:      {fc['created_at']}
-  Region:       {fc['target_region']}
-  Prediction:   {fc['prediction']}
-  Eval Metric:  {fc['metric']}
-  Confidence:   {fc['confidence_score']}
-  Eval Date:    {fc['evaluation_date']}
+    try:
+        result = call_ai(prompt, google_client, groq_key)
+        eval_map = {e["forecast_id"]: e for e in result.get("evaluations", [])}
 
-RECENT NEWS ARTICLES (use as evidence):
-{article_digest}
+        for fc in forecasts:
+            fid = fc.get("forecast_id")
+            if fid in eval_map:
+                outcome          = int(eval_map[fid].get("actual_outcome", 0))
+                fc["actual_outcome"] = outcome
+                fc["brier_score"]    = round((fc["confidence_score"] - outcome) ** 2, 4)
+                fc["post_mortem"]    = eval_map[fid].get("post_mortem", "No analysis.")
+                fc["status"]         = "EVALUATED"
+                print(f"  ✓ {fid}: outcome={outcome}, brier={fc['brier_score']:.4f}")
 
-TASK: Determine whether this prediction came true based on the evidence.
+        return [f for f in pending_expired if f.get("status") == "EVALUATED"]
 
-Return a JSON object with exactly these fields:
-{{
-  "actual_outcome": 1 or 0,
-  "post_mortem": "2-3 sentence analysis explaining the outcome vs. the prediction, citing specific evidence."
-}}
-
-Rules:
-- actual_outcome = 1 if the core prediction occurred or is clearly occurring.
-- actual_outcome = 0 if it did not occur or evidence is insufficient.
-- Be strict: partial fulfillment counts as 0 unless the core metric is met."""
-
-        try:
-            result = call_gemini(client, prompt)
-            outcome = int(result.get("actual_outcome", 0))
-            fc["actual_outcome"] = outcome
-            fc["brier_score"]    = round((fc["confidence_score"] - outcome) ** 2, 4)
-            fc["post_mortem"]    = result.get("post_mortem", "No analysis provided.")
-            fc["status"]         = "EVALUATED"
-            evaluated.append(fc)
-            print(f"    → outcome={outcome}, brier={fc['brier_score']:.4f}")
-        except Exception as exc:
-            print(f"    ✗ Gemini error: {exc}")
-
-    return evaluated
+    except Exception as exc:
+        print(f"  ✗ Audit AI error: {exc}")
+        return []
 
 
 # ===========================================================================
 # Stage 3 — Recalibrate Rules
 # ===========================================================================
 
+def _normalize_rules(rules: list) -> list:
+    out = []
+    for i, r in enumerate(rules, 1):
+        if isinstance(r, dict):
+            out.append({
+                "rule_id":      r.get("rule_id", f"R-{i:03d}"),
+                "category":     r.get("category", "ANALYTICAL"),
+                "rule":         r.get("rule", ""),
+                "learned_from": r.get("learned_from", "Historical forecast audit"),
+                "active":       r.get("active", True),
+            })
+        else:
+            out.append({"rule_id": f"R-{i:03d}", "category": "ANALYTICAL",
+                        "rule": str(r), "learned_from": "Historical audit", "active": True})
+    return out
+
+
 def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
-                      client, dry_run: bool) -> dict:
-    """Update calibration rules based on newly evaluated forecasts."""
+                      google_client, groq_key: str, dry_run: bool) -> dict:
     print("\n╔══ Stage 3: Recalibrate ══╗")
 
-    if not evaluated:
-        print("  (no new evaluations — skipping)")
-        return calibration
-
-    all_eval = [
-        f for f in forecasts
-        if f["status"] == "EVALUATED" and f.get("brier_score") is not None
-    ]
+    # Always recompute metrics from live ledger
+    all_eval = [f for f in forecasts
+                if f.get("status") == "EVALUATED" and f.get("brier_score") is not None]
     if all_eval:
         brier_scores = [f["brier_score"] for f in all_eval]
         correct = sum(
             1 for f in all_eval
             if (f["confidence_score"] >= 0.5 and f["actual_outcome"] == 1)
-            or (f["confidence_score"] < 0.5 and f["actual_outcome"] == 0)
+            or (f["confidence_score"] <  0.5 and f["actual_outcome"] == 0)
         )
-        calibration["rolling_brier_score"]  = round(sum(brier_scores) / len(brier_scores), 4)
-        calibration["accuracy_percentage"]  = round(100 * correct / len(all_eval), 1)
-        calibration["total_evaluated"]      = len(all_eval)
-        print(f"  Metrics: accuracy={calibration['accuracy_percentage']}%, "
+        calibration["rolling_brier_score"] = round(sum(brier_scores) / len(brier_scores), 4)
+        calibration["accuracy_percentage"] = round(100 * correct / len(all_eval), 1)
+        calibration["total_evaluated"]     = len(all_eval)
+        print(f"  Metrics → accuracy={calibration['accuracy_percentage']}%, "
               f"brier={calibration['rolling_brier_score']}")
+
+    if not evaluated:
+        print("  (no new evaluations — skipping rule update)")
+        calibration["last_updated"] = NOW.isoformat()
+        return calibration
 
     if dry_run:
         print("  [DRY RUN] Skipping rule refinement.")
         calibration["last_updated"] = NOW.isoformat()
         return calibration
 
-    pm_digest = "\n".join(
-        f"- {f['forecast_id']} [{f.get('horizon','?')}] (conf={f['confidence_score']}, "
-        f"outcome={f['actual_outcome']}, brier={f['brier_score']}): "
-        f"{f.get('post_mortem', 'N/A')}"
+    post_mortems = [
+        f"{f['forecast_id']} [{f.get('horizon','?')}] conf={f['confidence_score']} "
+        f"outcome={f['actual_outcome']} brier={f['brier_score']}: {f.get('post_mortem','')}"
         for f in evaluated
+    ]
+
+    prompt = (
+        "Update these geopolitical forecasting calibration rules based on new post-mortem lessons. "
+        "Return 5-8 concise, specific rules that correct past analytical biases.\n\n"
+        'Return JSON: {"rules": [{"rule_id": "R-001", "category": "...", "rule": "...", "learned_from": "...", "active": true}]}\n\n'
+        f"CURRENT RULES:\n{json.dumps(calibration.get('rules', []), indent=2)}\n\n"
+        f"NEW POST-MORTEMS:\n{json.dumps(post_mortems, indent=2)}"
     )
-    rules_json = json.dumps(calibration.get("rules", []), indent=2)
-
-    prompt = f"""You are a forecasting calibration engine. Based on recent evaluation results,
-refine the analytical adjustment rules (5-10 rules) to improve future geopolitical predictions.
-
-CURRENT RULES:
-{rules_json}
-
-RECENT POST-MORTEMS:
-{pm_digest}
-
-CURRENT METRICS: Accuracy={calibration.get('accuracy_percentage', 'N/A')}%, Mean Brier={calibration.get('rolling_brier_score', 'N/A')}
-
-Return JSON:
-{{
-  "rules": [
-    {{
-      "rule_id": "R-001",
-      "category": "<bias/pattern category>",
-      "rule": "<concise analytical adjustment rule>",
-      "learned_from": "<which forecast error or pattern inspired this>",
-      "active": true
-    }}
-  ]
-}}
-
-Provide 5-10 rules. Keep existing good rules, modify or replace weak ones, and add new ones
-if the post-mortems reveal new systematic biases."""
 
     try:
-        result = call_gemini(client, prompt)
-        new_rules = result.get("rules", [])
+        result = call_ai(prompt, google_client, groq_key)
+        new_rules = _normalize_rules(result.get("rules", []))
         if new_rules:
             calibration["rules"] = new_rules
             print(f"  → Updated to {len(new_rules)} rules")
-        else:
-            print("  → No rule changes returned")
     except Exception as exc:
-        print(f"  ✗ Gemini error: {exc}")
+        print(f"  ✗ Recalibration AI error: {exc}")
 
     calibration["last_updated"] = NOW.isoformat()
     return calibration
@@ -330,138 +377,121 @@ if the post-mortems reveal new systematic biases."""
 # Stage 4 — Synthesize & Forecast
 # ===========================================================================
 
-def _pending_count_by_horizon(forecasts: list) -> dict:
-    """Return count of currently PENDING forecasts per horizon."""
+def _pending_by_horizon(forecasts: list) -> dict:
     counts = {h: 0 for h in HORIZONS}
     for f in forecasts:
-        if f["status"] == "PENDING":
-            h = f.get("horizon")
-            if h in counts:
-                counts[h] += 1
+        if f.get("status") == "PENDING" and f.get("horizon") in counts:
+            counts[f["horizon"]] += 1
     return counts
 
 
-def stage_synthesize(articles: list, calibration: dict, forecasts: list,
-                     client, dry_run: bool) -> tuple:
-    """
-    Generate Top 10 clustered events + new forecasts per horizon.
+def _rebuild_metrics(feed: dict, calibration: dict, forecasts: list):
+    all_eval = [f for f in forecasts
+                if f.get("status") == "EVALUATED" and f.get("brier_score") is not None]
+    feed["accuracy_metrics"] = {
+        "rolling_accuracy_pct": calibration.get("accuracy_percentage", 0),
+        "mean_brier_score":     calibration.get("rolling_brier_score", 0),
+        "total_evaluated":      len(all_eval),
+        "evaluation_window":    "90 days",
+    }
 
-    NEW FORECAST LOGIC (immutability guarantee):
-    - For each horizon (1-day, 1-week, 1-month), check how many PENDING
-      forecasts already exist for that horizon.
-    - Only request a NEW forecast for horizons that have FEWER than
-      MIN_PENDING_PER_HORIZON pending forecasts.
-    - Newly generated forecasts are APPENDED to forecasts.json; existing
-      PENDING forecasts are never touched.
-    """
+
+def stage_synthesize(articles: list, calibration: dict, forecasts: list,
+                     google_client, groq_key: str, dry_run: bool) -> tuple:
     print("\n╔══ Stage 4: Synthesize & Forecast ══╗")
 
-    feed = load_json(FEED_PATH)
+    feed = load_json(FEED_PATH, {})
+
+    # Always rebuild active_forecasts from live ledger (immutability guarantee)
+    feed["active_forecasts"] = [f for f in forecasts if f.get("status") == "PENDING"]
+    feed["last_updated"]     = NOW.isoformat()
+    _rebuild_metrics(feed, calibration, forecasts)
 
     if dry_run:
-        print("  [DRY RUN] Skipping synthesis — preserving existing feed data.")
-        feed["last_updated"] = NOW.isoformat()
-        # Still rebuild active_forecasts from the live ledger
-        feed["active_forecasts"] = [f for f in forecasts if f["status"] == "PENDING"]
-        _rebuild_feed_metrics(feed, calibration, forecasts)
+        print("  [DRY RUN] Skipping synthesis — preserving existing top_events.")
         return feed, forecasts
 
     if not articles:
-        print("  ⚠ No articles ingested — skipping synthesis.")
-        feed["last_updated"] = NOW.isoformat()
-        feed["active_forecasts"] = [f for f in forecasts if f["status"] == "PENDING"]
-        _rebuild_feed_metrics(feed, calibration, forecasts)
+        print("  ⚠ No articles — skipping synthesis.")
         return feed, forecasts
 
     # Determine which horizons need new forecasts
-    pending_counts = _pending_count_by_horizon(forecasts)
-    horizons_needed = [
-        h for h, count in pending_counts.items()
-        if count < MIN_PENDING_PER_HORIZON
-    ]
-    print(f"  Pending counts per horizon: {pending_counts}")
-    print(f"  Horizons needing new forecasts: {horizons_needed if horizons_needed else 'none'}")
+    pending_counts   = _pending_by_horizon(forecasts)
+    horizons_needed  = [h for h, n in pending_counts.items() if n < MIN_PENDING_PER_HORIZON]
+    print(f"  Pending per horizon: {pending_counts}")
+    print(f"  Horizons needing new forecasts: {horizons_needed or 'none'}")
 
-    article_digest = "\n".join(
-        f"[{a['source_name']}] {a['title']}\n  URL: {a['url']}\n  {a['summary'][:250]}"
-        for a in articles[:60]
-    )
-    rules_text = json.dumps(calibration.get("rules", []), indent=2)
-
-    # Build horizon instructions
     if horizons_needed:
-        horizon_instruction = "\n".join(
-            f'  - horizon "{h}": evaluation_date = {(NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d")} '
-            f'(+{HORIZONS[h]} day{"s" if HORIZONS[h] > 1 else ""})'
+        horizon_lines = "\n".join(
+            f'  - horizon "{h}": evaluation_date = '
+            f'{(NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d")} (+{HORIZONS[h]}d)'
             for h in horizons_needed
         )
-        forecast_instruction = f"""Generate exactly {len(horizons_needed)} new forecast(s), one for each horizon below:
-{horizon_instruction}
-
-Each forecast in new_forecasts must include a "horizon" field matching one of the horizons listed above."""
+        forecast_instruction = (
+            f"Generate exactly {len(horizons_needed)} new forecast(s), one per horizon:\n"
+            f"{horizon_lines}\n"
+            'Each forecast must include a "horizon" field matching one of the horizons above.\n'
+            "1-day: tactical/imminent events. 1-week: operational. 1-month: strategic shifts."
+        )
     else:
-        forecast_instruction = "No new forecasts are needed this run (all horizons have sufficient pending forecasts). Return new_forecasts as an empty array []."
+        forecast_instruction = (
+            "No new forecasts needed this run — all horizons have sufficient pending forecasts. "
+            "Return new_forecasts as an empty array []."
+        )
 
-    prompt = f"""You are an elite geopolitical and military intelligence analyst.
-Today is {NOW.strftime('%Y-%m-%d')}.
-
-ACTIVE CALIBRATION RULES (apply these to avoid past analytical biases):
-{rules_text}
-
-INGESTED ARTICLES (last 48 hours):
-{article_digest}
-
-TASK: Produce a JSON object with exactly these fields:
-
-{{
-  "top_events": [
-    {{
-      "rank": 1,
-      "title": "<concise event title>",
-      "region": "<geographic region>",
-      "threat_level": "CRITICAL|HIGH|ELEVATED|MODERATE|LOW",
-      "synthesis": "<3-5 sentence intelligence brief synthesizing multiple sources>",
-      "source_urls": ["<url1>", "<url2>"]
-    }}
-  ],
-  "new_forecasts": [
-    {{
-      "horizon": "1-day|1-week|1-month",
-      "prediction": "<specific, falsifiable prediction>",
-      "metric": "<concrete, observable evaluation criteria>",
-      "target_region": "<region>",
-      "confidence_score": 0.55
-    }}
-  ]
-}}
-
-INSTRUCTIONS:
-1. top_events: Cluster articles about the same event. Rank 1-10 by strategic impact. Include exactly 10 events.
-2. {forecast_instruction}
-3. Each forecast must be falsifiable with clear pass/fail criteria appropriate for its time horizon.
-4. 1-day forecasts should cover imminent/tactical developments. 1-week forecasts cover operational events. 1-month forecasts cover strategic/political shifts.
-5. Confidence scores must respect calibration rules — do not over-assign high confidence."""
+    prompt = (
+        f"You are a senior defense and geopolitical intelligence analyst. Today is {NOW.strftime('%Y-%m-%d')}.\n\n"
+        "CALIBRATION RULES (apply to avoid past biases):\n"
+        f"{json.dumps(calibration.get('rules', []), indent=2)}\n\n"
+        "TASK — produce JSON with exactly these fields:\n"
+        "{\n"
+        '  "top_events": [\n'
+        '    {"rank": 1, "title": "...", "region": "...", "threat_level": "HIGH|CRITICAL|ELEVATED|MODERATE|LOW", '
+        '"synthesis": "3-5 sentence brief", "source_urls": ["https://..."]}\n'
+        "  ],\n"
+        '  "new_forecasts": [\n'
+        '    {"horizon": "1-day|1-week|1-month", "target_region": "...", "prediction": "...", '
+        '"metric": "...", "confidence_score": 0.60}\n'
+        "  ]\n"
+        "}\n\n"
+        "INSTRUCTIONS:\n"
+        "1. top_events: cluster duplicate stories, rank 1-10 by strategic impact. Include exactly 10.\n"
+        f"2. {forecast_instruction}\n"
+        "3. Each forecast must be falsifiable with clear pass/fail criteria.\n"
+        "4. Apply calibration rules — do not over-assign high confidence.\n\n"
+        f"INGESTED ARTICLES (last 48h):\n{json.dumps(articles[:55], indent=2)}"
+    )
 
     try:
-        result = call_gemini(client, prompt)
+        result = call_ai(prompt, google_client, groq_key)
 
-        # Process top events
-        top_events = result.get("top_events", [])[:10]
-        for i, evt in enumerate(top_events, 1):
-            evt["rank"] = i
+        # Top events
+        raw_events = result.get("top_events") or result.get("top_occurrences") or []
+        top_10 = []
+        for idx, evt in enumerate(raw_events[:10], 1):
+            raw_urls = evt.get("source_urls") or evt.get("sources") or []
+            clean_urls = [
+                u["url"] if isinstance(u, dict) and "url" in u else str(u)
+                for u in raw_urls if u
+            ]
+            top_10.append({
+                "rank":        evt.get("rank", idx),
+                "title":       evt.get("title", "Untitled Event"),
+                "region":      evt.get("region", "Global"),
+                "threat_level": evt.get("threat_level", "MODERATE"),
+                "synthesis":   evt.get("synthesis") or evt.get("summary") or "",
+                "source_urls": clean_urls,
+            })
 
-        # Process new forecasts — only for horizons that needed them
-        new_forecasts_raw = result.get("new_forecasts", [])
-        new_forecasts = []
+        feed["top_events"] = top_10
 
-        # Build a unique sequential ID suffix based on existing forecast count
+        # New forecasts — only for needed horizons, appended to ledger
         fc_counter = len(forecasts)
-
-        for nf in new_forecasts_raw:
+        new_count  = 0
+        for nf in result.get("new_forecasts", []):
             h = nf.get("horizon", "")
             if h not in horizons_needed:
-                # Safety guard: Gemini returned a horizon we didn't ask for — skip it
-                print(f"  ⚠ Skipping unexpected horizon '{h}' from Gemini")
+                print(f"  ⚠ Skipping unexpected horizon '{h}' from AI")
                 continue
             fc_counter += 1
             fc = {
@@ -478,109 +508,89 @@ INSTRUCTIONS:
                 "brier_score":      None,
                 "post_mortem":      None,
             }
-            new_forecasts.append(fc)
-            forecasts.append(fc)   # Append to master ledger; existing entries untouched
+            forecasts.append(fc)
+            new_count += 1
 
-        # Rebuild feed — active_forecasts always comes from the LIVE ledger,
-        # not from Gemini output, ensuring immutability.
-        feed = {
-            "last_updated":    NOW.isoformat(),
-            "top_events":      top_events,
-            "active_forecasts": [f for f in forecasts if f["status"] == "PENDING"],
-        }
-        _rebuild_feed_metrics(feed, calibration, forecasts)
+        # Rebuild active_forecasts from full ledger after appending
+        feed["active_forecasts"] = [f for f in forecasts if f.get("status") == "PENDING"]
+        _rebuild_metrics(feed, calibration, forecasts)
 
-        print(f"  → {len(top_events)} events, {len(new_forecasts)} new forecasts appended")
-        return feed, forecasts
+        print(f"  → {len(top_10)} events synthesized, {new_count} new forecasts appended")
 
     except Exception as exc:
-        print(f"  ✗ Gemini error: {exc}")
-        feed["last_updated"] = NOW.isoformat()
-        feed["active_forecasts"] = [f for f in forecasts if f["status"] == "PENDING"]
-        _rebuild_feed_metrics(feed, calibration, forecasts)
-        return feed, forecasts
+        print(f"  ✗ Synthesis AI error: {exc}")
 
-
-def _rebuild_feed_metrics(feed: dict, calibration: dict, forecasts: list):
-    """Recompute accuracy_metrics block from live data."""
-    all_eval = [
-        f for f in forecasts
-        if f["status"] == "EVALUATED" and f.get("brier_score") is not None
-    ]
-    feed["accuracy_metrics"] = {
-        "rolling_accuracy_pct": calibration.get("accuracy_percentage", 0),
-        "mean_brier_score":     calibration.get("rolling_brier_score", 0),
-        "total_evaluated":      len(all_eval),
-        "evaluation_window":    "90 days",
-    }
+    return feed, forecasts
 
 
 # ===========================================================================
-# Main Entry Point
+# Main
 # ===========================================================================
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Update the Geopolitics & Military Intelligence Dashboard"
-    )
-    parser.add_argument(
-        "--dry-run", action="store_true",
-        help="Run RSS ingestion only; skip all Gemini API calls"
-    )
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--dry-run", action="store_true",
+                        help="RSS ingestion only; skip all AI calls")
     args = parser.parse_args()
 
-    api_key = os.environ.get("GEMINI_API_KEY", "")
-    dry_run = args.dry_run or not api_key
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    groq_key   = os.environ.get("GROQ_API_KEY",   "").strip()
+    dry_run    = args.dry_run or (not gemini_key and not groq_key)
 
+    print("═" * 60)
     if dry_run:
-        print("═" * 60)
-        print("  ⚠  DRY RUN MODE — Gemini API calls will be skipped")
-        if not api_key:
-            print("     (Reason: GEMINI_API_KEY not set)")
-        print("═" * 60)
+        print("  ⚠  DRY RUN — no AI keys set; RSS ingestion only")
     else:
-        print("═" * 60)
-        print("  🔑 GEMINI_API_KEY detected — full pipeline run")
-        print("═" * 60)
+        active = []
+        if gemini_key: active.append(f"Google ({', '.join(GOOGLE_MODELS[:2])}…)")
+        if groq_key:   active.append(f"Groq ({', '.join(GROQ_MODELS)})")
+        print(f"  🔑 AI chain: {' → '.join(active)}")
+    print("═" * 60)
 
-    client = None
-    if not dry_run:
+    # Init Google client
+    google_client = None
+    if gemini_key and not dry_run:
         try:
             from google import genai
-            client = genai.Client(api_key=api_key)
+            from google.genai import types
+            google_client = genai.Client(
+                api_key=gemini_key,
+                http_options=types.HttpOptions(api_version="v1beta"),
+            )
         except ImportError:
-            print("ERROR: google-genai not installed. Run: pip install google-genai")
-            sys.exit(1)
+            print("  ✗ google-genai not installed — falling back to Groq only")
 
-    sources     = load_json(SOURCES_PATH)
-    forecasts   = load_json(FORECASTS_PATH)
-    calibration = load_json(CALIBRATION_PATH)
+    # Load data
+    sources     = load_json(SOURCES_PATH, [])
+    forecasts   = load_json(FORECASTS_PATH, [])
+    calibration = load_json(CALIBRATION_PATH, {
+        "rules": [], "rolling_brier_score": 0.25,
+        "accuracy_percentage": 75.0, "total_evaluated": 0
+    })
+    calibration["rules"] = _normalize_rules(calibration.get("rules", []))
 
-    # Stage 1 — Ingest
+    # Pipeline
     articles = stage_ingest(sources)
     save_json(SOURCES_PATH, sources)
 
-    # Stage 2 — Audit (mutates forecasts in-place)
-    evaluated = stage_audit(forecasts, articles, client, dry_run)
+    evaluated = stage_audit(forecasts, articles, google_client, groq_key, dry_run)
 
-    # Stage 3 — Recalibrate
-    calibration = stage_recalibrate(evaluated, calibration, forecasts, client, dry_run)
+    calibration = stage_recalibrate(evaluated, calibration, forecasts, google_client, groq_key, dry_run)
     save_json(CALIBRATION_PATH, calibration)
 
-    # Stage 4 — Synthesize (only appends new forecasts; never overwrites)
-    feed, forecasts = stage_synthesize(articles, calibration, forecasts, client, dry_run)
+    feed, forecasts = stage_synthesize(articles, calibration, forecasts, google_client, groq_key, dry_run)
     save_json(FEED_PATH, feed)
     save_json(FORECASTS_PATH, forecasts)
 
-    pending   = [f for f in forecasts if f["status"] == "PENDING"]
-    evaluated_all = [f for f in forecasts if f["status"] == "EVALUATED"]
+    pending_all  = [f for f in forecasts if f.get("status") == "PENDING"]
+    eval_all     = [f for f in forecasts if f.get("status") == "EVALUATED"]
 
     print("\n" + "═" * 60)
-    print(f"  ✅ Pipeline complete — {NOW.isoformat()}")
-    print(f"     Articles ingested:  {len(articles)}")
-    print(f"     Forecasts audited:  {len(evaluated)}")
-    print(f"     Total PENDING:      {len(pending)}")
-    print(f"     Total EVALUATED:    {len(evaluated_all)}")
+    print(f"  ✅ Done — {NOW.isoformat()}")
+    print(f"     Articles ingested : {len(articles)}")
+    print(f"     Forecasts audited : {len(evaluated)}")
+    print(f"     Total PENDING     : {len(pending_all)}")
+    print(f"     Total EVALUATED   : {len(eval_all)}")
     print("═" * 60)
 
 
