@@ -439,27 +439,50 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
             "Return new_forecasts as an empty array []."
         )
 
+    today_str = NOW.strftime("%Y-%m-%d")
+
     prompt = (
-        f"You are a senior defense and geopolitical intelligence analyst. Today is {NOW.strftime('%Y-%m-%d')}.\n\n"
+        f"You are a senior defense and geopolitical intelligence analyst. Today is {today_str}.\n\n"
         "CALIBRATION RULES (apply to avoid past biases):\n"
         f"{json.dumps(calibration.get('rules', []), indent=2)}\n\n"
-        "TASK — produce JSON with exactly these fields:\n"
-        "{\n"
-        '  "top_events": [\n'
-        '    {"rank": 1, "title": "...", "region": "...", "threat_level": "HIGH|CRITICAL|ELEVATED|MODERATE|LOW", '
-        '"synthesis": "3-5 sentence brief", "source_urls": ["https://..."]}\n'
-        "  ],\n"
-        '  "new_forecasts": [\n'
-        '    {"horizon": "1-day|1-week|1-month", "target_region": "...", "prediction": "...", '
-        '"metric": "...", "confidence_score": 0.60}\n'
-        "  ]\n"
-        "}\n\n"
-        "INSTRUCTIONS:\n"
-        "1. top_events: cluster duplicate stories, rank 1-10 by strategic impact. Include exactly 10.\n"
-        f"2. {forecast_instruction}\n"
-        "3. Each forecast must be falsifiable with clear pass/fail criteria.\n"
-        "4. Apply calibration rules — do not over-assign high confidence.\n\n"
-        f"INGESTED ARTICLES (last 48h):\n{json.dumps(articles[:55], indent=2)}"
+        "====================================================================\n"
+        "PART A — TOP EVENTS  (confirmed events from the last 48 hours)\n"
+        "====================================================================\n"
+        "Summarise the 10 most strategically significant events that have ALREADY OCCURRED "
+        "in the past 48 hours according to the ingested articles. "
+        "These are FACTS, not predictions.\n"
+        "Schema per entry:\n"
+        '  {"rank": 1, "title": "...", "region": "...", '
+        '"threat_level": "CRITICAL|HIGH|ELEVATED|MODERATE|LOW", '
+        '"synthesis": "3-5 sentence factual brief of confirmed events", '
+        '"source_urls": ["https://..."]}\n'
+        "Rules: cluster duplicate stories covering the same event into one entry. Include exactly 10.\n\n"
+        "====================================================================\n"
+        "PART B — FORECASTS  (events that have NOT YET occurred)\n"
+        "====================================================================\n"
+        f"{forecast_instruction}\n\n"
+        "Schema per forecast entry:\n"
+        '  {"horizon": "1-day|1-week|1-month", "target_region": "...", '
+        '"prediction": "...", "rationale": "...", '
+        '"metric": "...", "confidence_score": 0.60}\n\n'
+        "FORECAST HARD RULES — violating any rule makes the forecast INVALID:\n"
+        f"  1. TODAY is {today_str}. The 'prediction' field MUST describe an event that "
+        f"has NOT yet occurred as of {today_str}. Use future tense only.\n"
+        "  2. Do NOT restate, paraphrase, or reframe any headline already reported "
+        "in the articles below. If an article confirms it happened, it is NOT a forecast.\n"
+        "  3. Do NOT use past tense ('has', 'occurred', 'happened', 'confirmed', 'was') "
+        "in the 'prediction' field.\n"
+        "  4. Ground each forecast in TRENDS and MOMENTUM visible in the articles — "
+        "reason about what comes NEXT, not what just happened.\n"
+        "  5. 'rationale' (2–3 sentences): state 'Given [observed trend X], [Y outcome] "
+        "is expected because [causal mechanism Z].'\n"
+        "  6. 'metric': a binary, independently verifiable pass/fail criterion "
+        "checkable on the evaluation_date (e.g. 'Reuters or AP will confirm X by YYYY-MM-DD').\n"
+        "  7. Confidence: 0.50–0.75 for most predictions; >0.80 only if near-certain.\n\n"
+        "Return JSON with exactly two top-level keys: top_events (array of 10) "
+        "and new_forecasts (array).\n\n"
+        f"INGESTED ARTICLES — confirmed past events, last 48 h as of {today_str}:\n"
+        f"{json.dumps(articles[:55], indent=2)}"
     )
 
     try:
@@ -501,6 +524,7 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
                 "evaluation_date":  (NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d"),
                 "target_region":    nf.get("target_region", "Global"),
                 "prediction":       nf.get("prediction", ""),
+                "rationale":        nf.get("rationale", ""),
                 "metric":           nf.get("metric", ""),
                 "confidence_score": min(max(float(nf.get("confidence_score", 0.5)), 0.0), 1.0),
                 "status":           "PENDING",

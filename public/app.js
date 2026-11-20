@@ -254,6 +254,7 @@
             <div style="font-size:0.72rem;color:var(--text-muted);margin-top:8px;line-height:1.4;">
               <strong style="color:var(--text-secondary);">Metric:</strong> ${escHtml(fc.metric)}
             </div>
+            ${fc.rationale ? `<div style="font-size:0.72rem;color:var(--text-secondary);margin-top:6px;line-height:1.5;border-left:2px solid var(--border-subtle);padding-left:8px;"><strong style="color:var(--accent-amber);">Why:</strong> ${escHtml(fc.rationale)}</div>` : ""}
           </div>`;
       });
     });
