@@ -65,8 +65,8 @@ GROQ_MODELS = [
     "llama-3.1-8b-instant",
 ]
 
-# How many PENDING forecasts per horizon before we skip generating new ones
-MIN_PENDING_PER_HORIZON = 1
+# How many PENDING forecasts per horizon to maintain (at least 3 per category)
+TARGET_PER_HORIZON = 3
 
 HORIZONS = {
     "1-day":   1,
@@ -414,27 +414,30 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
         print("  ⚠ No articles — skipping synthesis.")
         return feed, forecasts
 
-    # Determine which horizons need new forecasts
-    pending_counts   = _pending_by_horizon(forecasts)
-    horizons_needed  = [h for h, n in pending_counts.items() if n < MIN_PENDING_PER_HORIZON]
+    # Determine which horizons need new forecasts to maintain TARGET_PER_HORIZON
+    pending_counts     = _pending_by_horizon(forecasts)
+    needed_per_horizon = {h: max(0, TARGET_PER_HORIZON - pending_counts[h]) for h in HORIZONS}
+    total_needed       = sum(needed_per_horizon.values())
     print(f"  Pending per horizon: {pending_counts}")
-    print(f"  Horizons needing new forecasts: {horizons_needed or 'none'}")
+    print(f"  Needed per horizon:  {needed_per_horizon} (total: {total_needed})")
 
-    if horizons_needed:
-        horizon_lines = "\n".join(
-            f'  - horizon "{h}": evaluation_date = '
-            f'{(NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d")} (+{HORIZONS[h]}d)'
-            for h in horizons_needed
-        )
+    if total_needed > 0:
+        req_lines = [
+            f'  - {count} forecast(s) for horizon "{h}" (evaluation_date: {(NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d")})'
+            for h, count in needed_per_horizon.items() if count > 0
+        ]
         forecast_instruction = (
-            f"Generate exactly {len(horizons_needed)} new forecast(s), one per horizon:\n"
-            f"{horizon_lines}\n"
-            'Each forecast must include a "horizon" field matching one of the horizons above.\n'
-            "1-day: tactical/imminent events. 1-week: operational. 1-month: strategic shifts."
+            f"Generate exactly {total_needed} new forecast(s) distributed across these categories:\n"
+            + "\n".join(req_lines) + "\n"
+            'Each forecast must specify distinct target regions and events. Do not duplicate predictions across forecasts.\n'
+            'Each forecast must include a "horizon" field ("1-day", "1-week", or "1-month").\n'
+            "1-day: tactical/imminent military or diplomatic events (+24h).\n"
+            "1-week: operational moves, parliamentary votes, planned summits, or supply shifts (+7d).\n"
+            "1-month: strategic posture changes, treaties, election outcomes, or major doctrine shifts (+30d)."
         )
     else:
         forecast_instruction = (
-            "No new forecasts needed this run — all horizons have sufficient pending forecasts. "
+            f"No new forecasts needed this run — all horizons have at least {TARGET_PER_HORIZON} pending forecasts. "
             "Return new_forecasts as an empty array []."
         )
 
@@ -507,13 +510,17 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
 
         feed["top_events"] = top_10
 
-        # New forecasts — only for needed horizons, appended to ledger
+        # New forecasts — appended up to needed count per horizon
         fc_counter = len(forecasts)
         new_count  = 0
+        added_by_horizon = {h: 0 for h in HORIZONS}
+
         for nf in result.get("new_forecasts", []):
             h = nf.get("horizon", "")
-            if h not in horizons_needed:
+            if h not in HORIZONS:
                 print(f"  ⚠ Skipping unexpected horizon '{h}' from AI")
+                continue
+            if added_by_horizon[h] >= needed_per_horizon.get(h, 0):
                 continue
             fc_counter += 1
             fc = {
@@ -532,6 +539,7 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
                 "post_mortem":      None,
             }
             forecasts.append(fc)
+            added_by_horizon[h] += 1
             new_count += 1
 
         # Rebuild active_forecasts from full ledger after appending
