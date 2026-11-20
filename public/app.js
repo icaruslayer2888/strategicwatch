@@ -11,7 +11,16 @@
   let sourcesData   = null;
   let forecastsData = null;
   let calibData     = null;
-  let activeFilter  = null;   // source id filter
+  let activeFilter  = null;      // source id filter
+  let activeOutcomeTab = "all";  // "all" | "1-day" | "1-week" | "1-month"
+
+  // Horizon config
+  const HORIZONS = ["1-day", "1-week", "1-month"];
+  const HORIZON_LABELS = {
+    "1-day":   "24h",
+    "1-week":  "7-day",
+    "1-month": "30-day",
+  };
 
   // ── DOM refs ──
   const $ = (sel) => document.querySelector(sel);
@@ -46,9 +55,36 @@
   }
 
   function extractDomain(url) {
-    try {
-      return new URL(url).hostname.replace("www.", "");
-    } catch { return url; }
+    try { return new URL(url).hostname.replace("www.", ""); }
+    catch { return url; }
+  }
+
+  function horizonBadgeHtml(horizon) {
+    if (!horizon) return "";
+    const colors = {
+      "1-day":   "var(--accent-red)",
+      "1-week":  "var(--accent-amber)",
+      "1-month": "var(--accent-purple)",
+    };
+    const bg = {
+      "1-day":   "rgba(239,68,68,0.12)",
+      "1-week":  "rgba(245,158,11,0.12)",
+      "1-month": "rgba(167,139,250,0.12)",
+    };
+    const border = {
+      "1-day":   "rgba(239,68,68,0.3)",
+      "1-week":  "rgba(245,158,11,0.3)",
+      "1-month": "rgba(167,139,250,0.3)",
+    };
+    const label = HORIZON_LABELS[horizon] || horizon;
+    return `<span class="horizon-badge" style="
+      background:${bg[horizon] || "var(--bg-elevated)"};
+      color:${colors[horizon] || "var(--text-secondary)"};
+      border:1px solid ${border[horizon] || "var(--border)"};
+      display:inline-block; padding:2px 8px; font-size:0.65rem;
+      font-weight:700; letter-spacing:0.06em; border-radius:3px;
+      text-transform:uppercase; font-family:var(--font-mono);
+    ">${escHtml(label)}</span>`;
   }
 
   // ── Data Loading ──
@@ -89,23 +125,23 @@
   // ── Calibration Card ──
   function renderCalibration() {
     const m = feedData.accuracy_metrics || {};
-    $("#accuracy-pct").textContent   = m.rolling_accuracy_pct != null ? m.rolling_accuracy_pct + "%" : "—";
-    $("#brier-score").textContent    = m.mean_brier_score != null ? m.mean_brier_score.toFixed(3) : "—";
+    $("#accuracy-pct").textContent    = m.rolling_accuracy_pct != null ? m.rolling_accuracy_pct + "%" : "—";
+    $("#brier-score").textContent     = m.mean_brier_score != null ? m.mean_brier_score.toFixed(3) : "—";
     $("#total-evaluated").textContent = m.total_evaluated != null ? m.total_evaluated : "—";
 
-    // Color-code accuracy
     const pct = m.rolling_accuracy_pct || 0;
     const accEl = $("#accuracy-pct");
     if (pct >= 70)      accEl.style.color = "var(--accent-green)";
     else if (pct >= 50) accEl.style.color = "var(--accent-amber)";
     else                accEl.style.color = "var(--accent-red)";
 
-    // Color-code Brier (lower is better)
     const brier = m.mean_brier_score || 1;
-    const brEl = $("#brier-score");
-    if (brier <= 0.15)     brEl.style.color = "var(--accent-green)";
-    else if (brier <= 0.25) brEl.style.color = "var(--accent-amber)";
-    else                    brEl.style.color = "var(--accent-red)";
+    const brEl = $("#brier-score)";
+    if (brEl) {
+      if (brier <= 0.15)      brEl.style.color = "var(--accent-green)";
+      else if (brier <= 0.25) brEl.style.color = "var(--accent-amber)";
+      else                    brEl.style.color = "var(--accent-red)";
+    }
   }
 
   // ── Sources Monitor ──
@@ -122,15 +158,10 @@
       </li>
     `).join("");
 
-    // Click-to-filter
     list.querySelectorAll(".source-item").forEach(el => {
       el.addEventListener("click", () => {
         const id = el.dataset.id;
-        if (activeFilter === id) {
-          activeFilter = null;
-        } else {
-          activeFilter = id;
-        }
+        activeFilter = (activeFilter === id) ? null : id;
         renderSources();
         renderEvents();
         updateFilterUI();
@@ -139,75 +170,152 @@
   }
 
   function updateFilterUI() {
-    const btn = $("#clear-filter-btn");
+    const btn   = $("#clear-filter-btn");
     const label = $("#filter-label");
     if (activeFilter) {
       const src = sourcesData.find(s => s.id === activeFilter);
-      btn.style.display = "inline-flex";
+      btn.style.display   = "inline-flex";
       label.style.display = "inline";
-      label.textContent = `Filtered: ${src ? src.name : activeFilter}`;
+      label.textContent   = `Filtered: ${src ? src.name : activeFilter}`;
     } else {
-      btn.style.display = "none";
+      btn.style.display   = "none";
       label.style.display = "none";
     }
   }
 
   // ── Forecasts ──
   function renderForecasts() {
-    // Active forecasts
-    const active = feedData.active_forecasts || [];
-    $("#active-count").textContent = active.length;
+    renderActiveForecasts();
+    renderOutcomeTabs();
+  }
 
-    const activePanel = $("#active-forecasts");
-    if (active.length === 0) {
-      activePanel.innerHTML = '<div class="empty-state">No active forecasts</div>';
-    } else {
-      activePanel.innerHTML = active.map(fc => `
-        <div class="forecast-card">
-          <div class="forecast-header">
-            <div class="forecast-prediction">${escHtml(fc.prediction)}</div>
-            <span class="forecast-region">${escHtml(fc.target_region)}</span>
-          </div>
-          <div class="forecast-meta">
-            <span>Eval: ${fc.evaluation_date}</span>
-            <span>ID: ${fc.forecast_id}</span>
-          </div>
-          <div class="confidence-bar-wrap">
-            <div class="confidence-track">
-              <div class="confidence-fill" style="
-                width: ${(fc.confidence_score * 100).toFixed(0)}%;
-                background: ${confidenceColor(fc.confidence_score)};
-              "></div>
-            </div>
-            <span class="confidence-label" style="color: ${confidenceColor(fc.confidence_score)}">
-              ${(fc.confidence_score * 100).toFixed(0)}%
-            </span>
-          </div>
-        </div>
-      `).join("");
+  // Active forecasts — grouped by horizon with sub-headers
+  function renderActiveForecasts() {
+    // Pull live PENDING forecasts from the full ledger (source of truth),
+    // falling back to current_feed active_forecasts for initial seed display.
+    const allPending = forecastsData.filter(f => f.status === "PENDING");
+    const feedPending = feedData.active_forecasts || [];
+    // Merge: prefer ledger; supplement with feed entries not yet in ledger
+    const ledgerIds = new Set(allPending.map(f => f.forecast_id));
+    const merged = [
+      ...allPending,
+      ...feedPending.filter(f => !ledgerIds.has(f.forecast_id)),
+    ];
+
+    // Count per horizon for the badge
+    const countByHorizon = {};
+    HORIZONS.forEach(h => { countByHorizon[h] = 0; });
+    merged.forEach(f => { if (f.horizon && countByHorizon[f.horizon] != null) countByHorizon[f.horizon]++; });
+    const total = merged.length;
+    $("#active-count").textContent = total;
+
+    const panel = $("#active-forecasts");
+    if (merged.length === 0) {
+      panel.innerHTML = '<div class="empty-state">No active forecasts</div>';
+      return;
     }
 
-    // Past (evaluated) forecasts
-    const past = forecastsData.filter(f => f.status === "EVALUATED");
-    const pastPanel = $("#past-forecasts");
-    if (past.length === 0) {
-      pastPanel.innerHTML = '<div class="empty-state">No evaluated forecasts yet</div>';
-    } else {
-      pastPanel.innerHTML = past.sort((a, b) =>
-        new Date(b.evaluation_date) - new Date(a.evaluation_date)
-      ).map(fc => {
-        const isCorrect = (fc.confidence_score >= 0.5 && fc.actual_outcome === 1)
-                       || (fc.confidence_score < 0.5 && fc.actual_outcome === 0);
-        return `
+    let html = "";
+    HORIZONS.forEach(h => {
+      const group = merged.filter(f => (f.horizon || "1-week") === h)
+                          .sort((a, b) => new Date(a.evaluation_date) - new Date(b.evaluation_date));
+      if (group.length === 0) return;
+
+      const colors = { "1-day": "var(--accent-red)", "1-week": "var(--accent-amber)", "1-month": "var(--accent-purple)" };
+      html += `<div class="horizon-group-header" style="color:${colors[h] || 'var(--text-secondary)'};">
+        ${horizonBadgeHtml(h)} <span style="font-size:0.75rem;color:var(--text-muted);margin-left:6px;">${group.length} pending</span>
+      </div>`;
+
+      group.forEach(fc => {
+        const daysLeft = Math.ceil((new Date(fc.evaluation_date) - new Date()) / 86400000);
+        const urgency  = daysLeft <= 1 ? "var(--accent-red)" : daysLeft <= 3 ? "var(--accent-amber)" : "var(--text-muted)";
+        html += `
           <div class="forecast-card">
             <div class="forecast-header">
               <div class="forecast-prediction">${escHtml(fc.prediction)}</div>
               <span class="forecast-region">${escHtml(fc.target_region)}</span>
             </div>
             <div class="forecast-meta">
+              <span>Eval: <strong>${fc.evaluation_date}</strong></span>
+              <span style="color:${urgency};">${daysLeft > 0 ? daysLeft + "d left" : "due today"}</span>
+              <span style="color:var(--text-muted);font-size:0.72rem;">${fc.forecast_id}</span>
+            </div>
+            <div class="confidence-bar-wrap">
+              <div class="confidence-track">
+                <div class="confidence-fill" style="
+                  width: ${(fc.confidence_score * 100).toFixed(0)}%;
+                  background: ${confidenceColor(fc.confidence_score)};
+                "></div>
+              </div>
+              <span class="confidence-label" style="color: ${confidenceColor(fc.confidence_score)}">
+                ${(fc.confidence_score * 100).toFixed(0)}%
+              </span>
+            </div>
+            <div style="font-size:0.72rem;color:var(--text-muted);margin-top:8px;line-height:1.4;">
+              <strong style="color:var(--text-secondary);">Metric:</strong> ${escHtml(fc.metric)}
+            </div>
+          </div>`;
+      });
+    });
+
+    panel.innerHTML = html;
+  }
+
+  // Outcomes tabs — All / 1-day / 1-week / 1-month
+  function renderOutcomeTabs() {
+    const past = forecastsData.filter(f => f.status === "EVALUATED");
+
+    // Render tab bar
+    const tabBar = $("#outcome-tab-bar");
+    const countAll = past.length;
+    const counts = {};
+    HORIZONS.forEach(h => { counts[h] = past.filter(f => (f.horizon || "1-week") === h).length; });
+
+    tabBar.innerHTML = `
+      <button class="outcome-tab ${activeOutcomeTab === 'all' ? 'active' : ''}" data-htab="all">
+        All <span class="badge">${countAll}</span>
+      </button>
+      ${HORIZONS.map(h => `
+        <button class="outcome-tab ${activeOutcomeTab === h ? 'active' : ''}" data-htab="${h}">
+          ${HORIZON_LABELS[h]} <span class="badge">${counts[h]}</span>
+        </button>
+      `).join("")}
+    `;
+
+    tabBar.querySelectorAll(".outcome-tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeOutcomeTab = btn.dataset.htab;
+        renderOutcomeTabs();
+      });
+    });
+
+    // Filter by selected tab
+    const filtered = activeOutcomeTab === "all"
+      ? past
+      : past.filter(f => (f.horizon || "1-week") === activeOutcomeTab);
+
+    const panel = $("#past-forecasts");
+    if (filtered.length === 0) {
+      panel.innerHTML = `<div class="empty-state">No evaluated forecasts yet${activeOutcomeTab !== 'all' ? ' for this horizon' : ''}</div>`;
+      return;
+    }
+
+    panel.innerHTML = filtered
+      .sort((a, b) => new Date(b.evaluation_date) - new Date(a.evaluation_date))
+      .map(fc => {
+        const isCorrect = (fc.confidence_score >= 0.5 && fc.actual_outcome === 1)
+                       || (fc.confidence_score <  0.5 && fc.actual_outcome === 0);
+        return `
+          <div class="forecast-card">
+            <div class="forecast-header">
+              <div class="forecast-prediction">${escHtml(fc.prediction)}</div>
+              <span class="forecast-region">${escHtml(fc.target_region)}</span>
+            </div>
+            <div class="forecast-meta" style="align-items:center;gap:10px;">
+              ${horizonBadgeHtml(fc.horizon || "1-week")}
               <span>Created: ${shortTs(fc.created_at)}</span>
               <span>Eval: ${fc.evaluation_date}</span>
-              <span>ID: ${fc.forecast_id}</span>
+              <span style="color:var(--text-muted);font-size:0.68rem;">${fc.forecast_id}</span>
             </div>
             <div class="confidence-bar-wrap">
               <div class="confidence-track">
@@ -232,10 +340,8 @@
               </span>
             </div>
             ${fc.post_mortem ? `<div class="post-mortem">${escHtml(fc.post_mortem)}</div>` : ''}
-          </div>
-        `;
+          </div>`;
       }).join("");
-    }
   }
 
   // ── Top 10 Events ──
@@ -243,7 +349,6 @@
     const events = feedData.top_events || [];
     const container = $("#events-feed");
 
-    // Apply source filter
     let filtered = events;
     if (activeFilter) {
       const src = sourcesData.find(s => s.id === activeFilter);
@@ -287,19 +392,12 @@
     `).join("");
   }
 
-  // Map source id -> known domain fragments for filtering
   function extractKnownDomains(src) {
     try {
       const urlDomain = new URL(src.url).hostname.replace("www.", "");
-      // Extract second-level domain
       const parts = urlDomain.split(".");
-      if (parts.length >= 2) {
-        return [parts.slice(-2).join(".")];
-      }
-      return [urlDomain];
-    } catch {
-      return [src.id];
-    }
+      return parts.length >= 2 ? [parts.slice(-2).join(".")] : [urlDomain];
+    } catch { return [src.id]; }
   }
 
   // ── Calibration Rules Modal ──
@@ -346,17 +444,15 @@
 
   // ── Event Bindings ──
   function bindEvents() {
-    // Sidebar toggle (mobile)
     $("#sidebar-toggle").addEventListener("click", () => {
       $("#sidebar").classList.toggle("open");
     });
 
-    // Close sidebar when clicking main content on mobile
     $("#main-content").addEventListener("click", () => {
       $("#sidebar").classList.remove("open");
     });
 
-    // Tab switching
+    // Main tabs (Active / Past)
     $$(".tab").forEach(tab => {
       tab.addEventListener("click", () => {
         $$(".tab").forEach(t => t.classList.remove("active"));
@@ -367,7 +463,6 @@
       });
     });
 
-    // Clear filter
     $("#clear-filter-btn").addEventListener("click", () => {
       activeFilter = null;
       renderSources();
@@ -375,7 +470,6 @@
       updateFilterUI();
     });
 
-    // Calibration rules modal
     $("#view-rules-btn").addEventListener("click", () => {
       renderRulesModal();
       $("#rules-modal").classList.add("open");

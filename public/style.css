@@ -688,6 +688,48 @@ body {
   font-size: 0.88rem;
 }
 
+/* ═══ Horizon group header ═══ */
+.horizon-group-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0 6px;
+  margin-top: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 8px;
+}
+
+/* ═══ Outcome sub-tabs ═══ */
+.outcome-tab-bar {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.outcome-tab {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  padding: 5px 14px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: all 0.14s;
+  font-family: var(--font-sans);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.outcome-tab:hover { color: var(--text-secondary); border-color: var(--text-muted); }
+.outcome-tab.active {
+  background: var(--bg-elevated);
+  color: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+}
+
 /* ═══ Responsive ═══ */
 @media (max-width: 860px) {
   .hamburger { display: flex; }

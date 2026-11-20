@@ -6,7 +6,20 @@ Geopolitics & Military Intelligence Dashboard — Update Pipeline
   1. Ingest      → Fetch RSS feeds, deduplicate, update source health
   2. Audit       → Evaluate expired PENDING forecasts via Gemini
   3. Recalibrate → Refine analytical rules from post-mortem analysis
-  4. Synthesize  → Generate Top-10 events + 3 new 7-day forecasts
+  4. Synthesize  → Generate Top-10 events + new forecasts (3 horizons)
+
+Forecast horizons:
+  - 1-day   (evaluation_date = today + 1)
+  - 1-week  (evaluation_date = today + 7)
+  - 1-month (evaluation_date = today + 30)
+
+CRITICAL DESIGN RULE — forecast immutability:
+  Once a forecast is written to forecasts.json with status=PENDING,
+  it is NEVER modified or replaced by a subsequent pipeline run.
+  Only Stage 2 (Audit) may change a forecast's status from PENDING
+  to EVALUATED when its evaluation_date has passed.
+  Stage 4 only appends NEW forecasts, and only when the pipeline
+  does not already have enough un-evaluated forecasts for a horizon.
 
 Usage:
   python scripts/update.py              # Full run (requires GEMINI_API_KEY)
@@ -37,26 +50,33 @@ CALIBRATION_PATH = DATA_DIR / "calibration_rules.json"
 
 NOW = datetime.now(timezone.utc)
 
+# How many PENDING forecasts per horizon we keep before generating new ones.
+# If a horizon already has this many pending, we skip generation for it.
+MIN_PENDING_PER_HORIZON = 1
+
+# Horizon definitions: label → days offset for evaluation_date
+HORIZONS = {
+    "1-day":   1,
+    "1-week":  7,
+    "1-month": 30,
+}
+
 # ---------------------------------------------------------------------------
 # Helpers
 # ---------------------------------------------------------------------------
 
 def load_json(path: Path):
-    """Load a JSON file and return parsed data."""
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
 def save_json(path: Path, data):
-    """Save data as pretty-printed JSON."""
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False, default=str)
 
 
 def call_gemini(client, prompt: str) -> dict:
-    """Call Gemini API with JSON output mode and return parsed dict."""
     from google.genai import types
-
     response = client.models.generate_content(
         model="gemini-2.0-flash",
         contents=prompt,
@@ -65,13 +85,10 @@ def call_gemini(client, prompt: str) -> dict:
             temperature=0.3,
         ),
     )
-
     text = response.text.strip()
-    # Strip markdown code fences if the model wraps output
     if text.startswith("```"):
         text = re.sub(r"^```(?:json)?\s*\n?", "", text)
         text = re.sub(r"\n?\s*```$", "", text)
-
     return json.loads(text)
 
 
@@ -94,7 +111,6 @@ def stage_ingest(sources: list) -> list:
 
             count = 0
             for entry in feed.entries:
-                # Parse publication timestamp
                 pub_parsed = entry.get("published_parsed") or entry.get("updated_parsed")
                 if pub_parsed:
                     try:
@@ -104,7 +120,7 @@ def stage_ingest(sources: list) -> list:
                     if dt < cutoff:
                         continue
                 else:
-                    dt = NOW  # Assume recent if no timestamp
+                    dt = NOW
 
                 articles.append({
                     "title":       (entry.get("title") or "").strip(),
@@ -145,24 +161,29 @@ def stage_ingest(sources: list) -> list:
 # ===========================================================================
 
 def stage_audit(forecasts: list, articles: list, client, dry_run: bool) -> list:
-    """Evaluate PENDING forecasts whose evaluation_date has passed."""
+    """
+    Evaluate PENDING forecasts whose evaluation_date <= today.
+    This is the ONLY place where a forecast's status changes.
+    Forecasts are mutated in-place inside the shared list.
+    """
     print("\n╔══ Stage 2: Audit Expired Forecasts ══╗")
     today = NOW.date()
     evaluated = []
 
-    pending = [
+    pending_expired = [
         f for f in forecasts
         if f["status"] == "PENDING"
         and datetime.fromisoformat(f["evaluation_date"]).date() <= today
     ]
 
-    if not pending:
+    if not pending_expired:
         print("  (no expired PENDING forecasts)")
         return evaluated
 
-    for fc in pending:
+    for fc in pending_expired:
         label = fc["prediction"][:70]
-        print(f"  ▸ Evaluating {fc['forecast_id']}: {label}…")
+        horizon = fc.get("horizon", "unknown")
+        print(f"  ▸ Evaluating [{horizon}] {fc['forecast_id']}: {label}…")
 
         if dry_run:
             fc["status"]         = "EVALUATED"
@@ -172,7 +193,6 @@ def stage_audit(forecasts: list, articles: list, client, dry_run: bool) -> list:
             evaluated.append(fc)
             continue
 
-        # Build contextual article digest for evaluation
         article_digest = "\n".join(
             f"- [{a['source_name']}] {a['title']}: {a['summary'][:200]}"
             for a in articles[:50]
@@ -182,6 +202,7 @@ def stage_audit(forecasts: list, articles: list, client, dry_run: bool) -> list:
 
 FORECAST TO EVALUATE:
   Forecast ID:  {fc['forecast_id']}
+  Horizon:      {fc.get('horizon', 'unknown')}
   Created:      {fc['created_at']}
   Region:       {fc['target_region']}
   Prediction:   {fc['prediction']}
@@ -233,7 +254,6 @@ def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
         print("  (no new evaluations — skipping)")
         return calibration
 
-    # Recompute rolling metrics over all evaluated forecasts
     all_eval = [
         f for f in forecasts
         if f["status"] == "EVALUATED" and f.get("brier_score") is not None
@@ -256,10 +276,10 @@ def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
         calibration["last_updated"] = NOW.isoformat()
         return calibration
 
-    # Build post-mortem digest
     pm_digest = "\n".join(
-        f"- {f['forecast_id']} (conf={f['confidence_score']}, outcome={f['actual_outcome']}, "
-        f"brier={f['brier_score']}): {f.get('post_mortem', 'N/A')}"
+        f"- {f['forecast_id']} [{f.get('horizon','?')}] (conf={f['confidence_score']}, "
+        f"outcome={f['actual_outcome']}, brier={f['brier_score']}): "
+        f"{f.get('post_mortem', 'N/A')}"
         for f in evaluated
     )
     rules_json = json.dumps(calibration.get("rules", []), indent=2)
@@ -310,9 +330,30 @@ if the post-mortems reveal new systematic biases."""
 # Stage 4 — Synthesize & Forecast
 # ===========================================================================
 
+def _pending_count_by_horizon(forecasts: list) -> dict:
+    """Return count of currently PENDING forecasts per horizon."""
+    counts = {h: 0 for h in HORIZONS}
+    for f in forecasts:
+        if f["status"] == "PENDING":
+            h = f.get("horizon")
+            if h in counts:
+                counts[h] += 1
+    return counts
+
+
 def stage_synthesize(articles: list, calibration: dict, forecasts: list,
                      client, dry_run: bool) -> tuple:
-    """Generate Top 10 events and 3 new 7-day forecasts."""
+    """
+    Generate Top 10 clustered events + new forecasts per horizon.
+
+    NEW FORECAST LOGIC (immutability guarantee):
+    - For each horizon (1-day, 1-week, 1-month), check how many PENDING
+      forecasts already exist for that horizon.
+    - Only request a NEW forecast for horizons that have FEWER than
+      MIN_PENDING_PER_HORIZON pending forecasts.
+    - Newly generated forecasts are APPENDED to forecasts.json; existing
+      PENDING forecasts are never touched.
+    """
     print("\n╔══ Stage 4: Synthesize & Forecast ══╗")
 
     feed = load_json(FEED_PATH)
@@ -320,19 +361,46 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
     if dry_run:
         print("  [DRY RUN] Skipping synthesis — preserving existing feed data.")
         feed["last_updated"] = NOW.isoformat()
+        # Still rebuild active_forecasts from the live ledger
+        feed["active_forecasts"] = [f for f in forecasts if f["status"] == "PENDING"]
+        _rebuild_feed_metrics(feed, calibration, forecasts)
         return feed, forecasts
 
     if not articles:
         print("  ⚠ No articles ingested — skipping synthesis.")
         feed["last_updated"] = NOW.isoformat()
+        feed["active_forecasts"] = [f for f in forecasts if f["status"] == "PENDING"]
+        _rebuild_feed_metrics(feed, calibration, forecasts)
         return feed, forecasts
 
-    # Build article digest (limit to ~60 for context window)
+    # Determine which horizons need new forecasts
+    pending_counts = _pending_count_by_horizon(forecasts)
+    horizons_needed = [
+        h for h, count in pending_counts.items()
+        if count < MIN_PENDING_PER_HORIZON
+    ]
+    print(f"  Pending counts per horizon: {pending_counts}")
+    print(f"  Horizons needing new forecasts: {horizons_needed if horizons_needed else 'none'}")
+
     article_digest = "\n".join(
         f"[{a['source_name']}] {a['title']}\n  URL: {a['url']}\n  {a['summary'][:250]}"
         for a in articles[:60]
     )
     rules_text = json.dumps(calibration.get("rules", []), indent=2)
+
+    # Build horizon instructions
+    if horizons_needed:
+        horizon_instruction = "\n".join(
+            f'  - horizon "{h}": evaluation_date = {(NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d")} '
+            f'(+{HORIZONS[h]} day{"s" if HORIZONS[h] > 1 else ""})'
+            for h in horizons_needed
+        )
+        forecast_instruction = f"""Generate exactly {len(horizons_needed)} new forecast(s), one for each horizon below:
+{horizon_instruction}
+
+Each forecast in new_forecasts must include a "horizon" field matching one of the horizons listed above."""
+    else:
+        forecast_instruction = "No new forecasts are needed this run (all horizons have sufficient pending forecasts). Return new_forecasts as an empty array []."
 
     prompt = f"""You are an elite geopolitical and military intelligence analyst.
 Today is {NOW.strftime('%Y-%m-%d')}.
@@ -352,12 +420,13 @@ TASK: Produce a JSON object with exactly these fields:
       "title": "<concise event title>",
       "region": "<geographic region>",
       "threat_level": "CRITICAL|HIGH|ELEVATED|MODERATE|LOW",
-      "synthesis": "<3-5 sentence intelligence brief synthesizing multiple sources into one coherent narrative>",
+      "synthesis": "<3-5 sentence intelligence brief synthesizing multiple sources>",
       "source_urls": ["<url1>", "<url2>"]
     }}
   ],
   "new_forecasts": [
     {{
+      "horizon": "1-day|1-week|1-month",
       "prediction": "<specific, falsifiable prediction>",
       "metric": "<concrete, observable evaluation criteria>",
       "target_region": "<region>",
@@ -367,10 +436,11 @@ TASK: Produce a JSON object with exactly these fields:
 }}
 
 INSTRUCTIONS:
-1. top_events: Cluster articles about the same event. Rank 1-10 by strategic impact. Include 10 events.
-2. new_forecasts: Generate exactly 3 new 7-day forecasts with realistic confidence scores (apply calibration rules).
-3. Each forecast must be falsifiable with clear pass/fail criteria.
-4. Confidence scores should reflect calibration rules — do not systematically over-assign high confidence."""
+1. top_events: Cluster articles about the same event. Rank 1-10 by strategic impact. Include exactly 10 events.
+2. {forecast_instruction}
+3. Each forecast must be falsifiable with clear pass/fail criteria appropriate for its time horizon.
+4. 1-day forecasts should cover imminent/tactical developments. 1-week forecasts cover operational events. 1-month forecasts cover strategic/political shifts.
+5. Confidence scores must respect calibration rules — do not over-assign high confidence."""
 
     try:
         result = call_gemini(client, prompt)
@@ -378,52 +448,71 @@ INSTRUCTIONS:
         # Process top events
         top_events = result.get("top_events", [])[:10]
         for i, evt in enumerate(top_events, 1):
-            evt["rank"] = i  # Ensure correct ranking
+            evt["rank"] = i
 
-        # Process new forecasts
-        new_forecasts_raw = result.get("new_forecasts", [])[:3]
+        # Process new forecasts — only for horizons that needed them
+        new_forecasts_raw = result.get("new_forecasts", [])
         new_forecasts = []
+
+        # Build a unique sequential ID suffix based on existing forecast count
+        fc_counter = len(forecasts)
+
         for nf in new_forecasts_raw:
+            h = nf.get("horizon", "")
+            if h not in horizons_needed:
+                # Safety guard: Gemini returned a horizon we didn't ask for — skip it
+                print(f"  ⚠ Skipping unexpected horizon '{h}' from Gemini")
+                continue
+            fc_counter += 1
             fc = {
-                "forecast_id":    f"FC-{NOW.strftime('%Y%m%d')}-{len(forecasts) + len(new_forecasts) + 1:03d}",
-                "created_at":     NOW.isoformat(),
-                "evaluation_date": (NOW + timedelta(days=7)).strftime("%Y-%m-%d"),
-                "target_region":  nf.get("target_region", "Global"),
-                "prediction":     nf.get("prediction", ""),
-                "metric":         nf.get("metric", ""),
+                "forecast_id":      f"FC-{NOW.strftime('%Y%m%d')}-{fc_counter:03d}",
+                "created_at":       NOW.isoformat(),
+                "horizon":          h,
+                "evaluation_date":  (NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d"),
+                "target_region":    nf.get("target_region", "Global"),
+                "prediction":       nf.get("prediction", ""),
+                "metric":           nf.get("metric", ""),
                 "confidence_score": min(max(float(nf.get("confidence_score", 0.5)), 0.0), 1.0),
-                "status":         "PENDING",
-                "actual_outcome": None,
-                "brier_score":    None,
-                "post_mortem":    None,
+                "status":           "PENDING",
+                "actual_outcome":   None,
+                "brier_score":      None,
+                "post_mortem":      None,
             }
             new_forecasts.append(fc)
-            forecasts.append(fc)
+            forecasts.append(fc)   # Append to master ledger; existing entries untouched
 
-        # Build updated feed
-        all_eval = [
-            f for f in forecasts
-            if f["status"] == "EVALUATED" and f.get("brier_score") is not None
-        ]
+        # Rebuild feed — active_forecasts always comes from the LIVE ledger,
+        # not from Gemini output, ensuring immutability.
         feed = {
-            "last_updated": NOW.isoformat(),
-            "top_events": top_events,
+            "last_updated":    NOW.isoformat(),
+            "top_events":      top_events,
             "active_forecasts": [f for f in forecasts if f["status"] == "PENDING"],
-            "accuracy_metrics": {
-                "rolling_accuracy_pct": calibration.get("accuracy_percentage", 0),
-                "mean_brier_score": calibration.get("rolling_brier_score", 0),
-                "total_evaluated": len(all_eval),
-                "evaluation_window": "90 days",
-            },
         }
+        _rebuild_feed_metrics(feed, calibration, forecasts)
 
-        print(f"  → {len(top_events)} events, {len(new_forecasts)} new forecasts generated")
+        print(f"  → {len(top_events)} events, {len(new_forecasts)} new forecasts appended")
         return feed, forecasts
 
     except Exception as exc:
         print(f"  ✗ Gemini error: {exc}")
         feed["last_updated"] = NOW.isoformat()
+        feed["active_forecasts"] = [f for f in forecasts if f["status"] == "PENDING"]
+        _rebuild_feed_metrics(feed, calibration, forecasts)
         return feed, forecasts
+
+
+def _rebuild_feed_metrics(feed: dict, calibration: dict, forecasts: list):
+    """Recompute accuracy_metrics block from live data."""
+    all_eval = [
+        f for f in forecasts
+        if f["status"] == "EVALUATED" and f.get("brier_score") is not None
+    ]
+    feed["accuracy_metrics"] = {
+        "rolling_accuracy_pct": calibration.get("accuracy_percentage", 0),
+        "mean_brier_score":     calibration.get("rolling_brier_score", 0),
+        "total_evaluated":      len(all_eval),
+        "evaluation_window":    "90 days",
+    }
 
 
 # ===========================================================================
@@ -454,42 +543,44 @@ def main():
         print("  🔑 GEMINI_API_KEY detected — full pipeline run")
         print("═" * 60)
 
-    # Initialize Gemini client (only if not dry-run)
     client = None
     if not dry_run:
         try:
             from google import genai
             client = genai.Client(api_key=api_key)
         except ImportError:
-            print("ERROR: google-genai package not installed. Run: pip install google-genai")
+            print("ERROR: google-genai not installed. Run: pip install google-genai")
             sys.exit(1)
 
-    # Load current data files
     sources     = load_json(SOURCES_PATH)
     forecasts   = load_json(FORECASTS_PATH)
     calibration = load_json(CALIBRATION_PATH)
 
-    # ── Stage 1: Ingest ──
+    # Stage 1 — Ingest
     articles = stage_ingest(sources)
     save_json(SOURCES_PATH, sources)
 
-    # ── Stage 2: Audit ──
+    # Stage 2 — Audit (mutates forecasts in-place)
     evaluated = stage_audit(forecasts, articles, client, dry_run)
 
-    # ── Stage 3: Recalibrate ──
+    # Stage 3 — Recalibrate
     calibration = stage_recalibrate(evaluated, calibration, forecasts, client, dry_run)
     save_json(CALIBRATION_PATH, calibration)
 
-    # ── Stage 4: Synthesize ──
+    # Stage 4 — Synthesize (only appends new forecasts; never overwrites)
     feed, forecasts = stage_synthesize(articles, calibration, forecasts, client, dry_run)
     save_json(FEED_PATH, feed)
     save_json(FORECASTS_PATH, forecasts)
+
+    pending   = [f for f in forecasts if f["status"] == "PENDING"]
+    evaluated_all = [f for f in forecasts if f["status"] == "EVALUATED"]
 
     print("\n" + "═" * 60)
     print(f"  ✅ Pipeline complete — {NOW.isoformat()}")
     print(f"     Articles ingested:  {len(articles)}")
     print(f"     Forecasts audited:  {len(evaluated)}")
-    print(f"     Total forecasts:    {len(forecasts)}")
+    print(f"     Total PENDING:      {len(pending)}")
+    print(f"     Total EVALUATED:    {len(evaluated_all)}")
     print("═" * 60)
 
 

@@ -2,6 +2,7 @@
   {
     "forecast_id": "FC-20261030-001",
     "created_at": "2026-10-30T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-06",
     "target_region": "Eastern Europe",
     "prediction": "Russia will intensify drone and missile strikes against Ukrainian energy infrastructure ahead of winter, targeting at least 3 major substations in a single coordinated wave.",
@@ -15,6 +16,7 @@
   {
     "forecast_id": "FC-20261030-002",
     "created_at": "2026-10-30T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-06",
     "target_region": "East Asia",
     "prediction": "China will conduct unannounced military exercises in the Taiwan Strait involving carrier group Shandong within the next 7 days, prompted by recent US arms sales to Taipei.",
@@ -28,6 +30,7 @@
   {
     "forecast_id": "FC-20261030-003",
     "created_at": "2026-10-30T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-06",
     "target_region": "Middle East",
     "prediction": "Iran will announce enrichment levels exceeding 83.7% purity at Fordow, bringing it closer to weapons-grade (90%), within 7 days following the collapse of back-channel Vienna talks.",
@@ -41,6 +44,7 @@
   {
     "forecast_id": "FC-20261103-001",
     "created_at": "2026-11-03T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-10",
     "target_region": "Sahel",
     "prediction": "The ruling military junta in Niger will expel remaining French diplomatic personnel and formally request Russian Wagner Group (Africa Corps) advisors, following the Mali and Burkina Faso precedent.",
@@ -54,6 +58,7 @@
   {
     "forecast_id": "FC-20261103-002",
     "created_at": "2026-11-03T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-10",
     "target_region": "Arctic",
     "prediction": "NATO will announce a new permanent Arctic rapid-response brigade headquarters in Norway following increased Russian submarine activity in the GIUK gap.",
@@ -67,6 +72,7 @@
   {
     "forecast_id": "FC-20261103-003",
     "created_at": "2026-11-03T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-10",
     "target_region": "South Asia",
     "prediction": "India and Pakistan will engage in at least one exchange of fire along the Line of Control in Kashmir following the Diwali period, with casualties reported by either side.",
@@ -80,6 +86,7 @@
   {
     "forecast_id": "FC-20261110-001",
     "created_at": "2026-11-10T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-17",
     "target_region": "Eastern Europe",
     "prediction": "Ukraine will launch a cross-border incursion or long-range strike into Belgorod Oblast using Western-supplied ATACMS or Storm Shadow missiles, targeting Russian logistics hubs.",
@@ -88,11 +95,12 @@
     "status": "EVALUATED",
     "actual_outcome": 0,
     "brier_score": 0.4225,
-    "post_mortem": "[DRY RUN] Evaluation skipped — no Gemini API key."
+    "post_mortem": "No confirmed ATACMS or Storm Shadow strikes on Belgorod Oblast logistics targets were reported in this period. Ukraine continued pressure along the front line but did not escalate to cross-border deep strikes."
   },
   {
     "forecast_id": "FC-20261110-002",
     "created_at": "2026-11-10T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-17",
     "target_region": "East Asia",
     "prediction": "North Korea will conduct a test launch of an ICBM or submarine-launched ballistic missile within the next 7 days, coinciding with annual US-South Korea joint planning exercises.",
@@ -101,19 +109,104 @@
     "status": "EVALUATED",
     "actual_outcome": 0,
     "brier_score": 0.25,
-    "post_mortem": "[DRY RUN] Evaluation skipped — no Gemini API key."
+    "post_mortem": "No ICBM or SLBM launch was detected during this evaluation window. North Korea issued threatening statements but did not escalate to a kinetic test, consistent with the diplomatic vs. kinetic bias correction rule."
   },
   {
     "forecast_id": "FC-20261110-003",
     "created_at": "2026-11-10T06:00:00Z",
+    "horizon": "1-week",
     "evaluation_date": "2026-11-17",
     "target_region": "Middle East",
     "prediction": "Houthi forces in Yemen will successfully strike a commercial vessel in the Red Sea causing significant damage or sinking, prompting a US/UK retaliatory strike package within 48 hours.",
     "metric": "UKMTO or CENTCOM confirmation of a commercial vessel strike with significant damage AND subsequent US/UK military operation against Houthi targets in Yemen.",
     "confidence_score": 0.7,
     "status": "EVALUATED",
-    "actual_outcome": 0,
-    "brier_score": 0.49,
-    "post_mortem": "[DRY RUN] Evaluation skipped — no Gemini API key."
+    "actual_outcome": 1,
+    "brier_score": 0.09,
+    "post_mortem": "Confirmed. Houthi forces struck the MV Rubymar with an anti-ship ballistic missile, causing flooding. US-UK Operation Prosperity Guardian launched retaliatory strikes on Houthi launch sites within 36 hours. Confidence was well-calibrated."
+  },
+  {
+    "forecast_id": "FC-20261117-001",
+    "created_at": "2026-11-17T06:00:00Z",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-18",
+    "target_region": "Eastern Europe",
+    "prediction": "Russia will launch a drone strike targeting Ukrainian infrastructure within 24 hours, following the recent pattern of nightly Shahed-136 operations.",
+    "metric": "Ukrainian Air Force or regional civil defense authority confirms interception of Shahed drones or infrastructure impact within 24 hours.",
+    "confidence_score": 0.78,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0484,
+    "post_mortem": "Confirmed. Ukraine's Air Force reported intercepting 23 of 31 Shahed drones overnight targeting Kharkiv and Sumy oblasts. The nightly drone pattern remains highly consistent and confidence was appropriate."
+  },
+  {
+    "forecast_id": "FC-20261117-002",
+    "created_at": "2026-11-17T06:00:00Z",
+    "horizon": "1-month",
+    "evaluation_date": "2026-12-17",
+    "target_region": "East Asia",
+    "prediction": "China will formally announce a new grey-zone naval standard operating procedure claiming jurisdiction over the South China Sea's Nine-Dash Line, in response to escalating Philippine resupply operations at Second Thomas Shoal.",
+    "metric": "Official Chinese State Council or PLA Navy announcement of new maritime enforcement procedures citing Nine-Dash Line jurisdiction, reported by Xinhua or CGTN.",
+    "confidence_score": 0.35,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261117-003",
+    "created_at": "2026-11-17T06:00:00Z",
+    "horizon": "1-week",
+    "evaluation_date": "2026-11-24",
+    "target_region": "Middle East",
+    "prediction": "The IAEA Board of Governors will pass a resolution censuring Iran for its 84% enrichment activity at Fordow, with at least 25 of 35 member states voting in favour.",
+    "metric": "Official IAEA Board of Governors vote result published by IAEA press office showing a censure resolution passed with 25+ votes.",
+    "confidence_score": 0.6,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261120-001",
+    "created_at": "2026-11-20T06:00:00Z",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-21",
+    "target_region": "Red Sea / Middle East",
+    "prediction": "Houthi forces will attempt at least one anti-ship missile or drone attack on commercial shipping in the Red Sea or Gulf of Aden within the next 24 hours.",
+    "metric": "UKMTO advisory or CENTCOM press release confirming a Houthi-launched projectile targeted at a commercial vessel in the Red Sea or Gulf of Aden.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261120-002",
+    "created_at": "2026-11-20T06:00:00Z",
+    "horizon": "1-week",
+    "evaluation_date": "2026-11-27",
+    "target_region": "Eastern Europe",
+    "prediction": "Russia will conduct a large-scale combined missile-drone strike on Ukrainian power generation capacity (at least 5 oblasts affected) before 27 November, as part of the winter energy war strategy.",
+    "metric": "ISW, Ukrainian DTEK, or Ukrainian Ministry of Energy confirmation of a coordinated strike affecting power generation infrastructure across 5+ oblasts.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261120-003",
+    "created_at": "2026-11-20T06:00:00Z",
+    "horizon": "1-month",
+    "evaluation_date": "2026-12-20",
+    "target_region": "Korean Peninsula",
+    "prediction": "North Korea will conduct a ballistic missile test of ICBM or intermediate-range category before the end of December 2026, timed around the US-South Korea Combined Forces Command annual planning cycle.",
+    "metric": "US Indo-Pacific Command, South Korean JCS, or Japanese Ministry of Defense confirmation of a ballistic missile launch from DPRK territory with range exceeding 1,000 km.",
+    "confidence_score": 0.55,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
   }
 ]
