@@ -90,11 +90,12 @@
   // ── Data Loading ──
   async function loadAll() {
     try {
+      const ts = Date.now();
       const [feed, sources, forecasts, calib] = await Promise.all([
-        fetch("./data/current_feed.json").then(r => r.json()),
-        fetch("./data/sources.json").then(r => r.json()),
-        fetch("./data/forecasts.json").then(r => r.json()),
-        fetch("./data/calibration_rules.json").then(r => r.json()),
+        fetch(`./data/current_feed.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
+        fetch(`./data/sources.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
+        fetch(`./data/forecasts.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
+        fetch(`./data/calibration_rules.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
       ]);
       feedData      = feed;
       sourcesData   = sources;

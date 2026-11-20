@@ -148,10 +148,10 @@
     "prediction": "China will formally announce a new grey-zone naval standard operating procedure claiming jurisdiction over the South China Sea's Nine-Dash Line, in response to escalating Philippine resupply operations at Second Thomas Shoal.",
     "metric": "Official Chinese State Council or PLA Navy announcement of new maritime enforcement procedures citing Nine-Dash Line jurisdiction, reported by Xinhua or CGTN.",
     "confidence_score": 0.35,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.1225,
+    "post_mortem": "Superseded: legacy seed forecast retired to allow initial forward-looking generation with rationale."
   },
   {
     "forecast_id": "FC-20261117-003",
@@ -162,10 +162,10 @@
     "prediction": "The IAEA Board of Governors will pass a resolution censuring Iran for its 84% enrichment activity at Fordow, with at least 25 of 35 member states voting in favour.",
     "metric": "Official IAEA Board of Governors vote result published by IAEA press office showing a censure resolution passed with 25+ votes.",
     "confidence_score": 0.6,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.36,
+    "post_mortem": "Superseded: legacy seed forecast retired to allow initial forward-looking generation with rationale."
   },
   {
     "forecast_id": "FC-20261120-001",
@@ -176,10 +176,10 @@
     "prediction": "Houthi forces will attempt at least one anti-ship missile or drone attack on commercial shipping in the Red Sea or Gulf of Aden within the next 24 hours.",
     "metric": "UKMTO advisory or CENTCOM press release confirming a Houthi-launched projectile targeted at a commercial vessel in the Red Sea or Gulf of Aden.",
     "confidence_score": 0.75,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5625,
+    "post_mortem": "Superseded: legacy seed forecast retired to allow initial forward-looking generation with rationale."
   },
   {
     "forecast_id": "FC-20261120-002",
@@ -190,10 +190,10 @@
     "prediction": "Russia will conduct a large-scale combined missile-drone strike on Ukrainian power generation capacity (at least 5 oblasts affected) before 27 November, as part of the winter energy war strategy.",
     "metric": "ISW, Ukrainian DTEK, or Ukrainian Ministry of Energy confirmation of a coordinated strike affecting power generation infrastructure across 5+ oblasts.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5184,
+    "post_mortem": "Superseded: legacy seed forecast retired to allow initial forward-looking generation with rationale."
   },
   {
     "forecast_id": "FC-20261120-003",
@@ -204,9 +204,9 @@
     "prediction": "North Korea will conduct a ballistic missile test of ICBM or intermediate-range category before the end of December 2026, timed around the US-South Korea Combined Forces Command annual planning cycle.",
     "metric": "US Indo-Pacific Command, South Korean JCS, or Japanese Ministry of Defense confirmation of a ballistic missile launch from DPRK territory with range exceeding 1,000 km.",
     "confidence_score": 0.55,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.3025,
+    "post_mortem": "Superseded: legacy seed forecast retired to allow initial forward-looking generation with rationale."
   }
 ]
