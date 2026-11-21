@@ -1,12 +1,36 @@
 {
-  "last_updated": "2026-11-20T18:49:30.852145+00:00",
+  "last_updated": "2026-11-21T00:46:22.550268+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Trump-Xi-Putin Trilateral Summit in Shenzhen",
+      "title": "International Court of Justice Finds Myanmar Guilty of Genocide Against Rohingya",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "The International Court of Justice (ICJ) delivered a historic ruling finding Myanmar guilty of committing genocide against the Rohingya minority. The court documented evidence of widespread atrocities, including systematic killings, severe sexual violence, and targeted abuse of children by Myanmar's military apparatus. The verdict sets a binding legal precedent under international law, intensifying pressure on the United Nations and regional bodies to enforce compliance against the Naypyidaw military regime. Human rights groups and displaced Rohingya populations welcomed the decision, while legal observers noted significant hurdles in enforcing reparations and transitional justice amidst Myanmar's ongoing civil war.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
+        "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/",
+        "https://thediplomat.com/2026/11/a-moment-of-new-hope-for-the-rohingya-community/"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "United States and Iran Resume Direct Kinetic Military Exchanges in the Persian Gulf",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "Direct kinetic strikes between the United States and Iranian forces resumed across the Gulf region, shattering a two-month operational lull. The renewed engagements follow escalating asymmetric pressure attributed to Iranian proxies targeting maritime assets and infrastructure in Bahrain and Kuwait. Analysts characterize Tehran's posture as a calculated attrition strategy aimed at inflicting sustained political and economic costs on Western forces. The rapid escalation complicates ongoing covert mediation channels and heightens the risk of broader regional conflict along critical energy corridors.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
+        "https://foreignpolicy.com/2026/11/19/iran-war-us-strikes-dirty-bomb-trump-congress-democrats-vali-nasr/",
+        "https://warontherocks.com/handshakes-without-headway/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Trilateral Summit in Shenzhen Concludes with Limited Strategic Breakthroughs",
       "region": "East Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "President Trump, President Xi, and President Putin held historic trilateral talks in Shenzhen focusing on UN reform, nuclear risks, and the war in Ukraine. Despite the high-profile nature of the meeting, analysts report the summit produced little of substance and few tangible wins. The event is characterized as symbolic ideological alignment rather than a functional new world order.",
+      "threat_level": "ELEVATED",
+      "synthesis": "The leaders of the United States, China, and Russia concluded a high-profile trilateral summit in Shenzhen held alongside regional Asian summitry. While participants engaged in broad discussions regarding strategic nuclear risk reduction, UN institutional reform, and the war in Ukraine, the session produced minimal actionable agreements. The summit highlighted persistent ideological divides and strategic competition despite symbolic optics of multilateral engagement. Regional observers noted Beijing's leverage as diplomatic host, contrasting the lack of substance with elevated geopolitical posturing.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
         "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-summit-shenzhen-apec/",
@@ -14,114 +38,77 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "US-Iran Kinetic Escalation and Blockade Expansion",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "The US and Iran have resumed trading strikes, ending a roughly two-month lull in hostilities. In response to continued ship attacks, the US expanded its blockade of Iranian ports to include any vessel receiving cargo via ship-to-ship transfers. This move is designed to close loopholes used by Iran to evade US maritime restrictions.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
-        "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "ICJ Verdict on Myanmar Genocide",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice (ICJ) delivered a landmark ruling finding Myanmar guilty of genocide against the Rohingya Muslims. The court documented widespread sexual violence and extreme violence against children committed by security forces. The ruling establishes a legal precedent, though enforcement remains a significant challenge.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
-        "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/"
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Ukrainian Strike on Crimean Bridge",
-      "region": "Eastern Europe",
+      "title": "Japanese Prime Minister Meets Russian President Following Airspace Violation Incident",
+      "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces successfully crippled the Crimean Bridge, dealing a significant blow to Russian logistics and a symbolic defeat to the occupation. However, reports indicate that restrictions on Starshield access are currently hampering Ukraine's ability to fully exploit the disruption of Russian supply routes.",
+      "synthesis": "Japanese Prime Minister Sanae Takaichi held bilateral talks with Russian President Vladimir Putin immediately after suspected Russian military aircraft violated Japanese airspace. The operational incident triggered rapid alert scrambling by the Japan Air Self-Defense Force and drew bilateral friction over freedom of navigation and territorial sovereignty near northern maritime borders. The high-level encounter took place on the margins of broader Asian summits, reflecting acute regional security risks amidst deepening Moscow-Beijing-Pyongyang military alignment. Japanese authorities maintain strict air defense postures across the northern periphery.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/ukraine-cripples-crimean-bridge-but-starshield-restrictions-hamper-squeeze-on-russian-logistics.php"
+        "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
       ]
     },
     {
       "rank": 5,
-      "title": "US Initiation of Autonomous Warfare Command",
-      "region": "North America",
+      "title": "European Union and United Kingdom Agree to Comprehensive Brexit Reset Framework",
+      "region": "Europe",
       "threat_level": "MODERATE",
-      "synthesis": "Secretary of Defense Pete Hegseth has directed the creation of a new combatant command (CCMD) through 'Project Agincourt'. This initiative, led by the Direct Reporting Portfolio Manager for Unmanned Systems, aims to centralize and optimize the employment of autonomous warfare capabilities.",
+      "synthesis": "The European Union and the United Kingdom reached a landmark political agreement establishing a framework to reset post-Brexit diplomatic and trade relations. The deal seeks to ease regulatory frictions, enhance bilateral security coordination, and streamline cross-border supply chains after years of institutional divergence. Despite international optimism, the agreement faces domestic legislative scrutiny and political pushback in Westminster from conservative factions. The reset represents the most significant bilateral alignment attempt since the formal withdrawal treaty entered into force.",
       "source_urls": [
-        "https://news.usni.org/2026/11/19/report-to-congress-on-the-creation-of-an-autonomous-warfare-command"
+        "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
       ]
     },
     {
       "rank": 6,
-      "title": "US-Philippine Radar Deployment in Palawan",
-      "region": "Southeast Asia",
+      "title": "Iranian Regime Deploys AI-Assisted Domestic Surveillance Platform via Basij Militia",
+      "region": "Middle East",
       "threat_level": "ELEVATED",
-      "synthesis": "US and Philippine Marines have deployed a Ground Based Maritime Systems-Light coastal surveillance radar in Aporawan, Palawan. The radar is positioned to monitor the South China Sea, enhancing the combined maritime domain awareness of both nations in a contested region.",
+      "synthesis": "Iranian authorities initiated the nationwide rollout of an artificial intelligence-assisted neighborhood surveillance platform operated by the Basij paramilitary force. The system maps local residential communities, tracks civil dissent, and monitors potential protest organizers to preempt public unrest driven by deteriorating economic conditions. The technological integration reflects Tehran's strategy to digitize internal security and tighten societal control amidst mounting external pressures. International human rights observers warned that the platform significantly expands arbitrary detention risks across urban centers.",
       "source_urls": [
-        "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan"
+        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php"
       ]
     },
     {
       "rank": 7,
-      "title": "Major US Navy Shipbuilding Budget Cuts",
+      "title": "CBO Projects US Navy 30-Year Shipbuilding Plan Will Incur $234 Billion Budget Delta",
       "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "Senate appropriators have cut nearly $20 billion from the US Navy's shipbuilding request in the draft FY2027 defense spending bill. The cuts target several high-profile programs, reflecting a significant legislative pushback against the Navy's long-term fleet plans.",
+      "synthesis": "A Congressional Budget Office analysis determined that the US Navy's 30-year shipbuilding blueprint will exceed service cost estimates by approximately $234 billion, or 18 percent above Navy projections. Fulfilling the planned fleet expansion of 112 additional vessels would necessitate a sustained 41 percent increase in the sea service's annual construction appropriations. The report underscores structural fiscal and industrial base constraints as US defense planners grapple with global fleet commitments and Pacific deterrence demands. Lawmakers in Washington signaled impending budget scrutiny regarding long-term naval force modernization.",
       "source_urls": [
-        "https://news.usni.org/2026/11/18/senate-appropriators-cut-20b-from-navy-shipbuilding-request"
+        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds"
       ]
     },
     {
       "rank": 8,
-      "title": "Political Instability and Protests in India",
-      "region": "South Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "India is facing a surge of political discontent, with widespread protests against Prime Minister Modi's government. The unrest is driven by allegations of election fraud, corruption, and student-led grievances, signaling a period of heightened internal volatility.",
+      "title": "European Union Formally Ratifies Comprehensive Economic Partnership with Indonesia",
+      "region": "Southeast Asia",
+      "threat_level": "LOW",
+      "synthesis": "European Union member state governments approved the formal sign-off for the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA). The bilateral pact marks a pivotal milestone linking Europe with Southeast Asia's largest economy, reducing tariff barriers and securing critical mineral supply chain access. The ratification reflects European efforts to diversify trade corridors across the Indo-Pacific while advancing commercial decarbonization standards. Jakarta aims to utilize the framework to attract European foreign direct investment into domestic processing infrastructure.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/india-protests-election-fraud-modi-corruption-education-students/"
+        "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
       ]
     },
     {
       "rank": 9,
-      "title": "US AI Chip Restrictions in Southeast Asia",
-      "region": "Southeast Asia",
+      "title": "Mongolian President Resigns Abruptly Following High-Level Corruption Allegations",
+      "region": "East Asia",
       "threat_level": "MODERATE",
-      "synthesis": "The US is implementing new export controls targeting the rental of advanced AI computing capacity to Chinese companies. These restrictions specifically target infrastructure in Singapore, Malaysia, Thailand, and Indonesia to prevent the bypass of US chip sanctions.",
+      "synthesis": "The President of Mongolia officially stepped down from office following escalating corruption allegations and public outcry over governance integrity. The abrupt departure triggers a leadership transition within the State Great Khural and underscores deep-seated factional rivalries within Ulaanbaatar's political establishment. Analysts noted that repeated administrative turnover highlights vulnerabilities in institutional accountability mechanisms and could impact foreign investment confidence in Mongolia's natural resource sectors. Constitutional procedures for appointing interim leadership were initiated immediately.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/could-new-us-chip-restrictions-torpedo-southeast-asias-ai-ambitions/"
+        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
       ]
     },
     {
       "rank": 10,
-      "title": "Resignation of Mongolian President",
-      "region": "Central Asia",
-      "threat_level": "LOW",
-      "synthesis": "The President of Mongolia has stepped down following allegations of corruption. The resignation highlights ongoing factional struggles and a perceived lack of accountability mechanisms within the Mongolian political system.",
+      "title": "US Federal Authorities Arrest Georgia Resident on Islamic State Financial Facilitation Charges",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "The Federal Bureau of Investigation arrested a resident of Lavonia, Georgia, on charges of funneling approximately $26,000 in cryptocurrency to individuals and networks affiliated with the Islamic State. The indictment followed a multi-year interagency counterterrorism investigation tracking decentralized asset transfers and illicit evasion maneuvers. US law enforcement officials highlighted the persistent threat posed by domestic lone-actor financing of foreign violent extremist organizations. The arrest highlights continuous federal monitoring of cryptocurrency vectors used to circumvent counterterrorism financing controls.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
+        "https://www.longwarjournal.org/archives/2026/11/georgia-man-arrested-for-allegedly-sending-26000-to-islamic-state-linked-recipients.php"
       ]
     }
   ],
   "active_forecasts": [
-    {
-      "forecast_id": "FC-20261120-016",
-      "created_at": "2026-11-20T12:24:38.954773+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-21",
-      "target_region": "Middle East",
-      "prediction": "U.S. Central Command will announce additional defensive deployments or retaliatory strike packages targeting Iranian proxy infrastructure following the recent escalation in Gulf maritime clashes.",
-      "rationale": "Given the sudden resumption of direct U.S.-Iran kinetic exchanges and the expansion of the maritime blockade, a follow-on military posture adjustment is expected because active naval enforcement mandates immediate force protection measures against anticipated retaliatory drone or missile salvos.",
-      "metric": "Reuters or AP will confirm a CENTCOM strike announcement or force posture addition by 2026-11-21.",
-      "confidence_score": 0.65,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
     {
       "forecast_id": "FC-20261120-017",
       "created_at": "2026-11-20T12:24:38.954773+00:00",
@@ -147,36 +134,6 @@
       "rationale": "Given the historical recurrence of Russian seasonal winter infrastructure campaigns and ongoing battlefield friction around key supply lines like the Crimean Bridge, an energy grid offensive is expected because Moscow consistently leverages dropping temperatures to pressure Ukrainian civilian logistics and national morale.",
       "metric": "AP or Reuters will report a major nationwide emergency power shutdown in Ukraine resulting from infrastructure strikes by 2026-12-20.",
       "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261120-019",
-      "created_at": "2026-11-20T12:33:27.646337+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-21",
-      "target_region": "Middle East / Persian Gulf",
-      "prediction": "U.S. Central Command will announce additional defensive or retaliatory airstrikes targeting Iranian proxy infrastructure within 24 hours.",
-      "rationale": "Given the recent resumption of direct kinetic strikes between Washington and Tehran, military commanders will maintain high operational tempo to deter further maritime attacks. Rapid escalatory momentum ensures that tit-for-tat kinetic responses follow closely on the heels of naval blockade enforcement.",
-      "metric": "Reuters or AP will confirm additional U.S. military strikes in the Middle East by 2026-11-21.",
-      "confidence_score": 0.65,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261120-020",
-      "created_at": "2026-11-20T12:33:27.646337+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-21",
-      "target_region": "East Asia / Japan",
-      "prediction": "The Japanese Ministry of Foreign Affairs will summon the Russian Ambassador to lodge a formal diplomatic protest regarding recent airspace violations.",
-      "rationale": "Given the confirmed incursions of suspected Russian military aircraft into Japanese airspace immediately preceding high-level diplomatic meetings, Tokyo will employ standard diplomatic signaling to register disapproval. Formal ambassadorial summonses routinely follow unprovoked sovereign airspace breaches within 24 to 48 hours.",
-      "metric": "Kyodo News or Reuters will report the formal summoning of the Russian ambassador by Japan by 2026-11-21.",
-      "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -241,12 +198,57 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261121-025",
+      "created_at": "2026-11-21T00:46:22.550268+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-22",
+      "target_region": "Southeast Asia",
+      "prediction": "Myanmar's State Administration Council (SAC) military junta will officially release a formal statement or state media broadcast via MRTV or The Global New Light of Myanmar categorically rejecting the International Court of Justice's genocide ruling by 2026-11-22.",
+      "rationale": "Given the ICJ's definitive ruling holding Myanmar responsible for genocide, Naypyidaw's established state doctrine of sovereign non-interference will trigger an immediate repudiation through domestic state organs to preserve military cohesion. State media channels routinely issue prompt defensive rebuttals to international tribunal findings to counter insurgent messaging and deny external jurisdiction.",
+      "metric": "Official junta spokespersons, MRTV state television, or The Global New Light of Myanmar will publish or broadcast a formal statement rejecting or disputing the ICJ verdict before 2026-11-22 23:59 UTC.",
+      "confidence_score": 0.54,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261121-026",
+      "created_at": "2026-11-21T00:46:22.550268+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-22",
+      "target_region": "Western Europe",
+      "prediction": "Leadership from the UK Conservative Party or Reform UK will issue a formal public statement or media release condemning the newly announced UK-EU Brexit reset deal as an unacceptable compromise of national sovereignty by 2026-11-22.",
+      "rationale": "Given the official announcement of the bilateral UK-EU reset framework, domestic Eurosceptic party leadership will mobilize immediate public opposition to prevent political realignment toward Brussels. Immediate rapid-response political communications are standard operational practice for Westminster opposition factions seeking to capitalize on parliamentary friction.",
+      "metric": "A formal public statement, verified press release, or broadcast interview from accredited Conservative or Reform UK frontbench leadership condemning the EU-UK reset deal will be reported by BBC, Reuters, or Sky News before 2026-11-22 23:59 UTC.",
+      "confidence_score": 0.53,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261121-027",
+      "created_at": "2026-11-21T00:46:22.550268+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-22",
+      "target_region": "East Asia",
+      "prediction": "Mongolia's State Great Khural (parliament) will formally convene to accept the president's resignation and designate the Parliamentary Speaker as acting head of state by 2026-11-22.",
+      "rationale": "Given the constitutional requirements triggered by the Mongolian president's abrupt resignation, the State Great Khural must rapidly pass an enabling resolution to establish legal continuity and prevent an executive power vacuum. Parliamentary protocols dictate swift formalization of the Speaker's interim duties prior to organizing special presidential elections.",
+      "metric": "Montsame News Agency or international wire reports (Reuters/AP) will confirm that the State Great Khural has formally passed a resolution affirming the presidential vacancy and interim succession by 2026-11-22 23:59 UTC.",
+      "confidence_score": 0.52,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 53.3,
-    "mean_brier_score": 0.2438,
-    "total_evaluated": 15,
+    "rolling_accuracy_pct": 44.4,
+    "mean_brier_score": 0.2773,
+    "total_evaluated": 18,
     "evaluation_window": "90 days"
   }
 }

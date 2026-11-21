@@ -219,10 +219,10 @@
     "rationale": "Given the sudden resumption of direct U.S.-Iran kinetic exchanges and the expansion of the maritime blockade, a follow-on military posture adjustment is expected because active naval enforcement mandates immediate force protection measures against anticipated retaliatory drone or missile salvos.",
     "metric": "Reuters or AP will confirm a CENTCOM strike announcement or force posture addition by 2026-11-21.",
     "confidence_score": 0.65,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.4225,
+    "post_mortem": "No reports from Reuters, AP, or other ingested outlets confirmed a CENTCOM announcement of new defensive deployments or strike packages between November 20 and November 21. While coverage noted earlier U.S.-Iran kinetic exchanges from November 19, no follow-on force posture announcements materialized within the forecast window. The metric conditions were not met."
   },
   {
     "forecast_id": "FC-20261120-017",
@@ -264,10 +264,10 @@
     "rationale": "Given the recent resumption of direct kinetic strikes between Washington and Tehran, military commanders will maintain high operational tempo to deter further maritime attacks. Rapid escalatory momentum ensures that tit-for-tat kinetic responses follow closely on the heels of naval blockade enforcement.",
     "metric": "Reuters or AP will confirm additional U.S. military strikes in the Middle East by 2026-11-21.",
     "confidence_score": 0.65,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.4225,
+    "post_mortem": "The ingested news feeds contain no confirmation of additional U.S. Central Command retaliatory strikes or announcements within the 24-hour evaluation period ending November 21. Previous strike exchanges were reported prior to the forecast's creation on November 19, but no new kinetic operations were verified. Consequently, the operational threshold defined by the metric was unfulfilled."
   },
   {
     "forecast_id": "FC-20261120-020",
@@ -279,10 +279,10 @@
     "rationale": "Given the confirmed incursions of suspected Russian military aircraft into Japanese airspace immediately preceding high-level diplomatic meetings, Tokyo will employ standard diplomatic signaling to register disapproval. Formal ambassadorial summonses routinely follow unprovoked sovereign airspace breaches within 24 to 48 hours.",
     "metric": "Kyodo News or Reuters will report the formal summoning of the Russian ambassador by Japan by 2026-11-21.",
     "confidence_score": 0.7,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.49,
+    "post_mortem": "There is no reporting from Kyodo News, Reuters, or regional sources indicating that Japan's Ministry of Foreign Affairs summoned the Russian Ambassador on or by November 21. Regional coverage focused primarily on multilateral summitry, ICJ rulings, and local elections without mention of ambassadorial demarches over airspace violations. As the required diplomatic action was not documented, the forecast resolved as unfulfilled."
   },
   {
     "forecast_id": "FC-20261120-021",
@@ -339,6 +339,51 @@
     "rationale": "Given mounting political pressure from hard-right spoilers seeking to capitalize on voter discontent and foreign policy debates regarding Ukraine, coalition friction inside Italy's ruling right wing will intensify. Intra-coalition maneuvering typically peaks months ahead of national elections as rival figures vie for nationalist consolidation.",
     "metric": "ANSA or Politico Europe will report a formal split or coalition challenge involving Italian far-right factions by 2026-12-20.",
     "confidence_score": 0.55,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261121-025",
+    "created_at": "2026-11-21T00:46:22.550268+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-22",
+    "target_region": "Southeast Asia",
+    "prediction": "Myanmar's State Administration Council (SAC) military junta will officially release a formal statement or state media broadcast via MRTV or The Global New Light of Myanmar categorically rejecting the International Court of Justice's genocide ruling by 2026-11-22.",
+    "rationale": "Given the ICJ's definitive ruling holding Myanmar responsible for genocide, Naypyidaw's established state doctrine of sovereign non-interference will trigger an immediate repudiation through domestic state organs to preserve military cohesion. State media channels routinely issue prompt defensive rebuttals to international tribunal findings to counter insurgent messaging and deny external jurisdiction.",
+    "metric": "Official junta spokespersons, MRTV state television, or The Global New Light of Myanmar will publish or broadcast a formal statement rejecting or disputing the ICJ verdict before 2026-11-22 23:59 UTC.",
+    "confidence_score": 0.54,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261121-026",
+    "created_at": "2026-11-21T00:46:22.550268+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-22",
+    "target_region": "Western Europe",
+    "prediction": "Leadership from the UK Conservative Party or Reform UK will issue a formal public statement or media release condemning the newly announced UK-EU Brexit reset deal as an unacceptable compromise of national sovereignty by 2026-11-22.",
+    "rationale": "Given the official announcement of the bilateral UK-EU reset framework, domestic Eurosceptic party leadership will mobilize immediate public opposition to prevent political realignment toward Brussels. Immediate rapid-response political communications are standard operational practice for Westminster opposition factions seeking to capitalize on parliamentary friction.",
+    "metric": "A formal public statement, verified press release, or broadcast interview from accredited Conservative or Reform UK frontbench leadership condemning the EU-UK reset deal will be reported by BBC, Reuters, or Sky News before 2026-11-22 23:59 UTC.",
+    "confidence_score": 0.53,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261121-027",
+    "created_at": "2026-11-21T00:46:22.550268+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-22",
+    "target_region": "East Asia",
+    "prediction": "Mongolia's State Great Khural (parliament) will formally convene to accept the president's resignation and designate the Parliamentary Speaker as acting head of state by 2026-11-22.",
+    "rationale": "Given the constitutional requirements triggered by the Mongolian president's abrupt resignation, the State Great Khural must rapidly pass an enabling resolution to establish legal continuity and prevent an executive power vacuum. Parliamentary protocols dictate swift formalization of the Speaker's interim duties prior to organizing special presidential elections.",
+    "metric": "Montsame News Agency or international wire reports (Reuters/AP) will confirm that the State Great Khural has formally passed a resolution affirming the presidential vacancy and interim succession by 2026-11-22 23:59 UTC.",
+    "confidence_score": 0.52,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

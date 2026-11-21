@@ -1,49 +1,49 @@
 {
-  "last_updated": "2026-11-20T18:49:30.852145+00:00",
-  "rolling_brier_score": 0.2438,
-  "accuracy_percentage": 53.3,
-  "total_evaluated": 15,
+  "last_updated": "2026-11-21T00:46:22.550268+00:00",
+  "rolling_brier_score": 0.2773,
+  "accuracy_percentage": 44.4,
+  "total_evaluated": 18,
   "rules": [
     {
       "rule_id": "R-001",
+      "category": "Post-Kinetic Retaliation Lag",
+      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement. Battle damage assessment, de-escalation signaling, and political clearance enforce operational pauses; cap confidence below 0.50 on 1-day follow-on forecasts.",
+      "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes and posture announcements within 24 hours of prior exchanges.",
+      "active": true
+    },
+    {
+      "rule_id": "R-002",
+      "category": "Diplomatic Demarche Latency",
+      "rule": "Formal diplomatic demarches (such as summoning an ambassador) require 48-72 hours of interagency coordination and are routinely deferred during multilateral summits or high-visibility political cycles. Cap 24-hour demarche forecasts at 0.50.",
+      "learned_from": "FC-20261120-020: Predicted Japan MOFA would summon the Russian Ambassador within 24 hours of an airspace violation, failing to account for summit distractions and bureaucratic lag.",
+      "active": true
+    },
+    {
+      "rule_id": "R-003",
+      "category": "1-Day Horizon Calibration Ceiling",
+      "rule": "Impose a strict confidence ceiling of 0.55 on 1-day (24-hour) horizon forecasts for unscheduled kinetic or diplomatic events. Unobservable internal deliberations and operational friction consistently undermine high-confidence, short-fuse predictions.",
+      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261120-020: High confidence assignments (0.65-0.70) on 1-day horizons produced severe Brier score penalties (0.42-0.49).",
+      "active": true
+    },
+    {
+      "rule_id": "R-004",
       "category": "Diplomatic vs. Kinetic Bias",
       "rule": "Reduce confidence by 10-15% when forecasting kinetic military actions based solely on diplomatic rhetoric or verbal threats. Verbal escalation rarely translates to immediate military action without observable force posture changes.",
       "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercises.",
       "active": true
     },
     {
-      "rule_id": "R-002",
+      "rule_id": "R-005",
       "category": "Ceasefire Durability",
       "rule": "Active ceasefire agreements have higher durability than political rhetoric suggests. Weight historical ceasefire compliance rates above 70% and discount seasonal or holiday-period escalation fears.",
       "learned_from": "FC-20261103-003: India-Pakistan LoC ceasefire held despite predicted Diwali-period tensions.",
       "active": true
     },
     {
-      "rule_id": "R-003",
-      "category": "Institutional Decision Lag",
-      "rule": "NATO and multilateral organizations operate on bureaucratic timelines. Permanent force structure decisions require ministerial-level approval and typically take 3-6 months from trigger event to announcement. Reduce confidence for 7-day windows.",
-      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred to ministerial meeting despite operational triggers.",
-      "active": true
-    },
-    {
-      "rule_id": "R-004",
-      "category": "IAEA Reporting Cadence",
-      "rule": "IAEA enrichment reports follow scheduled quarterly inspection cycles. Unexpected enrichment announcements are rare outside of this cadence. Cross-reference IAEA Board of Governors meeting dates before forecasting enrichment milestones.",
-      "learned_from": "FC-20261030-003: Predicted rapid enrichment increase that did not align with IAEA reporting schedule.",
-      "active": true
-    },
-    {
-      "rule_id": "R-005",
-      "category": "Sahel Junta Pattern Recognition",
-      "rule": "West African military juntas that have undergone anti-French sentiment cycles follow a predictable 3-step pattern: diplomatic recall → security partnership pivot → formal alliance announcement. Forecast each stage individually with moderate confidence.",
-      "learned_from": "FC-20261103-001: Niger junta followed the Mali/Burkina Faso precedent faster than expected.",
-      "active": true
-    },
-    {
       "rule_id": "R-006",
-      "category": "Russian Winter Offensive Pattern",
-      "rule": "Russia consistently escalates infrastructure strikes in October-November to pressure Ukrainian energy grids before winter. This is a high-confidence seasonal pattern with 80%+ historical recurrence.",
-      "learned_from": "FC-20261030-001: Correctly predicted coordinated energy infrastructure strikes.",
+      "category": "Institutional Decision Lag",
+      "rule": "NATO and multilateral organizations operate on bureaucratic timelines. Permanent force structure decisions require ministerial-level approval and typically take 3-6 months from trigger event to announcement. Reduce confidence for windows under 30 days.",
+      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred to ministerial meeting despite operational triggers.",
       "active": true
     },
     {
