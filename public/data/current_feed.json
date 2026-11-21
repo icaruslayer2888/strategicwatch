@@ -1,112 +1,113 @@
 {
-  "last_updated": "2026-11-21T12:41:17.258838+00:00",
+  "last_updated": "2026-11-21T18:31:15.052947+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Trump, Xi, and Putin Hold Historic Trilateral Talks in Shenzhen",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Presidents Trump, Xi, and Putin convened for a high-profile trilateral summit in Shenzhen on the sidelines of regional meetings. While framed as a historic diplomatic engagement addressing nuclear risk reduction, UN reform, and Ukraine, the summit ultimately yielded minimal substantive agreements and was characterized by analysts as largely symbolic. The meeting did, however, provide a platform for concurrent regional diplomacy involving leaders from Chile, Mexico, Peru, and South Korea.",
+      "title": "US Expands Iranian Naval Blockade to Ship-to-Ship Transfers and Exchanges Strikes",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The United States expanded its blockade against Iranian maritime trade to include vessels engaged in ship-to-ship cargo transfers linked to Iranian ports, according to an advisory from the Joint Maritime Information Center. This measure coincides with the end of a two-month lull in direct military friction, with US and Iranian forces resuming reciprocal kinetic strikes spanning targets in Bahrain and Kuwait. Military observers warn that the aggressive interdiction framework and direct exchanges substantially increase the risk of an uncontained regional naval confrontation.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/summit-trump-xi-putin-shenzhen-yalta-history-china/",
-        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
-        "https://thediplomat.com/2026/11/china-russia-us-talk-un-reform-nuclear-risks-and-ukraine-at-trilateral-summit/"
+        "https://news.usni.org/2026/11/19/u-s-expands-iranian-blockade-as-ship-attacks-continue",
+        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/"
       ]
     },
     {
       "rank": 2,
-      "title": "ICJ Delivers Landmark Genocide Verdict Against Myanmar Regarding Rohingya",
-      "region": "Southeast Asia",
+      "title": "Trump, Xi, and Putin Hold Trilateral Summit in Shenzhen on Regional Order and Nuclear Risk",
+      "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice delivered a historic ruling finding Myanmar guilty of genocide against the Rohingya minority, citing widespread atrocities committed by security forces. The ruling breaks new legal ground for international human rights jurisprudence, though international legal experts warn of significant challenges in enforcing the judgment on Naypyidaw and potential broader ramifications for other international tribunals.",
+      "synthesis": "US President Donald Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin convened for high-profile trilateral talks in Shenzhen on the sidelines of Asian summitry. Despite extensive pre-summit billing around major geopolitical breakthroughs and nuclear disarmament frameworks, analysts observed that the meeting delivered few binding concessions or substantive agreements. Regional stakeholders, including Pakistan, noted that rhetoric focused primarily on nuclear risk reduction and non-use signaling without practical implementation roadmaps.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
-        "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/",
-        "https://thediplomat.com/2026/11/icjs-genocide-verdict-on-myanmar-and-the-ramifications-for-israel/"
+        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
+        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-summit-shenzhen-apec/",
+        "https://foreignpolicy.com/2026/11/20/summit-trump-xi-putin-shenzhen-yalta-history-china/",
+        "https://thediplomat.com/2026/11/what-the-trump-xi-putin-meeting-at-shenzhen-means-for-pakistan/"
       ]
     },
     {
       "rank": 3,
-      "title": "U.S. and Iran Resume Exchange of Kinetic Strikes",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "A roughly two-month lull in direct kinetic activity between the United States and Iran has concluded with a renewed exchange of strikes affecting Gulf locations such as Bahrain and Kuwait. Tehran continues to pursue what observers term a 'boiling frog' strategy designed to pressure Western interests, while Washington navigates complex security challenges across Gulf states.",
+      "title": "International Court of Justice Issues Landmark Genocide Verdict Against Myanmar",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "The International Court of Justice formally ruled that the state of Myanmar committed genocide against the Rohingya Muslim minority, setting a historic legal precedent for international humanitarian law. While Rohingya refugee organizations in Bangladesh and abroad welcomed the ruling as a major milestone for accountability, UN officials and legal scholars cautioned that enforcing compliance on Naypyidaw's ruling military regime remains exceptionally difficult. Observers also noted the judgment could trigger international diplomatic and legal ramifications for other active ICJ proceedings, including cases involving Israel.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
-        "https://foreignpolicy.com/2026/11/19/iran-war-us-strikes-dirty-bomb-trump-congress-democrats-vali-nasr/",
-        "https://warontherocks.com/handshakes-without-headway/"
+        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
+        "https://thediplomat.com/2026/11/the-icjs-myanmar-genocide-ruling-what-comes-next/",
+        "https://thediplomat.com/2026/11/a-moment-of-new-hope-for-the-rohingya-community/",
+        "https://thediplomat.com/2026/11/icjs-genocide-verdict-on-myanmar-and-the-ramifications-for-israel/"
       ]
     },
     {
       "rank": 4,
-      "title": "Suspected Russian Aircraft Violate Japanese Airspace Ahead of Bilateral Talks",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Suspected Russian military aircraft violated Japanese airspace, prompting immediate regional concern and raising questions regarding Moscow's signaling toward both Tokyo and Beijing. Despite the airspace violation, Japanese Prime Minister Takaichi proceeded with a scheduled meeting with Russian President Vladimir Putin during the regional diplomatic cycle.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "EU and U.K. Agree to Comprehensive Brexit Reset",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "The European Union and the United Kingdom have reached an agreement on a broad Brexit reset deal aimed at easing trade and economic friction. The diplomatic breakthrough faces initial domestic political headwinds, particularly from political figures such as Greater Manchester Mayor Andy Burnham.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "CBO Analysis Finds U.S. Navy's 30-Year Shipbuilding Plan Faces Massive Deficit",
-      "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "A newly released Congressional Budget Office analysis reveals that the U.S. Navy's fiscal year 2027 shipbuilding plan—aimed at expanding the fleet by 112 ships—exceeds current service budget estimates by approximately $234 billion. Achieving the target would require a 41 percent increase in the sea service's annual budget, coinciding with congressional debates over new frigate shipyard acquisition models.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
-        "https://news.usni.org/2026/11/20/cbo-analysis-of-the-navys-fiscal-year-2027-shipbuilding-plan",
-        "https://news.usni.org/2026/11/19/navy-wants-new-u-s-frigate-shipyard-paid-for-by-foreign-shipbuilder"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "U.S. and Philippine Marines Deploy Coastal Surveillance Radar in Palawan",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. and Philippine Marine forces successfully established a Ground Based Maritime Systems-Light coastal surveillance radar on a beach in Palawan facing the South China Sea. The deployment occurred during maritime strike drills conducted under the ongoing bilateral security framework.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Iran Expands Domestic Basij Surveillance Network Using AI Platform",
+      "title": "Iran Integrates AI Mapping and Surveillance Across Nationwide Basij Network",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The Iranian regime has initiated an expansion of its neighborhood intelligence and Basij surveillance network by deploying a nationwide AI platform designed to map local communities and track influential residents. The move reflects mounting regime anxiety over renewed anti-government protests amid severe economic pressure.",
+      "synthesis": "The Iranian regime deployed a centralized artificial intelligence platform to drastically scale surveillance operations conducted by the paramilitary Basij network across local neighborhoods. The technical platform maps urban communities and flags influential local figures and potential dissidents to preempt civil unrest. The technological rollout reflects heightened internal security anxiety driven by acute economic pressures and renewed anti-regime demonstrations across multiple provinces.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php"
       ]
     },
     {
-      "rank": 9,
-      "title": "EU Governments Sign Off on Indonesia Comprehensive Economic Partnership",
+      "rank": 5,
+      "title": "US and Philippine Marines Establish Coastal Surveillance Radar Facing South China Sea",
       "region": "Southeast Asia",
-      "threat_level": "LOW",
-      "synthesis": "European Union governments formally endorsed the previously agreed Comprehensive Economic Partnership Agreement with Indonesia. The trade milestone strengthens institutional and economic ties between the EU and Southeast Asia's most populous nation.",
+      "threat_level": "ELEVATED",
+      "synthesis": "US Marines with Marine Rotational Force-Southeast Asia partnered with Philippine Marines to deploy a Ground Based Maritime Systems-Light coastal radar in Aporawan, Palawan. Positioned directly opposite contested features in the South China Sea, the sensor station is designed to feed tactical tracking data into joint maritime strike networks. The deployment marks an operational upgrade in forward sensor positioning intended to track and deter People's Liberation Army naval deployments in the Philippine exclusive economic zone.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "CBO Analysis Discloses $234 Billion Budget Gap in US Navy 30-Year Fleet Buildout",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "A formal evaluation by the Congressional Budget Office of the US Navy's Fiscal Year 2027 shipbuilding plan revealed an estimated $234 billion shortfall, projecting that the fleet expansion to 112 additional hulls over three decades exceeds the service's internal estimates by 18 percent. The CBO determined that achieving the Navy's strategic target requires an unprogrammed 41 percent increase in annual shipbuilding appropriations. The report intensifies congressional debate over naval readiness, domestic shipyard capacity, and proposals to partner with foreign shipbuilders.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
+        "https://breakingdefense.com/2026/11/navys-shipbuilding-plan-would-require-massive-hike-in-annual-appropriations-cbo/",
+        "https://news.usni.org/2026/11/20/cbo-analysis-of-the-navys-fiscal-year-2027-shipbuilding-plan"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "US Senate Prepares Formal Inquiry Into Ukrainian Operational Access to Starshield",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "Key US Senate committees initiated preparatory steps to formally investigate military operational constraints and authorization protocols surrounding Ukraine's access to Starshield satellite constellations. The probe follows persistent concerns over operational disruptions and command limitations affecting Ukrainian tactical strike networks on the battlefield. Lawmakers are seeking clarity on defense contract terms, executive branch coordination, and third-party influence over critical space-based reconnaissance and communications assets.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "European Union and United Kingdom Reach Comprehensive Reset Framework",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "Negotiators from the European Union and the United Kingdom reached an agreement establishing a political and economic 'Brexit reset' aimed at lowering regulatory friction and deepening trade ties. The framework represents the most substantial formal recalibration of post-withdrawal relations between London and Brussels to date. Despite the diplomatic breakthrough, British leadership faces immediate domestic resistance from political factions skeptical of regulatory alignment.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "EU Council Approves Comprehensive Economic Partnership Agreement With Indonesia",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "European Union member state governments gave final approval to the EU-Indonesia Comprehensive Economic Partnership Agreement, formalizing a trade compact with Southeast Asia's largest economy. The bilateral agreement establishes lower tariff barriers and sets sustainable supply chain standards for raw materials and manufactured goods. The ratification highlights Brussels' strategic push to diversify critical supply chains and solidify economic partnerships across the Indo-Pacific.",
       "source_urls": [
         "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
       ]
     },
     {
       "rank": 10,
-      "title": "Mongolian President Steps Down Amid Corruption Allegations",
-      "region": "East Asia",
+      "title": "US Air Force Awards $16 Billion Multi-Vendor Engine Maintenance and Modernization Contract",
+      "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "Mongolia's political landscape faced renewed turbulence as the country's president stepped down amid mounting corruption allegations. The leadership transition underscores persistent factional political infighting and structural accountability challenges within the nation's governance framework.",
+      "synthesis": "The US Air Force awarded an expansive indefinite-delivery/indefinite-quantity contract vehicle valued at up to $16 billion across dozens of aerospace defense firms for propulsion sustainment, modernization, and engine work. The massive award aims to bolster supply chain resilience and reduce chronic depot-level maintenance bottlenecks across combat aviation fleets. Pentagon officials framed the multi-vendor award as essential for preserving aircraft readiness in anticipated high-intensity contested operational theaters.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
+        "https://breakingdefense.com/2026/11/air-force-issues-massive-16b-contract-for-engine-work-to-dozens-of-companies/"
       ]
     }
   ],
