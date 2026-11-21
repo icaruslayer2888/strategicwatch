@@ -1,110 +1,108 @@
 {
-  "last_updated": "2026-11-21T00:46:22.550268+00:00",
+  "last_updated": "2026-11-21T06:53:13.551908+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "International Court of Justice Finds Myanmar Guilty of Genocide Against Rohingya",
+      "title": "ICJ Delivers Landmark Verdict Finding Myanmar Guilty of Genocide Against Rohingya",
       "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice (ICJ) delivered a historic ruling finding Myanmar guilty of committing genocide against the Rohingya minority. The court documented evidence of widespread atrocities, including systematic killings, severe sexual violence, and targeted abuse of children by Myanmar's military apparatus. The verdict sets a binding legal precedent under international law, intensifying pressure on the United Nations and regional bodies to enforce compliance against the Naypyidaw military regime. Human rights groups and displaced Rohingya populations welcomed the decision, while legal observers noted significant hurdles in enforcing reparations and transitional justice amidst Myanmar's ongoing civil war.",
+      "synthesis": "The International Court of Justice (ICJ) issued a historic judgment finding the state of Myanmar guilty of committing genocide against the Rohingya minority. The court documented evidence of systemic murder, widespread sexual violence against women, and extreme violence targeting children carried out by Myanmar's military and security forces. While immediate physical enforcement remains constrained by Myanmar's ruling junta, the landmark verdict establishes binding legal culpability and introduces severe legal precedents for international human rights litigation.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
         "https://thediplomat.com/2026/11/icj-delivers-historic-verdict-myanmar-guilty-of-genocide-against-the-rohingya/",
-        "https://thediplomat.com/2026/11/a-moment-of-new-hope-for-the-rohingya-community/"
+        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/"
       ]
     },
     {
       "rank": 2,
-      "title": "United States and Iran Resume Direct Kinetic Military Exchanges in the Persian Gulf",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Direct kinetic strikes between the United States and Iranian forces resumed across the Gulf region, shattering a two-month operational lull. The renewed engagements follow escalating asymmetric pressure attributed to Iranian proxies targeting maritime assets and infrastructure in Bahrain and Kuwait. Analysts characterize Tehran's posture as a calculated attrition strategy aimed at inflicting sustained political and economic costs on Western forces. The rapid escalation complicates ongoing covert mediation channels and heightens the risk of broader regional conflict along critical energy corridors.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
-        "https://foreignpolicy.com/2026/11/19/iran-war-us-strikes-dirty-bomb-trump-congress-democrats-vali-nasr/",
-        "https://warontherocks.com/handshakes-without-headway/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Trilateral Summit in Shenzhen Concludes with Limited Strategic Breakthroughs",
+      "title": "Trump, Xi, and Putin Hold Historic Trilateral Summit in Shenzhen",
       "region": "East Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "The leaders of the United States, China, and Russia concluded a high-profile trilateral summit in Shenzhen held alongside regional Asian summitry. While participants engaged in broad discussions regarding strategic nuclear risk reduction, UN institutional reform, and the war in Ukraine, the session produced minimal actionable agreements. The summit highlighted persistent ideological divides and strategic competition despite symbolic optics of multilateral engagement. Regional observers noted Beijing's leverage as diplomatic host, contrasting the lack of substance with elevated geopolitical posturing.",
+      "threat_level": "HIGH",
+      "synthesis": "US President Trump, Chinese President Xi Jinping, and Russian President Vladimir Putin convened in Shenzhen on the sidelines of the APEC summit for unprecedented trilateral talks. The discussions covered global nuclear disarmament, UN reform, and the ongoing war in Ukraine, though official readouts indicated few tangible operational commitments were reached. Despite limited substantive deliverables, the tripartite engagement reflects a critical recalibration of high-level diplomatic signaling among the world's primary nuclear powers.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-talks-nuclear-disarmament-un-icc-oil/",
-        "https://foreignpolicy.com/2026/11/19/trump-xi-putin-trilateral-summit-shenzhen-apec/",
         "https://thediplomat.com/2026/11/china-russia-us-talk-un-reform-nuclear-risks-and-ukraine-at-trilateral-summit/"
       ]
     },
     {
+      "rank": 3,
+      "title": "US and Iran Resume Direct Kinetic Exchanges in Persian Gulf After Two-Month Lull",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The United States and Iran have resumed direct kinetic strikes, breaking an approximate two-month period of relative operational restraint. Recent engagements involved strikes affecting installations in Bahrain and Kuwait, pointing toward renewed confrontation across strategic Gulf logistics nodes. The clashes indicate the exhaustion of backchannel mediator initiatives and heighten the near-term risk of disruption to vital commercial maritime passages in the Strait of Hormuz.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/19/us-iran-strikes-bahrain-kuwait-trump/",
+        "https://foreignpolicy.com/2026/11/19/iran-war-us-strikes-dirty-bomb-trump-congress-democrats-vali-nasr/"
+      ]
+    },
+    {
       "rank": 4,
-      "title": "Japanese Prime Minister Meets Russian President Following Airspace Violation Incident",
+      "title": "Japan Prime Minister Meets Putin Following Suspected Russian Airspace Incursions",
       "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "Japanese Prime Minister Sanae Takaichi held bilateral talks with Russian President Vladimir Putin immediately after suspected Russian military aircraft violated Japanese airspace. The operational incident triggered rapid alert scrambling by the Japan Air Self-Defense Force and drew bilateral friction over freedom of navigation and territorial sovereignty near northern maritime borders. The high-level encounter took place on the margins of broader Asian summits, reflecting acute regional security risks amidst deepening Moscow-Beijing-Pyongyang military alignment. Japanese authorities maintain strict air defense postures across the northern periphery.",
+      "synthesis": "Japanese Prime Minister Sanae Takaichi held direct discussions with Russian President Vladimir Putin immediately after suspected Russian military aircraft breached Japanese sovereign airspace. The incursions, which coincided with Russian sorties near Taiwan, prompted immediate scrambling of Japan Air Self-Defense Force interceptors and sharp concern in Tokyo over joint Sino-Russian military posturing. The high-level bilateral encounter underscores heightened friction and escalating tactical brinkmanship in the Sea of Japan and Western Pacific skies.",
       "source_urls": [
         "https://thediplomat.com/2026/11/takaichi-meets-putin-a-day-after-suspected-russian-aircraft-violate-japanese-airspace/"
       ]
     },
     {
       "rank": 5,
-      "title": "European Union and United Kingdom Agree to Comprehensive Brexit Reset Framework",
+      "title": "European Union and United Kingdom Finalize Strategic Post-Brexit Reset Deal",
       "region": "Europe",
       "threat_level": "MODERATE",
-      "synthesis": "The European Union and the United Kingdom reached a landmark political agreement establishing a framework to reset post-Brexit diplomatic and trade relations. The deal seeks to ease regulatory frictions, enhance bilateral security coordination, and streamline cross-border supply chains after years of institutional divergence. Despite international optimism, the agreement faces domestic legislative scrutiny and political pushback in Westminster from conservative factions. The reset represents the most significant bilateral alignment attempt since the formal withdrawal treaty entered into force.",
+      "synthesis": "Negotiators from the European Union and the United Kingdom reached an agreement on a comprehensive 'Brexit Reset' during a bilateral summit. The pact seeks to reduce non-tariff trade barriers, harmonize select cross-border regulatory protocols, and expand institutional security collaboration. However, the agreement faces immediate political friction in the UK, where domestic political opponents have pledged legislative pushback against regulatory alignment with Brussels.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
       ]
     },
     {
       "rank": 6,
-      "title": "Iranian Regime Deploys AI-Assisted Domestic Surveillance Platform via Basij Militia",
-      "region": "Middle East",
+      "title": "Mongolian President Resigns Office Following Escalating Corruption Inquiries",
+      "region": "Central Asia",
       "threat_level": "ELEVATED",
-      "synthesis": "Iranian authorities initiated the nationwide rollout of an artificial intelligence-assisted neighborhood surveillance platform operated by the Basij paramilitary force. The system maps local residential communities, tracks civil dissent, and monitors potential protest organizers to preempt public unrest driven by deteriorating economic conditions. The technological integration reflects Tehran's strategy to digitize internal security and tighten societal control amidst mounting external pressures. International human rights observers warned that the platform significantly expands arbitrary detention risks across urban centers.",
+      "synthesis": "Mongolia's President stepped down from office following widening corruption allegations and acute factional disputes within the governing coalition. The abrupt resignation precipitates an unexpected political transition in Ulaanbaatar and exposes vulnerability in the state's accountability frameworks. The sudden leadership void presents fresh geopolitical challenges as Mongolia balances diplomatic and resource extraction ties between China and Russia.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php"
+        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
       ]
     },
     {
       "rank": 7,
-      "title": "CBO Projects US Navy 30-Year Shipbuilding Plan Will Incur $234 Billion Budget Delta",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "A Congressional Budget Office analysis determined that the US Navy's 30-year shipbuilding blueprint will exceed service cost estimates by approximately $234 billion, or 18 percent above Navy projections. Fulfilling the planned fleet expansion of 112 additional vessels would necessitate a sustained 41 percent increase in the sea service's annual construction appropriations. The report underscores structural fiscal and industrial base constraints as US defense planners grapple with global fleet commitments and Pacific deterrence demands. Lawmakers in Washington signaled impending budget scrutiny regarding long-term naval force modernization.",
+      "title": "US and Philippine Marines Deploy Tactical Coastal Surveillance Radar in Palawan",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "US Marines deployed with Marine Rotational Force-Southeast Asia and Philippine Marines operationalized a Ground Based Maritime Systems-Light coastal surveillance radar on the coast of Palawan. The equipment was deployed along beaches directly facing the South China Sea during a joint maritime strike targeting exercise. The deployment significantly improves coastal monitoring, target tracking, and situational awareness along critical maritime choke points subject to ongoing territorial disputes.",
       "source_urls": [
-        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds"
+        "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan/"
       ]
     },
     {
       "rank": 8,
-      "title": "European Union Formally Ratifies Comprehensive Economic Partnership with Indonesia",
-      "region": "Southeast Asia",
+      "title": "EU Governments Formally Ratify Landmark Free Trade Agreement With Indonesia",
+      "region": "Europe",
       "threat_level": "LOW",
-      "synthesis": "European Union member state governments approved the formal sign-off for the EU-Indonesia Comprehensive Economic Partnership Agreement (CEPA). The bilateral pact marks a pivotal milestone linking Europe with Southeast Asia's largest economy, reducing tariff barriers and securing critical mineral supply chain access. The ratification reflects European efforts to diversify trade corridors across the Indo-Pacific while advancing commercial decarbonization standards. Jakarta aims to utilize the framework to attract European foreign direct investment into domestic processing infrastructure.",
+      "synthesis": "European Union member states officially signed off on the Comprehensive Economic Partnership Agreement (CEPA) with Indonesia, concluding extensive bilateral trade negotiations. The agreement creates preferential access for European industrial goods while lowering tariffs on Indonesian exports, including key agricultural and critical mineral commodities. The deal represents a significant milestone in the EU's Indo-Pacific trade diversification strategy aimed at deepening economic resilience in Southeast Asia.",
       "source_urls": [
         "https://thediplomat.com/2026/11/eu-governments-sign-off-on-previously-agreed-trade-deal-with-indonesia/"
       ]
     },
     {
       "rank": 9,
-      "title": "Mongolian President Resigns Abruptly Following High-Level Corruption Allegations",
-      "region": "East Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "The President of Mongolia officially stepped down from office following escalating corruption allegations and public outcry over governance integrity. The abrupt departure triggers a leadership transition within the State Great Khural and underscores deep-seated factional rivalries within Ulaanbaatar's political establishment. Analysts noted that repeated administrative turnover highlights vulnerabilities in institutional accountability mechanisms and could impact foreign investment confidence in Mongolia's natural resource sectors. Constitutional procedures for appointing interim leadership were initiated immediately.",
+      "title": "Iran Launches AI-Powered Domestic Surveillance Grid Integrated With Basij Network",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Iranian government commenced deployment of a nationwide artificial intelligence surveillance platform integrated into the paramilitary Basij apparatus to map local communities. The surveillance network is designed to monitor neighborhood activity, identify community leaders, and preempt potential civilian mobilization amid mounting economic distress. The development demonstrates an accelerating reliance on domestic surveillance technology to suppress potential anti-regime demonstrations across major urban centers.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/mongolias-president-steps-down-amid-corruption-allegations/"
+        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php/"
       ]
     },
     {
       "rank": 10,
-      "title": "US Federal Authorities Arrest Georgia Resident on Islamic State Financial Facilitation Charges",
+      "title": "CBO Analysis Discloses $234 Billion Budget Deficit in US Navy 30-Year Shipbuilding Plan",
       "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "The Federal Bureau of Investigation arrested a resident of Lavonia, Georgia, on charges of funneling approximately $26,000 in cryptocurrency to individuals and networks affiliated with the Islamic State. The indictment followed a multi-year interagency counterterrorism investigation tracking decentralized asset transfers and illicit evasion maneuvers. US law enforcement officials highlighted the persistent threat posed by domestic lone-actor financing of foreign violent extremist organizations. The arrest highlights continuous federal monitoring of cryptocurrency vectors used to circumvent counterterrorism financing controls.",
+      "synthesis": "A formal assessment by the Congressional Budget Office (CBO) concluded that the US Navy's 30-year fleet expansion blueprint will exceed internal Navy cost projections by $234 billion, an 18 percent funding deficit. Fulfilling the planned net expansion of 112 naval vessels would necessitate a 41 percent increase in annual naval construction spending over the three-decade cycle. The CBO report highlights severe fiscal and industrial capacity bottlenecks facing US naval force posture amid growing global maritime operational commitments.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/georgia-man-arrested-for-allegedly-sending-26000-to-islamic-state-linked-recipients.php"
+        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds/",
+        "https://news.usni.org/2026/11/20/cbo-analysis-of-the-navys-fiscal-year-2027-shipbuilding-plan/"
       ]
     }
   ],
