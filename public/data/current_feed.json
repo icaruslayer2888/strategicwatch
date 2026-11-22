@@ -1,107 +1,110 @@
 {
-  "last_updated": "2026-11-22T00:38:08.743503+00:00",
+  "last_updated": "2026-11-22T06:52:17.589337+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Iran Launches Strikes Against US Military Assets in Bahrain",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Iran launched direct strikes targeting US military installations and assets stationed in Bahrain. The government of Bahrain officially condemned the hostile action on its territory, while regional maritime and air alerts escalated. The attack coincided with ongoing Houthi strike operations across the southern Arabian Peninsula, sharply expanding the scope of regional kinetic escalation.",
+      "title": "ICJ Issues Landmark Genocide Verdict on Myanmar",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "The International Court of Justice has delivered a landmark ruling finding Myanmar guilty of genocide regarding its treatment of the Rohingya Muslim community. The decision has brought a long-sought moment of hope and validation to Rohingya refugees after nearly a decade in displacement camps. Legal experts and international officials are now grappling with the regional ramifications, including potential legal precedents for other global conflicts and the junta's expected defiance.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-iran-targets-us-military-in-bahrain-houthi-strikes-continue"
+        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
+        "https://thediplomat.com/2026/11/a-moment-of-new-hope-for-the-rohingya-community/",
+        "https://thediplomat.com/2026/11/icjs-genocide-verdict-on-myanmar-and-the-ramifications-for-israel/"
       ]
     },
     {
       "rank": 2,
-      "title": "USS Theodore Roosevelt Carrier Strike Group Relieves USS George Washington in CENTCOM AOR",
+      "title": "Trilateral Summit in Shenzhen Concludes Amid Strategic Alignments",
+      "region": "East Asia",
+      "threat_level": "HIGH",
+      "synthesis": "High-stakes summitry in Shenzhen featured a notable trilateral meeting involving U.S., Chinese, and Russian leadership on the sidelines of broader APEC engagements. Analysts have compared the symbolic optics to historical summits like Yalta, highlighting unexpected consensus on nuclear risk reduction and non-use principles. The meeting also coincided with parallel high-stakes visits from Latin American leaders including Chile, Mexico, and Peru.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/20/summit-trump-xi-putin-shenzhen-yalta-history-china/",
+        "https://foreignpolicy.com/2026/11/20/apec-summit-chile-mexico-peru-china-xi/",
+        "https://thediplomat.com/2026/11/from-asean-to-apec-highlights-from-a-busy-week-of-asian-summitry/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "USS Theodore Roosevelt Relieves USS George Washington in the Middle East",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The USS Theodore Roosevelt Carrier Strike Group arrived in the Middle East to relieve the USS George Washington. This naval rotation maintains continuous carrier-based deterrence and strike capability under U.S. Central Command amidst intensifying Iranian-backed attacks. The presence of the Theodore Roosevelt ensures uninterrupted air-wing coverage across the Persian Gulf, Red Sea, and Gulf of Oman corridors.",
+      "synthesis": "The U.S. Navy's USS Theodore Roosevelt Carrier Strike Group has arrived in the Middle East theater, officially relieving the USS George Washington. The rotation maintains continuous high-end U.S. carrier strike group presence in the region amid ongoing tensions and dynamic security requirements.",
       "source_urls": [
         "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
       ]
     },
     {
-      "rank": 3,
-      "title": "International Court of Justice Rules Myanmar Committed Genocide Against Rohingya",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice delivered a landmark judgment determining that the state of Myanmar committed genocide against the Rohingya population. The ruling sets a historic legal precedent under the Genocide Convention and creates significant international legal and diplomatic leverage to hold the Naypyidaw military junta accountable. International human rights experts and refugee organizations emphasized that the decision mandates increased international enforcement pressure.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
-        "https://thediplomat.com/2026/11/the-icjs-myanmar-genocide-ruling-what-comes-next/",
-        "https://thediplomat.com/2026/11/a-moment-of-new-hope-for-the-rohingya-community/"
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Lebanese President Demands Israeli Troop Withdrawal and Denounces Iranian Interference",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Lebanese President Joseph Aoun issued an Independence Day address demanding the immediate withdrawal of Israeli forces from Lebanese territory while forcefully criticizing Iranian interference in Lebanon's internal governance. Aoun characterized Israeli cross-border military pressure and Tehran's proxy influence as two inseparably linked obstacles preventing Lebanese sovereignty. The address marks a rare unified executive pushback against both foreign military operations and external political control.",
+      "title": "CBO Releases Report Highlighting Massive Funding Gap in Navy Shipbuilding Plan",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "A new Congressional Budget Office analysis of the Navy's Fiscal Year 2027 30-year shipbuilding plan reveals that expanding the fleet by 112 ships would require a 41 percent increase in annual sea service budgets. The plan exceeds the Navy's internal estimates by approximately $234 billion, underscoring severe fiscal hurdles for long-term maritime force structure goals.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference"
+        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
+        "https://news.usni.org/2026/11/20/cbo-analysis-of-the-navys-fiscal-year-2027-shipbuilding-plan",
+        "https://breakingdefense.com/2026/11/navys-shipbuilding-plan-would-require-massive-hike-in-annual-appropriations-cbo/"
       ]
     },
     {
       "rank": 5,
-      "title": "US and Philippine Marines Deploy Coastal Surveillance Radar in Palawan",
+      "title": "U.S. and Philippine Marines Establish Palawan Coastal Surveillance Radar",
       "region": "Southeast Asia",
       "threat_level": "ELEVATED",
-      "synthesis": "U.S. Marines assigned to Marine Rotational Force-Southeast Asia and Philippine Marines deployed a Ground Based Maritime Systems-Light coastal surveillance radar in Aporawan, Palawan, facing the South China Sea. The bilateral operation tested maritime strike targeting capabilities and coastal domain awareness. The deployment strengthens tactical intelligence sharing along the maritime approaches to disputed features in the Spratly Islands.",
+      "synthesis": "U.S. and Philippine Marine forces successfully deployed and set up a Ground Based Maritime Systems-Light coastal surveillance radar on a beach in Palawan facing the South China Sea. Conducted during maritime strike targeting drills under Marine Rotational Force-Southeast Asia, the installation bolsters allied domain awareness in contested waters.",
       "source_urls": [
         "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan"
       ]
     },
     {
       "rank": 6,
-      "title": "CBO Analysis Finds Navy 30-Year Shipbuilding Plan Exceeds Projections by $234 Billion",
-      "region": "North America",
+      "title": "EU and U.K. Reach Agreement on Brexit Trade and Economic Reset",
+      "region": "Europe",
       "threat_level": "MODERATE",
-      "synthesis": "The Congressional Budget Office published an independent analysis of the U.S. Navy's Fiscal Year 2027 30-year shipbuilding plan, finding it would require a 41 percent increase in annual appropriations. The CBO estimated total construction costs will surpass the Navy's internal budget figures by 18 percent, creating an unfunded delta of $234 billion. The report highlights severe long-term fiscal and industrial base hurdles to expanding the fleet by 112 ships.",
+      "synthesis": "The European Union and the United Kingdom have formally agreed to a Brexit reset deal following a high-level summit. While the agreement aims to normalize trade and economic cooperation, key domestic political figures such as Greater Manchester Mayor Andy Burnham face varying degrees of opposition back home regarding the terms.",
       "source_urls": [
-        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
-        "https://breakingdefense.com/2026/11/navys-shipbuilding-plan-would-require-massive-hike-in-annual-appropriations-cbo/"
+        "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
       ]
     },
     {
       "rank": 7,
-      "title": "U.S. Senate Launches Inquiry into Starshield Access Restrictions in Ukraine",
-      "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "The U.S. Senate initiated congressional oversight into operational constraints and access authorizations regarding the Starshield satellite communications architecture utilized by Ukrainian armed forces. Lawmakers expressed concern over operational disruptions and policy ambiguities surrounding commercial-military space support. The inquiry will scrutinize the Department of Defense's contracting mechanisms and operational service agreements with private space providers.",
+      "title": "Iran Expands Basij Surveillance Network via AI Platform",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Iranian government is rolling out a nationwide AI-powered platform to expand the Basij paramilitary neighborhood intelligence network. Designed to map local communities and track influential residents, the militarization of internal security underscores regime anxieties over mounting economic pressures and renewed anti-government protests.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/"
+        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php"
       ]
     },
     {
       "rank": 8,
-      "title": "U.S. Air Force Awards $16 Billion Multi-Vendor Propulsion Contract",
+      "title": "U.S. Air Force Issues Massive $16B Engine Maintenance Contract Pool",
       "region": "North America",
       "threat_level": "LOW",
-      "synthesis": "The U.S. Air Force awarded a massive $16 billion enterprise contract to dozens of aerospace vendors to support engine sustainment, parts overhaul, and research initiatives. The broad indefinite-delivery/indefinite-quantity contracting mechanism aims to expand the military propulsion supply chain and reduce operational maintenance bottlenecks. The investment comes amid Department-wide efforts to accelerate aircraft readiness across tactical and strategic airlift fleets.",
+      "synthesis": "The U.S. Air Force has awarded a massive, multi-company contract vehicle valued at $16 billion for comprehensive engine work and maintenance services. Dozens of defense industrial suppliers have been tapped to support propulsion systems across the service's aircraft inventory.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/air-force-issues-massive-16b-contract-for-engine-work-to-dozens-of-companies/"
       ]
     },
     {
       "rank": 9,
-      "title": "Iran Expands Basij Surveillance Apparatus Using AI Community Mapping Platform",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "The Islamic Revolutionary Guard Corps and Basij paramilitary forces rolled out a nationwide artificial intelligence platform designed to conduct hyper-local neighborhood surveillance and monitor civil society. The tool maps local influencers, track public gatherings, and preempt domestic unrest as severe economic strain triggers sporadic protests across Iranian urban centers. The initiative reflects Tehran's escalating reliance on automated internal security measures amid deepening domestic crises.",
+      "title": "U.S. Senate Prepares Investigation Into Ukrainian Starshield Access",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. lawmakers in the Senate are gearing up to launch a formal inquiry into the scope and terms of Ukraine's operational access to SpaceX's Starshield satellite network. The oversight effort follows rising questions among legislators regarding commercial satellite integration in active military zones.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php"
+        "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/"
       ]
     },
     {
       "rank": 10,
-      "title": "United Kingdom and European Union Reach Formal 'Brexit Reset' Agreement",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Negotiators from the European Union and the United Kingdom reached an agreement establishing terms for a comprehensive post-Brexit diplomatic and economic reset. The deal aims to streamline cross-border trade friction and enhance bilateral security coordination. British leadership faces domestic legislative friction from opposition factions as the agreement heads toward domestic ratification debates.",
+      "title": "COP31 Climate Talks Enter Overtime Due to Fossil Fuel Impasse",
+      "region": "Global",
+      "threat_level": "LOW",
+      "synthesis": "The COP31 climate summit has pushed into a second day of unscheduled overtime as delegates remain deadlocked over fossil fuel transition language. Conference President Murat Kurum has introduced a last-minute compromise proposal in an effort to broker a final consensus text among participating nations.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
+        "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime"
       ]
     }
   ],
