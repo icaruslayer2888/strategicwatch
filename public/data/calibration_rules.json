@@ -1,56 +1,56 @@
 {
-  "last_updated": "2026-11-21T18:31:15.052947+00:00",
-  "rolling_brier_score": 0.2773,
-  "accuracy_percentage": 44.4,
-  "total_evaluated": 18,
+  "last_updated": "2026-11-22T00:38:08.743503+00:00",
+  "rolling_brier_score": 0.2778,
+  "accuracy_percentage": 38.1,
+  "total_evaluated": 21,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement. Battle damage assessment, de-escalation signaling, and political clearance enforce operational pauses; cap confidence below 0.50 on 1-day follow-on forecasts.",
-      "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes and posture announcements within 24 hours of prior exchanges.",
+      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement; battle damage assessment and political clearance enforce operational pauses. Cap confidence below 0.40 on 1-day follow-ons.",
+      "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes within 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-002",
-      "category": "Diplomatic Demarche Latency",
-      "rule": "Formal diplomatic demarches (such as summoning an ambassador) require 48-72 hours of interagency coordination and are routinely deferred during multilateral summits or high-visibility political cycles. Cap 24-hour demarche forecasts at 0.50.",
-      "learned_from": "FC-20261120-020: Predicted Japan MOFA would summon the Russian Ambassador within 24 hours of an airspace violation, failing to account for summit distractions and bureaucratic lag.",
+      "category": "Official Reaction & Statement Latency",
+      "rule": "Formal state rejections, party frontbench condemnations, or diplomatic demarches responding to international verdicts or treaty announcements routinely take 48-72 hours. Do not forecast official state or opposition party responses within a 24-hour window; cap confidence at 0.35.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026: Myanmar junta, UK frontbench leadership, and Japan MOFA failed to issue verified official responses within 24 hours of trigger events.",
       "active": true
     },
     {
       "rule_id": "R-003",
-      "category": "1-Day Horizon Calibration Ceiling",
-      "rule": "Impose a strict confidence ceiling of 0.55 on 1-day (24-hour) horizon forecasts for unscheduled kinetic or diplomatic events. Unobservable internal deliberations and operational friction consistently undermine high-confidence, short-fuse predictions.",
-      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261120-020: High confidence assignments (0.65-0.70) on 1-day horizons produced severe Brier score penalties (0.42-0.49).",
+      "category": "1-Day Horizon Downward Calibration",
+      "rule": "Cap confidence at 0.35 (rather than 0.55) for 1-day horizon forecasts on unscheduled political, legislative, or diplomatic reactions. The base rate for formal bureaucratic outcomes within 24 hours is overwhelmingly negative; assigning ~0.50-0.55 induces high Brier penalties.",
+      "learned_from": "FC-20261121-025 (conf=0.54), FC-20261121-026 (conf=0.53), FC-20261121-027 (conf=0.52): Consistent false-positive clustering around 0.50-0.55 on 24h horizons.",
       "active": true
     },
     {
       "rule_id": "R-004",
-      "category": "Diplomatic vs. Kinetic Bias",
-      "rule": "Reduce confidence by 10-15% when forecasting kinetic military actions based solely on diplomatic rhetoric or verbal threats. Verbal escalation rarely translates to immediate military action without observable force posture changes.",
-      "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercises.",
+      "category": "Low-Signal Acute Political Shock Discount",
+      "rule": "Do not forecast acute domestic political transitions (e.g., unexpected presidential resignations, sudden legislative succession votes) on horizons under 7 days without prior confirmed institutional signals or active unrest. Cap confidence at 0.15.",
+      "learned_from": "FC-20261121-027: Forecasted an unheralded Mongolian presidential succession resolution within 24 hours without prior reporting.",
       "active": true
     },
     {
       "rule_id": "R-005",
-      "category": "Ceasefire Durability",
-      "rule": "Active ceasefire agreements have higher durability than political rhetoric suggests. Weight historical ceasefire compliance rates above 70% and discount seasonal or holiday-period escalation fears.",
-      "learned_from": "FC-20261103-003: India-Pakistan LoC ceasefire held despite predicted Diwali-period tensions.",
+      "category": "Diplomatic vs. Kinetic Bias",
+      "rule": "Reduce confidence by 15-20% when forecasting kinetic military actions based solely on diplomatic rhetoric or verbal threats without observable, multi-source force posture changes.",
+      "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercises.",
       "active": true
     },
     {
       "rule_id": "R-006",
       "category": "Institutional Decision Lag",
-      "rule": "NATO and multilateral organizations operate on bureaucratic timelines. Permanent force structure decisions require ministerial-level approval and typically take 3-6 months from trigger event to announcement. Reduce confidence for windows under 30 days.",
-      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred to ministerial meeting despite operational triggers.",
+      "rule": "Multilateral organizations (e.g., NATO, EU) and sovereign legislatures operate on deliberate bureaucratic schedules. Permanent policy shifts or structural resolutions require committee cycles; discount confidence for decision windows under 30 days unless pre-scheduled on public dockets.",
+      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred despite operational triggers.",
       "active": true
     },
     {
       "rule_id": "R-007",
-      "category": "Source Corroboration Threshold",
-      "rule": "Require at least 2 independent source categories (e.g., OSINT satellite + official statement, or 2 separate wire agencies) before assigning confidence above 0.60 to any kinetic event forecast.",
-      "learned_from": "General calibration: Single-source predictions have shown higher Brier score variance.",
+      "category": "Corpus Ingestion & Metric Verification Friction",
+      "rule": "When a forecast metric requires corroboration from designated state broadcasters (e.g., MRTV) or specific named wire services, discount forecast probability by 20% to account for coverage lag, translation delay, and corpus ingestion latency.",
+      "learned_from": "FC-20261121-025 & FC-20261121-026: Events failed strictly due to absence of specific designated state/wire confirmations within 24-hour ingestion windows.",
       "active": true
     }
   ]
