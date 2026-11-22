@@ -1,33 +1,34 @@
 {
-  "last_updated": "2026-11-22T12:40:11.026684+00:00",
+  "last_updated": "2026-11-22T18:33:51.751923+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russian Cargo Ship Attacked by Drone in Baltic Sea off Finland",
-      "region": "Europe / Baltic Sea",
+      "title": "Suspected Drone Attacks Hit Russia-Bound Vessels in Libya and the Gulf of Finland",
+      "region": "Middle East / Europe",
       "threat_level": "CRITICAL",
-      "synthesis": "A Russian cargo ship bound for Kaliningrad was struck by a drone in international waters in the Baltic Sea before drifting into Finnish territorial waters. The vessel caught fire and remained ablaze off the coast of Finland, marking a significant kinetic escalation in maritime security incidents within northern European waters.",
+      "synthesis": "A Russian vessel sustained an explosion from a suspected sea drone attack at Libya's Benghazi naval base while stopped for fuel. Concurrently, a separate Russia-bound ship was towed following an attack in the Gulf of Finland, with Finnish defense forces attributing the strike to Ukrainian operations.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/22/russian-ship-attacked-by-drone-in-baltic-sea-off-finland",
-        "https://www.aljazeera.com/news/2026/11/22/russian-cargo-ship-still-on-fire-off-finland-after-drone-attack"
+        "https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya",
+        "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
+        "https://www.bbc.co.uk/news/articles/cj752ddve27ko"
       ]
     },
     {
       "rank": 2,
-      "title": "USS Theodore Roosevelt Arrives in the Middle East Relieving USS George Washington",
-      "region": "Middle East",
+      "title": "COP31 Climate Talks Collapse Without Final Agreement",
+      "region": "Global / Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The U.S. Navy aircraft carrier USS Theodore Roosevelt strike group arrived in the Middle East to relieve the USS George Washington. This redeployment maintains continuous U.S. carrier strike group presence in the region amid heightened tensions, ongoing Gulf security patrols, and U.S. enforcement actions against Iranian shipping routes.",
+      "synthesis": "The COP31 climate summit concluded without a final deal after draft texts were rejected as too weak by delegates. Oil-producing nations strongly opposed the inclusion of explicit language targeting the phase-out of 'fossil fuels,' leaving participating countries expressing deep disappointment.",
       "source_urls": [
-        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
+        "https://www.aljazeera.com/news/2026/11/22/countries-react-after-cop31-climate-talks-end-in-collapse"
       ]
     },
     {
       "rank": 3,
-      "title": "CBO Releases Analysis of U.S. Navy Fiscal Year 2027 Shipbuilding Plan",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "The Congressional Budget Office published an evaluation of the Navy's 30-year shipbuilding plan, revealing that expanding the fleet by 112 ships would exceed the Navy's internal estimates by approximately $234 billion. The report underscores the severe budgetary and industrial challenges facing long-term U.S. maritime force structure goals.",
+      "title": "CBO Analysis Warns Navy Shipbuilding Plan Exceeds Budget by Hundreds of Billions",
+      "region": "North America",
+      "threat_level": "HIGH",
+      "synthesis": "A Congressional Budget Office report revealed that the U.S. Navy's 30-year plan to expand the fleet by 112 ships would require a 41 percent increase in annual funding. This expansion exceeds internal Navy estimates by roughly $234 billion, highlighting severe long-term fiscal constraints on naval modernization.",
       "source_urls": [
         "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
         "https://breakingdefense.com/2026/11/navys-shipbuilding-plan-would-require-massive-hike-in-annual-appropriations-cbo/"
@@ -35,74 +36,74 @@
     },
     {
       "rank": 4,
-      "title": "ICJ Delivers Landmark Genocide Ruling Against Myanmar Over Rohingya Treatment",
-      "region": "Southeast Asia",
+      "title": "Iran Unveils New Underground 'Missile City' and AI Surveillance Network",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The International Court of Justice delivered a historic ruling finding that Myanmar committed genocide against the Rohingya Muslim minority. The decision has sparked international debate, renewed calls for meaningful repatriation pathways, and raised legal questions regarding potential ramifications for other international humanitarian cases.",
+      "synthesis": "Amid heightened regional tensions and ongoing U.S. military friction, Iranian officials toured a newly unveiled underground 'missile city' featuring a dual-missile launcher. Simultaneously, the regime expanded its Basij neighborhood intelligence apparatus with a new nationwide AI platform designed to preempt renewed domestic protests.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/myanmar-genocide-icj-ruling-rohingya-muslims-ukraine-gaza-tom-andrews-un/",
-        "https://thediplomat.com/2026/11/a-moment-of-new-hope-for-the-rohingya-community/",
-        "https://thediplomat.com/2026/11/icjs-genocide-verdict-on-myanmar-and-the-ramifications-for-israel/"
+        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php",
+        "https://www.aljazeera.com/news/2026/11/22/iran-unveils-dual-missile-launcher-new-missile-city-what-to-know"
       ]
     },
     {
       "rank": 5,
-      "title": "Iran Expands Basij Surveillance Network via AI Platform",
-      "region": "Middle East / Iran",
+      "title": "Mexican Cartel Leader 'El Chapo Isidro' Arrested in Sinaloa Shootout",
+      "region": "Latin America",
       "threat_level": "HIGH",
-      "synthesis": "The Iranian regime is rolling out a nationwide AI-powered platform to expand the Basij paramilitary network's neighborhood intelligence and mapping capabilities. The initiative aims to identify influential residents and suppress potential anti-government demonstrations driven by mounting domestic economic pressure.",
+      "synthesis": "Fausto Isidro Meza Flores, a high-profile Mexican drug lord featured on the FBI's 10 Most Wanted list, was captured following a heavy gunfight with security forces in Sinaloa state. The operation involved intense clashes between military units and cartel gunmen.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php"
+        "https://www.aljazeera.com/news/2026/11/22/how-el-chapo-isidro-alleged-mexican-cartel-leader-was-captured",
+        "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
       ]
     },
     {
       "rank": 6,
-      "title": "EU and U.K. Agree to Brexit Reset Deal at Summit",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "The European Union and the United Kingdom reached an agreement on a Brexit reset framework during a leadership summit aimed at rebuilding economic and trade ties. However, the diplomatic breakthrough has already encountered political friction and domestic pushback from figures like Andy Burnham.",
+      "title": "USS Theodore Roosevelt Carrier Strike Group Arrives in the Middle East",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The USS Theodore Roosevelt carrier strike group officially arrived in the U.S. Central Command area of operations, relieving the USS George Washington. The rotation maintains a persistent U.S. naval strike capability posture in the region.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/20/brexit-reset-deal-eu-uk-summit-burnham-trade-economy/"
+        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
       ]
     },
     {
       "rank": 7,
       "title": "U.S. Senate Prepares Investigation Into Ukraine's Access to Starshield",
       "region": "North America / Eastern Europe",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. lawmakers in the Senate initiated preparations for a formal congressional investigation into Ukraine's military access to SpaceX's Starshield satellite architecture. The probe centers on operational security, private-sector satellite governance, and the integration of commercial space networks into active warzones.",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. lawmakers on Capitol Hill are gearing up to initiate a congressional inquiry into how Ukrainian forces have utilized access to Starshield, SpaceX's military-grade satellite communications network, prompting bipartisan questions over commercial satellite governance in active conflict zones.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/"
       ]
     },
     {
       "rank": 8,
-      "title": "U.S. Air Force Issues Massive $16 Billion Engine Maintenance Contract",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. Air Force awarded a sweeping $16 billion multiple-award contract to dozens of defense companies for comprehensive aircraft engine work and sustainment. The major industrial base investment aims to secure long-term propulsion maintenance capacity across multiple fleet platforms.",
+      "title": "Virginia Reports First Measles-Linked Death Following Loss of Elimination Status",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "Health authorities in Virginia confirmed the first measles-linked death of 2026 in a child under the age of five. The fatality follows closely behind public health declarations stripping the United States of its measles elimination status amid a broader domestic surge in cases.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/air-force-issues-massive-16b-contract-for-engine-work-to-dozens-of-companies/"
+        "https://www.aljazeera.com/news/2026/11/22/virginia-reports-first-measles-linked-death-of-2026-in-child-younger-than-5"
       ]
     },
     {
       "rank": 9,
-      "title": "U.S. and Philippine Marines Deploy Coastal Surveillance Radar in Palawan",
-      "region": "Southeast Asia / South China Sea",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. and Philippine Marine forces successfully installed a Ground Based Maritime Systems-Light coastal surveillance radar on a beach in Palawan facing the South China Sea. The deployment took place during bilateral maritime strike targeting drills, reinforcing allied intelligence-sharing and domain awareness along disputed maritime corridors.",
+      "title": "South Korean Education Minister Resigns Over College Exam Cheating Scandal",
+      "region": "East Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "South Korea's Education Minister Choi Kyo-jin tendered his resignation following widespread operational chaos during the national college entrance exam. The disruption was triggered by last-minute administrative measures hastily implemented to counter AI-assisted cheating attempts.",
       "source_urls": [
-        "https://news.usni.org/2026/11/20/u-s-philippine-marines-set-up-surveillance-radar-in-palawan"
+        "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
       ]
     },
     {
       "rank": 10,
-      "title": "Israeli Settlers Launch Coordinated Attacks on Occupied West Bank Villages",
-      "region": "Middle East / West Bank",
+      "title": "Deadly Drone Strikes Hit Khartoum as Conflict Intensifies in Sudan",
+      "region": "Africa",
       "threat_level": "HIGH",
-      "synthesis": "Israeli settlers carried out violent attacks across multiple Palestinian villages in the Ramallah and el-Bireh provinces of the occupied West Bank. The rampages involved torching at least 12 vehicles and spray-painting racist graffiti on residential homes, compounding local security pressures.",
+      "synthesis": "A series of drone strikes attributed to the Rapid Support Forces struck locations near Sudan's capital, resulting in four deaths and damaging a United Nations compound as well as infrastructure around Khartoum's international airport.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/israeli-settlers-attack-several-palestinian-villages-in-occupied-west-bank?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum"
       ]
     }
   ],
