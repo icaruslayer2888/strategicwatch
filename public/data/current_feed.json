@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-23T07:11:56.695303+00:00",
+  "last_updated": "2026-11-23T12:57:33.494113+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Ukraine Expands Long-Range Naval Drone Campaign to Baltic Sea, Gulf of Finland, and Libyan Ports",
-      "region": "Europe / North Africa",
+      "title": "Ukrainian Drone Strikes Expand Theater Against Russian Naval Assets to Libya and Baltic",
+      "region": "Global / North Africa / Baltic",
       "threat_level": "CRITICAL",
-      "synthesis": "Ukraine's asymmetrical naval campaign has entered a dramatic new phase far beyond the Black Sea, marked by successful drone strikes against Russian naval assets and supply vessels. Incidents include a strike and subsequent towing of a Russia-bound ship in the Gulf of Finland, an explosion on a Russian ship at a Benghazi port in Libya attributed to a suspected drone attack, and attacks on cargo vessels in the Mediterranean and Baltic. These actions demonstrate Kyiv's growing reach against logistics supporting Moscow's war effort internationally.",
+      "synthesis": "Ukrainian forces executed a long-range sea and aerial drone operation targeting Russian naval assets far beyond the Black Sea, resulting in the sinking of the Russian warship 'Merkury' off the coast of Libya and a separate strike on a Russia-bound ship in the Gulf of Finland. President Volodymyr Zelenskyy openly claimed responsibility for the operations, marking a dramatic widening of Kyiv's asymmetric maritime campaign. Moscow warned of a dangerous escalation of tensions in the region, while international observers expressed profound alarm over the war's geographic spillover.",
       "source_urls": [
         "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase",
-        "https://www.bbc.co.uk/news/articles/cj752ddve27ko",
+        "https://www.aljazeera.com/news/2026/11/23/russian-ships-hit-by-drones-off-libya-coast-what-do-we-know?",
         "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo"
       ]
     },
@@ -18,100 +18,94 @@
       "title": "COP31 Climate Summit Collapses Without Final Agreement Amid Deep Geopolitical Divisions",
       "region": "Global / Australia",
       "threat_level": "HIGH",
-      "synthesis": "The UN COP31 climate talks, co-hosted by Australia, officially concluded without a final deal after becoming the longest-running summit in the organization's history. Negotiations broke down two days past their scheduled deadline due to profound geopolitical divisions among member states. Australian leadership explicitly cited difficult international relations as the primary driver behind the historic failure to reach consensus.",
+      "synthesis": "The UN COP31 climate talks concluded as the longest-ever session in the conference's history without reaching a final deal, following a total failure among member states to agree on mechanisms to fast-track global warming reversal. Co-hosting nation Australia attributed the historic breakdown directly to difficult geopolitical tensions and competing great power interests. Former international officials and delegates lamented that climate action has been severely sidelined by resurgent great power competition.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo",
-        "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo"
+        "https://www.aljazeera.com/news/2026/11/23/cop31-what-next-after-un-climate-talks-collapse",
+        "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo"
       ]
     },
     {
       "rank": 3,
-      "title": "Nordic and Polish Counterintelligence Expose Broad Russian Assassination Plots",
-      "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Denmark publicly accused Russia of orchestrating a plot to assassinate a US-Ukrainian rapper on Danish soil, resulting in the expulsion of the Russian defense attaché and vehement denials from Moscow. Concurrently, Polish authorities confirmed that the same individual had survived two separate Russian assassination attempts on Polish territory. The disclosures highlight an escalating shadow war of targeted transnational operations across Northern and Eastern Europe.",
+      "title": "Intensified Russian Missile and Air Strikes Across Ukraine Result in Heavy Casualties",
+      "region": "Eastern Europe / Ukraine",
+      "threat_level": "CRITICAL",
+      "synthesis": "Russia launched a heavy barrage of missile and drone strikes across multiple Ukrainian regions, including the Kyiv area and Dymer, killing at least 15 people and injuring dozens. The bombardments follow explicit threats from Moscow of a 'painful' response to recent Ukrainian cross-border and maritime attacks. Emergency rescue teams scrambled to pull survivors from residential rubble, including a young child extracted hours after the strike.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/poland-says-russia-tried-to-assassinate-ukrainian-rapper-twice",
-        "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno"
+        "https://www.aljazeera.com/news/2026/11/23/death-toll-rises-after-deadly-russian-attacks-on-ukraine",
+        "https://www.bbc.co.uk/news/articles/cqdr15l32d3go"
       ]
     },
     {
       "rank": 4,
-      "title": "USS Theodore Roosevelt Carrier Strike Group Relieves USS George Washington in Middle East",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "The US Navy carrier strike group led by the USS Theodore Roosevelt has arrived in the Middle East theater, executing a scheduled relief-in-place maneuver with the USS George Washington. The rotation maintains heavy dual-carrier presence posture and power projection capabilities amid heightened regional tensions involving Iran, proxy networks, and vital maritime chokepoints like the Strait of Hormuz.",
+      "title": "Oxfam Report Alleges Israel's Gaza Operations Created a 'Toxic Wasteland'",
+      "region": "Middle East / Gaza",
+      "threat_level": "HIGH",
+      "synthesis": "A newly published report by UK-based charity Oxfam asserts that Israeli military operations have turned 99 percent of the Gaza Strip into a 'toxic wasteland' marked by severe environmental crimes and widespread chemical and structural contamination. The findings highlight existential public health and ecological crises across the enclave as displaced families attempt to return to widespread ruins in areas like southern Lebanon and Gaza.",
       "source_urls": [
-        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington",
-        "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat"
+        "https://www.aljazeera.com/news/2026/11/23/environmental-crimes-israel-blamed-for-toxic-pollution-in-99-of-gaza",
+        "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o"
       ]
     },
     {
       "rank": 5,
-      "title": "Deadly Russian Missile and Drone Strikes Devastate Ukrainian Residential Infrastructure",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "A heavy wave of Russian drone and missile strikes across Ukraine resulted in significant civilian casualties, including 11 deaths in a residential building attack in Dymer within the Kyiv region. Emergency rescue operations successfully saved a seven-year-old boy after he spent 14 hours trapped under rubble. President Volodymyr Zelensky defended recent Ukrainian strikes on the Crimean Bridge as a 'fair response' to persistent Russian aerial assaults on Ukrainian infrastructure.",
+      "title": "US Congressional Midterm Results Finalized as Democrats Secure Historic House Majority",
+      "region": "North America / United States",
+      "threat_level": "MODERATE",
+      "synthesis": "Democrats officially clinched the largest House majority since 1992 after successfully flipping a closely watched seat in North Carolina, bringing their total to at least 258 seats compared to the Republican tally of 173. The congressional shift sets up a contentious legislative landscape for the remainder of the presidential term and draws intense comparisons to historic mid-term realignments and staff overhauls.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/23/child-rescued-in-ukraine-after-russian-drone-attack-kills-10",
-        "https://www.bbc.co.uk/news/articles/cqdr15l32d3go",
-        "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo"
+        "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
+        "https://foreignpolicy.com/2026/11/22/reagan-chief-of-staff-change-midterms/"
       ]
     },
     {
       "rank": 6,
-      "title": "US Democrats Secure Historic House Majority Following North Carolina Midterm By-Election Flip",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Following the US midterm elections, Democrats successfully flipped a critical North Carolina congressional seat, expanding their House majority to at least 258 seats compared to the Republican total of 173. The outcome marks the largest Democratic House majority secured since 1992, setting the stage for intensified legislative gridlock and leadership contests within both congressional parties.",
+      "title": "US Carrier Strike Group Rotation Complete as USS Theodore Roosevelt Arrives in Middle East",
+      "region": "Middle East / CENTCOM",
+      "threat_level": "HIGH",
+      "synthesis": "The USS Theodore Roosevelt Carrier Strike Group officially arrived in the Middle East operating theater, relieving the USS George Washington. The rotation maintains heavy U.S. naval posture in the region amid heightened friction involving Iranian naval threats and regional maritime blockades.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
-        "https://www.aljazeera.com/news/2026/11/22/trump-criticises-schumer-amid-push-for-new-democrat-leadership-in-us-senate"
+        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/23/iran-threatens-response-to-any-attack-amid-naval-blockade"
       ]
     },
     {
       "rank": 7,
-      "title": "US Army Defies Court Order to Execute Emergency Demolition of Toxic Explosives in Iowa",
-      "region": "North America",
+      "title": "Mexican Authorities Arrest High-Profile Cartel Leader in Shootout",
+      "region": "Latin America / Mexico",
       "threat_level": "HIGH",
-      "synthesis": "The US Army announced plans to invoke emergency powers to detonate four tonnes of highly unstable lead azide and explosive materials at an ammunition plant in Iowa. The decision directly proceeds despite an active court-ordered stay and local opposition. Military officials argue that swift, unilateral action is mandatory to protect base personnel and surrounding civilian communities from catastrophic accidental detonation.",
+      "synthesis": "Fausto Isidro 'Chapo Isidro' Meza Flores, a major Mexican drug lord featured on the FBI's Ten Most Wanted Fugitives list and accused of extensive drug trafficking and torture, was captured by Mexican authorities following an intense armed shootout. The arrest marks a notable security milestone in bilateral U.S.-Mexican counter-narcotics efforts.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/extremely-concerning-inside-a-us-army-plan-to-detonate-iowa-lead-stores",
-        "https://www.bbc.co.uk/news/articles/cvglrx764gdxo"
+        "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
       ]
     },
     {
       "rank": 8,
-      "title": "UK Prime Minister Unveils Landmark Post-Brexit EU Alignment Deal",
-      "region": "Western Europe",
+      "title": "Widespread Strikes Paralyse Belgian Transport and Public Infrastructure",
+      "region": "Western Europe / Belgium",
       "threat_level": "MODERATE",
-      "synthesis": "British Prime Minister announced a 'landmark' bilateral agreement reached with the European Union, framing it to Parliament as a necessary break from a dysfunctional status quo. While cabinet officials insist the broader framework operates independently of contentious domestic tuition fee disputes for EU students, the deal signals a major shift in post-Brexit relations and economic cooperation.",
+      "synthesis": "A coordinated wave of general strikes brought widespread disruption to Belgium, forcing the cancellation of numerous flights and train services. The industrial action stems from fierce public pushback against government austerity measures and budget cuts proposed by the prime minister amidst broader European economic strains.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmde1dy82lepo",
-        "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o"
+        "https://www.bbc.co.uk/news/articles/cwdr155e2d05o"
       ]
     },
     {
       "rank": 9,
-      "title": "Asian Financial Markets Tumble Amid Mounting Speculation Over Overheated AI Sector",
-      "region": "Asia-Pacific",
-      "threat_level": "HIGH",
-      "synthesis": "Asian stock markets experienced sharp sell-offs, with significant tumbles recorded in South Korea, mainland China, and Hong Kong driven by mounting fears of an artificial intelligence market bubble. Tech sector employees in epicenters like San Francisco and Seoul expressed growing anxiety regarding unsustainable valuations. Additionally, South Korea's education minister resigned following widespread administrative chaos caused by emergency measures deployed to combat AI-assisted cheating during college entrance exams.",
+      "title": "South Korean Education Minister Resigns Following AI Exam Cheating Scandal",
+      "region": "East Asia / South Korea",
+      "threat_level": "LOW",
+      "synthesis": "South Korean Education Minister Choi Kyo-jin tendered his resignation after emergency measures deployed to prevent advanced AI-assisted cheating during the hyper-competitive college entrance examinations resulted in systemic chaos and public outcry.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount",
-        "https://www.bbc.co.uk/news/articles/cw3dgk29d37no",
-        "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o"
+        "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
       ]
     },
     {
       "rank": 10,
-      "title": "Massive Confectionery Factory Fire and Nationwide Strikes Cripple Belgian Air Traffic",
-      "region": "Southeast Asia / Western Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "A catastrophic fire at a confectionery factory in Indonesia left at least 24 people dead with dozens remaining missing as rescue operations continue. Concurrently in Western Europe, Belgium faced crippling domestic disruptions as air traffic control services through Skeyes were halted ahead of major union-led anti-austerity strikes, resulting in widespread airport closures and grounded flights.",
+      "title": "Kenya and DR Congo Sign Bilateral Accord to Restore Diplomatic Ties",
+      "region": "East/Central Africa / Kenya / DR Congo",
+      "threat_level": "MODERATE",
+      "synthesis": "The governments of Kenya and the Democratic Republic of Congo formally agreed to restore normalized diplomatic relations following prolonged regional tensions over armed conflict and security accusations. Both leaderships committed to upholding state sovereignty and mutual non-interference.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/indonesian-police-remove-24-body-bags-from-factory-fire-site",
-        "https://www.aljazeera.com/news/2026/11/23/belgiums-airports-set-to-shut-down-due-to-anti-austerity-strike"
+        "https://www.bbc.co.uk/news/articles/cmvg2qnn95vro"
       ]
     }
   ],
