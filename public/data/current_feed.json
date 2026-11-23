@@ -1,115 +1,117 @@
 {
-  "last_updated": "2026-11-23T00:44:40.506060+00:00",
+  "last_updated": "2026-11-23T07:11:56.695303+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Tankers Attacked in Strait of Hormuz as IRGC Issues Unrest Warnings",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Commercial oil tankers were set ablaze in the Strait of Hormuz after Iranian naval forces claimed the vessels had violated maritime transit rules. The Islamic Revolutionary Guard Corps (IRGC) subsequently issued stern warnings claiming foreign adversaries were attempting to incite domestic unrest across Iran. The strikes mark an acute escalation in maritime gray-zone warfare targeting energy flows through the critical maritime chokepoint.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Ukraine Expands Global Maritime Drone Strikes to Libya and the Baltic Sea",
+      "title": "Ukraine Expands Long-Range Naval Drone Campaign to Baltic Sea, Gulf of Finland, and Libyan Ports",
       "region": "Europe / North Africa",
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian maritime strike operations have entered an expanded expeditionary phase targeting Russian maritime logistics far outside the Black Sea. A suspected Ukrainian drone strike caused an explosion aboard a Russian cargo vessel docked for refueling at the naval base in Benghazi, Libya, followed by a separate strike targeting a commercial Maltese-flagged vessel. Concurrently, a Russia-bound vessel was attacked in the Gulf of Finland and required emergency towing, alongside confirmed destruction of a new Russian naval corvette.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Ukraine's asymmetrical naval campaign has entered a dramatic new phase far beyond the Black Sea, marked by successful drone strikes against Russian naval assets and supply vessels. Incidents include a strike and subsequent towing of a Russia-bound ship in the Gulf of Finland, an explosion on a Russian ship at a Benghazi port in Libya attributed to a suspected drone attack, and attacks on cargo vessels in the Mediterranean and Baltic. These actions demonstrate Kyiv's growing reach against logistics supporting Moscow's war effort internationally.",
       "source_urls": [
         "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/22/suspected-drone-attack-causes-explosion-on-russian-ship-in-libya",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/22/second-ship-targeted-in-series-of-naval-drone-attacks-off-libyan-coast",
         "https://www.bbc.co.uk/news/articles/cj752ddve27ko",
         "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo"
       ]
     },
     {
-      "rank": 3,
-      "title": "UN COP31 Climate Summit Collapses Without Consensus in Turkey",
-      "region": "Middle East / Global",
-      "threat_level": "MODERATE",
-      "synthesis": "The COP31 United Nations climate conference in Turkey ended in total deadlock without a negotiated final declaration, marking the first complete collapse of annual climate negotiations since 2009. The summit became the longest-running COP in history after extending two full days past its scheduled conclusion due to intractable divisions over the phase-down of fossil fuels and climate financing. The diplomatic breakdown reflects deepening structural fragmentation between hydrocarbon-producing nations and consumer blocs.",
+      "rank": 2,
+      "title": "COP31 Climate Summit Collapses Without Final Agreement Amid Deep Geopolitical Divisions",
+      "region": "Global / Australia",
+      "threat_level": "HIGH",
+      "synthesis": "The UN COP31 climate talks, co-hosted by Australia, officially concluded without a final deal after becoming the longest-running summit in the organization's history. Negotiations broke down two days past their scheduled deadline due to profound geopolitical divisions among member states. Australian leadership explicitly cited difficult international relations as the primary driver behind the historic failure to reach consensus.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/22/un-climate-talks-collapse-without-a-deal",
         "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo",
-        "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo",
-        "https://www.aljazeera.com/video/inside-story/2026/11/22/why-has-the-cop31-climate-summit-failed-to-reach-agreement"
+        "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Nordic and Polish Counterintelligence Expose Broad Russian Assassination Plots",
+      "region": "Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Denmark publicly accused Russia of orchestrating a plot to assassinate a US-Ukrainian rapper on Danish soil, resulting in the expulsion of the Russian defense attaché and vehement denials from Moscow. Concurrently, Polish authorities confirmed that the same individual had survived two separate Russian assassination attempts on Polish territory. The disclosures highlight an escalating shadow war of targeted transnational operations across Northern and Eastern Europe.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/23/poland-says-russia-tried-to-assassinate-ukrainian-rapper-twice",
+        "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno"
       ]
     },
     {
       "rank": 4,
-      "title": "Democrats Secure Largest US House Majority Since 1992 Following Midterms",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "The US Democratic Party crossed the 258-seat threshold in the House of Representatives after flipping an additional seat in North Carolina, securing their largest legislative majority in over three decades. Four competitive congressional races remain uncalled while Republicans hold 173 seats. The commanding legislative majority solidifies divided government in Washington and establishes substantial congressional oversight leverage over executive military and foreign policy decisions.",
+      "title": "USS Theodore Roosevelt Carrier Strike Group Relieves USS George Washington in Middle East",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The US Navy carrier strike group led by the USS Theodore Roosevelt has arrived in the Middle East theater, executing a scheduled relief-in-place maneuver with the USS George Washington. The rotation maintains heavy dual-carrier presence posture and power projection capabilities amid heightened regional tensions involving Iran, proxy networks, and vital maritime chokepoints like the Strait of Hormuz.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/democrats-win-largest-house-majority-since-1992-with-north-carolina-seat",
-        "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
-        "https://foreignpolicy.com/2026/11/22/reagan-chief-of-staff-change-midterms"
+        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington",
+        "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat"
       ]
     },
     {
       "rank": 5,
-      "title": "USS Theodore Roosevelt Carrier Strike Group Deploys to Middle East",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "The USS Theodore Roosevelt Carrier Strike Group entered the US Central Command area of responsibility to relieve the USS George Washington. The planned carrier turnover preserves sustained US naval strike aviation and deterrence capability across the Persian Gulf, Red Sea, and Arabian Sea. The arrival coincides directly with heightened maritime interdictions and kinetic attacks against commercial shipping in regional chokepoints.",
+      "title": "Deadly Russian Missile and Drone Strikes Devastate Ukrainian Residential Infrastructure",
+      "region": "Eastern Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "A heavy wave of Russian drone and missile strikes across Ukraine resulted in significant civilian casualties, including 11 deaths in a residential building attack in Dymer within the Kyiv region. Emergency rescue operations successfully saved a seven-year-old boy after he spent 14 hours trapped under rubble. President Volodymyr Zelensky defended recent Ukrainian strikes on the Crimean Bridge as a 'fair response' to persistent Russian aerial assaults on Ukrainian infrastructure.",
       "source_urls": [
-        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/23/child-rescued-in-ukraine-after-russian-drone-attack-kills-10",
+        "https://www.bbc.co.uk/news/articles/cqdr15l32d3go",
+        "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo"
       ]
     },
     {
       "rank": 6,
-      "title": "Israeli Coalition Talks Collapse Between Likud and Yashar",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Formal coalition government negotiations between Prime Minister Benjamin Netanyahu's Likud party and Gadi Eisenkot's Yashar party ended without an agreement. The principal impasses centered on rotational premiership arrangements and the potential ministerial inclusion of far-right figures, specifically Itamar Ben-Gvir. The breakdown prolongs domestic political instability and complicates strategic defense planning across multiple fronts.",
+      "title": "US Democrats Secure Historic House Majority Following North Carolina Midterm By-Election Flip",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Following the US midterm elections, Democrats successfully flipped a critical North Carolina congressional seat, expanding their House majority to at least 258 seats compared to the Republican total of 173. The outcome marks the largest Democratic House majority secured since 1992, setting the stage for intensified legislative gridlock and leadership contests within both congressional parties.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/netanyahus-likud-eisenkots-yashar-end-coalition-talks-without-deal"
+        "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
+        "https://www.aljazeera.com/news/2026/11/22/trump-criticises-schumer-amid-push-for-new-democrat-leadership-in-us-senate"
       ]
     },
     {
       "rank": 7,
-      "title": "Intense Clashes Disrupt Ebola Containment Operations in Eastern DR Congo",
-      "region": "Sub-Saharan Africa",
+      "title": "US Army Defies Court Order to Execute Emergency Demolition of Toxic Explosives in Iowa",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "Heavy fighting erupted near a hospital facility in the Ebola-affected zone of the eastern Democratic Republic of the Congo, forcing World Health Organization leadership to issue urgent appeals for a cessation of hostilities. Armed skirmishes have placed healthcare personnel and active patients at severe risk, effectively halting isolation protocols and contact tracing. Uncontrolled civil conflict in active outbreak centers significantly escalates the risk of regional contagion.",
+      "synthesis": "The US Army announced plans to invoke emergency powers to detonate four tonnes of highly unstable lead azide and explosive materials at an ammunition plant in Iowa. The decision directly proceeds despite an active court-ordered stay and local opposition. Military officials argue that swift, unilateral action is mandatory to protect base personnel and surrounding civilian communities from catastrophic accidental detonation.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/who-chief-calls-for-peace-amid-heavy-fighting-in-ebola-hit-dr-congo-region"
+        "https://www.aljazeera.com/news/2026/11/23/extremely-concerning-inside-a-us-army-plan-to-detonate-iowa-lead-stores",
+        "https://www.bbc.co.uk/news/articles/cvglrx764gdxo"
       ]
     },
     {
       "rank": 8,
-      "title": "South Korean Stock Market Tumbles 3% Amid AI Bubble Fears",
-      "region": "East Asia",
+      "title": "UK Prime Minister Unveils Landmark Post-Brexit EU Alignment Deal",
+      "region": "Western Europe",
       "threat_level": "MODERATE",
-      "synthesis": "The Korea Composite Stock Price Index (KOSPI) tumbled by 3 percent in a single trading session, leading a broader equity decline across East Asian exchanges driven by acute valuation corrections in semiconductor and artificial intelligence firms. The financial selloff coincided with domestic political fallout as South Korea's education minister resigned over high-profile AI-assisted cheating scandals during the national college entrance examinations. Market volatility highlights systemic sensitivities to technology sector exposure.",
+      "synthesis": "British Prime Minister announced a 'landmark' bilateral agreement reached with the European Union, framing it to Parliament as a necessary break from a dysfunctional status quo. While cabinet officials insist the broader framework operates independently of contentious domestic tuition fee disputes for EU students, the deal signals a major shift in post-Brexit relations and economic cooperation.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount",
-        "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
+        "https://www.bbc.co.uk/news/articles/cmde1dy82lepo",
+        "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o"
       ]
     },
     {
       "rank": 9,
-      "title": "Sudanese Rapid Support Forces Carry Out Lethal Drone Strikes",
-      "region": "Sub-Saharan Africa",
+      "title": "Asian Financial Markets Tumble Amid Mounting Speculation Over Overheated AI Sector",
+      "region": "Asia-Pacific",
       "threat_level": "HIGH",
-      "synthesis": "Sudan's Rapid Support Forces (RSF) launched targeted loitering munition and drone attacks against urban population centers, killing multiple civilians and damaging municipal infrastructure. The strikes underscore the RSF's growing reliance on unmanned strike platforms to contest Sudanese Armed Forces territorial positions outside direct frontline contact. Escalating drone utilization continues to deepen civilian casualties and humanitarian displacement across the country.",
+      "synthesis": "Asian stock markets experienced sharp sell-offs, with significant tumbles recorded in South Korea, mainland China, and Hong Kong driven by mounting fears of an artificial intelligence market bubble. Tech sector employees in epicenters like San Francisco and Seoul expressed growing anxiety regarding unsustainable valuations. Additionally, South Korea's education minister resigned following widespread administrative chaos caused by emergency measures deployed to combat AI-assisted cheating during college entrance exams.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/22/civilians-killed-in-rsf-drone-strikes-in-sudan"
+        "https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount",
+        "https://www.bbc.co.uk/news/articles/cw3dgk29d37no",
+        "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o"
       ]
     },
     {
       "rank": 10,
-      "title": "US Senate Prepares Inquiry into Starshield Defense Access for Ukraine",
-      "region": "North America",
+      "title": "Massive Confectionery Factory Fire and Nationwide Strikes Cripple Belgian Air Traffic",
+      "region": "Southeast Asia / Western Europe",
       "threat_level": "ELEVATED",
-      "synthesis": "The United States Senate announced preparations for a formal oversight investigation into the provision and operational constraints governing Ukraine's access to SpaceX's Starshield satellite communications network. Lawmakers initiated the inquiry amid mounting friction between executive defense policy directives and commercial satellite constellations deployed in active warzones. Concurrently, international partners including Canada confirmed ongoing baseline defense cooperation despite emerging policy directives from the Pentagon.",
+      "synthesis": "A catastrophic fire at a confectionery factory in Indonesia left at least 24 people dead with dozens remaining missing as rescue operations continue. Concurrently in Western Europe, Belgium faced crippling domestic disruptions as air traffic control services through Skeyes were halted ahead of major union-led anti-austerity strikes, resulting in widespread airport closures and grounded flights.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/",
-        "https://breakingdefense.com/2026/11/canada-hasnt-seen-changes-to-defense-relationship-with-us-says-mcguinty/"
+        "https://www.aljazeera.com/news/2026/11/23/indonesian-police-remove-24-body-bags-from-factory-fire-site",
+        "https://www.aljazeera.com/news/2026/11/23/belgiums-airports-set-to-shut-down-due-to-anti-austerity-strike"
       ]
     }
   ],
