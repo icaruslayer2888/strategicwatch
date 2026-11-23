@@ -1,109 +1,115 @@
 {
-  "last_updated": "2026-11-22T18:33:51.751923+00:00",
+  "last_updated": "2026-11-23T00:44:40.506060+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Suspected Drone Attacks Hit Russia-Bound Vessels in Libya and the Gulf of Finland",
-      "region": "Middle East / Europe",
+      "title": "Tankers Attacked in Strait of Hormuz as IRGC Issues Unrest Warnings",
+      "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "A Russian vessel sustained an explosion from a suspected sea drone attack at Libya's Benghazi naval base while stopped for fuel. Concurrently, a separate Russia-bound ship was towed following an attack in the Gulf of Finland, with Finnish defense forces attributing the strike to Ukrainian operations.",
+      "synthesis": "Commercial oil tankers were set ablaze in the Strait of Hormuz after Iranian naval forces claimed the vessels had violated maritime transit rules. The Islamic Revolutionary Guard Corps (IRGC) subsequently issued stern warnings claiming foreign adversaries were attempting to incite domestic unrest across Iran. The strikes mark an acute escalation in maritime gray-zone warfare targeting energy flows through the critical maritime chokepoint.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/suspected-drone-strike-hits-russian-vessel-in-libya",
-        "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo",
-        "https://www.bbc.co.uk/news/articles/cj752ddve27ko"
+        "https://www.aljazeera.com/news/liveblog/2026/11/22/iran-war-live-tankers-set-ablaze-in-hormuz-as-irgc-warns-of-unrest-threat"
       ]
     },
     {
       "rank": 2,
-      "title": "COP31 Climate Talks Collapse Without Final Agreement",
-      "region": "Global / Middle East",
+      "title": "Ukraine Expands Global Maritime Drone Strikes to Libya and the Baltic Sea",
+      "region": "Europe / North Africa",
       "threat_level": "HIGH",
-      "synthesis": "The COP31 climate summit concluded without a final deal after draft texts were rejected as too weak by delegates. Oil-producing nations strongly opposed the inclusion of explicit language targeting the phase-out of 'fossil fuels,' leaving participating countries expressing deep disappointment.",
+      "synthesis": "Ukrainian maritime strike operations have entered an expanded expeditionary phase targeting Russian maritime logistics far outside the Black Sea. A suspected Ukrainian drone strike caused an explosion aboard a Russian cargo vessel docked for refueling at the naval base in Benghazi, Libya, followed by a separate strike targeting a commercial Maltese-flagged vessel. Concurrently, a Russia-bound vessel was attacked in the Gulf of Finland and required emergency towing, alongside confirmed destruction of a new Russian naval corvette.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/countries-react-after-cop31-climate-talks-end-in-collapse"
+        "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/22/suspected-drone-attack-causes-explosion-on-russian-ship-in-libya",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/22/second-ship-targeted-in-series-of-naval-drone-attacks-off-libyan-coast",
+        "https://www.bbc.co.uk/news/articles/cj752ddve27ko",
+        "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo"
       ]
     },
     {
       "rank": 3,
-      "title": "CBO Analysis Warns Navy Shipbuilding Plan Exceeds Budget by Hundreds of Billions",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "A Congressional Budget Office report revealed that the U.S. Navy's 30-year plan to expand the fleet by 112 ships would require a 41 percent increase in annual funding. This expansion exceeds internal Navy estimates by roughly $234 billion, highlighting severe long-term fiscal constraints on naval modernization.",
+      "title": "UN COP31 Climate Summit Collapses Without Consensus in Turkey",
+      "region": "Middle East / Global",
+      "threat_level": "MODERATE",
+      "synthesis": "The COP31 United Nations climate conference in Turkey ended in total deadlock without a negotiated final declaration, marking the first complete collapse of annual climate negotiations since 2009. The summit became the longest-running COP in history after extending two full days past its scheduled conclusion due to intractable divisions over the phase-down of fossil fuels and climate financing. The diplomatic breakdown reflects deepening structural fragmentation between hydrocarbon-producing nations and consumer blocs.",
       "source_urls": [
-        "https://news.usni.org/2026/11/20/navys-shipbuilding-plan-would-exceed-budget-estimates-by-hundreds-of-billions-cbo-finds",
-        "https://breakingdefense.com/2026/11/navys-shipbuilding-plan-would-require-massive-hike-in-annual-appropriations-cbo/"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/22/un-climate-talks-collapse-without-a-deal",
+        "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo",
+        "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo",
+        "https://www.aljazeera.com/video/inside-story/2026/11/22/why-has-the-cop31-climate-summit-failed-to-reach-agreement"
       ]
     },
     {
       "rank": 4,
-      "title": "Iran Unveils New Underground 'Missile City' and AI Surveillance Network",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Amid heightened regional tensions and ongoing U.S. military friction, Iranian officials toured a newly unveiled underground 'missile city' featuring a dual-missile launcher. Simultaneously, the regime expanded its Basij neighborhood intelligence apparatus with a new nationwide AI platform designed to preempt renewed domestic protests.",
+      "title": "Democrats Secure Largest US House Majority Since 1992 Following Midterms",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "The US Democratic Party crossed the 258-seat threshold in the House of Representatives after flipping an additional seat in North Carolina, securing their largest legislative majority in over three decades. Four competitive congressional races remain uncalled while Republicans hold 173 seats. The commanding legislative majority solidifies divided government in Washington and establishes substantial congressional oversight leverage over executive military and foreign policy decisions.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/iran-expands-basij-surveillance-network-with-ai-platform-amid-fears-of-renewed-protests.php",
-        "https://www.aljazeera.com/news/2026/11/22/iran-unveils-dual-missile-launcher-new-missile-city-what-to-know"
+        "https://www.aljazeera.com/news/2026/11/22/democrats-win-largest-house-majority-since-1992-with-north-carolina-seat",
+        "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
+        "https://foreignpolicy.com/2026/11/22/reagan-chief-of-staff-change-midterms"
       ]
     },
     {
       "rank": 5,
-      "title": "Mexican Cartel Leader 'El Chapo Isidro' Arrested in Sinaloa Shootout",
-      "region": "Latin America",
-      "threat_level": "HIGH",
-      "synthesis": "Fausto Isidro Meza Flores, a high-profile Mexican drug lord featured on the FBI's 10 Most Wanted list, was captured following a heavy gunfight with security forces in Sinaloa state. The operation involved intense clashes between military units and cartel gunmen.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/how-el-chapo-isidro-alleged-mexican-cartel-leader-was-captured",
-        "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "USS Theodore Roosevelt Carrier Strike Group Arrives in the Middle East",
+      "title": "USS Theodore Roosevelt Carrier Strike Group Deploys to Middle East",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The USS Theodore Roosevelt carrier strike group officially arrived in the U.S. Central Command area of operations, relieving the USS George Washington. The rotation maintains a persistent U.S. naval strike capability posture in the region.",
+      "synthesis": "The USS Theodore Roosevelt Carrier Strike Group entered the US Central Command area of responsibility to relieve the USS George Washington. The planned carrier turnover preserves sustained US naval strike aviation and deterrence capability across the Persian Gulf, Red Sea, and Arabian Sea. The arrival coincides directly with heightened maritime interdictions and kinetic attacks against commercial shipping in regional chokepoints.",
       "source_urls": [
         "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington"
       ]
     },
     {
-      "rank": 7,
-      "title": "U.S. Senate Prepares Investigation Into Ukraine's Access to Starshield",
-      "region": "North America / Eastern Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "U.S. lawmakers on Capitol Hill are gearing up to initiate a congressional inquiry into how Ukrainian forces have utilized access to Starshield, SpaceX's military-grade satellite communications network, prompting bipartisan questions over commercial satellite governance in active conflict zones.",
+      "rank": 6,
+      "title": "Israeli Coalition Talks Collapse Between Likud and Yashar",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Formal coalition government negotiations between Prime Minister Benjamin Netanyahu's Likud party and Gadi Eisenkot's Yashar party ended without an agreement. The principal impasses centered on rotational premiership arrangements and the potential ministerial inclusion of far-right figures, specifically Itamar Ben-Gvir. The breakdown prolongs domestic political instability and complicates strategic defense planning across multiple fronts.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/"
+        "https://www.aljazeera.com/news/2026/11/22/netanyahus-likud-eisenkots-yashar-end-coalition-talks-without-deal"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Intense Clashes Disrupt Ebola Containment Operations in Eastern DR Congo",
+      "region": "Sub-Saharan Africa",
+      "threat_level": "HIGH",
+      "synthesis": "Heavy fighting erupted near a hospital facility in the Ebola-affected zone of the eastern Democratic Republic of the Congo, forcing World Health Organization leadership to issue urgent appeals for a cessation of hostilities. Armed skirmishes have placed healthcare personnel and active patients at severe risk, effectively halting isolation protocols and contact tracing. Uncontrolled civil conflict in active outbreak centers significantly escalates the risk of regional contagion.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/23/who-chief-calls-for-peace-amid-heavy-fighting-in-ebola-hit-dr-congo-region"
       ]
     },
     {
       "rank": 8,
-      "title": "Virginia Reports First Measles-Linked Death Following Loss of Elimination Status",
-      "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Health authorities in Virginia confirmed the first measles-linked death of 2026 in a child under the age of five. The fatality follows closely behind public health declarations stripping the United States of its measles elimination status amid a broader domestic surge in cases.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/virginia-reports-first-measles-linked-death-of-2026-in-child-younger-than-5"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "South Korean Education Minister Resigns Over College Exam Cheating Scandal",
+      "title": "South Korean Stock Market Tumbles 3% Amid AI Bubble Fears",
       "region": "East Asia",
       "threat_level": "MODERATE",
-      "synthesis": "South Korea's Education Minister Choi Kyo-jin tendered his resignation following widespread operational chaos during the national college entrance exam. The disruption was triggered by last-minute administrative measures hastily implemented to counter AI-assisted cheating attempts.",
+      "synthesis": "The Korea Composite Stock Price Index (KOSPI) tumbled by 3 percent in a single trading session, leading a broader equity decline across East Asian exchanges driven by acute valuation corrections in semiconductor and artificial intelligence firms. The financial selloff coincided with domestic political fallout as South Korea's education minister resigned over high-profile AI-assisted cheating scandals during the national college entrance examinations. Market volatility highlights systemic sensitivities to technology sector exposure.",
       "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/23/south-koreas-stock-market-tumbles-as-ai-bubble-fears-mount",
         "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
       ]
     },
     {
-      "rank": 10,
-      "title": "Deadly Drone Strikes Hit Khartoum as Conflict Intensifies in Sudan",
-      "region": "Africa",
+      "rank": 9,
+      "title": "Sudanese Rapid Support Forces Carry Out Lethal Drone Strikes",
+      "region": "Sub-Saharan Africa",
       "threat_level": "HIGH",
-      "synthesis": "A series of drone strikes attributed to the Rapid Support Forces struck locations near Sudan's capital, resulting in four deaths and damaging a United Nations compound as well as infrastructure around Khartoum's international airport.",
+      "synthesis": "Sudan's Rapid Support Forces (RSF) launched targeted loitering munition and drone attacks against urban population centers, killing multiple civilians and damaging municipal infrastructure. The strikes underscore the RSF's growing reliance on unmanned strike platforms to contest Sudanese Armed Forces territorial positions outside direct frontline contact. Escalating drone utilization continues to deepen civilian casualties and humanitarian displacement across the country.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/22/rsf-drones-kill-four-in-khartoum"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/22/civilians-killed-in-rsf-drone-strikes-in-sudan"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "US Senate Prepares Inquiry into Starshield Defense Access for Ukraine",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "The United States Senate announced preparations for a formal oversight investigation into the provision and operational constraints governing Ukraine's access to SpaceX's Starshield satellite communications network. Lawmakers initiated the inquiry amid mounting friction between executive defense policy directives and commercial satellite constellations deployed in active warzones. Concurrently, international partners including Canada confirmed ongoing baseline defense cooperation despite emerging policy directives from the Pentagon.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/senate-gearing-up-to-investigate-ukraines-access-to-starshield/",
+        "https://breakingdefense.com/2026/11/canada-hasnt-seen-changes-to-defense-relationship-with-us-says-mcguinty/"
       ]
     }
   ],
@@ -199,14 +205,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261122-028",
-      "created_at": "2026-11-22T00:38:08.743503+00:00",
+      "forecast_id": "FC-20261123-031",
+      "created_at": "2026-11-23T00:44:40.506060+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-23",
+      "evaluation_date": "2026-11-24",
       "target_region": "Middle East",
-      "prediction": "The United Kingdom Maritime Trade Operations (UKMTO) or the U.S. Maritime Administration (MARAD) will issue an official maritime advisory or alert warning commercial vessels in the Persian Gulf and Strait of Hormuz of elevated threat levels following attacks on military installations in Bahrain.",
-      "rationale": "Given verified Iranian strikes targeting U.S. military installations in Bahrain, Western maritime security authorities will rapidly update threat assessments for commercial traffic navigating the Persian Gulf. Standard operating procedures dictate publishing formal risk advisories within 24 to 48 hours of significant kinetic strikes adjacent to major international shipping channels.",
-      "metric": "UKMTO (via ukmto.org / official notices) or MARAD (via marad.dot.gov/news/alerts) will publish an official maritime security advisory or alert warning of heightened regional risks in the Persian Gulf or Strait of Hormuz by 23:59 UTC on 2026-11-23.",
+      "prediction": "Front-month Brent crude oil futures will trade at or above an intraday peak of $82.00 per barrel on November 24, 2026.",
+      "rationale": "Given observed tanker strikes in the Strait of Hormuz and explicit IRGC warnings, energy markets will price in acute physical transit risk across key Persian Gulf maritime channels. Elevated war risk insurance premiums and precautionary shipping diversions will exert upward pressure on front-month crude contracts during market sessions.",
+      "metric": "Intercontinental Exchange (ICE) market trading data, as verified by Bloomberg or Reuters, will confirm that Brent crude front-month futures reached an intraday high of at least $82.00 per barrel on November 24, 2026.",
       "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
@@ -214,30 +220,30 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261122-029",
-      "created_at": "2026-11-22T00:38:08.743503+00:00",
+      "forecast_id": "FC-20261123-032",
+      "created_at": "2026-11-23T00:44:40.506060+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-23",
+      "evaluation_date": "2026-11-24",
       "target_region": "East Asia",
-      "prediction": "Taiwan's Ministry of National Defense (MND) will report the detection of at least 8 People's Liberation Army (PLA) aircraft and at least 4 PLA Navy vessels operating in Taiwan's surrounding maritime and air identification zones during its regular 24-hour reporting cycle.",
-      "rationale": "Given ongoing cross-strait tensions highlighted by Taiwan's active local election campaigning and recent high-level Asian summitry, the PLA continues to sustain near-daily joint combat readiness patrols around the main island. Historical baseline tracking demonstrates that Beijing routinely maintains multi-vessel and multi-aircraft pressure patterns without pause.",
-      "metric": "Taiwan MND's official daily tracking release (published via mnd.gov.tw or official communications channels) covering the 24-hour observation window ending November 23, 2026, will document at least 8 PLA aircraft and at least 4 PLAN vessels in Taiwan's surrounding area.",
-      "confidence_score": 0.65,
+      "prediction": "The South Korean KOSPI index will close with a daily loss of at least 0.50% on November 24, 2026, extending the ongoing tech-sector equity contraction.",
+      "rationale": "Given the 3 percent single-day tumble triggered by AI valuation fears on November 23, institutional investors will continue de-risking and unwinding leveraged positions in major semiconductor components like Samsung Electronics and SK Hynix. Momentum-driven selling in Asian tech-heavy indices historically persists over a consecutive multi-session window following initial large corrections.",
+      "metric": "Korea Exchange (KRX) official closing figures, as published by Reuters or Bloomberg, will confirm that the KOSPI index closes on November 24, 2026, down by at least 0.50% relative to its closing level on November 23, 2026.",
+      "confidence_score": 0.6,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261122-030",
-      "created_at": "2026-11-22T00:38:08.743503+00:00",
+      "forecast_id": "FC-20261123-033",
+      "created_at": "2026-11-23T00:44:40.506060+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-23",
-      "target_region": "Southeast Asia",
-      "prediction": "The Armed Forces of the Philippines (AFP) Western Command or official Philippine state defense information channels will release an operational visual or textual readout detailing coastal defense interoperability achieved during the recent Palawan radar integration exercise with U.S. Marines.",
-      "rationale": "Given the bilateral deployment of the Ground Based Maritime Systems-Light radar in Aporawan, Palawan, Philippine defense communications doctrine prioritizes rapid public release of bilateral deterrence activities. Releasing operational coverage within 48 to 72 hours of field exercises serves to signal maritime domain capability to domestic audiences and external regional observers.",
-      "metric": "The Armed Forces of the Philippines (afp.mil.ph), the Philippine News Agency (pna.gov.ph), or the official AFP Western Command public page will publish an operational report or photographic release confirming the Palawan coastal surveillance drill with MRF-SEA by 23:59 UTC on 2026-11-23.",
-      "confidence_score": 0.58,
+      "evaluation_date": "2026-11-24",
+      "target_region": "North America",
+      "prediction": "Major US election decision desks will officially project the winner in at least one of the four remaining uncalled US House of Representatives seats on November 24, 2026.",
+      "rationale": "Given that the post-midterm count has narrowed down to four uncalled districts and county election boards are finalizing outstanding provisional and cure ballots, statistical margins in at least one race will cross projection thresholds within the next 24-hour cycle. Historical tabulation curves show late-stage processing achieves mathematical certainty on trailing seats within days of broad national results.",
+      "metric": "The Associated Press, Decision Desk HQ, or CNN will formally project and publish a winner in at least one of the four remaining uncalled 2026 US House of Representatives races before 23:59 UTC on November 24, 2026.",
+      "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -245,9 +251,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 38.1,
-    "mean_brier_score": 0.2778,
-    "total_evaluated": 21,
+    "rolling_accuracy_pct": 33.3,
+    "mean_brier_score": 0.2923,
+    "total_evaluated": 24,
     "evaluation_window": "90 days"
   }
 }

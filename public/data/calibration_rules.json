@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-22T18:33:51.751923+00:00",
-  "rolling_brier_score": 0.2778,
-  "accuracy_percentage": 38.1,
-  "total_evaluated": 21,
+  "last_updated": "2026-11-23T00:44:40.506060+00:00",
+  "rolling_brier_score": 0.2923,
+  "accuracy_percentage": 33.3,
+  "total_evaluated": 24,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement; battle damage assessment and political clearance enforce operational pauses. Cap confidence below 0.40 on 1-day follow-ons.",
+      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement; operational battle damage assessments and political clearance enforce mandatory pauses. Cap confidence below 0.40 on 1-day follow-ons.",
       "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes within 24 hours.",
       "active": true
     },
@@ -15,42 +15,42 @@
       "rule_id": "R-002",
       "category": "Official Reaction & Statement Latency",
       "rule": "Formal state rejections, party frontbench condemnations, or diplomatic demarches responding to international verdicts or treaty announcements routinely take 48-72 hours. Do not forecast official state or opposition party responses within a 24-hour window; cap confidence at 0.35.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026: Myanmar junta, UK frontbench leadership, and Japan MOFA failed to issue verified official responses within 24 hours of trigger events.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026: Myanmar junta, UK frontbench leadership, and Japan MOFA failed to issue verified official responses within 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-003",
-      "category": "1-Day Horizon Downward Calibration",
-      "rule": "Cap confidence at 0.35 (rather than 0.55) for 1-day horizon forecasts on unscheduled political, legislative, or diplomatic reactions. The base rate for formal bureaucratic outcomes within 24 hours is overwhelmingly negative; assigning ~0.50-0.55 induces high Brier penalties.",
-      "learned_from": "FC-20261121-025 (conf=0.54), FC-20261121-026 (conf=0.53), FC-20261121-027 (conf=0.52): Consistent false-positive clustering around 0.50-0.55 on 24h horizons.",
+      "category": "1-Day Horizon Confidence Hard Ceiling",
+      "rule": "Cap confidence at 0.35 for any 1-day horizon forecast that depends on bureaucratic, diplomatic, or operational readouts. Forecasting in the 0.50-0.65 range on 24-hour horizons generates severe Brier score penalties because the base rate of formalized same-day reporting is near zero.",
+      "learned_from": "FC-20261121-025 (conf=0.54), FC-20261121-026 (conf=0.53), FC-20261122-028 (conf=0.65), FC-20261122-029 (conf=0.65), FC-20261122-030 (conf=0.58): Repeated false-positive clustering on 24h horizons.",
       "active": true
     },
     {
       "rule_id": "R-004",
-      "category": "Low-Signal Acute Political Shock Discount",
-      "rule": "Do not forecast acute domestic political transitions (e.g., unexpected presidential resignations, sudden legislative succession votes) on horizons under 7 days without prior confirmed institutional signals or active unrest. Cap confidence at 0.15.",
-      "learned_from": "FC-20261121-027: Forecasted an unheralded Mongolian presidential succession resolution within 24 hours without prior reporting.",
+      "category": "Official Agency Bulletin Verification Lag",
+      "rule": "Never conflate the occurrence of a physical event with the immediate release and ingestion of official agency advisories or defense readouts (e.g., UKMTO, MARAD, Taiwan MND, AFP WestCom). When resolution strictly requires a named official agency bulletin within <=24-48 hours, cap confidence at 0.30.",
+      "learned_from": "FC-20261122-028 (Hormuz tanker fires occurred but UKMTO/MARAD alert missing), FC-20261122-029 (Taiwan MND PLA sortie count omitted), FC-20261122-030 (Philippine AFP WestCom radar readout omitted).",
       "active": true
     },
     {
       "rule_id": "R-005",
-      "category": "Diplomatic vs. Kinetic Bias",
-      "rule": "Reduce confidence by 15-20% when forecasting kinetic military actions based solely on diplomatic rhetoric or verbal threats without observable, multi-source force posture changes.",
-      "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercises.",
+      "category": "Low-Signal Acute Political Shock Discount",
+      "rule": "Do not forecast acute domestic political transitions (e.g., sudden presidential resignations, unheralded legislative succession votes) on horizons under 7 days without documented institutional signals or active public unrest. Cap confidence at 0.15.",
+      "learned_from": "FC-20261121-027: Forecasted an unheralded Mongolian presidential succession resolution within 24 hours without prior reporting.",
       "active": true
     },
     {
       "rule_id": "R-006",
-      "category": "Institutional Decision Lag",
-      "rule": "Multilateral organizations (e.g., NATO, EU) and sovereign legislatures operate on deliberate bureaucratic schedules. Permanent policy shifts or structural resolutions require committee cycles; discount confidence for decision windows under 30 days unless pre-scheduled on public dockets.",
-      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred despite operational triggers.",
+      "category": "Diplomatic vs. Kinetic Escalation Bias",
+      "rule": "Reduce confidence by 15-20% when forecasting kinetic military maneuvers based purely on diplomatic rhetoric, legal threats, or arms sale announcements without observable, multi-source force posture shifts.",
+      "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercise execution.",
       "active": true
     },
     {
       "rule_id": "R-007",
-      "category": "Corpus Ingestion & Metric Verification Friction",
-      "rule": "When a forecast metric requires corroboration from designated state broadcasters (e.g., MRTV) or specific named wire services, discount forecast probability by 20% to account for coverage lag, translation delay, and corpus ingestion latency.",
-      "learned_from": "FC-20261121-025 & FC-20261121-026: Events failed strictly due to absence of specific designated state/wire confirmations within 24-hour ingestion windows.",
+      "category": "Institutional Decision Lag",
+      "rule": "Multilateral bodies (e.g., NATO, EU) and sovereign legislatures operate on formal committee cycles. Policy decisions and structural resolutions require pre-scheduled dockets; discount confidence for decision windows under 30 days unless pre-scheduled publicly.",
+      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred despite operational urgency.",
       "active": true
     }
   ]
