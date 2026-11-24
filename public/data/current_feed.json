@@ -1,111 +1,109 @@
 {
-  "last_updated": "2026-11-23T18:48:44.195929+00:00",
+  "last_updated": "2026-11-24T00:47:46.555341+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Ukrainian Drone Strikes Expand Theater Against Russian Naval Assets to Libya and Baltic",
-      "region": "Global / North Africa / Baltic",
+      "title": "Three Oil Tankers Catch Fire After Striking Naval Mines in the Strait of Hormuz",
+      "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian forces executed a long-range sea and aerial drone operation targeting Russian naval assets far beyond the Black Sea, resulting in the sinking of the Russian warship 'Merkury' off the coast of Libya and a separate strike on a Russia-bound ship in the Gulf of Finland. President Volodymyr Zelenskyy openly claimed responsibility for the operations, marking a dramatic widening of Kyiv's asymmetric maritime campaign. Moscow warned of a dangerous escalation of tensions in the region, while international observers expressed profound alarm over the war's geographic spillover.",
+      "synthesis": "Iran's Revolutionary Guards reported that three oil tankers caught fire after striking naval mines in the Strait of Hormuz. The incident coincides with a sharp escalation in U.S. Treasury sanctions targeting Iranian 'shadow banking' networks and over two dozen related entities. The maritime security disruption threatens critical global energy transit corridors.",
       "source_urls": [
-        "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase",
-        "https://www.aljazeera.com/news/2026/11/23/russian-ships-hit-by-drones-off-libya-coast-what-do-we-know?",
-        "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo"
+        "https://www.aljazeera.com/news/liveblog/2026/11/24/iran-war-live-iran-says-three-ships-catch-fire-after-hitting-hormuz-mines?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "COP31 Climate Summit Collapses Without Final Agreement Amid Deep Geopolitical Divisions",
-      "region": "Global / Australia",
+      "title": "Jensen Huang Reinstated as Nvidia CEO Amid Intense Political and Market Scrutiny",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "The UN COP31 climate talks concluded as the longest-ever session in the conference's history without reaching a final deal, following a total failure among member states to agree on mechanisms to fast-track global warming reversal. Co-hosting nation Australia attributed the historic breakdown directly to difficult geopolitical tensions and competing great power interests. Former international officials and delegates lamented that climate action has been severely sidelined by resurgent great power competition.",
+      "synthesis": "Jensen Huang has returned as CEO of Nvidia following significant market turbulence and national security debates. President Trump claimed credit for the move, drawing heavy criticism from foreign policy analysts and figures like NYC Mayor Zohran Mamdani over executive meddling in corporate governance and AI-reliant market stability. The development highlights escalating tensions over U.S.-China technology competition and regulatory oversight.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/cop31-what-next-after-un-climate-talks-collapse",
-        "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo"
+        "https://foreignpolicy.com/2026/11/23/nvidia-reinstates-jensen-huang-ceo-trump-board/",
+        "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
+        "https://www.aljazeera.com/economy/2026/11/23/what-nvidias-jensen-huangs-return-means-for-washington-and-wall-street?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "Intensified Russian Missile and Air Strikes Across Ukraine Result in Heavy Casualties",
-      "region": "Eastern Europe / Ukraine",
-      "threat_level": "CRITICAL",
-      "synthesis": "Russia launched a heavy barrage of missile and drone strikes across multiple Ukrainian regions, including the Kyiv area and Dymer, killing at least 15 people and injuring dozens. The bombardments follow explicit threats from Moscow of a 'painful' response to recent Ukrainian cross-border and maritime attacks. Emergency rescue teams scrambled to pull survivors from residential rubble, including a young child extracted hours after the strike.",
+      "title": "Ukraine Expands Long-Range Naval Drone Operations Against Russian Assets",
+      "region": "Eastern Europe / North Africa",
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian forces have extended their asymmetric naval campaign far beyond the Black Sea, successfully destroying a Russian corvette and striking cargo ships in the Mediterranean near Benghazi and in the Baltic Sea. Defense analysts are investigating whether clandestine motherships were utilized to launch sea drones over such unprecedented operational ranges. These strikes mark a significant evolution in Kyiv's ability to interdict Russian naval supply lines globally.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/death-toll-rises-after-deadly-russian-attacks-on-ukraine",
-        "https://www.bbc.co.uk/news/articles/cqdr15l32d3go"
+        "https://www.twz.com/sea/did-ukraine-use-a-mothership-to-launch-its-sea-drone-attack-on-russian-ships-in-benghazi",
+        "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase"
       ]
     },
     {
       "rank": 4,
-      "title": "Oxfam Report Alleges Israel's Gaza Operations Created a 'Toxic Wasteland'",
-      "region": "Middle East / Gaza",
+      "title": "U.S. Pledges $2 Billion Defense Loan Package for Philippine Military and Luzon Strait Development",
+      "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "A newly published report by UK-based charity Oxfam asserts that Israeli military operations have turned 99 percent of the Gaza Strip into a 'toxic wasteland' marked by severe environmental crimes and widespread chemical and structural contamination. The findings highlight existential public health and ecological crises across the enclave as displaced families attempt to return to widespread ruins in areas like southern Lebanon and Gaza.",
+      "synthesis": "During President Trump's visit to the Philippines for the ASEAN annual summit, the United States committed a $2 billion foreign military financing loan package. The funds are earmarked for Manila's military modernization and the strategic development of an airport facility in the Luzon Strait. The agreement underscores deepening U.S.-Philippine defense ties amid ongoing regional maritime disputes with Beijing.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/environmental-crimes-israel-blamed-for-toxic-pollution-in-99-of-gaza",
-        "https://www.bbc.co.uk/news/articles/c8r4gzzxvxl3o"
+        "https://news.usni.org/2026/11/23/u-s-commits-2b-defense-loan-for-philippine-military-luzon-strait-development"
       ]
     },
     {
       "rank": 5,
-      "title": "US Congressional Midterm Results Finalized as Democrats Secure Historic House Majority",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "Democrats officially clinched the largest House majority since 1992 after successfully flipping a closely watched seat in North Carolina, bringing their total to at least 258 seats compared to the Republican tally of 173. The congressional shift sets up a contentious legislative landscape for the remainder of the presidential term and draws intense comparisons to historic mid-term realignments and staff overhauls.",
+      "title": "Iraqi Security Forces Enter Kataib Hezbollah Stronghold in Jurf al Sakhar",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi security forces entered Jurf al Sakhar, a long-standing stronghold of the Iran-backed Kataib Hezbollah militia, following an investigation into illicit oil smuggling operations. The deployment of government forces and Popular Mobilization Forces brigades into the area tests Baghdad's capability to assert central authority over entrenched militia zones.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno",
-        "https://foreignpolicy.com/2026/11/22/reagan-chief-of-staff-change-midterms/"
+        "https://www.longwarjournal.org/archives/2026/11/iraqi-forces-enter-jurf-al-sakhar-militia-stronghold-as-pm-seeks-to-consolidate-power.php"
       ]
     },
     {
       "rank": 6,
-      "title": "US Carrier Strike Group Rotation Complete as USS Theodore Roosevelt Arrives in Middle East",
-      "region": "Middle East / CENTCOM",
-      "threat_level": "HIGH",
-      "synthesis": "The USS Theodore Roosevelt Carrier Strike Group officially arrived in the Middle East operating theater, relieving the USS George Washington. The rotation maintains heavy U.S. naval posture in the region amid heightened friction involving Iranian naval threats and regional maritime blockades.",
+      "title": "Tajikistan Officially Initiates Process of Leaving the International Criminal Court",
+      "region": "Central Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Dushanbe has announced its decision to withdraw from the International Criminal Court (ICC), joining a growing list of nations stepping back from the treaty body. The move reflects broader regional trends regarding sovereignty and international judicial oversight in Central Asia.",
       "source_urls": [
-        "https://www.twz.com/sea/theodore-roosevelt-strike-group-arrives-in-the-middle-east-relieving-uss-george-washington",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/23/iran-threatens-response-to-any-attack-amid-naval-blockade"
+        "https://thediplomat.com/2026/11/tajikistan-is-leaving-the-icc/"
       ]
     },
     {
       "rank": 7,
-      "title": "Mexican Authorities Arrest High-Profile Cartel Leader in Shootout",
-      "region": "Latin America / Mexico",
-      "threat_level": "HIGH",
-      "synthesis": "Fausto Isidro 'Chapo Isidro' Meza Flores, a major Mexican drug lord featured on the FBI's Ten Most Wanted Fugitives list and accused of extensive drug trafficking and torture, was captured by Mexican authorities following an intense armed shootout. The arrest marks a notable security milestone in bilateral U.S.-Mexican counter-narcotics efforts.",
+      "title": "Colombia Faces Escalating Insurgent Drone Attacks and Confronts Counter-Drone Technological Race",
+      "region": "Latin America",
+      "threat_level": "ELEVATED",
+      "synthesis": "Armed militant groups in Colombia have increasingly deployed weaponized drones against state infrastructure, culminating in a recent drone attack on a police base that injured civilians, including an infant. President De la Espriella's administration is stepping up security offensives while the military urgently pursues advanced counter-drone technologies to mitigate frontline aerial threats.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
+        "https://breakdef.com/colombia-races-for-counter-drone-tech-as-militant-groups-embrace-drones-as-frontline-weapons/",
+        "https://www.aljazeera.com/news/2026/11/23/drone-attack-on-colombia-police-base-injures-civilians-including-infant"
       ]
     },
     {
       "rank": 8,
-      "title": "Widespread Strikes Paralyse Belgian Transport and Public Infrastructure",
-      "region": "Western Europe / Belgium",
-      "threat_level": "MODERATE",
-      "synthesis": "A coordinated wave of general strikes brought widespread disruption to Belgium, forcing the cancellation of numerous flights and train services. The industrial action stems from fierce public pushback against government austerity measures and budget cuts proposed by the prime minister amidst broader European economic strains.",
+      "title": "U.S. Marines Join Finnish Navy in Narrow Waters 26-2 and NATO Baltic Sentry Exercises",
+      "region": "Baltic / Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Four dozen U.S. Reconnaissance Marines deployed to Finland to participate in the Finnish Navy's major autumn drill, Narrow Waters 26-2, alongside NATO’s enhanced Vigilant Activity Baltic Sentry operations. Running through early December, the exercises reinforce allied interoperability and regional deterrence along NATO’s northern flank.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cwdr155e2d05o"
+        "https://news.usni.org/2026/11/23/recon-marines-join-finnish-naval-exercise-baltic-nato-naval-drills"
       ]
     },
     {
       "rank": 9,
-      "title": "South Korean Education Minister Resigns Following AI Exam Cheating Scandal",
-      "region": "East Asia / South Korea",
-      "threat_level": "LOW",
-      "synthesis": "South Korean Education Minister Choi Kyo-jin tendered his resignation after emergency measures deployed to prevent advanced AI-assisted cheating during the hyper-competitive college entrance examinations resulted in systemic chaos and public outcry.",
+      "title": "European Union Proposes Sweeping New Russia Sanctions Targeting Crypto and Sports",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "The European Commission introduced a new sanctions package against Russia aimed at closing crypto-financing loopholes and banning Russian 'propaganda' within European sporting bodies. The proposed measures form part of ongoing efforts by Western allies to tighten economic and ideological pressure against Moscow.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
+        "https://www.aljazeera.com/news/2026/11/23/eu-plans-sports-ban-in-sweeping-new-russia-sanctions-proposal"
       ]
     },
     {
       "rank": 10,
-      "title": "Kenya and DR Congo Sign Bilateral Accord to Restore Diplomatic Ties",
-      "region": "East/Central Africa / Kenya / DR Congo",
-      "threat_level": "MODERATE",
-      "synthesis": "The governments of Kenya and the Democratic Republic of Congo formally agreed to restore normalized diplomatic relations following prolonged regional tensions over armed conflict and security accusations. Both leaderships committed to upholding state sovereignty and mutual non-interference.",
+      "title": "U.S. Air Force Annuls and Investigates Erroneously Posted $16 Billion Propulsion Contract",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The U.S. Air Force disclosed that a massive $16.1 billion propulsion contract notice was posted to procurement systems in error. Defense officials are reviewing internal publication protocols following the administrative mistake regarding the adaptive engine development pipeline.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmvg2qnn95vro"
+        "https://breakingdefense.com/2026/11/propulsion-mega-contract-posted-in-error-air-force-says/"
       ]
     }
   ],
@@ -201,45 +199,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261123-031",
-      "created_at": "2026-11-23T00:44:40.506060+00:00",
+      "forecast_id": "FC-20261124-034",
+      "created_at": "2026-11-24T00:47:46.555341+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-24",
+      "evaluation_date": "2026-11-25",
       "target_region": "Middle East",
-      "prediction": "Front-month Brent crude oil futures will trade at or above an intraday peak of $82.00 per barrel on November 24, 2026.",
-      "rationale": "Given observed tanker strikes in the Strait of Hormuz and explicit IRGC warnings, energy markets will price in acute physical transit risk across key Persian Gulf maritime channels. Elevated war risk insurance premiums and precautionary shipping diversions will exert upward pressure on front-month crude contracts during market sessions.",
-      "metric": "Intercontinental Exchange (ICE) market trading data, as verified by Bloomberg or Reuters, will confirm that Brent crude front-month futures reached an intraday high of at least $82.00 per barrel on November 24, 2026.",
-      "confidence_score": 0.65,
+      "prediction": "The United States Central Command will issue a formal operational advisory regarding commercial maritime routing safety in the Strait of Hormuz following recent naval mine detonations.",
+      "rationale": "Given the confirmed naval mine strikes on three oil tankers in the Strait of Hormuz on November 24, a formal U.S. military maritime warning is expected because CENTCOM routinely updates navigation advisories within 24-48 hours of critical chokepoint kinetic disruptions.",
+      "metric": "CENTCOM or MARAD will publish a verified navigational advisory regarding the Strait of Hormuz by 2026-11-25.",
+      "confidence_score": 0.3,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261123-032",
-      "created_at": "2026-11-23T00:44:40.506060+00:00",
+      "forecast_id": "FC-20261124-035",
+      "created_at": "2026-11-24T00:47:46.555341+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-24",
-      "target_region": "East Asia",
-      "prediction": "The South Korean KOSPI index will close with a daily loss of at least 0.50% on November 24, 2026, extending the ongoing tech-sector equity contraction.",
-      "rationale": "Given the 3 percent single-day tumble triggered by AI valuation fears on November 23, institutional investors will continue de-risking and unwinding leveraged positions in major semiconductor components like Samsung Electronics and SK Hynix. Momentum-driven selling in Asian tech-heavy indices historically persists over a consecutive multi-session window following initial large corrections.",
-      "metric": "Korea Exchange (KRX) official closing figures, as published by Reuters or Bloomberg, will confirm that the KOSPI index closes on November 24, 2026, down by at least 0.50% relative to its closing level on November 23, 2026.",
-      "confidence_score": 0.6,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261123-033",
-      "created_at": "2026-11-23T00:44:40.506060+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-24",
+      "evaluation_date": "2026-11-25",
       "target_region": "North America",
-      "prediction": "Major US election decision desks will officially project the winner in at least one of the four remaining uncalled US House of Representatives seats on November 24, 2026.",
-      "rationale": "Given that the post-midterm count has narrowed down to four uncalled districts and county election boards are finalizing outstanding provisional and cure ballots, statistical margins in at least one race will cross projection thresholds within the next 24-hour cycle. Historical tabulation curves show late-stage processing achieves mathematical certainty on trailing seats within days of broad national results.",
-      "metric": "The Associated Press, Decision Desk HQ, or CNN will formally project and publish a winner in at least one of the four remaining uncalled 2026 US House of Representatives races before 23:59 UTC on November 24, 2026.",
-      "confidence_score": 0.7,
+      "prediction": "Wall Street major stock indices will register significant intraday volatility exceeding 1.5% in tech-heavy sectors as markets digest Jensen Huang's reinstatement as Nvidia CEO.",
+      "rationale": "Given the intense public controversy and political polarization surrounding Jensen Huang's sudden return to Nvidia under Trump administration influence, market re-pricing and algorithmic volatility will occur because institutional investors are actively reassessing federal regulatory interference risks in the AI sector.",
+      "metric": "Reuters or Bloomberg will report intraday tech sector volatility exceeding 1.5% tied to Nvidia shares on 2026-11-25.",
+      "confidence_score": 0.35,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261124-036",
+      "created_at": "2026-11-24T00:47:46.555341+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-25",
+      "target_region": "Eastern Europe",
+      "prediction": "The Russian Ministry of Defense will release an official statement condemning recent Ukrainian uncrewed surface vessel operations in the Mediterranean and Baltic seas.",
+      "rationale": "Given the unprecedented Ukrainian sea drone strikes against Russian naval and cargo assets outside the Black Sea, official state rhetoric is expected because Moscow must address domestic and international perceptions of vulnerability regarding its extended supply lines.",
+      "metric": "TASS or RIA Novosti will publish an official Russian Ministry of Defense statement addressing the Mediterranean or Baltic attacks by 2026-11-25.",
+      "confidence_score": 0.35,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -247,9 +245,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 33.3,
-    "mean_brier_score": 0.2923,
-    "total_evaluated": 24,
+    "rolling_accuracy_pct": 29.6,
+    "mean_brier_score": 0.307,
+    "total_evaluated": 27,
     "evaluation_window": "90 days"
   }
 }

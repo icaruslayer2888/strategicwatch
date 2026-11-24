@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-23T18:48:44.195929+00:00",
-  "rolling_brier_score": 0.2923,
-  "accuracy_percentage": 33.3,
-  "total_evaluated": 24,
+  "last_updated": "2026-11-24T00:47:46.555341+00:00",
+  "rolling_brier_score": 0.307,
+  "accuracy_percentage": 29.6,
+  "total_evaluated": 27,
   "rules": [
     {
       "rule_id": "R-001",
@@ -22,14 +22,14 @@
       "rule_id": "R-003",
       "category": "1-Day Horizon Confidence Hard Ceiling",
       "rule": "Cap confidence at 0.35 for any 1-day horizon forecast that depends on bureaucratic, diplomatic, or operational readouts. Forecasting in the 0.50-0.65 range on 24-hour horizons generates severe Brier score penalties because the base rate of formalized same-day reporting is near zero.",
-      "learned_from": "FC-20261121-025 (conf=0.54), FC-20261121-026 (conf=0.53), FC-20261122-028 (conf=0.65), FC-20261122-029 (conf=0.65), FC-20261122-030 (conf=0.58): Repeated false-positive clustering on 24h horizons.",
+      "learned_from": "FC-20261121-025, FC-20261121-026, FC-20261122-028, FC-20261122-029, FC-20261122-030: Repeated false-positive clustering on 24h horizons.",
       "active": true
     },
     {
       "rule_id": "R-004",
       "category": "Official Agency Bulletin Verification Lag",
       "rule": "Never conflate the occurrence of a physical event with the immediate release and ingestion of official agency advisories or defense readouts (e.g., UKMTO, MARAD, Taiwan MND, AFP WestCom). When resolution strictly requires a named official agency bulletin within <=24-48 hours, cap confidence at 0.30.",
-      "learned_from": "FC-20261122-028 (Hormuz tanker fires occurred but UKMTO/MARAD alert missing), FC-20261122-029 (Taiwan MND PLA sortie count omitted), FC-20261122-030 (Philippine AFP WestCom radar readout omitted).",
+      "learned_from": "FC-20261122-028, FC-20261122-029, FC-20261122-030: Official operational advisories or summaries routinely omitted inside 24 hours.",
       "active": true
     },
     {
@@ -41,16 +41,9 @@
     },
     {
       "rule_id": "R-006",
-      "category": "Diplomatic vs. Kinetic Escalation Bias",
-      "rule": "Reduce confidence by 15-20% when forecasting kinetic military maneuvers based purely on diplomatic rhetoric, legal threats, or arms sale announcements without observable, multi-source force posture shifts.",
-      "learned_from": "FC-20261030-002: Overestimated link between US arms sales rhetoric and immediate PLA exercise execution.",
-      "active": true
-    },
-    {
-      "rule_id": "R-007",
-      "category": "Institutional Decision Lag",
-      "rule": "Multilateral bodies (e.g., NATO, EU) and sovereign legislatures operate on formal committee cycles. Policy decisions and structural resolutions require pre-scheduled dockets; discount confidence for decision windows under 30 days unless pre-scheduled publicly.",
-      "learned_from": "FC-20261103-002: NATO Arctic HQ decision deferred despite operational urgency.",
+      "category": "Short-Horizon Market & Electoral Precision Bias",
+      "rule": "Cap confidence at 0.35 for 1-day horizon forecasts predicting specific threshold triggers in financial markets (e.g., exact commodity prices, equity index drops) or definitive electoral milestones (e.g., final uncalled House seat projections), as high-volatility events rarely conform to precise same-day windows.",
+      "learned_from": "FC-20261123-031 ($82 Brent crude peak missed), FC-20261123-032 (KOSPI 0.5% drop missed), FC-20261123-033 (US House seat call projections missed).",
       "active": true
     }
   ]
