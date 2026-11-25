@@ -1,103 +1,96 @@
 {
-  "last_updated": "2026-11-25T00:51:24.096011+00:00",
+  "last_updated": "2026-11-25T06:59:10.830508+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Historic Shenzhen Summit Convenes U.S., China, and Russia",
+      "title": "Historic Shenzhen Summit Concludes with Three-Way Joint Statement",
       "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened for a high-profile summit in Shenzhen alongside the APEC meeting. The leaders issued a joint statement focusing on reforming the United Nations and boosting petroleum production and supply. The summit marks an unprecedented direct diplomatic engagement among the three major nuclear powers.",
+      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened for a landmark summit in Shenzhen on November 19 on the sidelines of the APEC meeting. The three leaders released a joint statement outlining four key points, including UN reform and agreements to boost the production and supply of refined petroleum products.",
       "source_urls": [
         "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit/",
-        "https://foreignpolicy.com/2026/11/24/china-xi-trump-shenzhen-putin-summit/",
-        "https://thediplomat.com/2026/11/can-the-china-russia-us-summit-turn-political-momentum-into-nuclear-risk-reduction/"
+        "https://foreignpolicy.com/2026/11/24/china-xi-trump-shenzhen-putin-summit/"
       ]
     },
     {
       "rank": 2,
-      "title": "Jensen Huang Returns to Nvidia Amid National Security and Geopolitical Scrutiny",
+      "title": "Jensen Huang Reinstated at Nvidia Amid Intense Geopolitical and Market Scrutiny",
       "region": "North America / Global",
-      "threat_level": "ELEVATED",
-      "synthesis": "Jensen Huang's reinstatement as CEO of Nvidia has roiled international markets and intensified national security debates regarding export controls and U.S.-China tech competition. Critics and foreign policy analysts argue the move exposes a dangerous gap in corporate governance and strategic oversight in the American AI sector. Meanwhile, observers note Beijing may leverage these disruptions to accelerate its domestic semiconductor and artificial intelligence capabilities.",
+      "threat_level": "HIGH",
+      "synthesis": "Jensen Huang has returned to his role leading Nvidia, touching off intense debate among U.S. and foreign policy analysts regarding corporate governance, national security, and technology export controls. Observers have characterized the leadership saga and its intersection with White House policy as a significant stress test for regulatory oversight of critical AI infrastructure.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/24/jensen-huang-nvidia-return-trump-xi-us-china-relations/",
         "https://foreignpolicy.com/2026/11/23/nvidia-reinstates-jensen-huang-ceo-trump-board/",
-        "https://thediplomat.com/2026/11/could-the-jensen-huang-scandal-help-chinas-ai-industry/"
+        "https://thediplomat.com/2026/11/why-nvidia-couldnt-quit-jensen-huang/"
       ]
     },
     {
       "rank": 3,
-      "title": "UK Imposes Fresh Sanctions on Myanmar Following ICJ Genocide Ruling",
+      "title": "UK Announces Fresh Sanctions on Myanmar Following ICJ Genocide Ruling",
       "region": "Southeast Asia",
       "threat_level": "MODERATE",
-      "synthesis": "In response to the International Court of Justice's landmark November 19 genocide ruling against Naypyidaw, the United Kingdom announced a new package of Myanmar sanctions. London stated its intention to work alongside international allies to maintain diplomatic pressure on the military junta. This contrasts with a largely muted regional response from ASEAN member states.",
+      "synthesis": "In response to the International Court of Justice ruling regarding the Rohingya, the United Kingdom announced a fresh package of sanctions against the Myanmar military junta. London stated it will work with international partners to ensure the judgment translates into meaningful action and sustained diplomatic pressure.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/",
-        "https://thediplomat.com/2026/11/how-asean-responded-to-the-icjs-myanmar-genocide-ruling/"
+        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/"
       ]
     },
     {
       "rank": 4,
-      "title": "European Union Advances Generational Financial Package for Ukraine",
-      "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Brussels is moving to finalize an additional 45 billion euro financial package for Kyiv utilizing frozen Russian assets. The measure underscores Europe's deepening commitment to sustaining Ukraine's defense and energy resilience as U.S. political backing experiences shifting domestic winds and potential delivery delays of critical air defense systems.",
+      "title": "White House Requests CR Funding Anomalies for Ford-Class Redesign and Battleship Program",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "An obtained White House Office of Management and Budget document reveals the Trump administration is pushing Congress to approve specific funding 'anomalies' in the upcoming continuing resolution. The requested exceptions include capital for major naval modernization efforts, specifically the Ford-class aircraft carrier redesign and the Trump-class battleship program.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/24/ukraine-patriot-missiles-trump-hegseth-delay-china-purge-chen-jining/",
-        "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/",
-        "https://warontherocks.com/while-shenzhen-talked-berlin-pulls-up-a-chair-europes-generational-bet-on-itself-and-ukraine/"
+        "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding"
       ]
     },
     {
       "rank": 5,
-      "title": "Iran Moves to Restructure Intelligence Ministry Amid Leadership Transition",
+      "title": "Philippine Forces Train to Secure Luzon Strait with Warships and BrahMos Batteries",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "The Philippine military has deployed warships and a coastal BrahMos missile battery to conduct maritime strike exercises aimed at securing the strategic Luzon Strait. The territorial defense drills are designed to reinforce Manila's deterrence posture in anticipation of potential Taiwan contingencies.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "European Union Prepares €45 Billion Support Package for Ukraine",
+      "region": "Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Brussels is moving to finalize an additional 45 billion euro financial support package for Kyiv this week. The EU's fiscal backstop comes as Washington pulls back from direct funding streams, highlighting Europe's growing role in underwriting Ukrainian state resilience and defense.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Iran Restructures Intelligence Ministry as Parliament Considers Supreme Leader Oversight Bills",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Eight months following the assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to restructure the Intelligence Ministry. The legislation aims to expand Supreme Leader Mojtaba Khamenei's direct oversight and tighten controls over foreign contacts as five contenders emerge to fill the vacant post.",
+      "synthesis": "Eight months following the assassination of Iran's intelligence minister, the Iranian parliament is advancing two bills to expand Supreme Leader Mojtaba Khamenei's direct authority over the Intelligence Ministry. Five candidates are currently vying for the ministerial post amid tightened oversight on foreign contacts.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
       ]
     },
     {
-      "rank": 6,
-      "title": "Israel Nears Government Formation Deadline as Ceasefire Violations Mount",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Israeli Prime Minister-designate Gadi Eisenkot indicated plans to announce the formation of a new government despite ongoing coalition negotiations. Concurrently, the Board of Peace acknowledged persistent obstacles in implementing the U.S.-backed ceasefire in Gaza, with Hamas and associated groups recording multiple violations between November 6 and 24 alongside intensified Israeli strikes.",
-      "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/eisenkot-nears-government-formation-deadline-hamas-and-other-groups-violate-ceasefire-20-times-nov-6-24.php"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "China Advances VLEO Satellite Constellation Plan to Challenge U.S. Space Dominance",
-      "region": "Global / Space",
-      "threat_level": "MODERATE",
-      "synthesis": "China is laying the groundwork for a major footprint in very low Earth orbit (VLEO)—the untapped regime below 320 kilometers—with plans to deploy over 2,200 satellites through 2030. Alongside the Qianfan constellation, Beijing's aggressive deployment timeline signals a concerted effort to erode traditional U.S. advantages in satellite communications and orbital surveillance.",
-      "source_urls": [
-        "https://warontherocks.com/cogs-of-war/chinas-growing-ambitions-in-very-low-earth-orbit-2/",
-        "https://thediplomat.com/2026/11/with-qianfan-china-has-its-answer-to-starlink/"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "Tajikistan Initiates Exit from International Criminal Court",
-      "region": "Central Asia",
-      "threat_level": "LOW",
-      "synthesis": "Dushanbe has officially initiated moves to withdraw from the International Criminal Court, adding to a growing list of states turning away from the tribunal. The move coincides with intensified regional diplomatic maneuvering, highlighted by back-to-back visits from a senior U.S. diplomat and Russian President Vladimir Putin.",
+      "title": "Iraqi Security Forces Enter Jurf al Sakhar Militia Stronghold",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi security forces entered the Jurf al Sakhar region—a long-standing stronghold of the Iran-backed Kataib Hezbollah militia—following an oil smuggling investigation. The deployment raises critical questions regarding Baghdad's capacity to establish full state control over entrenched militia zones.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/tajikistan-is-leaving-the-icc/",
-        "https://thediplomat.com/2026/11/in-tajikistan-the-us-pitches-while-russia-garrisons/"
+        "https://www.longwarjournal.org/archives/2026/11/iraqi-forces-enter-jurf-al-sakhar-militia-stronghold-as-pm-seeks-to-consolidate-power.php"
       ]
     },
     {
       "rank": 9,
-      "title": "Indonesia Nominates Cabinet Members for Vice-Presidential Vacancy",
-      "region": "Southeast Asia",
-      "threat_level": "LOW",
-      "synthesis": "Indonesian President Prabowo Subianto named Agriculture Minister Andi Amran Sulaiman and former Foreign Minister Sugiono as candidates to succeed Gibran Rakabuming Raka, who resigned from the vice-presidency on November 12. The selection process is a key political test for the ruling administration's legislative coalition stability.",
+      "title": "Reconnaissance Marines Deploy to Finland for Naval Exercise and Baltic Sentry Drills",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "Four dozen U.S. Reconnaissance Marines have arrived in Finland to participate in the Finnish Navy's 'Narrow Waters 26-2' exercise and NATO's enhanced Vigilant Activity Baltic Sentry. The drills, running through December 4, constitute Finland's primary autumn naval exercises.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/indonesias-prabowo-names-2-cabinet-members-as-vice-presidential-candidates/"
+        "https://news.usni.org/2026/11/23/recon-marines-join-finnish-naval-exercise-baltic-nato-naval-drills"
       ]
     },
     {
@@ -105,7 +98,7 @@
       "title": "Fiji Declares Nationwide Disaster Amid Severe El Niño Drought",
       "region": "Oceania",
       "threat_level": "MODERATE",
-      "synthesis": "Fiji declared a nationwide disaster due to an intense El Niño-induced drought, highlighting the severe climate resilience challenges facing Pacific island nations beyond the immediate threat of rising sea levels.",
+      "synthesis": "The government of Fiji has declared a nationwide disaster in response to an intensifying El Niño-induced drought. The declaration underscores the severe climate resilience challenges facing Pacific Island nations beyond the immediate threat of rising sea levels.",
       "source_urls": [
         "https://thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
       ]
