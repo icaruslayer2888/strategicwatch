@@ -1,109 +1,113 @@
 {
-  "last_updated": "2026-11-24T18:47:28.709353+00:00",
+  "last_updated": "2026-11-25T00:51:24.096011+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Three Oil Tankers Catch Fire After Striking Naval Mines in the Strait of Hormuz",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Iran's Revolutionary Guards reported that three oil tankers caught fire after striking naval mines in the Strait of Hormuz. The incident coincides with a sharp escalation in U.S. Treasury sanctions targeting Iranian 'shadow banking' networks and over two dozen related entities. The maritime security disruption threatens critical global energy transit corridors.",
+      "title": "Historic Shenzhen Summit Convenes U.S., China, and Russia",
+      "region": "East Asia",
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened for a high-profile summit in Shenzhen alongside the APEC meeting. The leaders issued a joint statement focusing on reforming the United Nations and boosting petroleum production and supply. The summit marks an unprecedented direct diplomatic engagement among the three major nuclear powers.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/24/iran-war-live-iran-says-three-ships-catch-fire-after-hitting-hormuz-mines?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss"
+        "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit/",
+        "https://foreignpolicy.com/2026/11/24/china-xi-trump-shenzhen-putin-summit/",
+        "https://thediplomat.com/2026/11/can-the-china-russia-us-summit-turn-political-momentum-into-nuclear-risk-reduction/"
       ]
     },
     {
       "rank": 2,
-      "title": "Jensen Huang Reinstated as Nvidia CEO Amid Intense Political and Market Scrutiny",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "Jensen Huang has returned as CEO of Nvidia following significant market turbulence and national security debates. President Trump claimed credit for the move, drawing heavy criticism from foreign policy analysts and figures like NYC Mayor Zohran Mamdani over executive meddling in corporate governance and AI-reliant market stability. The development highlights escalating tensions over U.S.-China technology competition and regulatory oversight.",
+      "title": "Jensen Huang Returns to Nvidia Amid National Security and Geopolitical Scrutiny",
+      "region": "North America / Global",
+      "threat_level": "ELEVATED",
+      "synthesis": "Jensen Huang's reinstatement as CEO of Nvidia has roiled international markets and intensified national security debates regarding export controls and U.S.-China tech competition. Critics and foreign policy analysts argue the move exposes a dangerous gap in corporate governance and strategic oversight in the American AI sector. Meanwhile, observers note Beijing may leverage these disruptions to accelerate its domestic semiconductor and artificial intelligence capabilities.",
       "source_urls": [
+        "https://foreignpolicy.com/2026/11/24/jensen-huang-nvidia-return-trump-xi-us-china-relations/",
         "https://foreignpolicy.com/2026/11/23/nvidia-reinstates-jensen-huang-ceo-trump-board/",
-        "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
-        "https://www.aljazeera.com/economy/2026/11/23/what-nvidias-jensen-huangs-return-means-for-washington-and-wall-street?traffic_source=rss"
+        "https://thediplomat.com/2026/11/could-the-jensen-huang-scandal-help-chinas-ai-industry/"
       ]
     },
     {
       "rank": 3,
-      "title": "Ukraine Expands Long-Range Naval Drone Operations Against Russian Assets",
-      "region": "Eastern Europe / North Africa",
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces have extended their asymmetric naval campaign far beyond the Black Sea, successfully destroying a Russian corvette and striking cargo ships in the Mediterranean near Benghazi and in the Baltic Sea. Defense analysts are investigating whether clandestine motherships were utilized to launch sea drones over such unprecedented operational ranges. These strikes mark a significant evolution in Kyiv's ability to interdict Russian naval supply lines globally.",
+      "title": "UK Imposes Fresh Sanctions on Myanmar Following ICJ Genocide Ruling",
+      "region": "Southeast Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "In response to the International Court of Justice's landmark November 19 genocide ruling against Naypyidaw, the United Kingdom announced a new package of Myanmar sanctions. London stated its intention to work alongside international allies to maintain diplomatic pressure on the military junta. This contrasts with a largely muted regional response from ASEAN member states.",
       "source_urls": [
-        "https://www.twz.com/sea/did-ukraine-use-a-mothership-to-launch-its-sea-drone-attack-on-russian-ships-in-benghazi",
-        "https://www.twz.com/sea/ukraines-campaign-against-russian-naval-assets-far-beyond-the-black-sea-enters-a-new-phase"
+        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/",
+        "https://thediplomat.com/2026/11/how-asean-responded-to-the-icjs-myanmar-genocide-ruling/"
       ]
     },
     {
       "rank": 4,
-      "title": "U.S. Pledges $2 Billion Defense Loan Package for Philippine Military and Luzon Strait Development",
-      "region": "Southeast Asia",
+      "title": "European Union Advances Generational Financial Package for Ukraine",
+      "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "During President Trump's visit to the Philippines for the ASEAN annual summit, the United States committed a $2 billion foreign military financing loan package. The funds are earmarked for Manila's military modernization and the strategic development of an airport facility in the Luzon Strait. The agreement underscores deepening U.S.-Philippine defense ties amid ongoing regional maritime disputes with Beijing.",
+      "synthesis": "Brussels is moving to finalize an additional 45 billion euro financial package for Kyiv utilizing frozen Russian assets. The measure underscores Europe's deepening commitment to sustaining Ukraine's defense and energy resilience as U.S. political backing experiences shifting domestic winds and potential delivery delays of critical air defense systems.",
       "source_urls": [
-        "https://news.usni.org/2026/11/23/u-s-commits-2b-defense-loan-for-philippine-military-luzon-strait-development"
+        "https://foreignpolicy.com/2026/11/24/ukraine-patriot-missiles-trump-hegseth-delay-china-purge-chen-jining/",
+        "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/",
+        "https://warontherocks.com/while-shenzhen-talked-berlin-pulls-up-a-chair-europes-generational-bet-on-itself-and-ukraine/"
       ]
     },
     {
       "rank": 5,
-      "title": "Iraqi Security Forces Enter Kataib Hezbollah Stronghold in Jurf al Sakhar",
+      "title": "Iran Moves to Restructure Intelligence Ministry Amid Leadership Transition",
       "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi security forces entered Jurf al Sakhar, a long-standing stronghold of the Iran-backed Kataib Hezbollah militia, following an investigation into illicit oil smuggling operations. The deployment of government forces and Popular Mobilization Forces brigades into the area tests Baghdad's capability to assert central authority over entrenched militia zones.",
+      "threat_level": "HIGH",
+      "synthesis": "Eight months following the assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to restructure the Intelligence Ministry. The legislation aims to expand Supreme Leader Mojtaba Khamenei's direct oversight and tighten controls over foreign contacts as five contenders emerge to fill the vacant post.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/iraqi-forces-enter-jurf-al-sakhar-militia-stronghold-as-pm-seeks-to-consolidate-power.php"
+        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
       ]
     },
     {
       "rank": 6,
-      "title": "Tajikistan Officially Initiates Process of Leaving the International Criminal Court",
-      "region": "Central Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "Dushanbe has announced its decision to withdraw from the International Criminal Court (ICC), joining a growing list of nations stepping back from the treaty body. The move reflects broader regional trends regarding sovereignty and international judicial oversight in Central Asia.",
+      "title": "Israel Nears Government Formation Deadline as Ceasefire Violations Mount",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Israeli Prime Minister-designate Gadi Eisenkot indicated plans to announce the formation of a new government despite ongoing coalition negotiations. Concurrently, the Board of Peace acknowledged persistent obstacles in implementing the U.S.-backed ceasefire in Gaza, with Hamas and associated groups recording multiple violations between November 6 and 24 alongside intensified Israeli strikes.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/tajikistan-is-leaving-the-icc/"
+        "https://www.longwarjournal.org/archives/2026/11/eisenkot-nears-government-formation-deadline-hamas-and-other-groups-violate-ceasefire-20-times-nov-6-24.php"
       ]
     },
     {
       "rank": 7,
-      "title": "Colombia Faces Escalating Insurgent Drone Attacks and Confronts Counter-Drone Technological Race",
-      "region": "Latin America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Armed militant groups in Colombia have increasingly deployed weaponized drones against state infrastructure, culminating in a recent drone attack on a police base that injured civilians, including an infant. President De la Espriella's administration is stepping up security offensives while the military urgently pursues advanced counter-drone technologies to mitigate frontline aerial threats.",
+      "title": "China Advances VLEO Satellite Constellation Plan to Challenge U.S. Space Dominance",
+      "region": "Global / Space",
+      "threat_level": "MODERATE",
+      "synthesis": "China is laying the groundwork for a major footprint in very low Earth orbit (VLEO)—the untapped regime below 320 kilometers—with plans to deploy over 2,200 satellites through 2030. Alongside the Qianfan constellation, Beijing's aggressive deployment timeline signals a concerted effort to erode traditional U.S. advantages in satellite communications and orbital surveillance.",
       "source_urls": [
-        "https://breakdef.com/colombia-races-for-counter-drone-tech-as-militant-groups-embrace-drones-as-frontline-weapons/",
-        "https://www.aljazeera.com/news/2026/11/23/drone-attack-on-colombia-police-base-injures-civilians-including-infant"
+        "https://warontherocks.com/cogs-of-war/chinas-growing-ambitions-in-very-low-earth-orbit-2/",
+        "https://thediplomat.com/2026/11/with-qianfan-china-has-its-answer-to-starlink/"
       ]
     },
     {
       "rank": 8,
-      "title": "U.S. Marines Join Finnish Navy in Narrow Waters 26-2 and NATO Baltic Sentry Exercises",
-      "region": "Baltic / Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Four dozen U.S. Reconnaissance Marines deployed to Finland to participate in the Finnish Navy's major autumn drill, Narrow Waters 26-2, alongside NATO’s enhanced Vigilant Activity Baltic Sentry operations. Running through early December, the exercises reinforce allied interoperability and regional deterrence along NATO’s northern flank.",
+      "title": "Tajikistan Initiates Exit from International Criminal Court",
+      "region": "Central Asia",
+      "threat_level": "LOW",
+      "synthesis": "Dushanbe has officially initiated moves to withdraw from the International Criminal Court, adding to a growing list of states turning away from the tribunal. The move coincides with intensified regional diplomatic maneuvering, highlighted by back-to-back visits from a senior U.S. diplomat and Russian President Vladimir Putin.",
       "source_urls": [
-        "https://news.usni.org/2026/11/23/recon-marines-join-finnish-naval-exercise-baltic-nato-naval-drills"
+        "https://thediplomat.com/2026/11/tajikistan-is-leaving-the-icc/",
+        "https://thediplomat.com/2026/11/in-tajikistan-the-us-pitches-while-russia-garrisons/"
       ]
     },
     {
       "rank": 9,
-      "title": "European Union Proposes Sweeping New Russia Sanctions Targeting Crypto and Sports",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "The European Commission introduced a new sanctions package against Russia aimed at closing crypto-financing loopholes and banning Russian 'propaganda' within European sporting bodies. The proposed measures form part of ongoing efforts by Western allies to tighten economic and ideological pressure against Moscow.",
+      "title": "Indonesia Nominates Cabinet Members for Vice-Presidential Vacancy",
+      "region": "Southeast Asia",
+      "threat_level": "LOW",
+      "synthesis": "Indonesian President Prabowo Subianto named Agriculture Minister Andi Amran Sulaiman and former Foreign Minister Sugiono as candidates to succeed Gibran Rakabuming Raka, who resigned from the vice-presidency on November 12. The selection process is a key political test for the ruling administration's legislative coalition stability.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/23/eu-plans-sports-ban-in-sweeping-new-russia-sanctions-proposal"
+        "https://thediplomat.com/2026/11/indonesias-prabowo-names-2-cabinet-members-as-vice-presidential-candidates/"
       ]
     },
     {
       "rank": 10,
-      "title": "U.S. Air Force Annuls and Investigates Erroneously Posted $16 Billion Propulsion Contract",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The U.S. Air Force disclosed that a massive $16.1 billion propulsion contract notice was posted to procurement systems in error. Defense officials are reviewing internal publication protocols following the administrative mistake regarding the adaptive engine development pipeline.",
+      "title": "Fiji Declares Nationwide Disaster Amid Severe El Niño Drought",
+      "region": "Oceania",
+      "threat_level": "MODERATE",
+      "synthesis": "Fiji declared a nationwide disaster due to an intense El Niño-induced drought, highlighting the severe climate resilience challenges facing Pacific island nations beyond the immediate threat of rising sea levels.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/propulsion-mega-contract-posted-in-error-air-force-says/"
+        "https://thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
       ]
     }
   ],
@@ -199,45 +203,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261124-034",
-      "created_at": "2026-11-24T00:47:46.555341+00:00",
+      "forecast_id": "FC-20261125-037",
+      "created_at": "2026-11-25T00:51:24.096011+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-25",
+      "evaluation_date": "2026-11-26",
       "target_region": "Middle East",
-      "prediction": "The United States Central Command will issue a formal operational advisory regarding commercial maritime routing safety in the Strait of Hormuz following recent naval mine detonations.",
-      "rationale": "Given the confirmed naval mine strikes on three oil tankers in the Strait of Hormuz on November 24, a formal U.S. military maritime warning is expected because CENTCOM routinely updates navigation advisories within 24-48 hours of critical chokepoint kinetic disruptions.",
-      "metric": "CENTCOM or MARAD will publish a verified navigational advisory regarding the Strait of Hormuz by 2026-11-25.",
-      "confidence_score": 0.3,
+      "prediction": "The Israeli Prime Minister-designate will not formally publish a finalized coalition cabinet lineup during the 24-hour evaluation window ending November 26, 2026.",
+      "rationale": "Given ongoing coalition deadlock and complex negotiations reported as of November 25, an immediate resolution is expected because political clearance and ministerial distribution require protracted bargaining cycles exceeding single-day intervals.",
+      "metric": "Reuters or AP will confirm the official submission of a finalized Israeli government coalition to President Isaac Herzog by 2026-11-26.",
+      "confidence_score": 0.25,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261124-035",
-      "created_at": "2026-11-24T00:47:46.555341+00:00",
+      "forecast_id": "FC-20261125-038",
+      "created_at": "2026-11-25T00:51:24.096011+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-25",
-      "target_region": "North America",
-      "prediction": "Wall Street major stock indices will register significant intraday volatility exceeding 1.5% in tech-heavy sectors as markets digest Jensen Huang's reinstatement as Nvidia CEO.",
-      "rationale": "Given the intense public controversy and political polarization surrounding Jensen Huang's sudden return to Nvidia under Trump administration influence, market re-pricing and algorithmic volatility will occur because institutional investors are actively reassessing federal regulatory interference risks in the AI sector.",
-      "metric": "Reuters or Bloomberg will report intraday tech sector volatility exceeding 1.5% tied to Nvidia shares on 2026-11-25.",
-      "confidence_score": 0.35,
+      "evaluation_date": "2026-11-26",
+      "target_region": "East Asia",
+      "prediction": "The Japanese Ministry of Foreign Affairs will not issue any formal ministerial-level statement addressing the trilateral Shenzhen communique within 24 hours.",
+      "rationale": "Given normal bureaucratic latency following complex trilateral summits involving rival powers, official state rejections or diplomatic readouts routinely observe a 48-72 hour administrative pause.",
+      "metric": "Japan's Ministry of Foreign Affairs official website or Reuters will publish a formal reaction to the Shenzhen summit terms by 2026-11-26.",
+      "confidence_score": 0.25,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261124-036",
-      "created_at": "2026-11-24T00:47:46.555341+00:00",
+      "forecast_id": "FC-20261125-039",
+      "created_at": "2026-11-25T00:51:24.096011+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-25",
-      "target_region": "Eastern Europe",
-      "prediction": "The Russian Ministry of Defense will release an official statement condemning recent Ukrainian uncrewed surface vessel operations in the Mediterranean and Baltic seas.",
-      "rationale": "Given the unprecedented Ukrainian sea drone strikes against Russian naval and cargo assets outside the Black Sea, official state rhetoric is expected because Moscow must address domestic and international perceptions of vulnerability regarding its extended supply lines.",
-      "metric": "TASS or RIA Novosti will publish an official Russian Ministry of Defense statement addressing the Mediterranean or Baltic attacks by 2026-11-25.",
-      "confidence_score": 0.35,
+      "evaluation_date": "2026-11-26",
+      "target_region": "Europe",
+      "prediction": "The European Commission will not formally execute the final disbursement authorization for the 45 billion euro Ukrainian financial package within the 24-hour window.",
+      "rationale": "Given that multilateral financial finalizations involve extensive bureaucratic and legal vetting across member states, formal administrative sign-offs typically require multi-day procedural reviews.",
+      "metric": "Financial Times or Bloomberg will report the official European Commission signing of the Ukraine funding package by 2026-11-26.",
+      "confidence_score": 0.25,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -245,9 +249,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 29.6,
-    "mean_brier_score": 0.307,
-    "total_evaluated": 27,
+    "rolling_accuracy_pct": 36.7,
+    "mean_brier_score": 0.2874,
+    "total_evaluated": 30,
     "evaluation_window": "90 days"
   }
 }

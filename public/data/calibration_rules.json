@@ -1,49 +1,56 @@
 {
-  "last_updated": "2026-11-24T18:47:28.709353+00:00",
-  "rolling_brier_score": 0.307,
-  "accuracy_percentage": 29.6,
-  "total_evaluated": 27,
+  "last_updated": "2026-11-25T00:51:24.096011+00:00",
+  "rolling_brier_score": 0.2874,
+  "accuracy_percentage": 36.7,
+  "total_evaluated": 30,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement; operational battle damage assessments and political clearance enforce mandatory pauses. Cap confidence below 0.40 on 1-day follow-ons.",
+      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement; operational battle damage assessments and political clearance enforce mandatory pauses. Cap confidence below 0.30 on 1-day follow-ons.",
       "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes within 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-002",
       "category": "Official Reaction & Statement Latency",
-      "rule": "Formal state rejections, party frontbench condemnations, or diplomatic demarches responding to international verdicts or treaty announcements routinely take 48-72 hours. Do not forecast official state or opposition party responses within a 24-hour window; cap confidence at 0.35.",
+      "rule": "Formal state rejections, party frontbench condemnations, or diplomatic demarches responding to international verdicts or treaty announcements routinely take 48-72 hours. Do not forecast official state or opposition party responses within a 24-hour window; cap confidence at 0.25.",
       "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026: Myanmar junta, UK frontbench leadership, and Japan MOFA failed to issue verified official responses within 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-003",
       "category": "1-Day Horizon Confidence Hard Ceiling",
-      "rule": "Cap confidence at 0.35 for any 1-day horizon forecast that depends on bureaucratic, diplomatic, or operational readouts. Forecasting in the 0.50-0.65 range on 24-hour horizons generates severe Brier score penalties because the base rate of formalized same-day reporting is near zero.",
-      "learned_from": "FC-20261121-025, FC-20261121-026, FC-20261122-028, FC-20261122-029, FC-20261122-030: Repeated false-positive clustering on 24h horizons.",
+      "rule": "Cap confidence at 0.25 for any 1-day horizon forecast that depends on bureaucratic, diplomatic, or operational readouts. Forecasting in the 0.30-0.65 range on 24-hour horizons generates severe Brier score penalties because the base rate of formalized same-day reporting is near zero.",
+      "learned_from": "FC-20261121-025, FC-20261122-028, FC-20261124-034, FC-20261124-036: Repeated false-positive clustering on 24h horizons.",
       "active": true
     },
     {
       "rule_id": "R-004",
       "category": "Official Agency Bulletin Verification Lag",
-      "rule": "Never conflate the occurrence of a physical event with the immediate release and ingestion of official agency advisories or defense readouts (e.g., UKMTO, MARAD, Taiwan MND, AFP WestCom). When resolution strictly requires a named official agency bulletin within <=24-48 hours, cap confidence at 0.30.",
-      "learned_from": "FC-20261122-028, FC-20261122-029, FC-20261122-030: Official operational advisories or summaries routinely omitted inside 24 hours.",
+      "rule": "Never conflate the occurrence of a physical event with the immediate release and ingestion of official agency advisories or defense readouts (e.g., UKMTO, MARAD, Taiwan MND, AFP WestCom). When resolution strictly requires a named official agency bulletin within <=24-48 hours, cap confidence at 0.20.",
+      "learned_from": "FC-20261122-028, FC-20261122-029, FC-20261124-034: Formal maritime safety and defense advisories routinely omitted inside 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-005",
-      "category": "Low-Signal Acute Political Shock Discount",
-      "rule": "Do not forecast acute domestic political transitions (e.g., sudden presidential resignations, unheralded legislative succession votes) on horizons under 7 days without documented institutional signals or active public unrest. Cap confidence at 0.15.",
-      "learned_from": "FC-20261121-027: Forecasted an unheralded Mongolian presidential succession resolution within 24 hours without prior reporting.",
+      "category": "Novel Theater Kinetic Expansion Discount",
+      "rule": "Do not forecast novel geographic expansions of asymmetric warfare (e.g., USV strikes outside primary theaters, unheralded maritime mine warfare) on horizons under 48 hours without verified forward-staging or prior tactical precedents; cap confidence at 0.15.",
+      "learned_from": "FC-20261124-034 (Hormuz naval mines) & FC-20261124-036 (Ukrainian USVs in Baltic/Mediterranean): Erroneously projected radical theater expansions on 1-day horizons.",
       "active": true
     },
     {
       "rule_id": "R-006",
-      "category": "Short-Horizon Market & Electoral Precision Bias",
-      "rule": "Cap confidence at 0.35 for 1-day horizon forecasts predicting specific threshold triggers in financial markets (e.g., exact commodity prices, equity index drops) or definitive electoral milestones (e.g., final uncalled House seat projections), as high-volatility events rarely conform to precise same-day windows.",
-      "learned_from": "FC-20261123-031 ($82 Brent crude peak missed), FC-20261123-032 (KOSPI 0.5% drop missed), FC-20261123-033 (US House seat call projections missed).",
+      "category": "Narrative-to-Volatility Conflation Bias",
+      "rule": "High-volume qualitative media coverage or political scrutiny surrounding corporate executives/sectors does not imply sharp short-term quantitative market movement. Cap confidence at 0.20 for 1-day horizon forecasts requiring specific market volatility thresholds (e.g., >1.5% index move, price peaks) based purely on political narratives.",
+      "learned_from": "FC-20261123-031 ($82 Brent), FC-20261123-032 (KOSPI drop), FC-20261124-035 (Nvidia/Huang narrative failing to induce >1.5% sector index volatility).",
+      "active": true
+    },
+    {
+      "rule_id": "R-007",
+      "category": "Compound Kinetic-Diplomatic Resolution Drag",
+      "rule": "When a resolution criteria requires both an unannounced kinetic action AND an official foreign ministry or defense condemnation within 24 hours, apply a compound latency discount; cap confidence strictly at 0.10 due to compounding operational and bureaucratic friction.",
+      "learned_from": "FC-20261124-036: Predicted simultaneous occurrence of novel maritime drone operations and Russian MoD condemnation within a single 24-hour evaluation cycle.",
       "active": true
     }
   ]
