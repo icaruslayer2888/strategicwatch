@@ -1,109 +1,106 @@
 {
-  "last_updated": "2026-11-26T12:59:33.869031+00:00",
+  "last_updated": "2026-11-26T18:45:32.032072+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "The Shenzhen Summit Concludes with Trilateral Declarations",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened for a historic summit in Shenzhen on November 19 alongside APEC proceedings. The leaders issued a joint statement outlining four key areas of cooperation, including United Nations reform and expanding refined petroleum supply chains. However, anticipated bilateral AI talks between U.S. and Chinese officials did not materialize, underscoring ongoing frictions beneath the diplomatic engagement.",
-      "source_urls": [
-        "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit/",
-        "https://foreignpolicy.com/2026/11/25/shenzhen-summit-trump-xi-putin-nuclear/",
-        "https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/"
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Trump Administration Unveils Section 301 Tariffs on 14 Economies",
-      "region": "Global",
+      "region": "Global / United States",
       "threat_level": "HIGH",
-      "synthesis": "The Trump administration announced a broad package of proposed tariffs targeting 14 major economies, spanning key trading partners from China and India to the European Union. The move signals a renewed escalation in Washington's protectionist trade posture, directly challenging established multilateral frameworks and triggering swift anxiety across international markets. Policymakers in Brussels and other capitals are currently assessing retaliatory options.",
+      "synthesis": "The Trump administration has formally introduced proposed tariffs targeting 14 major economies, ranging from China and the European Union to India. This aggressive trade maneuver signals a renewed protectionist push, immediately exacerbating transatlantic trade tensions and prompting retaliatory and defensive policy reviews in Brussels and other capitals.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
       ]
     },
     {
-      "rank": 3,
-      "title": "Jensen Huang Reinstated at Nvidia Following High-Level Intervention",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Jensen Huang has returned to Nvidia in a surprise development involving administration-level intervention in the U.S. technology sector. Analysts have highlighted the move as exposing significant vulnerabilities and a lack of formalized corporate governance structures within critical AI infrastructure giants. The reinstatement has simultaneously intensified debate among China hawks regarding the efficacy of existing export controls.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
-        "https://foreignpolicy.com/2026/11/25/nvidia-jensen-huang-china-trump-chips-peace/",
-        "https://thediplomat.com/2026/11/why-nvidia-couldnt-quit-jensen-huang/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "EU Advances Finalization of €45 Billion Support Package for Ukraine",
-      "region": "Europe",
+      "rank": 2,
+      "title": "Taiwan Completes Tuo Chiang-class Missile Corvette Delivery",
+      "region": "East Asia / Taiwan Strait",
       "threat_level": "HIGH",
-      "synthesis": "Amid growing concerns over a potential U.S. withdrawal from active financial underwriting under the Trump administration, the European Union is moving to finalize an additional 45 billion euro funding package for Kyiv. Utilizing frozen Russian assets and independent European budgetary mechanisms, Brussels aims to bridge the impending defense and economic gap. This step represents a major escalation in Europe's strategic autonomy efforts regarding Ukraine.",
+      "synthesis": "The Republic of China Navy officially took command of the 12th and final Tuo Chiang-class catamaran missile corvette, ROCS Bao Jiang, on November 19. Delivered by Lungteh Shipbuilding, the completion of this decade-long acquisition program significantly bolsters Taipei's asymmetric maritime strike capabilities against Beijing's expanding naval fleet.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/"
+        "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
       ]
     },
     {
-      "rank": 5,
-      "title": "CENTCOM Praises Syrian Anti-Smuggling Operations as De-mining Talks Explored",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Syrian authorities intercepted substantial quantities of weapons destined for Lebanon and seized hundreds of millions of Captagon pills, prompting official recognition from U.S. Central Command. Simultaneously, Washington is exploring a multinational initiative to train Syrian forces in demining operations. This outreach points to potential, limited expansions of security coordination with Damascus.",
+      "rank": 3,
+      "title": "CENTCOM Praises Syrian Anti-Smuggling Operations",
+      "region": "Middle East / Syria",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. Central Command has publicly recognized Syrian authorities for intercepting large-scale shipments of weapons destined for Lebanon and seizing hundreds of millions of Captagon pills. Simultaneously, Washington is exploring multinational initiatives to train Syrian forces in demining, pointing toward nascent security cooperation with Damascus.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
       ]
     },
     {
-      "rank": 6,
-      "title": "Nepali Prime Minister Balendra Shah Concludes Successful New Delhi Visit",
-      "region": "South Asia",
+      "rank": 4,
+      "title": "White House Seeks CR Anomaly Funding for Ford-Class Redesign and Battleships",
+      "region": "North America / United States",
       "threat_level": "MODERATE",
-      "synthesis": "Nepal's newly installed Prime Minister Balendra Shah completed his maiden foreign trip to India, securing crucial commitments from New Delhi for post-disaster flood reconstruction aid and a new air-entry route via Bhairahawa. The successful diplomatic engagement underscores India's enduring regional sway amidst geopolitical competition in the Himalayas. Attention now turns to the implementation capacity of Kathmandu's administration.",
+      "synthesis": "The White House Office of Management and Budget has compiled a list of funding 'anomalies' for inclusion in the upcoming continuing resolution. The package prioritizes major naval procurement initiatives, including funding for the Trump-class battleship concept and a redesign of the Ford-class aircraft carrier.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Nepal Prime Minister Balendra Shah Secures India Infrastructure Commitments",
+      "region": "South Asia / Nepal / India",
+      "threat_level": "LOW",
+      "synthesis": "Newly established Nepali Prime Minister Balendra Shah concluded a successful diplomatic visit to New Delhi, securing Indian support for post-disaster flood reconstruction aid and a critical new air-entry route via Bhairahawa in Western Nepal. The visit underscores New Delhi's enduring regional sway amidst shifting Himalayan geopolitics.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
-        "https://thediplomat.com/2026/11/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/"
+        "https://thediplomat.com/2026/11/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Jensen Huang's Return to Nvidia Sparks White House and Tech Governance Scrutiny",
+      "region": "United States / Global",
+      "threat_level": "ELEVATED",
+      "synthesis": "The reinstatement of Jensen Huang at Nvidia following extraordinary federal intervention has triggered intense domestic and international debate regarding corporate governance, export controls, and executive overreach. Analysts note the move highlights the unique dependence of U.S. AI development on individual entrepreneurial leadership compared to state-directed models in China.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
+        "https://thediplomat.com/2026/11/why-nvidia-couldnt-quit-jensen-huang/"
       ]
     },
     {
       "rank": 7,
-      "title": "Iran Moves to Restructure Intelligence Ministry Amid Succession and Oversight Debates",
-      "region": "Middle East",
+      "title": "Iran Advances Intelligence Ministry Restructuring Amid Leadership Contests",
+      "region": "Middle East / Iran",
       "threat_level": "HIGH",
-      "synthesis": "Eight months following the targeted assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to restructure the ministry. The legislation seeks to expand Supreme Leader Mojtaba Khamenei's direct control and tighten oversight on foreign contacts. Five primary contenders have emerged to fill the vacant ministerial seat from various factions of the regime's security apparatus.",
+      "synthesis": "Eight months following the assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to expand Supreme Leader Mojtaba Khamenei's direct control over the ministry. Five primary contenders with deep security ties have emerged to fill the vacant ministerial post as Tehran tightens oversight on foreign contacts.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-lead-it.php"
+        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
       ]
     },
     {
       "rank": 8,
-      "title": "Bangladesh Faces Multi-Front Domestic Unrest and Labor Strikes",
-      "region": "South Asia",
+      "title": "Bangladesh Intertwined With Domestic Multi-Front Unrest and Exile Protests",
+      "region": "South Asia / Bangladesh",
       "threat_level": "HIGH",
-      "synthesis": "The interim government in Bangladesh is grappling with escalating civil unrest as garment factory workers stage widespread strikes. Compounding the security environment, Awami League activists have launched protests following the government's refusal to issue former Prime Minister Sheikh Hasina a passport. The intersecting crises threaten to strain the state's internal security apparatus.",
+      "synthesis": "The interim government in Dhaka is facing compounded civil unrest, featuring persistent garment factory worker strikes alongside mobilized Awami League protests condemning authorities' refusal to issue a passport to former Prime Minister Sheikh Hasina. The convergence of labor strife and partisan agitation threatens ongoing political stabilization efforts.",
       "source_urls": [
         "https://thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
       ]
     },
     {
       "rank": 9,
-      "title": "Fiji Declares Nationwide Disaster as El Niño Drought Deepens",
-      "region": "Oceania",
+      "title": "GAO Releases Critical Report on Persistent Pentagon Munitions Shortages",
+      "region": "North America / United States",
       "threat_level": "MODERATE",
-      "synthesis": "The Fijian government has declared a nationwide state of disaster in response to severe drought conditions driven by the El Niño weather pattern. The crisis highlights severe climate resilience vulnerabilities across Pacific Island nations that extend beyond the traditional focus on rising sea levels. The emergency measures highlight strains on domestic agricultural output and water security.",
+      "synthesis": "The Government Accountability Office submitted a formal report to the House Armed Services Committee highlighting persistent readiness deficiencies in Department of Defense munitions stockpiles. The audit calls for urgent, structured leadership and overhauled planning frameworks to address critical supply vulnerabilities in bombs, missiles, and torpedoes.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
+        "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages"
       ]
     },
     {
       "rank": 10,
-      "title": "Eisenkot Nears Israeli Government Formation Deadline Amid Persistent Gaza Ceasefire Violations",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Israeli Prime Minister-designate Gadi Eisenkot indicated plans to announce his new government coalition next week despite ongoing negotiations deadlock. In the Gaza theater, the U.S.-backed ceasefire agreement faces severe strain, with monitoring bodies recording numerous violations by Hamas and other militant factions between November 6 and 24. Concurrently, the Israeli military has intensified targeted strikes against senior Hamas military figures.",
+      "title": "Ukraine Fights a Shadow Proxy War in African Theaters",
+      "region": "Eastern Europe / Africa",
+      "threat_level": "ELEVATED",
+      "synthesis": "Investigative reporting highlights the expanding geographic footprint of the Russia-Ukraine conflict into the African continent, notably through proxy engagements and maritime supply interdictions such as ship attacks near Libya. The development illustrates the mutation of regional conflicts into decentralized global contestations.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/eisenkot-nears-government-formation-deadline-hamas-and-other-groups-violate-ceasefire-20-times-nov-6-24.php"
+        "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/"
       ]
     }
   ],
