@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-26T00:50:45.478306+00:00",
+  "last_updated": "2026-11-26T06:58:56.977552+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Trump, Xi, and Putin Hold Historic Shenzhen Summit",
+      "title": "The Historic Shenzhen Summit Convenes Trump, Xi, and Putin",
       "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened in Shenzhen on the sidelines of the APEC gathering for an unprecedented trilateral meeting. The three leaders released a four-point final statement pledging to reform the United Nations, increase refined petroleum product supply, and pursue future talks on reducing nuclear risks. Despite the symbolic summit, diplomatic observers noted that substantial agreements on arms control and critical security architecture remain distant.",
+      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened in Shenzhen on November 19 during the APEC meetings for a high-level trilateral summit. The leaders issued a four-point final statement touching on United Nations reform and increasing the production and supply of refined petroleum products. The meeting underscored shifting great-power dynamics and raised questions regarding global security alignments and nuclear risk management.",
       "source_urls": [
         "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit/",
         "https://foreignpolicy.com/2026/11/25/shenzhen-summit-trump-xi-putin-nuclear/",
@@ -15,97 +15,98 @@
     },
     {
       "rank": 2,
-      "title": "US Proposes Expansive Section 301 Tariffs Targeting 14 Major Economies",
-      "region": "North America",
+      "title": "Trump Administration Unveils Sweeping Section 301 Tariffs on 14 Economies",
+      "region": "Global",
       "threat_level": "HIGH",
-      "synthesis": "The Trump administration unveiled a sweeping package of proposed tariffs under Section 301 targeting 14 key trade partners, including China and the European Union. The move escalates bilateral trade tensions and threatens to disrupt established global supply chains across critical industrial sectors. Affected international trading partners and export-dependent allies are assessing retaliatory measures as Washington signals a return to aggressive trade unilateralism.",
+      "synthesis": "The Trump administration has introduced a new round of proposed tariffs targeting 14 major economies, ranging from China and the European Union to India. The aggressive trade measures signal an escalation in protectionist policies and are expected to strain transatlantic and transpacific commercial relationships. Observers note the broad scope of the new duties as a cornerstone of the administration's renewed economic nationalism.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
       ]
     },
     {
       "rank": 3,
-      "title": "European Union Moves to Finalize €45 Billion Ukraine Loan Package",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Brussels advanced steps to finalize an additional 45 billion euro funding facility for Ukraine backed by proceeds from frozen Russian sovereign assets. European policymakers are accelerating the deployment of autonomous financial backing for Kyiv amid mounting signals that U.S. financial and security assistance will decrease under the incoming administration. The mechanism aims to sustain Ukraine's state budget and defense purchases heading into 2027 without relying on Washington.",
+      "title": "Jensen Huang Returns to Nvidia Following High-Profile Intervention",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Jensen Huang has made a surprising return to helm Nvidia following an unprecedented intervention and pardon process by the Trump administration. The development has ignited intense debate over corporate governance, regulatory oversight, and the intersection of big tech and state power. Analysts suggest the move highlights vulnerabilities and power imbalances within global semiconductor supply chains.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/"
+        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
+        "https://foreignpolicy.com/2026/11/24/jensen-huang-nvidia-return-trump-xi-us-china-relations/",
+        "https://foreignpolicy.com/2026/11/24/jensen-huang-return-tech-ai-industry-trump-us-corporate-oversight/"
       ]
     },
     {
       "rank": 4,
-      "title": "Trump Grants Presidential Pardon and Reinstates Jensen Huang at Nvidia",
-      "region": "North America",
+      "title": "European Union Prepares €45 Billion Financial Package to Backfill Ukraine Support",
+      "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "In an extraordinary executive intervention into the private technology sector, President Donald Trump facilitated the return of Jensen Huang as CEO of Nvidia following a presidential pardon. The decision intervenes directly in an ongoing national security and export control controversy over advanced AI semiconductor shipments to China. The move has triggered intense domestic debate regarding executive overreach and the enforceability of U.S. dual-use microelectronics export restrictions.",
+      "synthesis": "Amid growing signals of U.S. disengagement and pressure from Washington for a swift, Kremlin-friendly peace deal, European Union leadership is moving to finalize an additional 45 billion euro aid package for Kyiv. The funds, drawn partly from discussions around frozen Russian assets, reflect Brussels' determination to sustain Ukraine's war effort. Meanwhile, reports indicate ongoing delays in U.S. Patriot missile deliveries managed by Defense Secretary Pete Hegseth.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
-        "https://foreignpolicy.com/2026/11/25/don-t-let-china-hawks-exploit-the-nvidia-scandal/",
-        "https://foreignpolicy.com/2026/11/24/why-nvidia-couldnt-quit-jensen-huang/"
+        "https://foreignpolicy.com/2026/11/25/trump-putin-ukraine-russia-peace-deal-corruption-kushner-witkoff/",
+        "https://foreignpolicy.com/2026/11/24/ukraine-patriot-missiles-trump-hegseth-delay-china-purge-chen-jining/",
+        "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/"
       ]
     },
     {
       "rank": 5,
-      "title": "Pentagon Delays Patriot Air Defense Missile Shipments to Ukraine",
-      "region": "Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "U.S. Defense Secretary Pete Hegseth has placed a hold on scheduled deliveries of Patriot air defense interceptors to Ukraine, raising acute operational concerns in Kyiv. The freeze comes as Russian forces sustain long-range drone and missile barrages against Ukrainian energy and military infrastructure. Ukrainian defense officials warn that withholding critical interceptors exposes urban population centers and strategic logistics nodes to intensified aerial bombardment.",
+      "title": "CENTCOM Praises Syrian Authorities for Counter-Smuggling Interceptions",
+      "region": "Middle East",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. Central Command has publicly recognized Syrian security forces for intercepting hundreds of millions of Captagon pills and weapons shipments destined for Lebanon. Washington is reportedly exploring a multinational initiative to train Syrian forces in demining operations. The cooperative moves point to a potential, highly calibrated expansion of security coordination between Damascus and U.S. elements.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/24/ukraine-patriot-missiles-trump-hegseth-delay-china-purge-chen-jining/"
+        "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
       ]
     },
     {
       "rank": 6,
-      "title": "Ukrainian Special Operations Expand Proxy Engagements in Africa",
-      "region": "Africa",
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian special operations forces have intensified asymmetric shadow warfare against Russian state-linked entities and Africa Corps logistics across Africa, including operations in Libya and Sudan. Kyiv has increasingly targeted Russian maritime supply networks and mercenary forward bases to contest Moscow's power projection outside Europe. This tactical expansion marks a deliberate widening of the Russia-Ukraine conflict into a global confrontation across secondary theaters.",
+      "title": "Nepali Prime Minister Balendra Shah Secures Strategic Commitments in New Delhi",
+      "region": "South Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Newly elevated Nepali Prime Minister Balendra Shah has concluded his successful inaugural foreign visit to India, meeting with Prime Minister Narendra Modi. Shah secured New Delhi's formal support for post-disaster flood reconstruction aid and a vital new air-entry route via Bhairahawa in Western Nepal. The visit underscores India's enduring regional economic and diplomatic leverage.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/"
+        "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
+        "https://foreignpolicy.com/2026/11/25/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/",
+        "https://foreignpolicy.com/2026/11/25/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/"
       ]
     },
     {
       "rank": 7,
-      "title": "United Kingdom Enacts Fresh Sanctions on Myanmar Military Regime",
-      "region": "Southeast Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "The British government announced targeted sanctions against Myanmar military figures and affiliated commercial entities following the International Court of Justice ruling regarding the Rohingya genocide. London affirmed its intention to coordinate with international partners to elevate economic and diplomatic pressure on the ruling State Administration Council. The junta continues to look toward diplomatic shifts in Washington while confronting severe international legal and financial isolation.",
+      "title": "Iran Moves to Restructure Intelligence Ministry Following Leadership Vacancy",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Eight months after the targeted assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to restructure the ministry. The legislation seeks to expand Supreme Leader Mojtaba Khamenei's direct control and tighten oversight over foreign contacts. Five candidates with deep security ties are currently competing for the vacant ministerial post.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/",
-        "https://foreignpolicy.com/2026/11/25/icj-myanmar-genocide-rohingya-trump/"
+        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
       ]
     },
     {
       "rank": 8,
-      "title": "Bangladesh Confronts Dual Crisis of Garment Worker Strikes and Political Unrest",
+      "title": "Bangladesh Faces Multi-Front Civil Unrest and Economic Disruption",
       "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "Bangladesh's interim government is contending with widespread unrest on multiple fronts as garment factory employees launch rolling strikes across industrial manufacturing corridors. Concurrently, pro-Awami League demonstrators have mobilized street protests condemning the interim authority's refusal to issue a passport to ousted Prime Minister Sheikh Hasina. The convergence of industrial labor stoppages and organized political agitation poses severe stabilization challenges for law enforcement.",
+      "synthesis": "The Bangladeshi government is grappling with intensifying domestic instability, driven by ongoing garment factory worker strikes and protests led by Awami League activists. Demonstrators are fiercely contesting the administration's refusal to issue a passport to former leader Sheikh Hasina. The convergence of labor strikes and political agitation presents a severe test for state authority.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
+        "https://www.thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
       ]
     },
     {
       "rank": 9,
-      "title": "Nepali Prime Minister Balendra Shah Solidifies Strategic Infrastructure Agreements in India",
-      "region": "South Asia",
+      "title": "Fiji Declares Nationwide State of Disaster Amid Severe El Niño Drought",
+      "region": "Oceania",
       "threat_level": "MODERATE",
-      "synthesis": "Nepali Prime Minister Balendra Shah concluded his first official foreign visit to New Delhi, securing Indian financial commitments for post-disaster flood reconstruction. The bilateral talks also achieved critical clearance for an international air-entry corridor via Bhairahawa in Western Nepal, enhancing regional connectivity. The high-profile engagement reinforces New Delhi's regional influence as Kathmandu seeks to balance geopolitical ties with India and China.",
+      "synthesis": "The government of Fiji has formally declared a nationwide disaster in response to an acute El Niño-driven drought. The emergency highlights severe climate resilience vulnerabilities extending beyond traditional concerns over rising sea levels. The water and agricultural crisis threatens food security across the island nation.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/",
-        "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
-        "https://thediplomat.com/2026/11/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/"
+        "https://www.thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
       ]
     },
     {
       "rank": 10,
-      "title": "Fiji Declares Nationwide Natural Disaster Amid Severe El Niño Drought",
-      "region": "Oceania",
+      "title": "Secretary Hegseth Implements AI-Assisted Wargaming Mandate at Naval War College",
+      "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "The Government of Fiji declared a nationwide state of natural disaster in response to prolonged drought conditions exacerbated by an acute El Niño weather pattern. The emergency declaration highlights mounting vulnerabilities in potable water supplies, agricultural yields, and public health across rural maritime islands. Regional disaster management authorities have initiated nationwide resource rationing as emergency water distribution operations expand.",
+      "synthesis": "U.S. Secretary of Defense Pete Hegseth announced at the Naval War College that competitive, AI-assisted wargaming and high-stress decision-forcing scenarios will become standard metrics for measuring military strategic judgment among senior officers. The directive aims to institutionalize technological acceleration and rigorous decision-making benchmarks across the armed forces. The policy follows recent Pentagon initiatives to compress bureaucratic timelines for defense innovation.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
+        "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment/"
       ]
     }
   ],
