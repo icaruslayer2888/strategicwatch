@@ -1,104 +1,109 @@
 {
-  "last_updated": "2026-11-25T18:41:25.679503+00:00",
+  "last_updated": "2026-11-26T00:50:45.478306+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Historic Shenzhen Summit Concludes with Three-Way Joint Statement",
+      "title": "Trump, Xi, and Putin Hold Historic Shenzhen Summit",
       "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened for a landmark summit in Shenzhen on November 19 on the sidelines of the APEC meeting. The three leaders released a joint statement outlining four key points, including UN reform and agreements to boost the production and supply of refined petroleum products.",
+      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened in Shenzhen on the sidelines of the APEC gathering for an unprecedented trilateral meeting. The three leaders released a four-point final statement pledging to reform the United Nations, increase refined petroleum product supply, and pursue future talks on reducing nuclear risks. Despite the symbolic summit, diplomatic observers noted that substantial agreements on arms control and critical security architecture remain distant.",
       "source_urls": [
         "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit/",
+        "https://foreignpolicy.com/2026/11/25/shenzhen-summit-trump-xi-putin-nuclear/",
         "https://foreignpolicy.com/2026/11/24/china-xi-trump-shenzhen-putin-summit/"
       ]
     },
     {
       "rank": 2,
-      "title": "Jensen Huang Reinstated at Nvidia Amid Intense Geopolitical and Market Scrutiny",
-      "region": "North America / Global",
+      "title": "US Proposes Expansive Section 301 Tariffs Targeting 14 Major Economies",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "Jensen Huang has returned to his role leading Nvidia, touching off intense debate among U.S. and foreign policy analysts regarding corporate governance, national security, and technology export controls. Observers have characterized the leadership saga and its intersection with White House policy as a significant stress test for regulatory oversight of critical AI infrastructure.",
+      "synthesis": "The Trump administration unveiled a sweeping package of proposed tariffs under Section 301 targeting 14 key trade partners, including China and the European Union. The move escalates bilateral trade tensions and threatens to disrupt established global supply chains across critical industrial sectors. Affected international trading partners and export-dependent allies are assessing retaliatory measures as Washington signals a return to aggressive trade unilateralism.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/23/nvidia-reinstates-jensen-huang-ceo-trump-board/",
-        "https://thediplomat.com/2026/11/why-nvidia-couldnt-quit-jensen-huang/"
+        "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
       ]
     },
     {
       "rank": 3,
-      "title": "UK Announces Fresh Sanctions on Myanmar Following ICJ Genocide Ruling",
-      "region": "Southeast Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "In response to the International Court of Justice ruling regarding the Rohingya, the United Kingdom announced a fresh package of sanctions against the Myanmar military junta. London stated it will work with international partners to ensure the judgment translates into meaningful action and sustained diplomatic pressure.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "White House Requests CR Funding Anomalies for Ford-Class Redesign and Battleship Program",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "An obtained White House Office of Management and Budget document reveals the Trump administration is pushing Congress to approve specific funding 'anomalies' in the upcoming continuing resolution. The requested exceptions include capital for major naval modernization efforts, specifically the Ford-class aircraft carrier redesign and the Trump-class battleship program.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Philippine Forces Train to Secure Luzon Strait with Warships and BrahMos Batteries",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "The Philippine military has deployed warships and a coastal BrahMos missile battery to conduct maritime strike exercises aimed at securing the strategic Luzon Strait. The territorial defense drills are designed to reinforce Manila's deterrence posture in anticipation of potential Taiwan contingencies.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/24/philippine-forces-train-to-secure-luzon-strait-with-warships-brahmos-missiles"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "European Union Prepares €45 Billion Support Package for Ukraine",
+      "title": "European Union Moves to Finalize €45 Billion Ukraine Loan Package",
       "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Brussels is moving to finalize an additional 45 billion euro financial support package for Kyiv this week. The EU's fiscal backstop comes as Washington pulls back from direct funding streams, highlighting Europe's growing role in underwriting Ukrainian state resilience and defense.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Brussels advanced steps to finalize an additional 45 billion euro funding facility for Ukraine backed by proceeds from frozen Russian sovereign assets. European policymakers are accelerating the deployment of autonomous financial backing for Kyiv amid mounting signals that U.S. financial and security assistance will decrease under the incoming administration. The mechanism aims to sustain Ukraine's state budget and defense purchases heading into 2027 without relying on Washington.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/"
       ]
     },
     {
-      "rank": 7,
-      "title": "Iran Restructures Intelligence Ministry as Parliament Considers Supreme Leader Oversight Bills",
-      "region": "Middle East",
+      "rank": 4,
+      "title": "Trump Grants Presidential Pardon and Reinstates Jensen Huang at Nvidia",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "Eight months following the assassination of Iran's intelligence minister, the Iranian parliament is advancing two bills to expand Supreme Leader Mojtaba Khamenei's direct authority over the Intelligence Ministry. Five candidates are currently vying for the ministerial post amid tightened oversight on foreign contacts.",
+      "synthesis": "In an extraordinary executive intervention into the private technology sector, President Donald Trump facilitated the return of Jensen Huang as CEO of Nvidia following a presidential pardon. The decision intervenes directly in an ongoing national security and export control controversy over advanced AI semiconductor shipments to China. The move has triggered intense domestic debate regarding executive overreach and the enforceability of U.S. dual-use microelectronics export restrictions.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
+        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
+        "https://foreignpolicy.com/2026/11/25/don-t-let-china-hawks-exploit-the-nvidia-scandal/",
+        "https://foreignpolicy.com/2026/11/24/why-nvidia-couldnt-quit-jensen-huang/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Pentagon Delays Patriot Air Defense Missile Shipments to Ukraine",
+      "region": "Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "U.S. Defense Secretary Pete Hegseth has placed a hold on scheduled deliveries of Patriot air defense interceptors to Ukraine, raising acute operational concerns in Kyiv. The freeze comes as Russian forces sustain long-range drone and missile barrages against Ukrainian energy and military infrastructure. Ukrainian defense officials warn that withholding critical interceptors exposes urban population centers and strategic logistics nodes to intensified aerial bombardment.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/24/ukraine-patriot-missiles-trump-hegseth-delay-china-purge-chen-jining/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Ukrainian Special Operations Expand Proxy Engagements in Africa",
+      "region": "Africa",
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian special operations forces have intensified asymmetric shadow warfare against Russian state-linked entities and Africa Corps logistics across Africa, including operations in Libya and Sudan. Kyiv has increasingly targeted Russian maritime supply networks and mercenary forward bases to contest Moscow's power projection outside Europe. This tactical expansion marks a deliberate widening of the Russia-Ukraine conflict into a global confrontation across secondary theaters.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "United Kingdom Enacts Fresh Sanctions on Myanmar Military Regime",
+      "region": "Southeast Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "The British government announced targeted sanctions against Myanmar military figures and affiliated commercial entities following the International Court of Justice ruling regarding the Rohingya genocide. London affirmed its intention to coordinate with international partners to elevate economic and diplomatic pressure on the ruling State Administration Council. The junta continues to look toward diplomatic shifts in Washington while confronting severe international legal and financial isolation.",
+      "source_urls": [
+        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/",
+        "https://foreignpolicy.com/2026/11/25/icj-myanmar-genocide-rohingya-trump/"
       ]
     },
     {
       "rank": 8,
-      "title": "Iraqi Security Forces Enter Jurf al Sakhar Militia Stronghold",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi security forces entered the Jurf al Sakhar region—a long-standing stronghold of the Iran-backed Kataib Hezbollah militia—following an oil smuggling investigation. The deployment raises critical questions regarding Baghdad's capacity to establish full state control over entrenched militia zones.",
+      "title": "Bangladesh Confronts Dual Crisis of Garment Worker Strikes and Political Unrest",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Bangladesh's interim government is contending with widespread unrest on multiple fronts as garment factory employees launch rolling strikes across industrial manufacturing corridors. Concurrently, pro-Awami League demonstrators have mobilized street protests condemning the interim authority's refusal to issue a passport to ousted Prime Minister Sheikh Hasina. The convergence of industrial labor stoppages and organized political agitation poses severe stabilization challenges for law enforcement.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/iraqi-forces-enter-jurf-al-sakhar-militia-stronghold-as-pm-seeks-to-consolidate-power.php"
+        "https://thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
       ]
     },
     {
       "rank": 9,
-      "title": "Reconnaissance Marines Deploy to Finland for Naval Exercise and Baltic Sentry Drills",
-      "region": "Europe",
+      "title": "Nepali Prime Minister Balendra Shah Solidifies Strategic Infrastructure Agreements in India",
+      "region": "South Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Four dozen U.S. Reconnaissance Marines have arrived in Finland to participate in the Finnish Navy's 'Narrow Waters 26-2' exercise and NATO's enhanced Vigilant Activity Baltic Sentry. The drills, running through December 4, constitute Finland's primary autumn naval exercises.",
+      "synthesis": "Nepali Prime Minister Balendra Shah concluded his first official foreign visit to New Delhi, securing Indian financial commitments for post-disaster flood reconstruction. The bilateral talks also achieved critical clearance for an international air-entry corridor via Bhairahawa in Western Nepal, enhancing regional connectivity. The high-profile engagement reinforces New Delhi's regional influence as Kathmandu seeks to balance geopolitical ties with India and China.",
       "source_urls": [
-        "https://news.usni.org/2026/11/23/recon-marines-join-finnish-naval-exercise-baltic-nato-naval-drills"
+        "https://thediplomat.com/2026/11/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/",
+        "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
+        "https://thediplomat.com/2026/11/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/"
       ]
     },
     {
       "rank": 10,
-      "title": "Fiji Declares Nationwide Disaster Amid Severe El Niño Drought",
+      "title": "Fiji Declares Nationwide Natural Disaster Amid Severe El Niño Drought",
       "region": "Oceania",
       "threat_level": "MODERATE",
-      "synthesis": "The government of Fiji has declared a nationwide disaster in response to an intensifying El Niño-induced drought. The declaration underscores the severe climate resilience challenges facing Pacific Island nations beyond the immediate threat of rising sea levels.",
+      "synthesis": "The Government of Fiji declared a nationwide state of natural disaster in response to prolonged drought conditions exacerbated by an acute El Niño weather pattern. The emergency declaration highlights mounting vulnerabilities in potable water supplies, agricultural yields, and public health across rural maritime islands. Regional disaster management authorities have initiated nationwide resource rationing as emergency water distribution operations expand.",
       "source_urls": [
         "https://thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
       ]
@@ -196,45 +201,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261125-037",
-      "created_at": "2026-11-25T00:51:24.096011+00:00",
+      "forecast_id": "FC-20261126-040",
+      "created_at": "2026-11-26T00:50:45.478306+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-26",
-      "target_region": "Middle East",
-      "prediction": "The Israeli Prime Minister-designate will not formally publish a finalized coalition cabinet lineup during the 24-hour evaluation window ending November 26, 2026.",
-      "rationale": "Given ongoing coalition deadlock and complex negotiations reported as of November 25, an immediate resolution is expected because political clearance and ministerial distribution require protracted bargaining cycles exceeding single-day intervals.",
-      "metric": "Reuters or AP will confirm the official submission of a finalized Israeli government coalition to President Isaac Herzog by 2026-11-26.",
-      "confidence_score": 0.25,
+      "evaluation_date": "2026-11-27",
+      "target_region": "South Asia",
+      "prediction": "Garment manufacturing workers and organized labor groups will stage demonstrations and factory pickets across the industrial zones of Gazipur and Ashulia in Bangladesh on November 27, causing localized transport disruptions or temporary production shutdowns.",
+      "rationale": "Given persistent labor grievances over unpaid allowances compounded by overlapping opposition protests from Awami League supporters, factory floor strikes are expected to continue because interim government conciliation talks have not finalized an immediate settlement across all major garment manufacturing hubs.",
+      "metric": "Reuters, Agence France-Presse (AFP), or The Daily Star (Bangladesh) will report active garment worker strikes, road blockades, or factory operational suspensions in Gazipur or Ashulia on 2026-11-27.",
+      "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261125-038",
-      "created_at": "2026-11-25T00:51:24.096011+00:00",
+      "forecast_id": "FC-20261126-041",
+      "created_at": "2026-11-26T00:50:45.478306+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-26",
-      "target_region": "East Asia",
-      "prediction": "The Japanese Ministry of Foreign Affairs will not issue any formal ministerial-level statement addressing the trilateral Shenzhen communique within 24 hours.",
-      "rationale": "Given normal bureaucratic latency following complex trilateral summits involving rival powers, official state rejections or diplomatic readouts routinely observe a 48-72 hour administrative pause.",
-      "metric": "Japan's Ministry of Foreign Affairs official website or Reuters will publish a formal reaction to the Shenzhen summit terms by 2026-11-26.",
-      "confidence_score": 0.25,
+      "evaluation_date": "2026-11-27",
+      "target_region": "Oceania",
+      "prediction": "Emergency relief teams and municipal water authorities will conduct mobile water carting and scheduled water distributions to residential communities in Fiji's Western or Northern Divisions on November 27.",
+      "rationale": "Given the formal declaration of a nationwide disaster due to prolonged El Niño drought conditions, municipal and disaster authorities are expected to mobilize trucked water deliveries because major surface reservoirs and rainwater reserves across the Western and Northern Divisions remain critically depleted.",
+      "metric": "The Fiji Times, Fiji Sun, or Fiji Broadcasting Corporation (FBC) News will confirm active water carting operations or emergency water deliveries in Fiji's Western or Northern Divisions on 2026-11-27.",
+      "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261125-039",
-      "created_at": "2026-11-25T00:51:24.096011+00:00",
+      "forecast_id": "FC-20261126-042",
+      "created_at": "2026-11-26T00:50:45.478306+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-26",
-      "target_region": "Europe",
-      "prediction": "The European Commission will not formally execute the final disbursement authorization for the 45 billion euro Ukrainian financial package within the 24-hour window.",
-      "rationale": "Given that multilateral financial finalizations involve extensive bureaucratic and legal vetting across member states, formal administrative sign-offs typically require multi-day procedural reviews.",
-      "metric": "Financial Times or Bloomberg will report the official European Commission signing of the Ukraine funding package by 2026-11-26.",
-      "confidence_score": 0.25,
+      "evaluation_date": "2026-11-27",
+      "target_region": "Red Sea / Horn of Africa",
+      "prediction": "Major global ocean carriers will maintain vessel diversions away from the southern Red Sea, routing Asia-Europe linehaul container ships around the Cape of Good Hope on November 27.",
+      "rationale": "Given escalating maritime security risks and expanding proxy conflicts documented along the Red Sea littoral, commercial container lines are expected to continue bypassing the Bab el-Mandeb strait because naval escort operations and regional instability have failed to reduce marine war-risk insurance premiums to commercially viable levels.",
+      "metric": "TradeWinds, Lloyd's List, or Reuters will report that leading container lines (including Maersk, CMA CGM, or Hapag-Lloyd) continue routing their primary Asia-Europe container services via the Cape of Good Hope rather than the Suez Canal on 2026-11-27.",
+      "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -242,9 +247,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 36.7,
-    "mean_brier_score": 0.2874,
-    "total_evaluated": 30,
+    "rolling_accuracy_pct": 33.3,
+    "mean_brier_score": 0.3125,
+    "total_evaluated": 33,
     "evaluation_window": "90 days"
   }
 }

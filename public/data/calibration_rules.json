@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-25T18:41:25.679503+00:00",
-  "rolling_brier_score": 0.2874,
-  "accuracy_percentage": 36.7,
-  "total_evaluated": 30,
+  "last_updated": "2026-11-26T00:50:45.478306+00:00",
+  "rolling_brier_score": 0.3125,
+  "accuracy_percentage": 33.3,
+  "total_evaluated": 33,
   "rules": [
     {
       "rule_id": "R-001",
@@ -15,7 +15,7 @@
       "rule_id": "R-002",
       "category": "Official Reaction & Statement Latency",
       "rule": "Formal state rejections, party frontbench condemnations, or diplomatic demarches responding to international verdicts or treaty announcements routinely take 48-72 hours. Do not forecast official state or opposition party responses within a 24-hour window; cap confidence at 0.25.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026: Myanmar junta, UK frontbench leadership, and Japan MOFA failed to issue verified official responses within 24 hours.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026, FC-20261125-038: Myanmar junta, UK frontbench leadership, Japan MOFA, and similar bodies failed to issue verified official responses within 24 hours.",
       "active": true
     },
     {
@@ -27,9 +27,9 @@
     },
     {
       "rule_id": "R-004",
-      "category": "Official Agency Bulletin Verification Lag",
-      "rule": "Never conflate the occurrence of a physical event with the immediate release and ingestion of official agency advisories or defense readouts (e.g., UKMTO, MARAD, Taiwan MND, AFP WestCom). When resolution strictly requires a named official agency bulletin within <=24-48 hours, cap confidence at 0.20.",
-      "learned_from": "FC-20261122-028, FC-20261122-029, FC-20261124-034: Formal maritime safety and defense advisories routinely omitted inside 24 hours.",
+      "category": "Official Agency Bulletin & Executive Finalization Lag",
+      "rule": "Never conflate analytical speculation or pending political processes with the immediate execution or publication of official documents (e.g., cabinet submissions, funding disbursements, maritime advisories). When resolution requires formal government or institutional publication within <=24 hours, cap confidence at 0.20.",
+      "learned_from": "FC-20261122-028, FC-20261125-037 (cabinet lineups), and FC-20261125-039 (EU funding disbursements) failed due to standard bureaucratic lags.",
       "active": true
     },
     {
