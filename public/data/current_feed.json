@@ -1,112 +1,109 @@
 {
-  "last_updated": "2026-11-26T06:58:56.977552+00:00",
+  "last_updated": "2026-11-26T12:59:33.869031+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "The Historic Shenzhen Summit Convenes Trump, Xi, and Putin",
+      "title": "The Shenzhen Summit Concludes with Trilateral Declarations",
       "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened in Shenzhen on November 19 during the APEC meetings for a high-level trilateral summit. The leaders issued a four-point final statement touching on United Nations reform and increasing the production and supply of refined petroleum products. The meeting underscored shifting great-power dynamics and raised questions regarding global security alignments and nuclear risk management.",
+      "synthesis": "U.S. President Donald Trump, Chinese General Secretary Xi Jinping, and Russian President Vladimir Putin convened for a historic summit in Shenzhen on November 19 alongside APEC proceedings. The leaders issued a joint statement outlining four key areas of cooperation, including United Nations reform and expanding refined petroleum supply chains. However, anticipated bilateral AI talks between U.S. and Chinese officials did not materialize, underscoring ongoing frictions beneath the diplomatic engagement.",
       "source_urls": [
         "https://warontherocks.com/winners-and-losers-from-the-shenzhen-summit/",
         "https://foreignpolicy.com/2026/11/25/shenzhen-summit-trump-xi-putin-nuclear/",
-        "https://foreignpolicy.com/2026/11/24/china-xi-trump-shenzhen-putin-summit/"
+        "https://thediplomat.com/2026/11/what-happened-to-the-china-us-ai-talks/"
       ]
     },
     {
       "rank": 2,
-      "title": "Trump Administration Unveils Sweeping Section 301 Tariffs on 14 Economies",
+      "title": "Trump Administration Unveils Section 301 Tariffs on 14 Economies",
       "region": "Global",
       "threat_level": "HIGH",
-      "synthesis": "The Trump administration has introduced a new round of proposed tariffs targeting 14 major economies, ranging from China and the European Union to India. The aggressive trade measures signal an escalation in protectionist policies and are expected to strain transatlantic and transpacific commercial relationships. Observers note the broad scope of the new duties as a cornerstone of the administration's renewed economic nationalism.",
+      "synthesis": "The Trump administration announced a broad package of proposed tariffs targeting 14 major economies, spanning key trading partners from China and India to the European Union. The move signals a renewed escalation in Washington's protectionist trade posture, directly challenging established multilateral frameworks and triggering swift anxiety across international markets. Policymakers in Brussels and other capitals are currently assessing retaliatory options.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
       ]
     },
     {
       "rank": 3,
-      "title": "Jensen Huang Returns to Nvidia Following High-Profile Intervention",
+      "title": "Jensen Huang Reinstated at Nvidia Following High-Level Intervention",
       "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "Jensen Huang has made a surprising return to helm Nvidia following an unprecedented intervention and pardon process by the Trump administration. The development has ignited intense debate over corporate governance, regulatory oversight, and the intersection of big tech and state power. Analysts suggest the move highlights vulnerabilities and power imbalances within global semiconductor supply chains.",
+      "synthesis": "Jensen Huang has returned to Nvidia in a surprise development involving administration-level intervention in the U.S. technology sector. Analysts have highlighted the move as exposing significant vulnerabilities and a lack of formalized corporate governance structures within critical AI infrastructure giants. The reinstatement has simultaneously intensified debate among China hawks regarding the efficacy of existing export controls.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
-        "https://foreignpolicy.com/2026/11/24/jensen-huang-nvidia-return-trump-xi-us-china-relations/",
-        "https://foreignpolicy.com/2026/11/24/jensen-huang-return-tech-ai-industry-trump-us-corporate-oversight/"
+        "https://foreignpolicy.com/2026/11/25/nvidia-jensen-huang-china-trump-chips-peace/",
+        "https://thediplomat.com/2026/11/why-nvidia-couldnt-quit-jensen-huang/"
       ]
     },
     {
       "rank": 4,
-      "title": "European Union Prepares €45 Billion Financial Package to Backfill Ukraine Support",
+      "title": "EU Advances Finalization of €45 Billion Support Package for Ukraine",
       "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "Amid growing signals of U.S. disengagement and pressure from Washington for a swift, Kremlin-friendly peace deal, European Union leadership is moving to finalize an additional 45 billion euro aid package for Kyiv. The funds, drawn partly from discussions around frozen Russian assets, reflect Brussels' determination to sustain Ukraine's war effort. Meanwhile, reports indicate ongoing delays in U.S. Patriot missile deliveries managed by Defense Secretary Pete Hegseth.",
+      "synthesis": "Amid growing concerns over a potential U.S. withdrawal from active financial underwriting under the Trump administration, the European Union is moving to finalize an additional 45 billion euro funding package for Kyiv. Utilizing frozen Russian assets and independent European budgetary mechanisms, Brussels aims to bridge the impending defense and economic gap. This step represents a major escalation in Europe's strategic autonomy efforts regarding Ukraine.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/trump-putin-ukraine-russia-peace-deal-corruption-kushner-witkoff/",
-        "https://foreignpolicy.com/2026/11/24/ukraine-patriot-missiles-trump-hegseth-delay-china-purge-chen-jining/",
         "https://foreignpolicy.com/2026/11/24/ukraine-russia-war-frozen-assets-funding-trump/"
       ]
     },
     {
       "rank": 5,
-      "title": "CENTCOM Praises Syrian Authorities for Counter-Smuggling Interceptions",
+      "title": "CENTCOM Praises Syrian Anti-Smuggling Operations as De-mining Talks Explored",
       "region": "Middle East",
-      "threat_level": "MODERATE",
-      "synthesis": "U.S. Central Command has publicly recognized Syrian security forces for intercepting hundreds of millions of Captagon pills and weapons shipments destined for Lebanon. Washington is reportedly exploring a multinational initiative to train Syrian forces in demining operations. The cooperative moves point to a potential, highly calibrated expansion of security coordination between Damascus and U.S. elements.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Syrian authorities intercepted substantial quantities of weapons destined for Lebanon and seized hundreds of millions of Captagon pills, prompting official recognition from U.S. Central Command. Simultaneously, Washington is exploring a multinational initiative to train Syrian forces in demining operations. This outreach points to potential, limited expansions of security coordination with Damascus.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
       ]
     },
     {
       "rank": 6,
-      "title": "Nepali Prime Minister Balendra Shah Secures Strategic Commitments in New Delhi",
+      "title": "Nepali Prime Minister Balendra Shah Concludes Successful New Delhi Visit",
       "region": "South Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Newly elevated Nepali Prime Minister Balendra Shah has concluded his successful inaugural foreign visit to India, meeting with Prime Minister Narendra Modi. Shah secured New Delhi's formal support for post-disaster flood reconstruction aid and a vital new air-entry route via Bhairahawa in Western Nepal. The visit underscores India's enduring regional economic and diplomatic leverage.",
+      "synthesis": "Nepal's newly installed Prime Minister Balendra Shah completed his maiden foreign trip to India, securing crucial commitments from New Delhi for post-disaster flood reconstruction aid and a new air-entry route via Bhairahawa. The successful diplomatic engagement underscores India's enduring regional sway amidst geopolitical competition in the Himalayas. Attention now turns to the implementation capacity of Kathmandu's administration.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
-        "https://foreignpolicy.com/2026/11/25/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/",
-        "https://foreignpolicy.com/2026/11/25/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/"
+        "https://thediplomat.com/2026/11/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/"
       ]
     },
     {
       "rank": 7,
-      "title": "Iran Moves to Restructure Intelligence Ministry Following Leadership Vacancy",
+      "title": "Iran Moves to Restructure Intelligence Ministry Amid Succession and Oversight Debates",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Eight months after the targeted assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to restructure the ministry. The legislation seeks to expand Supreme Leader Mojtaba Khamenei's direct control and tighten oversight over foreign contacts. Five candidates with deep security ties are currently competing for the vacant ministerial post.",
+      "synthesis": "Eight months following the targeted assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to restructure the ministry. The legislation seeks to expand Supreme Leader Mojtaba Khamenei's direct control and tighten oversight on foreign contacts. Five primary contenders have emerged to fill the vacant ministerial seat from various factions of the regime's security apparatus.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
+        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-lead-it.php"
       ]
     },
     {
       "rank": 8,
-      "title": "Bangladesh Faces Multi-Front Civil Unrest and Economic Disruption",
+      "title": "Bangladesh Faces Multi-Front Domestic Unrest and Labor Strikes",
       "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "The Bangladeshi government is grappling with intensifying domestic instability, driven by ongoing garment factory worker strikes and protests led by Awami League activists. Demonstrators are fiercely contesting the administration's refusal to issue a passport to former leader Sheikh Hasina. The convergence of labor strikes and political agitation presents a severe test for state authority.",
+      "synthesis": "The interim government in Bangladesh is grappling with escalating civil unrest as garment factory workers stage widespread strikes. Compounding the security environment, Awami League activists have launched protests following the government's refusal to issue former Prime Minister Sheikh Hasina a passport. The intersecting crises threaten to strain the state's internal security apparatus.",
       "source_urls": [
-        "https://www.thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
+        "https://thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
       ]
     },
     {
       "rank": 9,
-      "title": "Fiji Declares Nationwide State of Disaster Amid Severe El Niño Drought",
+      "title": "Fiji Declares Nationwide Disaster as El Niño Drought Deepens",
       "region": "Oceania",
       "threat_level": "MODERATE",
-      "synthesis": "The government of Fiji has formally declared a nationwide disaster in response to an acute El Niño-driven drought. The emergency highlights severe climate resilience vulnerabilities extending beyond traditional concerns over rising sea levels. The water and agricultural crisis threatens food security across the island nation.",
+      "synthesis": "The Fijian government has declared a nationwide state of disaster in response to severe drought conditions driven by the El Niño weather pattern. The crisis highlights severe climate resilience vulnerabilities across Pacific Island nations that extend beyond the traditional focus on rising sea levels. The emergency measures highlight strains on domestic agricultural output and water security.",
       "source_urls": [
-        "https://www.thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
+        "https://thediplomat.com/2026/11/fiji-declares-nationwide-disaster-amid-el-nino-drought/"
       ]
     },
     {
       "rank": 10,
-      "title": "Secretary Hegseth Implements AI-Assisted Wargaming Mandate at Naval War College",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "U.S. Secretary of Defense Pete Hegseth announced at the Naval War College that competitive, AI-assisted wargaming and high-stress decision-forcing scenarios will become standard metrics for measuring military strategic judgment among senior officers. The directive aims to institutionalize technological acceleration and rigorous decision-making benchmarks across the armed forces. The policy follows recent Pentagon initiatives to compress bureaucratic timelines for defense innovation.",
+      "title": "Eisenkot Nears Israeli Government Formation Deadline Amid Persistent Gaza Ceasefire Violations",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "Israeli Prime Minister-designate Gadi Eisenkot indicated plans to announce his new government coalition next week despite ongoing negotiations deadlock. In the Gaza theater, the U.S.-backed ceasefire agreement faces severe strain, with monitoring bodies recording numerous violations by Hamas and other militant factions between November 6 and 24. Concurrently, the Israeli military has intensified targeted strikes against senior Hamas military figures.",
       "source_urls": [
-        "https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment/"
+        "https://www.longwarjournal.org/archives/2026/11/eisenkot-nears-government-formation-deadline-hamas-and-other-groups-violate-ceasefire-20-times-nov-6-24.php"
       ]
     }
   ],
