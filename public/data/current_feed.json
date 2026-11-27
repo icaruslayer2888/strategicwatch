@@ -1,125 +1,110 @@
 {
-  "last_updated": "2026-11-26T18:45:32.032072+00:00",
+  "last_updated": "2026-11-27T00:54:31.674167+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Trump Administration Unveils Section 301 Tariffs on 14 Economies",
-      "region": "Global / United States",
-      "threat_level": "HIGH",
-      "synthesis": "The Trump administration has formally introduced proposed tariffs targeting 14 major economies, ranging from China and the European Union to India. This aggressive trade maneuver signals a renewed protectionist push, immediately exacerbating transatlantic trade tensions and prompting retaliatory and defensive policy reviews in Brussels and other capitals.",
+      "title": "Trump Administration Proposes Sweeping Section 301 Tariffs Across 14 Major Economies",
+      "region": "Global / North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "The Trump administration formally announced plans to impose new Section 301 tariffs targeting 14 international trade partners, including the European Union, China, and India. The measure signals an intensification of unilateral economic protectionism and is poised to trigger retaliatory tariff procedures and multilateral trade disputes. Trade partners are evaluating legal countermeasures under World Trade Organization provisions and bilateral mechanisms. The move threatens to strain transatlantic relations and complicate supply chain nearshoring efforts.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
       ]
     },
     {
       "rank": 2,
-      "title": "Taiwan Completes Tuo Chiang-class Missile Corvette Delivery",
-      "region": "East Asia / Taiwan Strait",
-      "threat_level": "HIGH",
-      "synthesis": "The Republic of China Navy officially took command of the 12th and final Tuo Chiang-class catamaran missile corvette, ROCS Bao Jiang, on November 19. Delivered by Lungteh Shipbuilding, the completion of this decade-long acquisition program significantly bolsters Taipei's asymmetric maritime strike capabilities against Beijing's expanding naval fleet.",
+      "title": "U.S. Army Formally Declares First Dark Eagle Hypersonic Battery Fully Fielded",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. Army leadership confirmed that the service's inaugural Long-Range Hypersonic Weapon (LRHW) battery, designated Dark Eagle, has achieved full fielding status. Lieutenant General Lozano verified that the battery possesses its complete operational equipment package, marking a critical milestone in fielding land-based hypersonic strike capability. The deployment closes a long-standing developmental gap relative to Russian and Chinese theatre-range hypersonic systems. Integration now transitions toward operational doctrine refinement and multidomain task force exercises.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Taiwan Completes Decade-Long Tuo Chiang-Class Corvette Fleet Program",
+      "region": "East Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "The Republic of China Navy formally received the 12th and final Tuo Chiang-class missile corvette, ROCS Bao Jiang (PCG-632), built by Lungteh Shipbuilding. The handover completes a ten-year asymmetric naval modernization initiative intended to deploy high-speed, stealth-configured missile catamarans against potential naval blockades. The corvettes are outfitted with Sky Bow 2N surface-to-air missiles, anti-ship cruise missiles, and 76mm rapid-fire cannons. The completion marks a tangible milestone in Taipei's broader porcupine defense posture across the Taiwan Strait.",
       "source_urls": [
         "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
       ]
     },
     {
-      "rank": 3,
-      "title": "CENTCOM Praises Syrian Anti-Smuggling Operations",
-      "region": "Middle East / Syria",
+      "rank": 4,
+      "title": "Israel Approves $5 Billion Defense Budget Expansion Amid Sustained Conflict Strains",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Israeli government authorized an emergency $5 billion increase to its annual defense budget to offset mounting military expenditures and weapons replenishment requirements. The fiscal expansion comes amid internal political wrangling and institutional concerns regarding the sustainability of long-term defense spending. Multi-front operations in Gaza, Lebanon, and across regional borders have depleted munitions stocks and increased operational operating tempos. The budget expansion aims to secure sustained weapons procurement and military logistics through upcoming fiscal quarters.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "NATO Assesses Mediterranean Posture Following Maritime Strike Near Libya Linked to Ukrainian Shadow Operations",
+      "region": "Mediterranean / North Africa",
+      "threat_level": "ELEVATED",
+      "synthesis": "NATO maritime monitoring confirmed that the Russian Navy has not conducted an immediate naval reinforcement in the Mediterranean following a reported maritime strike off the coast of Libya. Independent analyses highlighted expanding Ukrainian shadow operations in North Africa targeting logistics and transport supporting Russian paramilitary networks. While NATO reported normal maritime traffic patterns, defense analysts warned of escalation risks if asymmetric strikes expand further into Mediterranean trade lanes. The incident highlights the growing geographic dispersion of the Russia-Ukraine war into secondary proxy theaters.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/nato-sees-no-russian-naval-buildup-in-the-med-after-strike-near-libya-but-analysts-warn-of-wider-risks/",
+        "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "U.S. Air Force Awards $2.8 Billion Contract Modification to Boeing for Additional KC-46A Tankers",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The United States Air Force awarded Boeing a $2.8 billion contract award for an additional production lot of KC-46A Pegasus aerial refueling tankers. The acquisition is intended to modernize aging aerial refueling infrastructure that underpins global force projection, particularly in Indo-Pacific scenarios. The contract continues production despite historical delays, technical modifications, and supply-chain pressures surrounding the airframe. The delivery schedule aims to gradually replace retiring KC-135 Stratotankers over the next decade.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Nepal and India Solidify Bilateral Infrastructure and Air Transit Agreements",
+      "region": "South Asia",
+      "threat_level": "LOW",
+      "synthesis": "Nepalese Prime Minister Balendra Shah concluded his first official bilateral visit to New Delhi, securing commitments from the Indian government on disaster reconstruction aid and critical aviation transit access. India agreed to facilitate an air-entry route via Bhairahawa in Western Nepal, addressing a long-standing logistical bottleneck for Nepal's international airport infrastructure. The agreements mark a strategic recalibration by Kathmandu to stabilize relations with New Delhi amidst competing regional infrastructure overtures from Beijing. Follow-on implementation committees have been tasked with formalizing project timelines.",
+      "source_urls": [
+        "https://thediplomat.com/2026/11/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/",
+        "https://thediplomat.com/2026/11/nepals-prime-minister-is-back-from-india-now-comes-the-hard-part/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "CENTCOM Commends Syrian Interdiction of Captagon and Regional Arms Shipments",
+      "region": "Middle East",
       "threat_level": "MODERATE",
-      "synthesis": "U.S. Central Command has publicly recognized Syrian authorities for intercepting large-scale shipments of weapons destined for Lebanon and seizing hundreds of millions of Captagon pills. Simultaneously, Washington is exploring multinational initiatives to train Syrian forces in demining, pointing toward nascent security cooperation with Damascus.",
+      "synthesis": "U.S. Central Command publicly commended Syrian authorities for executing high-volume seizures of Captagon pills and interdicting illicit weapons shipments bound for Lebanon. Concurrently, U.S. defense officials disclosed exploratory discussions surrounding a potential multinational demining training initiative for Syrian forces. The public acknowledgment signals subtle adjustments in tactical communication regarding regional border security and illicit financing interdiction. The seizures disrupted major illicit logistics networks linked to regional militia supply lines.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
       ]
     },
     {
-      "rank": 4,
-      "title": "White House Seeks CR Anomaly Funding for Ford-Class Redesign and Battleships",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "The White House Office of Management and Budget has compiled a list of funding 'anomalies' for inclusion in the upcoming continuing resolution. The package prioritizes major naval procurement initiatives, including funding for the Trump-class battleship concept and a redesign of the Ford-class aircraft carrier.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/24/ford-class-redesign-battleship-funds-on-white-house-list-for-cr-anomaly-funding"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Nepal Prime Minister Balendra Shah Secures India Infrastructure Commitments",
-      "region": "South Asia / Nepal / India",
-      "threat_level": "LOW",
-      "synthesis": "Newly established Nepali Prime Minister Balendra Shah concluded a successful diplomatic visit to New Delhi, securing Indian support for post-disaster flood reconstruction aid and a critical new air-entry route via Bhairahawa in Western Nepal. The visit underscores New Delhi's enduring regional sway amidst shifting Himalayan geopolitics.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/",
-        "https://thediplomat.com/2026/11/why-nepali-prime-minister-balendra-shahs-india-visit-was-a-success/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Jensen Huang's Return to Nvidia Sparks White House and Tech Governance Scrutiny",
-      "region": "United States / Global",
-      "threat_level": "ELEVATED",
-      "synthesis": "The reinstatement of Jensen Huang at Nvidia following extraordinary federal intervention has triggered intense domestic and international debate regarding corporate governance, export controls, and executive overreach. Analysts note the move highlights the unique dependence of U.S. AI development on individual entrepreneurial leadership compared to state-directed models in China.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/",
-        "https://thediplomat.com/2026/11/why-nvidia-couldnt-quit-jensen-huang/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Iran Advances Intelligence Ministry Restructuring Amid Leadership Contests",
-      "region": "Middle East / Iran",
-      "threat_level": "HIGH",
-      "synthesis": "Eight months following the assassination of Iran's intelligence minister by Israel, the Iranian parliament is advancing two bills to expand Supreme Leader Mojtaba Khamenei's direct control over the ministry. Five primary contenders with deep security ties have emerged to fill the vacant ministerial post as Tehran tightens oversight on foreign contacts.",
-      "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/analysis-iran-moves-to-restructure-intelligence-ministry-as-5-contenders-emerge-to-lead-it.php"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Bangladesh Intertwined With Domestic Multi-Front Unrest and Exile Protests",
-      "region": "South Asia / Bangladesh",
-      "threat_level": "HIGH",
-      "synthesis": "The interim government in Dhaka is facing compounded civil unrest, featuring persistent garment factory worker strikes alongside mobilized Awami League protests condemning authorities' refusal to issue a passport to former Prime Minister Sheikh Hasina. The convergence of labor strife and partisan agitation threatens ongoing political stabilization efforts.",
-      "source_urls": [
-        "https://thediplomat.com/2026/11/bangladeshs-government-battles-unrest-on-multiple-fronts/"
-      ]
-    },
-    {
       "rank": 9,
-      "title": "GAO Releases Critical Report on Persistent Pentagon Munitions Shortages",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "The Government Accountability Office submitted a formal report to the House Armed Services Committee highlighting persistent readiness deficiencies in Department of Defense munitions stockpiles. The audit calls for urgent, structured leadership and overhauled planning frameworks to address critical supply vulnerabilities in bombs, missiles, and torpedoes.",
+      "title": "South Korean National Assembly Advances Toward Impeachment of Supreme Court Chief Justice",
+      "region": "East Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Political tensions deepened in South Korea as the opposition-controlled National Assembly advanced toward introducing an impeachment motion against the Chief Justice of the Supreme Court. The impending proceedings have prompted debate regarding judicial independence and constitutional checks on power within Seoul. The confrontation threatens to paralyse key judicial appointments and intensify domestic legislative friction ahead of upcoming budget votes. Legal scholars and bar associations have voiced concerns over institutional destabilization.",
       "source_urls": [
-        "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages"
+        "https://thediplomat.com/2026/11/south-korean-chief-justices-impending-impeachment/"
       ]
     },
     {
       "rank": 10,
-      "title": "Ukraine Fights a Shadow Proxy War in African Theaters",
-      "region": "Eastern Europe / Africa",
-      "threat_level": "ELEVATED",
-      "synthesis": "Investigative reporting highlights the expanding geographic footprint of the Russia-Ukraine conflict into the African continent, notably through proxy engagements and maritime supply interdictions such as ship attacks near Libya. The development illustrates the mutation of regional conflicts into decentralized global contestations.",
+      "title": "GAO Issues Report Warning of Severe and Persistent Munitions Deficits Across Pentagon Stockpiles",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "The Government Accountability Office delivered a comprehensive assessment to the House Armed Services Committee warning of persistent munitions shortages across the Department of Defense. The report highlighted industrial capacity constraints, vulnerable supply tiers, and inadequate planning for critical missiles, precision-guided bombs, and torpedoes. Industrial base bottlenecks have been compounded by simultaneous security assistance transfers and Pacific readiness stockpiling goals. The findings recommend systemic leadership overhauls to stabilize production contracts and multi-year procurement programs.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/"
+        "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages"
       ]
     }
   ],
   "active_forecasts": [
-    {
-      "forecast_id": "FC-20261120-017",
-      "created_at": "2026-11-20T12:24:38.954773+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-11-27",
-      "target_region": "East Asia",
-      "prediction": "Japan's Ministry of Defense will scramble interceptor jets in response to subsequent Russian or Chinese joint aerial patrols near Japanese air defense identification zones.",
-      "rationale": "Given the recent suspected Russian airspace violation and high-level diplomatic friction following the APEC and Shenzhen summits, coordinated air patrols between strategic competitors are expected because Moscow and Beijing frequently utilize post-summit demonstrations to test regional air defense readiness.",
-      "metric": "Reuters or The Diplomat will report a Japanese Self-Defense Force jet scramble due to airspace incursions by 2026-11-27.",
-      "confidence_score": 0.62,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
     {
       "forecast_id": "FC-20261120-018",
       "created_at": "2026-11-20T12:24:38.954773+00:00",
@@ -130,36 +115,6 @@
       "rationale": "Given the historical recurrence of Russian seasonal winter infrastructure campaigns and ongoing battlefield friction around key supply lines like the Crimean Bridge, an energy grid offensive is expected because Moscow consistently leverages dropping temperatures to pressure Ukrainian civilian logistics and national morale.",
       "metric": "AP or Reuters will report a major nationwide emergency power shutdown in Ukraine resulting from infrastructure strikes by 2026-12-20.",
       "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261120-021",
-      "created_at": "2026-11-20T12:33:27.646337+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-11-27",
-      "target_region": "Eastern Europe / Ukraine",
-      "prediction": "Russian armed forces will launch a concentrated retaliatory missile and drone barrage targeting Ukrainian energy generation and transmission facilities.",
-      "rationale": "Given the historical recurrence of seasonal winter infrastructure campaigns and recent successful Ukrainian strikes on the Crimean Bridge, Moscow will seek to exert psychological and logistical pressure on Kyiv's power grid before winter deepens. This aligns with established high-confidence patterns of seasonal escalation during late autumn.",
-      "metric": "AP, Reuters, or IAEA will report coordinated large-scale Russian missile strikes on Ukrainian energy infrastructure by 2026-11-27.",
-      "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261120-022",
-      "created_at": "2026-11-20T12:33:27.646337+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-11-27",
-      "target_region": "Southeast Asia / Myanmar",
-      "prediction": "ASEAN foreign ministers will issue a joint ministerial statement condemning Myanmar's potential withdrawal from the bloc or hardening sanctions in response to the ICJ genocide ruling.",
-      "rationale": "Given the historic ICJ genocide verdict against Myanmar and the military junta's subsequent threat to review its ASEAN membership, regional member states will feel compelled to protect institutional integrity. Diplomatic friction between Naypyidaw and ASEAN will prompt a formalized multilateral response within one week.",
-      "metric": "Channel NewsAsia or Reuters will publish an official ASEAN statement addressing Myanmar's review of ties by 2026-11-27.",
-      "confidence_score": 0.6,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -196,14 +151,74 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261126-040",
-      "created_at": "2026-11-26T00:50:45.478306+00:00",
+      "forecast_id": "FC-20261127-043",
+      "created_at": "2026-11-27T00:54:31.674167+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-27",
-      "target_region": "South Asia",
-      "prediction": "Garment manufacturing workers and organized labor groups will stage demonstrations and factory pickets across the industrial zones of Gazipur and Ashulia in Bangladesh on November 27, causing localized transport disruptions or temporary production shutdowns.",
-      "rationale": "Given persistent labor grievances over unpaid allowances compounded by overlapping opposition protests from Awami League supporters, factory floor strikes are expected to continue because interim government conciliation talks have not finalized an immediate settlement across all major garment manufacturing hubs.",
-      "metric": "Reuters, Agence France-Presse (AFP), or The Daily Star (Bangladesh) will report active garment worker strikes, road blockades, or factory operational suspensions in Gazipur or Ashulia on 2026-11-27.",
+      "evaluation_date": "2026-11-28",
+      "target_region": "East Asia (South Korea)",
+      "prediction": "The South Korean National Assembly will receive a formal joint impeachment motion against Supreme Court Chief Justice Jo Hee-de registered on the official parliamentary docket by 2026-11-28.",
+      "rationale": "Given escalating domestic political confrontation and opposition announcements regarding judicial overreach, the Democratic Party is preparing formal impeachment filings to maintain legislative momentum before the weekend. However, inter-party procedural coordination and final drafting routinely defer formal registration beyond immediate 24-hour windows. In accordance with calibration constraints on formal institutional filings, rapid bureaucratic execution remains heavily constrained.",
+      "metric": "The official bill information system of the South Korean National Assembly (likms.assembly.go.kr) or Yonhap News Agency will confirm the official filing of an impeachment motion against Chief Justice Jo Hee-de by 23:59 KST on 2026-11-28.",
+      "confidence_score": 0.2,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261127-044",
+      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-28",
+      "target_region": "North America (United States / Trade)",
+      "prediction": "The Office of the United States Trade Representative (USTR) will publish an official Federal Register notice initiating a formal public comment docket for the newly proposed Section 301 tariffs on 14 economies by 2026-11-28.",
+      "rationale": "Given the executive rollout of proposed Section 301 tariffs against the European Union, China, and India, statutory implementation under the Trade Act of 1974 requires administrative publication in the Federal Register. However, standard interagency legal vetting and publication lead times routinely enforce multi-day delays between policy speeches and formal gazetting. Official bulletin finalization latencies dictate a low probability of verified publication within 24 hours.",
+      "metric": "The Federal Register (federalregister.gov) or USTR.gov will publish a formal notice or docket opening public commentary on the new Section 301 tariff investigations by 23:59 EST on 2026-11-28.",
+      "confidence_score": 0.18,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261127-045",
+      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-28",
+      "target_region": "South Asia (Bangladesh)",
+      "prediction": "The Ministry of Home Affairs of Bangladesh will issue an official gazette notification imposing Section 144 movement restrictions or a military curfew across the industrial belts of Ashulia and Gazipur by 2026-11-28.",
+      "rationale": "Given concurrent garment factory strikes and escalating political protests over Awami League leadership documentation, civil unrest threatens key export manufacturing hubs. However, the interim administration relies on tripartite stakeholder negotiations with factory owners and labor unions prior to resorting to formal emergency decrees. Administrative decision latency and security council clearance enforce mandatory pauses on nationwide emergency declarations within 24-hour cycles.",
+      "metric": "The Ministry of Home Affairs of Bangladesh or major news agencies (Dhaka Tribune or The Daily Star) will confirm a gazetted Section 144 order or curfew enforced in Gazipur or Ashulia by 23:59 BST on 2026-11-28.",
+      "confidence_score": 0.19,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261127-046",
+      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-04",
+      "target_region": "Middle East (Syria-Lebanon Border)",
+      "prediction": "Syrian security authorities will announce an additional interdiction operation seizing over 1 million Captagon pills or a dedicated weapons cache along western smuggling corridors by 2026-12-04.",
+      "rationale": "Given explicit public praise from U.S. CENTCOM and active diplomatic exploratory talks regarding international demining initiatives, Damascus has a strong political incentive to demonstrate sustained border enforcement. Intelligence-led sweeps against known trafficking corridors entering Lebanon will yield follow-on contraband interdictions. Sustained operational deployments over the seven-day window make verified public announcements highly probable.",
+      "metric": "Syrian state media (SANA) or the Syrian Observatory for Human Rights (SOHR) will report a Syrian security seizure of at least 1,000,000 Captagon pills or a significant illicit arms shipment between 2026-11-27 and 2026-12-04.",
+      "confidence_score": 0.58,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261127-047",
+      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-04",
+      "target_region": "Europe (European Union)",
+      "prediction": "The European Commission's Directorate-General for Trade will convene an extraordinary meeting of the Trade Policy Committee to draft a unified retaliatory response to the proposed U.S. tariffs by 2026-12-04.",
+      "rationale": "Given the U.S. threat of unilateral Section 301 tariffs across 14 major trading partners including EU member states, Brussels must establish collective institutional alignment to maintain negotiation leverage. Standard European Commission protocol following unilateral trade actions involves convening national trade attachés within one week to harmonize counter-tariff lists. Institutional scheduling routines provide sufficient lead time to execute this consultation over a 7-day horizon.",
+      "metric": "Euractiv, Politico Europe, or an official European Commission press release will confirm the convening of an extraordinary Trade Policy Committee session or member-state consultation regarding U.S. tariff proposals by 23:59 CET on 2026-12-04.",
       "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
@@ -211,30 +226,15 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261126-041",
-      "created_at": "2026-11-26T00:50:45.478306+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-27",
-      "target_region": "Oceania",
-      "prediction": "Emergency relief teams and municipal water authorities will conduct mobile water carting and scheduled water distributions to residential communities in Fiji's Western or Northern Divisions on November 27.",
-      "rationale": "Given the formal declaration of a nationwide disaster due to prolonged El Niño drought conditions, municipal and disaster authorities are expected to mobilize trucked water deliveries because major surface reservoirs and rainwater reserves across the Western and Northern Divisions remain critically depleted.",
-      "metric": "The Fiji Times, Fiji Sun, or Fiji Broadcasting Corporation (FBC) News will confirm active water carting operations or emergency water deliveries in Fiji's Western or Northern Divisions on 2026-11-27.",
-      "confidence_score": 0.7,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261126-042",
-      "created_at": "2026-11-26T00:50:45.478306+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-27",
-      "target_region": "Red Sea / Horn of Africa",
-      "prediction": "Major global ocean carriers will maintain vessel diversions away from the southern Red Sea, routing Asia-Europe linehaul container ships around the Cape of Good Hope on November 27.",
-      "rationale": "Given escalating maritime security risks and expanding proxy conflicts documented along the Red Sea littoral, commercial container lines are expected to continue bypassing the Bab el-Mandeb strait because naval escort operations and regional instability have failed to reduce marine war-risk insurance premiums to commercially viable levels.",
-      "metric": "TradeWinds, Lloyd's List, or Reuters will report that leading container lines (including Maersk, CMA CGM, or Hapag-Lloyd) continue routing their primary Asia-Europe container services via the Cape of Good Hope rather than the Suez Canal on 2026-11-27.",
-      "confidence_score": 0.7,
+      "forecast_id": "FC-20261127-048",
+      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-04",
+      "target_region": "East Asia (Taiwan Strait)",
+      "prediction": "The Republic of China Navy will deploy the newly commissioned Tuo Chiang-class corvette ROCS Bao Jiang into initial operational fleet integration exercises or Taiwan Strait coastal patrols by 2026-12-04.",
+      "rationale": "Given the formal delivery of the final Tuo Chiang-class corvette on November 19, the Taiwanese Navy operates under active standing orders to integrate fast-attack combatants immediately into operational squadrons. Continuous PLA maritime incursions around the median line necessitate maximizing coastal missile patrol density without extended dockside delays. Routine post-acceptance underway testing will transition the vessel into active littoral operations within two weeks of commissioning.",
+      "metric": "The Taiwan Ministry of National Defense (mnd.gov.tw) or Central News Agency (CNA) will report ROCS Bao Jiang conducting underway operational exercises or frontline maritime patrol duties by 23:59 TST on 2026-12-04.",
+      "confidence_score": 0.56,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -242,9 +242,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 33.3,
-    "mean_brier_score": 0.3125,
-    "total_evaluated": 33,
+    "rolling_accuracy_pct": 28.2,
+    "mean_brier_score": 0.3339,
+    "total_evaluated": 39,
     "evaluation_window": "90 days"
   }
 }

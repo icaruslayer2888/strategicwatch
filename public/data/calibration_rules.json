@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-26T18:45:32.032072+00:00",
-  "rolling_brier_score": 0.3125,
-  "accuracy_percentage": 33.3,
-  "total_evaluated": 33,
+  "last_updated": "2026-11-27T00:54:31.674167+00:00",
+  "rolling_brier_score": 0.3339,
+  "accuracy_percentage": 28.2,
+  "total_evaluated": 39,
   "rules": [
     {
       "rule_id": "R-001",
@@ -51,6 +51,13 @@
       "category": "Compound Kinetic-Diplomatic Resolution Drag",
       "rule": "When a resolution criteria requires both an unannounced kinetic action AND an official foreign ministry or defense condemnation within 24 hours, apply a compound latency discount; cap confidence strictly at 0.10 due to compounding operational and bureaucratic friction.",
       "learned_from": "FC-20261124-036: Predicted simultaneous occurrence of novel maritime drone operations and Russian MoD condemnation within a single 24-hour evaluation cycle.",
+      "active": true
+    },
+    {
+      "rule_id": "R-008",
+      "category": "Analytical Trend Extrapolation Overconfidence",
+      "rule": "Do not assign medium-high confidence (>0.60) to specific localized tactical events (such as military scrambles, utility infrastructure strikes, localized labor strikes, or specific logistics routings) on medium or short horizons based solely on broad regional tensions or background analytical commentary.",
+      "learned_from": "FC-20261120-017, FC-20261120-021, FC-20261120-022, FC-20261126-040, FC-20261126-041, FC-20261126-042: Over-indexing general regional risk narratives into unwarranted high-confidence point forecasts.",
       "active": true
     }
   ]
