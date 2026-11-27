@@ -1,106 +1,109 @@
 {
-  "last_updated": "2026-11-27T12:57:16.782099+00:00",
+  "last_updated": "2026-11-27T18:43:56.978018+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Trump Administration Unveils Section 301 Tariffs on 14 Economies",
-      "region": "Global / United States",
+      "title": "US Administration Proposes Broad Section 301 Tariffs Targeting 14 Major Economies",
+      "region": "Global / North America",
       "threat_level": "HIGH",
-      "synthesis": "The Trump administration announced a fresh package of proposed tariffs targeting 14 major economies, spanning key trade partners from China and the European Union to India. The aggressive trade measures signal a sharp escalation in U.S. protectionist policy and economic nationalism. Observers note the broad scope of the tariffs risks triggering retaliatory measures across multiple global markets.",
+      "synthesis": "The Trump administration unveiled a comprehensive tariff package targeting 14 major trade partners, including China and the European Union. Initiated under Section 301 trade mechanisms, the proposed measures signal an aggressive escalation of protectionist economic policies aimed at redressing persistent bilateral trade deficits. The announcement has triggered immediate concern among European and Asian export-reliant economies, intensifying geopolitical friction and testing existing transatlantic and transpacific trade frameworks. Global markets are bracing for retaliatory regulatory measures and supply chain realignments.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
       ]
     },
     {
       "rank": 2,
-      "title": "U.S. Air Force Awards Boeing $2.8 Billion Contract for KC-46 Tankers",
-      "region": "North America / United States",
-      "threat_level": "LOW",
-      "synthesis": "The U.S. Air Force formally awarded Boeing a $2.8 billion contract to procure additional KC-46 aerial refuelers, fulfilling the final tranche under the original production contract framework. While the USAF plans to acquire up to 75 more air refuelers beyond the 188 already ordered, lingering uncertainties surround its long-term next-generation refueler vision. This acquisition highlights ongoing efforts to sustain strategic airlift and global reach capabilities.",
+      "title": "Ukraine Proposes Black Sea Ceasefire as Russia Expands Maritime Posture and Casualties Mount",
+      "region": "Eastern Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "The Ukrainian government submitted a formal proposal for a targeted Black Sea naval ceasefire, awaiting a direct response from Moscow amid ongoing international diplomatic discussions. Simultaneously, Russian President Vladimir Putin announced structural expansions of the Russian Navy, reinforcing Moscow's intent to sustain long-term maritime control. On the ground, Ukrainian defense officials highlighted tactical gains through an orchestrated 'bear trap' operation that inflicted substantial attrition on advancing Russian units. Despite diplomatic posturing around maritime cessation, frontline kinetic engagements across the contact line remain severe.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/",
-        "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
+        "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "Army Officially Fields First Dark Eagle Hypersonic Battery",
-      "region": "North America / United States",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. Army leadership confirmed that the service's first Dark Eagle long-range hypersonic weapon battery has been fully fielded. The milestone marks a significant step forward in the Pentagon's efforts to close the hypersonic capability gap against strategic competitors like China and Russia. However, simultaneous reports indicate that other advanced missile programs, such as the ship-killing ARRW variant, face headwinds and flagging support from lawmakers.",
+      "title": "Trilateral Mecca Pact Allies Condemn Houthi Strikes and Pledge Joint Security in Islamabad",
+      "region": "Middle East / South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Senior diplomatic and defense officials from Saudi Arabia, Pakistan, and Turkey convened in Islamabad under the Mecca Pact framework to coordinate regional defense responses. The trilateral summit issued a joint communique strongly condemning recent Houthi missile and drone incursions targeting Saudi sovereign territory. The allied representatives formally reaffirmed their collective commitment to safeguarding Saudi territorial integrity and deterring asymmetric maritime and aerial aggression across the Red Sea corridor. The talks mark a significant consolidation of non-Western defense coordination spanning the Gulf and South Asia.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/",
-        "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers"
+        "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Israel Approves $5 Billion Defense Budget Increase Amid Regional Tensions",
-      "region": "Middle East / Israel",
-      "threat_level": "HIGH",
-      "synthesis": "The Israeli government scrambled to inject an additional $5 billion into its national defense budget to cope with mounting regional security demands. The funding boost addresses severe strain on military resources as operations continue across multiple fronts. Nevertheless, fiscal planners continue to express long-term concerns regarding sustainable funding models for protracted conflict.",
+      "title": "Baghdad Seals Key Border Crossings in Oil Smuggling Crackdown with US Backing",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi federal authorities enforced the unilateral closure of several key border crossings to disrupt illicit oil smuggling networks operating between federal territory and regional markets. The enforcement campaign received public backing from the United States, with President Trump explicitly praising Baghdad's anti-smuggling directives. However, the action has inflamed domestic friction with the Kurdistan Regional Government, which denounced the border shutdowns as constitutional overreach and demanded emergency bilateral talks. The standoff threatens internal economic stability while impacting unregulated energy distribution routes across the northern border.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/"
+        "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown?traffic_source=rss",
+        "https://www.longwarjournal.org/archives/2026/11/baghdad-bargains-the-houthis-advance.php"
       ]
     },
     {
       "rank": 5,
-      "title": "Taiwan Commissioning Final Tuo Chiang-Class Missile Corvette",
-      "region": "East Asia / Taiwan",
-      "threat_level": "HIGH",
-      "synthesis": "The Republic of China Navy took delivery of the 12th Tuo Chiang-class missile corvette, the ROCS Bao Jiang, officially completing a decade-long procurement cycle. Designed to bolster asymmetric defense and anti-surface warfare capabilities, the 600-ton catamaran fleet provides Taipei with enhanced strike options against Beijing's expanding naval forces. The milestone underscores Taiwan's systematic buildout of localized littoral defense architecture.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "CENTCOM Praises Syrian Counter-Smuggling Operations as Rapprochement Explored",
-      "region": "Middle East / Syria",
-      "threat_level": "MODERATE",
-      "synthesis": "U.S. Central Command publicly recognized Syrian authorities for intercepting massive quantities of Captagon pills and weapons shipments destined for Lebanon. Alongside this interdiction success, Washington is reportedly exploring a multinational initiative to collaborate with Damascus on demining training. The diplomatic overtures point toward potential shifts in tactical security cooperation within the fractured theater.",
+      "title": "US CENTCOM Praises Syrian Drug Interdictions and Explores Mine Clearance Cooperation",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "United States Central Command issued a public commendation recognizing Syrian security services for intercepting millions of illicit Captagon pills and preventing weapons shipments bound for Lebanon. In tandem with these interdictions, Washington is assessing a multilateral program to train Syrian units in humanitarian and operational mine-clearing techniques. The initiative indicates a calibrated expansion of tactical de-escalation channels between US military planners and Syrian authorities despite broader diplomatic sanctions. The development comes as regional actors seek to stabilize cross-border logistical lines and curtail proxy-driven illicit financing.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
       ]
     },
     {
-      "rank": 7,
-      "title": "Royal Air Force Installs Protective Base Netting Against Drone Threats",
-      "region": "Europe / United Kingdom",
-      "threat_level": "ELEVATED",
-      "synthesis": "In response to escalating concerns over asymmetric aerial threats, the British Royal Air Force has initiated the installation of specialized protective netting at air bases. The infrastructure upgrades are designed to safeguard parked military aircraft from loitering munitions and small unmanned aerial systems. The move reflects a broader pan-Allied scramble to harden military installations against novel drone warfare tactics.",
+      "rank": 6,
+      "title": "Mexico Lodges Diplomatic Protest with Washington Over DEA Cross-Border Tip Line",
+      "region": "North America / Latin America",
+      "threat_level": "MODERATE",
+      "synthesis": "The Mexican Foreign Ministry submitted a formal diplomatic protest to the US government regarding a recently expanded Drug Enforcement Administration tip line targeting Mexican cartel leadership. Mexico City condemned the initiative as a direct infringement on national sovereignty and bilateral intelligence-sharing protocols. The dispute highlights escalating friction between Mexican sovereignty assertions and assertive US law enforcement operations along the shared frontier. Bilateral security dialogues risk stagnation as Mexican officials demand strict adherence to reciprocal jurisdictional boundaries.",
       "source_urls": [
-        "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
+        "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Executive Intervention in Nvidia Leadership Sparks Backlash Among Congressional Republicans",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "President Trump's direct political intervention that facilitated the reinstatement of Jensen Huang at Nvidia has precipitated sharp resistance from congressional Republicans. Party defense and trade hawks voiced concern over executive meddling in private enterprise and sensitive critical technology supply chains. Former administration officials warned that the unprecedented pressure campaign sets a hazardous precedent for semiconductor export enforcement and artificial intelligence oversight. The dispute underscores deepening ideological rifts within the GOP concerning government industrial management versus free-market orthodoxy.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated?traffic_source=rss",
+        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/"
       ]
     },
     {
       "rank": 8,
-      "title": "Saudi Coalition Airstrike Kills Civilians in Taiz Amid Intensified Houthi Fighting",
-      "region": "Middle East / Yemen",
-      "threat_level": "HIGH",
-      "synthesis": "Local Houthi media reported that a Saudi-led coalition airstrike in Yemen's Taiz province resulted in the deaths of 11 civilians. The fatal kinetic strike highlights the persistent volatility of the Yemeni conflict zone, where coalition forces continue counter-offensive operations against advancing Houthi militias. The renewed violence further exacerbates the catastrophic humanitarian crisis gripping the region.",
+      "title": "Taiwan Completes Asymmetric Fleet Delivery with 12th Tuo Chiang-Class Guided Missile Corvette",
+      "region": "Indo-Pacific",
+      "threat_level": "ELEVATED",
+      "synthesis": "The Republic of China Navy formally accepted delivery of ROCS Bao Jiang, the twelfth and final catamaran missile corvette under the Tuo Chiang-class production program. Built by Lungteh Shipbuilding, the 600-ton vessel features advanced anti-ship and air-defense capabilities tailored for asymmetric coastal interdiction. The milestone concludes a decade-long naval modernization effort intended to counter maritime blockade maneuvers and surface task forces deployed by the People's Liberation Army Navy. The induction solidifies Taipei's distributed lethality strategy across the Taiwan Strait and littoral sea lanes.",
       "source_urls": [
-        "https://aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media"
+        "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
       ]
     },
     {
       "rank": 9,
-      "title": "U.S. Army Delays First MV-75 Testing Delivery Amid Budgetary Shortfalls",
-      "region": "North America / United States",
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. Army officially confirmed that the initial delivery of the MV-75 platform for operational testing has been pushed back due to funding setbacks and procurement shortfalls. The delay underscores wider financial friction within defense acquisition programs as services struggle to balance modernization priorities against constrained budgets. Congressional debate over continuing resolutions and funding anomalies continues to impact key modernization timelines.",
+      "title": "Israeli Coalition Negotiations Stall as Eisenkot Accuses Likud of Engineering Political Impasse",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Yashar party leader Gadi Eisenkot publicly accused Benjamin Netanyahu's Likud party of intentionally stalling power-sharing negotiations to drag Israel into renewed legislative elections. Eisenkot is facing intense scrutiny from allies and opposition blocs over whether entering a compromised coalition violates previous electoral commitments. The deadlock threatens to prolong executive instability while critical war management and regional security decisions remain pending. Likud officials have rejected allegations of bad-faith bargaining, but cross-party consensus on key defense portfolios remains elusive.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army/"
+        "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu?traffic_source=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "NATO Detects No Russian Naval Surge in Mediterranean Following Libya Strike",
-      "region": "Mediterranean / North Africa",
+      "title": "Spanish Prime Minister Closes General Election Campaign Centered on Housing and Economic Reforms",
+      "region": "Western Europe",
       "threat_level": "MODERATE",
-      "synthesis": "NATO maritime surveillance has confirmed no abnormal Russian naval buildup or reinforcement in the Mediterranean Sea in the immediate aftermath of a recent strike near Libya. While military analysts continue to warn of secondary geopolitical and operational risks stemming from the shadow war between Ukraine and Russia in Africa, the Atlantic Alliance maintains that Russian force posture in the basin remains stable.",
+      "synthesis": "Spanish Prime Minister Pedro Sánchez held final campaign rallies ahead of Sunday's general election, relying on public interventions in the housing crisis to motivate left-wing voter turnout against conservative challengers. Polling indicates an extremely tight contest between the incumbent socialist-led coalition and the center-right People's Party backed by regional conservative blocs. The election outcome holds substantial implications for European Union social policy alignment, defense budget commitments, and immigration control strategies across the western Mediterranean. Spanish electoral authorities are preparing for intense scrutiny over urban and regional seat distributions.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/nato-sees-no-russian-naval-buildup-in-the-med-after-strike-near-libya-but-analysts-warn-of-wider-risks/"
+        "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls?traffic_source=rss",
+        "https://foreignpolicy.com/2026/11/26/spain-election-housing-crisis-sanchez-feijoo/"
       ]
     }
   ],
