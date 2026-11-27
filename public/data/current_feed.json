@@ -1,104 +1,104 @@
 {
-  "last_updated": "2026-11-27T06:59:44.040142+00:00",
+  "last_updated": "2026-11-27T12:57:16.782099+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "USAF Awards Boeing $2.8 Billion for Final KC-46 Tankers Under Original Contract",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. Air Force issued a $2.8 billion contract award to Boeing for additional KC-46 Pegasus aerial refuelers, marking the final tranche under the original procurement baseline. This brings the total ordered air refuelers to 188, with future plans to acquire up to 75 additional units. The procurement underlines ongoing air mobility investments amid uncertainty surrounding next-generation refueling architectures.",
+      "title": "Trump Administration Unveils Section 301 Tariffs on 14 Economies",
+      "region": "Global / United States",
+      "threat_level": "HIGH",
+      "synthesis": "The Trump administration announced a fresh package of proposed tariffs targeting 14 major economies, spanning key trade partners from China and the European Union to India. The aggressive trade measures signal a sharp escalation in U.S. protectionist policy and economic nationalism. Observers note the broad scope of the tariffs risks triggering retaliatory measures across multiple global markets.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "U.S. Air Force Awards Boeing $2.8 Billion Contract for KC-46 Tankers",
+      "region": "North America / United States",
+      "threat_level": "LOW",
+      "synthesis": "The U.S. Air Force formally awarded Boeing a $2.8 billion contract to procure additional KC-46 aerial refuelers, fulfilling the final tranche under the original production contract framework. While the USAF plans to acquire up to 75 more air refuelers beyond the 188 already ordered, lingering uncertainties surround its long-term next-generation refueler vision. This acquisition highlights ongoing efforts to sustain strategic airlift and global reach capabilities.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/",
         "https://www.twz.com/air/final-kc-46-tankers-under-original-contract-with-boeing-ordered-by-usaf"
       ]
     },
     {
-      "rank": 2,
-      "title": "U.S. Army Confirms First Dark Eagle Hypersonic Battery is Fully Fielded",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "Army leadership officially announced that the service's first Long-Range Hypersonic Weapon (LRHW) 'Dark Eagle' battery has achieved full fielding status. The milestone represents a critical step forward in introducing operational hypersonic strike capabilities to the U.S. ground forces. However, broader legislative friction continues to affect complementary programs such as the ship-killing ARRW variant.",
+      "rank": 3,
+      "title": "Army Officially Fields First Dark Eagle Hypersonic Battery",
+      "region": "North America / United States",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. Army leadership confirmed that the service's first Dark Eagle long-range hypersonic weapon battery has been fully fielded. The milestone marks a significant step forward in the Pentagon's efforts to close the hypersonic capability gap against strategic competitors like China and Russia. However, simultaneous reports indicate that other advanced missile programs, such as the ship-killing ARRW variant, face headwinds and flagging support from lawmakers.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/",
         "https://www.twz.com/air/ship-killing-arrw-hypersonic-missile-variant-struggling-to-get-full-support-from-lawmakers"
       ]
     },
     {
-      "rank": 3,
-      "title": "Israel Increases Defense Budget by $5 Billion Amid Pressing Security Demands",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "The Israeli government has approved a $5 billion increase to its national defense budget to address sustained operational demands and materiel replenishment. The financial expansion underscores mounting expenditure pressures across regional defense sectors. Concerns regarding longer-term funding sustainability and global missile supply chain shortages continue to shadow military planners.",
+      "rank": 4,
+      "title": "Israel Approves $5 Billion Defense Budget Increase Amid Regional Tensions",
+      "region": "Middle East / Israel",
+      "threat_level": "HIGH",
+      "synthesis": "The Israeli government scrambled to inject an additional $5 billion into its national defense budget to cope with mounting regional security demands. The funding boost addresses severe strain on military resources as operations continue across multiple fronts. Nevertheless, fiscal planners continue to express long-term concerns regarding sustainable funding models for protracted conflict.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/"
       ]
     },
     {
-      "rank": 4,
-      "title": "Taiwan Navy Receives 12th and Final Tuo Chiang-class Missile Corvette",
-      "region": "East Asia",
+      "rank": 5,
+      "title": "Taiwan Commissioning Final Tuo Chiang-Class Missile Corvette",
+      "region": "East Asia / Taiwan",
       "threat_level": "HIGH",
-      "synthesis": "The Republic of China Navy officially took command of the ROCS Bao Jiang (PCG-632), the 12th and final ship in the Tuo Chiang-class catamaran missile corvette series. Delivered by Lungteh Shipbuilding, the 600-ton vessel is armed with 76mm cannons and Sky Bow 2N surface-to-air missiles. This completes a decade-long acquisition cycle designed to enhance asymmetrical maritime deterrence against Beijing.",
+      "synthesis": "The Republic of China Navy took delivery of the 12th Tuo Chiang-class missile corvette, the ROCS Bao Jiang, officially completing a decade-long procurement cycle. Designed to bolster asymmetric defense and anti-surface warfare capabilities, the 600-ton catamaran fleet provides Taipei with enhanced strike options against Beijing's expanding naval forces. The milestone underscores Taiwan's systematic buildout of localized littoral defense architecture.",
       "source_urls": [
         "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
       ]
     },
     {
-      "rank": 5,
-      "title": "Trump Administration Unveils Section 301 Tariffs Targeting 14 Economies",
-      "region": "Global",
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. executive branch introduced a sweeping new package of proposed trade tariffs impacting 14 economies, spanning major trading partners in China, India, and the European Union. The move signals a renewed escalation in protectionist trade measures under the current administration. International markets and diplomatic partners are currently calibrating their economic responses to the broad duties.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
-      ]
-    },
-    {
       "rank": 6,
-      "title": "RAF Initiates Airbase Protective Netting Program to Counter Uncrewed Aerial Threats",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "The Royal Air Force has begun installing protective netting structures across operating bases to safeguard parked military aircraft from potential drone attacks. The rapid defensive adjustments reflect growing concern among NATO allies regarding asymmetric uncrewed aerial vehicle (UAV) hazards. The initiative mirrors similar force-protection hardening measures adopted across allied installations.",
-      "source_urls": [
-        "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "CENTCOM Commends Syrian Interceptions of Narcotics and Weapons Smuggling",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. Central Command praised Syrian authorities for intercepting large-scale shipments of Captagon narcotics and illicit weapons transiting toward Lebanon. Concurrently, Washington is evaluating potential multilateral initiatives to train Syrian personnel in explosive ordnance disposal and demining. These developments point to cautious, localized expansions of security engagement in the theater.",
+      "title": "CENTCOM Praises Syrian Counter-Smuggling Operations as Rapprochement Explored",
+      "region": "Middle East / Syria",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. Central Command publicly recognized Syrian authorities for intercepting massive quantities of Captagon pills and weapons shipments destined for Lebanon. Alongside this interdiction success, Washington is reportedly exploring a multinational initiative to collaborate with Damascus on demining training. The diplomatic overtures point toward potential shifts in tactical security cooperation within the fractured theater.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
       ]
     },
     {
-      "rank": 8,
-      "title": "GAO Highlights Persistent Shortages and Planning Deficits in U.S. Defense Munitions",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "The Government Accountability Office released a comprehensive assessment criticizing the Department of Defense's inventory management and leadership planning regarding critical munitions. The report underscores chronic shortages in key tactical missiles, precision bombs, and torpedoes required for high-end conflict readiness. Lawmakers are utilizing the findings to scrutinize ongoing industrial base expansion efforts.",
+      "rank": 7,
+      "title": "Royal Air Force Installs Protective Base Netting Against Drone Threats",
+      "region": "Europe / United Kingdom",
+      "threat_level": "ELEVATED",
+      "synthesis": "In response to escalating concerns over asymmetric aerial threats, the British Royal Air Force has initiated the installation of specialized protective netting at air bases. The infrastructure upgrades are designed to safeguard parked military aircraft from loitering munitions and small unmanned aerial systems. The move reflects a broader pan-Allied scramble to harden military installations against novel drone warfare tactics.",
       "source_urls": [
-        "https://news.usni.org/2026/11/26/gao-on-how-the-defense-department-can-address-munitions-shortages"
+        "https://www.twz.com/news-features/drone-threats-prompt-raf-to-install-netting-at-bases-to-protect-aircraft-reports"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Saudi Coalition Airstrike Kills Civilians in Taiz Amid Intensified Houthi Fighting",
+      "region": "Middle East / Yemen",
+      "threat_level": "HIGH",
+      "synthesis": "Local Houthi media reported that a Saudi-led coalition airstrike in Yemen's Taiz province resulted in the deaths of 11 civilians. The fatal kinetic strike highlights the persistent volatility of the Yemeni conflict zone, where coalition forces continue counter-offensive operations against advancing Houthi militias. The renewed violence further exacerbates the catastrophic humanitarian crisis gripping the region.",
+      "source_urls": [
+        "https://aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media"
       ]
     },
     {
       "rank": 9,
-      "title": "U.S. Army Reports Funding Disruptions Delay First MV-75 Testing Delivery",
-      "region": "North America",
+      "title": "U.S. Army Delays First MV-75 Testing Delivery Amid Budgetary Shortfalls",
+      "region": "North America / United States",
       "threat_level": "MODERATE",
-      "synthesis": "The U.S. Army officially confirmed that the scheduled delivery of the first MV-75 platform for testing has incurred delays due to localized funding shortfalls and budgetary friction. The setback highlights ongoing procurement headwinds as the military manages competing modernization accounts under continuing resolution constraints. Program officials are working with industrial partners to adjust timelines.",
+      "synthesis": "The U.S. Army officially confirmed that the initial delivery of the MV-75 platform for operational testing has been pushed back due to funding setbacks and procurement shortfalls. The delay underscores wider financial friction within defense acquisition programs as services struggle to balance modernization priorities against constrained budgets. Congressional debate over continuing resolutions and funding anomalies continues to impact key modernization timelines.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army/"
       ]
     },
     {
       "rank": 10,
-      "title": "NATO Detects No Russian Naval Surge in Mediterranean Following Libya-Adjacent Strike",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "NATO maritime surveillance has confirmed the absence of any anomalous Russian naval buildup in the Mediterranean Sea following a kinetic strike near Libya. While military alliance monitors report stable force postures, regional analysts continue to warn of expanding proxy friction and secondary security risks across North Africa. The theater remains a focal point for overlapping great-power competition.",
+      "title": "NATO Detects No Russian Naval Surge in Mediterranean Following Libya Strike",
+      "region": "Mediterranean / North Africa",
+      "threat_level": "MODERATE",
+      "synthesis": "NATO maritime surveillance has confirmed no abnormal Russian naval buildup or reinforcement in the Mediterranean Sea in the immediate aftermath of a recent strike near Libya. While military analysts continue to warn of secondary geopolitical and operational risks stemming from the shadow war between Ukraine and Russia in Africa, the Atlantic Alliance maintains that Russian force posture in the basin remains stable.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/nato-sees-no-russian-naval-buildup-in-the-med-after-strike-near-libya-but-analysts-warn-of-wider-risks/"
       ]
