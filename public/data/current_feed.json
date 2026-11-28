@@ -1,23 +1,22 @@
 {
-  "last_updated": "2026-11-28T06:54:36.268375+00:00",
+  "last_updated": "2026-11-28T12:45:49.573222+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Disables Commercial Ship Breaching Iran Blockade",
-      "region": "Middle East / Persian Gulf",
-      "threat_level": "CRITICAL",
-      "synthesis": "The U.S. military successfully disabled the propulsion of a Palau-flagged merchant vessel that had departed an Iranian port and ignored repeated warnings to halt, effectively enforcing ongoing maritime interdiction operations against Iran. The ship's crew remained unharmed during the intervention, which highlights the intensifying kinetic and logistical containment measures in Middle Eastern waters. Meanwhile, Italian Foreign Minister Antonio Tajani stated that the drone utilized in a recent deadly strike in Kuwait was manufactured in Iran, further escalating regional tensions.",
+      "title": "Investigation of Shanghai Party Chief Chen Jining Disrupts CCP Succession Dynamics",
+      "region": "East Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Chinese authorities announced an official disciplinary investigation targeting Shanghai Party Secretary Chen Jining, abruptly halting the political career of a senior official widely regarded by foreign and domestic observers as a prime contender to succeed Xi Jinping. The move marks one of the most high-profile anti-corruption actions against an active Politburo member and municipal chief in recent years. Analysts assess that the sudden probe signals an intensification of elite factional consolidation and succession maneuvering within the Chinese Communist Party leadership. This enforcement action effectively removes an internationally recognized technocrat from the top echelon of prospective Chinese leadership.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
-        "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+        "https://thediplomat.com/2026/11/chen-jining-the-tragedy-of-the-potential-successor-in-chinese-politics/"
       ]
     },
     {
       "rank": 2,
-      "title": "European NATO Nations Sign Record $6 Billion Joint CV90 Procurement Deal",
+      "title": "Five NATO Nations Commit $6 Billion in Joint Deal for 400+ CV90 Combat Vehicles",
       "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "BAE Systems Hägglunds secured a record-breaking $6 billion joint procurement contract from five European NATO allies to supply over 400 CV90 infantry fighting vehicles. This major armored fleet acquisition underscores Europe's sustained push toward joint defense industrial cooperation and heavy land combat recapitalization amid ongoing continental security concerns. The deal represents one of the largest multinational vehicle procurements in recent European history.",
+      "threat_level": "MODERATE",
+      "synthesis": "A consortium of five European NATO allies finalized a landmark $6 billion joint procurement contract with BAE Systems Hägglunds for more than 400 CV90 infantry fighting vehicles. The coordinated acquisition represents one of the largest combined armored vehicle procurements in NATO history, aimed at standardizing heavy mechanized capabilities across the alliance's northern and eastern flanks. Defense officials highlighted that multinational joint purchasing accelerates production timelines and drives interoperability against regional land threats. Deliveries under the agreement are scheduled to replenish sovereign stockpiles and reinforce frontline combat brigades over the coming decade.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
         "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
@@ -25,86 +24,84 @@
     },
     {
       "rank": 3,
-      "title": "Putin Unveils New Russian Nuclear-Powered Submarine with Hypersonic Weapons",
-      "region": "Eastern Europe / Russia",
+      "title": "Explosion Beside Middle School Kills at Least 10 Students in Eastern Afghanistan",
+      "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "Russian President Vladimir Putin formally unveiled a new nuclear-powered submarine equipped with advanced hypersonic weapon systems as part of Moscow's broader naval modernization strategy. The Kremlin announced plans to expand its strategic naval fleet with five additional nuclear submarines by 2030. The move comes as Ukrainian President Volodymyr Zelensky criticized Western allies in a BBC interview for not exerting sufficient pressure on Russia during peace negotiations.",
+      "synthesis": "A massive explosion occurred adjacent to a middle school in Asadabad, the provincial capital of Kunar in eastern Afghanistan, killing at least 10 students and wounding over 100 individuals. Afghan interior ministry officials stated that the detonation originated from negligence and unsecured stockpiles at an adjacent explosives storage depot. Emergency responders and local hospitals reported that the majority of casualties were children and staff attending morning classes. The incident highlights acute public safety vulnerabilities and hazardous munitions management across urban population centers under Taliban administrative control.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons",
-        "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
+        "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region"
       ]
     },
     {
       "rank": 4,
-      "title": "Israeli Strike Hits Doctors Without Borders Clinic in Gaza, Killing Two",
-      "region": "Middle East / Gaza",
-      "threat_level": "CRITICAL",
-      "synthesis": "An Israeli direct military strike hit a clinic operated by Doctors Without Borders (MSF) in Gaza, resulting in the deaths of two staff members serving as watchmen. MSF condemned the attack as a direct and deliberate hit, demanding accountability and international protection for medical facilities and humanitarian personnel in the enclave. The incident compounds ongoing friction over the safety of aid operations in active combat zones.",
+      "title": "Israeli Strike Hits Gaza Medical Facility, Killing Two MSF Healthcare Workers",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "An Israeli military airstrike struck a medical clinic in the Gaza Strip, killing two staff members affiliated with Médecins Sans Frontières (MSF) and drawing immediate condemnation from the World Health Organization. The Israel Defense Forces stated that the precision strike targeted operational Hamas militants positioned in the vicinity of the structure. Humanitarian organizations reiterated urgent calls for the protection of medical personnel and civilian infrastructure, pointing to compounding healthcare collapses across the territory. The fatal strike adds mounting international diplomatic pressure over targeting verification protocols in active conflict corridors.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff"
+        "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
       ]
     },
     {
       "rank": 5,
-      "title": "Taiwan Holds Crucial Local Elections Amid Nuclear Power and AI Debates",
-      "region": "East Asia / Taiwan",
+      "title": "Yemeni Government Forces Strike Houthi Positions Amid Acute Famine Warning",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Taiwanese voters went to the polls for local elections to choose mayors and regional leaders, with high-stakes contests in opposition strongholds like Taipei testing the governing Democratic Progressive Party (DPP). Simultaneously, voters participated in a referendum on whether to scrap the nation's 'nuclear-free homeland' policy to secure stable baseload energy for high-tech manufacturing and expanding artificial intelligence data centers. Meanwhile, the Taiwanese Navy recently received its 12th and final Tuo Chiang-class missile corvette, completing a decade-long procurement cycle.",
+      "synthesis": "Internationally recognized Yemeni government forces carried out targeted offensive strikes against frontline Houthi military positions across contested sectors. The kinetic escalation coincides with a dire warning from the United Nations indicating that over 1.8 million Yemenis face catastrophic emergency hunger levels in government-controlled areas alone. Sustained frontline hostilities and economic disruption continue to cripple supply chains, humanitarian distribution networks, and access to basic staples. The renewed exchanges threaten the fragile equilibrium of informal truce arrangements while exacerbating severe food insecurity nationwide.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
-        "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai",
-        "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
+        "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
       ]
     },
     {
       "rank": 6,
-      "title": "Venezuela Agrees to Repeal Law Banning Opposition Figures from Office",
-      "region": "Latin America / Venezuela",
-      "threat_level": "MODERATE",
-      "synthesis": "The Venezuelan government announced plans to repeal legislation that legally bars key opposition figures from running for public office. The concession follows closely on the heels of opposition leader Maria Corina Machado's return to the country, signaling a potential shift in domestic political maneuvering and electoral compliance dynamics.",
+      "title": "Israeli Unity Coalition Talks Stall Between Eisenkot and Netanyahu Over Power-Sharing",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Efforts to negotiate an emergency unity government in Israel have reached an impasse as talks between Prime Minister Benjamin Netanyahu and opposition figure Gadi Eisenkot stalled over coalition compromise terms. Negotiations collapsed primarily around the mechanics of a prime ministerial rotation agreement and concessions demanded by far-right coalition partners. The political deadlock leaves parliamentary governance uncertain amidst protracted regional military operations and domestic instability. Failure to achieve a unified political front complicates executive war management and decision-making on long-term postwar governance frameworks.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office"
+        "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
       ]
     },
     {
       "rank": 7,
-      "title": "OpenAI Countersues Apple Over Trade Secrets in Escalating AI Race",
-      "region": "North America / Global",
+      "title": "France Confirms 80,000-Ton Nuclear Carrier Flagship Designated 'FS France Libre'",
+      "region": "Europe",
       "threat_level": "LOW",
-      "synthesis": "Tensions between major technology corporations intensified as OpenAI filed a countersuit against Apple concerning trade secrets. The legal escalation underscores the hyper-competitive commercial and intellectual property battles driving the global artificial intelligence sector as firms vie for technological dominance.",
+      "synthesis": "The French Ministry of Armed Forces announced that its next-generation nuclear-powered aircraft carrier (PANG) program will be officially christened 'FS France Libre', paying homage to the Free French naval forces. Displacing approximately 80,000 metric tons, the planned vessel will represent the largest warship ever constructed in French naval history upon its anticipated fleet entry. The carrier will incorporate advanced electromagnetic catapults and operate sixth-generation navalized combat aircraft to maintain sovereign carrier strike capabilities. The confirmation underscores Paris's long-term commitment to autonomous naval power projection and strategic deterrence in European and Indo-Pacific waters.",
       "source_urls": [
-        "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+        "https://news.usni.org/2026/11/27/80000-tons-of-liberte"
       ]
     },
     {
       "rank": 8,
-      "title": "Severe El Niño Rains Trigger Deadly Floods and Military Helicopter Crash in Peru and Ecuador",
-      "region": "Latin America / Andean Region",
-      "threat_level": "HIGH",
-      "synthesis": "Heavy El Niño-linked deluges caused widespread urban flooding across Peru and Ecuador, affecting tens of thousands of residents and leaving dozens dead. Compounding the regional crisis, a Peruvian military helicopter crashed during a rescue mission in a remote drug-trafficking region, resulting in eight fatalities with only the pilot surviving.",
+      "title": "Argentina's Legal Challenge to Halt Falkland Islands Oil Exploration Dismissed",
+      "region": "Latin America",
+      "threat_level": "ELEVATED",
+      "synthesis": "A legal and diplomatic bid by the Argentine government attempting to halt offshore hydrocarbon exploration in the Falkland Islands was formally rejected, clearing the path for an energy joint venture between British and Israeli firms. Buenos Aires had sought international and judicial intervention to block offshore drilling licenses, asserting its enduring sovereign claim over the archipelago and surrounding maritime Exclusive Economic Zones. The ruling enables commercial exploration and extraction operations to proceed around the disputed South Atlantic territory. The decision has provoked strong diplomatic objections from Argentine officials, reviving territorial friction between Buenos Aires and London.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
-        "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o"
+        "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
       ]
     },
     {
       "rank": 9,
-      "title": "Thousands of Puerto Ricans Protest Record Electricity Rates and High Cost of Living",
-      "region": "Caribbean / Puerto Rico",
-      "threat_level": "MODERATE",
-      "synthesis": "Thousands of demonstrators participated in a 'Day of National Outrage' protest across Puerto Rico, expressing deep frustration over soaring electricity tariffs, an escalating cost of living, and deteriorating basic public services. The mass mobilization reflects sustained civic discontent with local governance and utility management.",
+      "title": "Spain Reaches Climax of Polarized Election Campaign Amid Rising Right-Wing Momentum",
+      "region": "Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Spanish Prime Minister Pedro Sánchez and conservative opposition leaders staged their final campaign rallies ahead of national voting, concluding an election cycle characterized by acute ideological polarization. Polling data indicates that the conservative People's Party (PP) and the right-wing Vox party could secure sufficient parliamentary seats to form a governing majority, potentially unseating the incumbent socialist coalition. Sánchez defended his socioeconomic record against accusations of unconstitutional concessions to regional separatist parties, while the right pledged structural deregulation and border tightening. The anticipated shift threatens to alter Madrid's alignment on European Union foreign policy and climate mandates.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest"
+        "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
+        "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
       ]
     },
     {
       "rank": 10,
-      "title": "Canada's Supreme Court Upholds Quebec Ban on Religious Symbols for Public Servants",
-      "region": "North America / Canada",
-      "threat_level": "LOW",
-      "synthesis": "Canada's top court largely upheld Quebec's contentious law banning public servants in positions of authority from wearing religious symbols. The ruling dismissed legal challenges brought by Muslim, Sikh, and Catholic teachers and civil servants who argued the provincial statute infringed upon fundamental rights and religious freedoms.",
+      "title": "OpenAI Countersues Apple Alleging Theft of Proprietary AI Trade Secrets",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Artificial intelligence developer OpenAI filed an intellectual property countersuit against Apple in federal court, alleging that the consumer tech giant unlawfully misappropriated proprietary trade secrets. The legal complaint contends that Apple extracted confidential architecture and modeling assets by hiring a former key OpenAI engineering employee. The escalation transforms the commercial partnership between the two technology firms into a high-stakes legal contest over foundational artificial intelligence intellectual property. The dispute underscores escalating corporate and national security stakes surrounding proprietary algorithms and talent retention across the frontier AI industry.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
+        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
       ]
     }
   ],
