@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-11-28T00:50:48.185323+00:00",
+  "last_updated": "2026-11-28T06:54:36.268375+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Disables Commercial Vessel Breaching Iran Blockade",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "The United States military disabled the propulsion system of a Palau-flagged commercial vessel after it departed an Iranian port and ignored repeated orders to halt. Coalition naval elements boarded and neutralized the ship under active maritime blockade enforcement protocols in the Persian Gulf. US defense officials confirmed that the vessel's crew was unharmed during the kinetic interdiction.",
+      "title": "US Military Disables Commercial Ship Breaching Iran Blockade",
+      "region": "Middle East / Persian Gulf",
+      "threat_level": "CRITICAL",
+      "synthesis": "The U.S. military successfully disabled the propulsion of a Palau-flagged merchant vessel that had departed an Iranian port and ignored repeated warnings to halt, effectively enforcing ongoing maritime interdiction operations against Iran. The ship's crew remained unharmed during the intervention, which highlights the intensifying kinetic and logistical containment measures in Middle Eastern waters. Meanwhile, Italian Foreign Minister Antonio Tajani stated that the drone utilized in a recent deadly strike in Kuwait was manufactured in Iran, further escalating regional tensions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade"
+        "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran",
+        "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
       ]
     },
     {
       "rank": 2,
-      "title": "Five NATO Allies Finalize Record $6 Billion CV90 Armored Vehicle Procurement",
+      "title": "European NATO Nations Sign Record $6 Billion Joint CV90 Procurement Deal",
       "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "BAE Systems Hägglunds secured a landmark $6 billion joint contract with five European NATO member states to manufacture over 400 CV90 infantry fighting vehicles. The collective acquisition represents one of the largest combined European mechanized procurement programs in recent history. The agreement aims to standardize heavy armored capabilities and replenish front-line inventory along NATO's eastern frontier.",
+      "threat_level": "HIGH",
+      "synthesis": "BAE Systems Hägglunds secured a record-breaking $6 billion joint procurement contract from five European NATO allies to supply over 400 CV90 infantry fighting vehicles. This major armored fleet acquisition underscores Europe's sustained push toward joint defense industrial cooperation and heavy land combat recapitalization amid ongoing continental security concerns. The deal represents one of the largest multinational vehicle procurements in recent European history.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
         "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
@@ -25,87 +25,86 @@
     },
     {
       "rank": 3,
-      "title": "Russia Unveils Hypersonic-Armed Nuclear Submarine",
-      "region": "Russia & CIS",
+      "title": "Putin Unveils New Russian Nuclear-Powered Submarine with Hypersonic Weapons",
+      "region": "Eastern Europe / Russia",
       "threat_level": "HIGH",
-      "synthesis": "Russian President Vladimir Putin unveiled a new nuclear-powered submarine equipped with hypersonic strike weapons during a naval showcase. Moscow announced plans to construct and commission five additional advanced nuclear submarines by 2030 to bolster fleet readiness. The ceremony highlights Russia's sustained prioritization of naval strategic nuclear deterrence amid prolonged standoff conditions with the West.",
+      "synthesis": "Russian President Vladimir Putin formally unveiled a new nuclear-powered submarine equipped with advanced hypersonic weapon systems as part of Moscow's broader naval modernization strategy. The Kremlin announced plans to expand its strategic naval fleet with five additional nuclear submarines by 2030. The move comes as Ukrainian President Volodymyr Zelensky criticized Western allies in a BBC interview for not exerting sufficient pressure on Russia during peace negotiations.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Italian Foreign Ministry Attributes Deadly Kuwait Strike to Iranian-Made Drone",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Italian Foreign Minister Antonio Tajani announced that forensic analysis identified an Iranian-manufactured drone as the weapon used in a fatal attack on Kuwaiti territory. The declaration heightens international pressure on Tehran regarding regional weapons proliferation and proxy operations. The finding coincides with active maritime interdiction missions across the northern Persian Gulf.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Kyiv Offers Black Sea Ceasefire as Front-Line 'Bear Trap' Operation Inflicts Losses",
-      "region": "Eastern Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Ukrainian President Volodymyr Zelenskyy proposed a targeted maritime ceasefire framework in the Black Sea to protect critical commercial agricultural shipping routes. Simultaneously, the Ukrainian military reported significant Russian armored and personnel casualties resulting from an active tactical trap along the eastern front lines. Zelenskyy expressed continued frustration with international peace mediation and ongoing Russian strikes against civilian infrastructure.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy",
-        "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory",
+        "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons",
         "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
       ]
     },
     {
-      "rank": 6,
-      "title": "Taiwan Takes Delivery of Final Tuo Chiang-Class Missile Corvette",
-      "region": "East Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "The Republic of China Navy commissioned the ROCS Bao Jiang, the twelfth and final vessel in its Tuo Chiang-class fast-attack missile corvette program. The 600-ton wave-piercing catamaran is equipped with Sky Bow 2N surface-to-air missiles and advanced anti-ship batteries for asymmetric littoral defense. The delivery concludes a decade-long domestic shipbuilding schedule intended to counter high-tonnage Chinese naval vessels in the Taiwan Strait.",
+      "rank": 4,
+      "title": "Israeli Strike Hits Doctors Without Borders Clinic in Gaza, Killing Two",
+      "region": "Middle East / Gaza",
+      "threat_level": "CRITICAL",
+      "synthesis": "An Israeli direct military strike hit a clinic operated by Doctors Without Borders (MSF) in Gaza, resulting in the deaths of two staff members serving as watchmen. MSF condemned the attack as a direct and deliberate hit, demanding accountability and international protection for medical facilities and humanitarian personnel in the enclave. The incident compounds ongoing friction over the safety of aid operations in active combat zones.",
       "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Taiwan Holds Crucial Local Elections Amid Nuclear Power and AI Debates",
+      "region": "East Asia / Taiwan",
+      "threat_level": "HIGH",
+      "synthesis": "Taiwanese voters went to the polls for local elections to choose mayors and regional leaders, with high-stakes contests in opposition strongholds like Taipei testing the governing Democratic Progressive Party (DPP). Simultaneously, voters participated in a referendum on whether to scrap the nation's 'nuclear-free homeland' policy to secure stable baseload energy for high-tech manufacturing and expanding artificial intelligence data centers. Meanwhile, the Taiwanese Navy recently received its 12th and final Tuo Chiang-class missile corvette, completing a decade-long procurement cycle.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
+        "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai",
         "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
       ]
     },
     {
-      "rank": 7,
-      "title": "Mecca Pact Allies Convene in Islamabad to Condemn Houthi Strikes on Saudi Arabia",
-      "region": "Middle East / South Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Senior defense officials from Saudi Arabia, Pakistan, and Turkey held trilateral security talks in Islamabad under the Mecca Pact architecture. The delegates jointly condemned ongoing Houthi missile and drone strikes against Saudi infrastructure and reaffirmed tripartite defense mutual assistance commitments. The summit emphasized joint surveillance and ballistic defense cooperation to stabilize Arabian Peninsula airspace.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Venezuela Initiates Repeal of Law Banning Opposition Politicians from Office",
-      "region": "Latin America",
+      "rank": 6,
+      "title": "Venezuela Agrees to Repeal Law Banning Opposition Figures from Office",
+      "region": "Latin America / Venezuela",
       "threat_level": "MODERATE",
-      "synthesis": "The Venezuelan government announced plans to repeal statutory restrictions that have barred opposition leaders from running for public office. The policy reversal comes one month after prominent opposition figure Maria Corina Machado returned to Venezuela. The move reflects evolving political recalibration in Caracas under ongoing international sanctions pressure.",
+      "synthesis": "The Venezuelan government announced plans to repeal legislation that legally bars key opposition figures from running for public office. The concession follows closely on the heels of opposition leader Maria Corina Machado's return to the country, signaling a potential shift in domestic political maneuvering and electoral compliance dynamics.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office"
       ]
     },
     {
-      "rank": 9,
-      "title": "Costa Rica Bars Entry to UN Special Rapporteur Francesca Albanese",
-      "region": "Latin America",
-      "threat_level": "MODERATE",
-      "synthesis": "Costa Rican immigration authorities barred UN Special Rapporteur Francesca Albanese from entering the country, citing national security grounds. Albanese strongly condemned the decision as political defamation and formally demanded an official apology from the Costa Rican administration. The incident highlights diplomatic polarization across Latin America regarding multilateral positions on the Gaza conflict.",
+      "rank": 7,
+      "title": "OpenAI Countersues Apple Over Trade Secrets in Escalating AI Race",
+      "region": "North America / Global",
+      "threat_level": "LOW",
+      "synthesis": "Tensions between major technology corporations intensified as OpenAI filed a countersuit against Apple concerning trade secrets. The legal escalation underscores the hyper-competitive commercial and intellectual property battles driving the global artificial intelligence sector as firms vie for technological dominance.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/un-gaza-rapporteur-francesca-albanese-denied-entry-into-costa-rica",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban"
+        "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Severe El Niño Rains Trigger Deadly Floods and Military Helicopter Crash in Peru and Ecuador",
+      "region": "Latin America / Andean Region",
+      "threat_level": "HIGH",
+      "synthesis": "Heavy El Niño-linked deluges caused widespread urban flooding across Peru and Ecuador, affecting tens of thousands of residents and leaving dozens dead. Compounding the regional crisis, a Peruvian military helicopter crashed during a rescue mission in a remote drug-trafficking region, resulting in eight fatalities with only the pilot surviving.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
+        "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Thousands of Puerto Ricans Protest Record Electricity Rates and High Cost of Living",
+      "region": "Caribbean / Puerto Rico",
+      "threat_level": "MODERATE",
+      "synthesis": "Thousands of demonstrators participated in a 'Day of National Outrage' protest across Puerto Rico, expressing deep frustration over soaring electricity tariffs, an escalating cost of living, and deteriorating basic public services. The mass mobilization reflects sustained civic discontent with local governance and utility management.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest"
       ]
     },
     {
       "rank": 10,
-      "title": "Spanish Political Leadership Concludes Campaign Rallies for Sunday General Election",
-      "region": "Western Europe",
+      "title": "Canada's Supreme Court Upholds Quebec Ban on Religious Symbols for Public Servants",
+      "region": "North America / Canada",
       "threat_level": "LOW",
-      "synthesis": "Prime Minister Pedro Sánchez and rival political factions held final campaign rallies across major Spanish cities ahead of nationwide voting scheduled for Sunday. Political debates centered heavily on the domestic housing affordability crisis, economic redistribution, and potential coalition pacts. Election authorities and public broadcasters finalized logistics for ballot monitoring and instant exit polling.",
+      "synthesis": "Canada's top court largely upheld Quebec's contentious law banning public servants in positions of authority from wearing religious symbols. The ruling dismissed legal challenges brought by Muslim, Sikh, and Catholic teachers and civil servants who argued the provincial statute infringed upon fundamental rights and religious freedoms.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-        "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls",
-        "https://foreignpolicy.com/2026/11/26/spain-election-housing-crisis-sanchez-feijoo/"
+        "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
       ]
     }
   ],
