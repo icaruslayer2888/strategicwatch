@@ -1,22 +1,24 @@
 {
-  "last_updated": "2026-11-28T12:45:49.573222+00:00",
+  "last_updated": "2026-11-28T18:35:07.707886+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Investigation of Shanghai Party Chief Chen Jining Disrupts CCP Succession Dynamics",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Chinese authorities announced an official disciplinary investigation targeting Shanghai Party Secretary Chen Jining, abruptly halting the political career of a senior official widely regarded by foreign and domestic observers as a prime contender to succeed Xi Jinping. The move marks one of the most high-profile anti-corruption actions against an active Politburo member and municipal chief in recent years. Analysts assess that the sudden probe signals an intensification of elite factional consolidation and succession maneuvering within the Chinese Communist Party leadership. This enforcement action effectively removes an internationally recognized technocrat from the top echelon of prospective Chinese leadership.",
+      "title": "Russian Hunt for Ukrainian Maritime Mothership & Escalated Energy Strikes",
+      "region": "Eastern Europe / North Africa",
+      "threat_level": "CRITICAL",
+      "synthesis": "Russia has deployed an Il-38 maritime patrol aircraft to hunt for a suspected Ukrainian mothership involved in recent sea drone attacks off Benghazi, Libya, signaling an expanding Mediterranean asymmetric front. Meanwhile, intensive reciprocal strikes between Russia and Ukraine continue to batter critical energy infrastructure as the conflict approaches its fifth anniversary, resulting in at least 10 deaths. Concurrently, President Vladimir Putin presided over the commissioning ceremony of a new nuclear-powered attack submarine.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/chen-jining-the-tragedy-of-the-potential-successor-in-chinese-politics/"
+        "https://www.twz.com/uncategorized/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+        "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine"
       ]
     },
     {
       "rank": 2,
-      "title": "Five NATO Nations Commit $6 Billion in Joint Deal for 400+ CV90 Combat Vehicles",
+      "title": "Major NATO Joint Procurement: Record $6B CV90 Armored Vehicle Deal",
       "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "A consortium of five European NATO allies finalized a landmark $6 billion joint procurement contract with BAE Systems Hägglunds for more than 400 CV90 infantry fighting vehicles. The coordinated acquisition represents one of the largest combined armored vehicle procurements in NATO history, aimed at standardizing heavy mechanized capabilities across the alliance's northern and eastern flanks. Defense officials highlighted that multinational joint purchasing accelerates production timelines and drives interoperability against regional land threats. Deliveries under the agreement are scheduled to replenish sovereign stockpiles and reinforce frontline combat brigades over the coming decade.",
+      "threat_level": "HIGH",
+      "synthesis": "BAE Hägglunds secured a record-breaking $6 billion joint procurement contract from five NATO nations for over 400 CV90 infantry fighting vehicles. This massive multinational order underscores European defense consolidation and accelerated heavy armored fleet recapitalization amid ongoing continental security pressures.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
         "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
@@ -24,84 +26,87 @@
     },
     {
       "rank": 3,
-      "title": "Explosion Beside Middle School Kills at Least 10 Students in Eastern Afghanistan",
-      "region": "South Asia",
+      "title": "Deadly Myanmar Military Air Strikes Hit Wedding Venue and School",
+      "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "A massive explosion occurred adjacent to a middle school in Asadabad, the provincial capital of Kunar in eastern Afghanistan, killing at least 10 students and wounding over 100 individuals. Afghan interior ministry officials stated that the detonation originated from negligence and unsecured stockpiles at an adjacent explosives storage depot. Emergency responders and local hospitals reported that the majority of casualties were children and staff attending morning classes. The incident highlights acute public safety vulnerabilities and hazardous munitions management across urban population centers under Taliban administrative control.",
+      "synthesis": "Myanmar's military government launched a devastating series of air strikes targeting civilian infrastructure, including a wedding party, a school, a monastery, and a displaced persons camp. Human rights monitors and local reports confirm that dozens of civilians have been killed across the country in the latest round of aerial bombardments.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o",
-        "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region"
+        "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks",
+        "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
       ]
     },
     {
       "rank": 4,
-      "title": "Israeli Strike Hits Gaza Medical Facility, Killing Two MSF Healthcare Workers",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "An Israeli military airstrike struck a medical clinic in the Gaza Strip, killing two staff members affiliated with Médecins Sans Frontières (MSF) and drawing immediate condemnation from the World Health Organization. The Israel Defense Forces stated that the precision strike targeted operational Hamas militants positioned in the vicinity of the structure. Humanitarian organizations reiterated urgent calls for the protection of medical personnel and civilian infrastructure, pointing to compounding healthcare collapses across the territory. The fatal strike adds mounting international diplomatic pressure over targeting verification protocols in active conflict corridors.",
+      "title": "Middle East Escalation Fallout: Iranian Blame on Europe & Aviation Disruption",
+      "region": "Middle East / Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "Iran has publicly pointed to European involvement in the war following an incident in Kuwait where Italian nationals were killed by a suspected Iranian drone strike, while Italy and Kuwait confirmed Tehran's involvement. The broader Strait of Hormuz crisis continues to devastate global commercial aviation, forcing Norwegian budget carrier Norse Atlantic to suspend operations entirely due to soaring fuel costs.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
+        "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+        "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation"
       ]
     },
     {
       "rank": 5,
-      "title": "Yemeni Government Forces Strike Houthi Positions Amid Acute Famine Warning",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Internationally recognized Yemeni government forces carried out targeted offensive strikes against frontline Houthi military positions across contested sectors. The kinetic escalation coincides with a dire warning from the United Nations indicating that over 1.8 million Yemenis face catastrophic emergency hunger levels in government-controlled areas alone. Sustained frontline hostilities and economic disruption continue to cripple supply chains, humanitarian distribution networks, and access to basic staples. The renewed exchanges threaten the fragile equilibrium of informal truce arrangements while exacerbating severe food insecurity nationwide.",
+      "title": "International Court Rejects Argentina's Falklands Oil Drilling Injunction",
+      "region": "South America / South Atlantic",
+      "threat_level": "MODERATE",
+      "synthesis": "An international tribunal has formally rejected Argentina's legal application to halt UK oil and gas exploration activity near the Falkland Islands. The ruling gives a definitive green light to the joint UK-Israeli venture to proceed with drilling operations in the disputed South Atlantic waters, defying Buenos Aires's sovereignty claims.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Israeli Unity Coalition Talks Stall Between Eisenkot and Netanyahu Over Power-Sharing",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Efforts to negotiate an emergency unity government in Israel have reached an impasse as talks between Prime Minister Benjamin Netanyahu and opposition figure Gadi Eisenkot stalled over coalition compromise terms. Negotiations collapsed primarily around the mechanics of a prime ministerial rotation agreement and concessions demanded by far-right coalition partners. The political deadlock leaves parliamentary governance uncertain amidst protracted regional military operations and domestic instability. Failure to achieve a unified political front complicates executive war management and decision-making on long-term postwar governance frameworks.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "France Confirms 80,000-Ton Nuclear Carrier Flagship Designated 'FS France Libre'",
-      "region": "Europe",
-      "threat_level": "LOW",
-      "synthesis": "The French Ministry of Armed Forces announced that its next-generation nuclear-powered aircraft carrier (PANG) program will be officially christened 'FS France Libre', paying homage to the Free French naval forces. Displacing approximately 80,000 metric tons, the planned vessel will represent the largest warship ever constructed in French naval history upon its anticipated fleet entry. The carrier will incorporate advanced electromagnetic catapults and operate sixth-generation navalized combat aircraft to maintain sovereign carrier strike capabilities. The confirmation underscores Paris's long-term commitment to autonomous naval power projection and strategic deterrence in European and Indo-Pacific waters.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/27/80000-tons-of-liberte"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Argentina's Legal Challenge to Halt Falkland Islands Oil Exploration Dismissed",
-      "region": "Latin America",
-      "threat_level": "ELEVATED",
-      "synthesis": "A legal and diplomatic bid by the Argentine government attempting to halt offshore hydrocarbon exploration in the Falkland Islands was formally rejected, clearing the path for an energy joint venture between British and Israeli firms. Buenos Aires had sought international and judicial intervention to block offshore drilling licenses, asserting its enduring sovereign claim over the archipelago and surrounding maritime Exclusive Economic Zones. The ruling enables commercial exploration and extraction operations to proceed around the disputed South Atlantic territory. The decision has provoked strong diplomatic objections from Argentine officials, reviving territorial friction between Buenos Aires and London.",
-      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
         "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
       ]
     },
     {
-      "rank": 9,
-      "title": "Spain Reaches Climax of Polarized Election Campaign Amid Rising Right-Wing Momentum",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Spanish Prime Minister Pedro Sánchez and conservative opposition leaders staged their final campaign rallies ahead of national voting, concluding an election cycle characterized by acute ideological polarization. Polling data indicates that the conservative People's Party (PP) and the right-wing Vox party could secure sufficient parliamentary seats to form a governing majority, potentially unseating the incumbent socialist coalition. Sánchez defended his socioeconomic record against accusations of unconstitutional concessions to regional separatist parties, while the right pledged structural deregulation and border tightening. The anticipated shift threatens to alter Madrid's alignment on European Union foreign policy and climate mandates.",
+      "rank": 6,
+      "title": "OpenAI Counter-Sues Apple Over Alleged Trade Secret Theft",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The legal battle between major artificial intelligence developers and tech giants intensified as ChatGPT-maker OpenAI filed a counter-suit against Apple. OpenAI alleges that the tech titan unlawfully acquired proprietary trade secrets through a former employee.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
-        "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record"
+        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Violent Clashes Erupt at Anti-Government Protests in Albania",
+      "region": "Southern Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Thousands of anti-government protesters clashed with police in Tirana during mass demonstrations demanding the resignation of Prime Minister Edi Rama. The unrest marks the latest escalation in a protracted series of political protests challenging the Albanian government.",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania",
+        "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Deadly Kabul Explosion Kills Students and Injures Over 100",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "An explosion in Afghanistan resulted in the deaths of 10 students and left over 100 people injured. Afghanistan's interior ministry attributed the catastrophic blast to negligence at an adjacent explosives depot.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Canada Supreme Court Upholds Quebec Public Servant Religious Symbols Ban",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "Canada's top court has largely upheld Quebec's controversial secularism law prohibiting public servants from wearing religious symbols. The ruling dismissed challenges from Muslim, Sikh, and Catholic teachers who argued the statute violated fundamental constitutional rights.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
       ]
     },
     {
       "rank": 10,
-      "title": "OpenAI Countersues Apple Alleging Theft of Proprietary AI Trade Secrets",
-      "region": "North America",
+      "title": "Spanish Prime Minister Sánchez Faces Tight Final Push Ahead of General Election",
+      "region": "Western Europe",
       "threat_level": "MODERATE",
-      "synthesis": "Artificial intelligence developer OpenAI filed an intellectual property countersuit against Apple in federal court, alleging that the consumer tech giant unlawfully misappropriated proprietary trade secrets. The legal complaint contends that Apple extracted confidential architecture and modeling assets by hiring a former key OpenAI engineering employee. The escalation transforms the commercial partnership between the two technology firms into a high-stakes legal contest over foundational artificial intelligence intellectual property. The dispute underscores escalating corporate and national security stakes surrounding proprietary algorithms and talent retention across the frontier AI industry.",
+      "synthesis": "Spanish Prime Minister Pedro Sánchez and his conservative and far-right rivals made their final electoral pitches to voters ahead of a polarized general election. Opinion polls indicate a tight contest that could see the conservative PP and far-right Vox coalition reach a parliamentary majority.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+        "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
+        "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo"
       ]
     }
   ],
