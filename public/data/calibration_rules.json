@@ -1,63 +1,63 @@
 {
-  "last_updated": "2026-11-27T18:43:56.978018+00:00",
-  "rolling_brier_score": 0.3339,
-  "accuracy_percentage": 28.2,
-  "total_evaluated": 39,
+  "last_updated": "2026-11-28T00:50:48.185323+00:00",
+  "rolling_brier_score": 0.3126,
+  "accuracy_percentage": 33.3,
+  "total_evaluated": 42,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within a 24-48 hour window following an initial engagement; operational battle damage assessments and political clearance enforce mandatory pauses. Cap confidence below 0.30 on 1-day follow-ons.",
+      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within 24-48 hours of an initial engagement; battle damage assessments and political clearance enforce operational pauses. Cap confidence below 0.25 on 1-day follow-ons.",
       "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes within 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-002",
       "category": "Official Reaction & Statement Latency",
-      "rule": "Formal state rejections, party frontbench condemnations, or diplomatic demarches responding to international verdicts or treaty announcements routinely take 48-72 hours. Do not forecast official state or opposition party responses within a 24-hour window; cap confidence at 0.25.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026, FC-20261125-038: Myanmar junta, UK frontbench leadership, Japan MOFA, and similar bodies failed to issue verified official responses within 24 hours.",
+      "rule": "Formal state condemnations, frontbench demarches, or treaty rejections require 48-72 hours to navigate institutional clearance. Do not forecast official ministerial or party-line responses within <=24 hours; cap confidence at 0.20.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026, FC-20261125-038: Official foreign ministry and leadership responses routinely lagged initial triggers beyond 24 hours.",
       "active": true
     },
     {
       "rule_id": "R-003",
-      "category": "1-Day Horizon Confidence Hard Ceiling",
-      "rule": "Cap confidence at 0.25 for any 1-day horizon forecast that depends on bureaucratic, diplomatic, or operational readouts. Forecasting in the 0.30-0.65 range on 24-hour horizons generates severe Brier score penalties because the base rate of formalized same-day reporting is near zero.",
-      "learned_from": "FC-20261121-025, FC-20261122-028, FC-20261124-034, FC-20261124-036: Repeated false-positive clustering on 24h horizons.",
+      "category": "Statutory, Gazette, and Regulatory Docket Latency",
+      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or regulatory docket actions (e.g., impeachment motion registrations, Federal Register notices, emergency curfew decrees) without prior public calendaring. Bureaucratic drafting and procedural publication gates make 1-day realization near zero; cap confidence at <=0.10.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043 (RoK impeachment motion docket), FC-20261127-044 (USTR Section 301 Federal Register notice), FC-20261127-045 (Bangladesh Section 144 gazette notification).",
       "active": true
     },
     {
       "rule_id": "R-004",
-      "category": "Official Agency Bulletin & Executive Finalization Lag",
-      "rule": "Never conflate analytical speculation or pending political processes with the immediate execution or publication of official documents (e.g., cabinet submissions, funding disbursements, maritime advisories). When resolution requires formal government or institutional publication within <=24 hours, cap confidence at 0.20.",
-      "learned_from": "FC-20261122-028, FC-20261125-037 (cabinet lineups), and FC-20261125-039 (EU funding disbursements) failed due to standard bureaucratic lags.",
+      "category": "1-Day Horizon Confidence Hard Ceiling",
+      "rule": "Cap confidence at <=0.15 for any 1-day horizon forecast requiring unannounced bureaucratic, legislative, or administrative milestones. Assigning 0.18-0.25 to low-base-rate 24-hour procedural resolutions creates systemic Brier score drag when outcomes are reliably negative.",
+      "learned_from": "FC-20261121-025, FC-20261124-034, FC-20261127-043, FC-20261127-044, FC-20261127-045: Repeated Brier losses from assigning 0.18-0.20 to zero-probability 24-hour administrative actions.",
       "active": true
     },
     {
       "rule_id": "R-005",
       "category": "Novel Theater Kinetic Expansion Discount",
-      "rule": "Do not forecast novel geographic expansions of asymmetric warfare (e.g., USV strikes outside primary theaters, unheralded maritime mine warfare) on horizons under 48 hours without verified forward-staging or prior tactical precedents; cap confidence at 0.15.",
+      "rule": "Do not forecast novel geographic or domain expansions of asymmetric warfare (e.g., naval mining, unheralded USV deployments outside established fronts) on horizons under 48 hours without verified forward-staging; cap confidence at 0.15.",
       "learned_from": "FC-20261124-034 (Hormuz naval mines) & FC-20261124-036 (Ukrainian USVs in Baltic/Mediterranean): Erroneously projected radical theater expansions on 1-day horizons.",
       "active": true
     },
     {
       "rule_id": "R-006",
       "category": "Narrative-to-Volatility Conflation Bias",
-      "rule": "High-volume qualitative media coverage or political scrutiny surrounding corporate executives/sectors does not imply sharp short-term quantitative market movement. Cap confidence at 0.20 for 1-day horizon forecasts requiring specific market volatility thresholds (e.g., >1.5% index move, price peaks) based purely on political narratives.",
+      "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership and sectors does not imply sharp short-term quantitative price movement. Cap confidence at 0.20 on 1-day forecasts requiring specific market volatility thresholds based purely on narrative volume.",
       "learned_from": "FC-20261123-031 ($82 Brent), FC-20261123-032 (KOSPI drop), FC-20261124-035 (Nvidia/Huang narrative failing to induce >1.5% sector index volatility).",
       "active": true
     },
     {
       "rule_id": "R-007",
       "category": "Compound Kinetic-Diplomatic Resolution Drag",
-      "rule": "When a resolution criteria requires both an unannounced kinetic action AND an official foreign ministry or defense condemnation within 24 hours, apply a compound latency discount; cap confidence strictly at 0.10 due to compounding operational and bureaucratic friction.",
+      "rule": "When a resolution requires both an unannounced kinetic action AND an official foreign or defense ministry statement within 24 hours, apply a joint-probability latency discount; cap confidence strictly at 0.10 due to compounding operational secrecy and diplomatic drafting lags.",
       "learned_from": "FC-20261124-036: Predicted simultaneous occurrence of novel maritime drone operations and Russian MoD condemnation within a single 24-hour evaluation cycle.",
       "active": true
     },
     {
       "rule_id": "R-008",
       "category": "Analytical Trend Extrapolation Overconfidence",
-      "rule": "Do not assign medium-high confidence (>0.60) to specific localized tactical events (such as military scrambles, utility infrastructure strikes, localized labor strikes, or specific logistics routings) on medium or short horizons based solely on broad regional tensions or background analytical commentary.",
-      "learned_from": "FC-20261120-017, FC-20261120-021, FC-20261120-022, FC-20261126-040, FC-20261126-041, FC-20261126-042: Over-indexing general regional risk narratives into unwarranted high-confidence point forecasts.",
+      "rule": "Do not assign confidence >0.50 to specific localized tactical actions (e.g., air scrambles, infrastructure sabotage, local emergency decrees) based solely on broad macro tensions without concrete, local triggering precursors.",
+      "learned_from": "FC-20261120-017, FC-20261120-021, FC-20261126-040, FC-20261126-041, FC-20261126-042, FC-20261127-045: Erroneously mapped macro tension onto unannounced local tactical events.",
       "active": true
     }
   ]

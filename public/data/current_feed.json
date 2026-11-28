@@ -1,108 +1,110 @@
 {
-  "last_updated": "2026-11-27T18:43:56.978018+00:00",
+  "last_updated": "2026-11-28T00:50:48.185323+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Administration Proposes Broad Section 301 Tariffs Targeting 14 Major Economies",
-      "region": "Global / North America",
+      "title": "US Military Disables Commercial Vessel Breaching Iran Blockade",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The Trump administration unveiled a comprehensive tariff package targeting 14 major trade partners, including China and the European Union. Initiated under Section 301 trade mechanisms, the proposed measures signal an aggressive escalation of protectionist economic policies aimed at redressing persistent bilateral trade deficits. The announcement has triggered immediate concern among European and Asian export-reliant economies, intensifying geopolitical friction and testing existing transatlantic and transpacific trade frameworks. Global markets are bracing for retaliatory regulatory measures and supply chain realignments.",
+      "synthesis": "The United States military disabled the propulsion system of a Palau-flagged commercial vessel after it departed an Iranian port and ignored repeated orders to halt. Coalition naval elements boarded and neutralized the ship under active maritime blockade enforcement protocols in the Persian Gulf. US defense officials confirmed that the vessel's crew was unharmed during the kinetic interdiction.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/"
+        "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade"
       ]
     },
     {
       "rank": 2,
-      "title": "Ukraine Proposes Black Sea Ceasefire as Russia Expands Maritime Posture and Casualties Mount",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "The Ukrainian government submitted a formal proposal for a targeted Black Sea naval ceasefire, awaiting a direct response from Moscow amid ongoing international diplomatic discussions. Simultaneously, Russian President Vladimir Putin announced structural expansions of the Russian Navy, reinforcing Moscow's intent to sustain long-term maritime control. On the ground, Ukrainian defense officials highlighted tactical gains through an orchestrated 'bear trap' operation that inflicted substantial attrition on advancing Russian units. Despite diplomatic posturing around maritime cessation, frontline kinetic engagements across the contact line remain severe.",
+      "title": "Five NATO Allies Finalize Record $6 Billion CV90 Armored Vehicle Procurement",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "BAE Systems Hägglunds secured a landmark $6 billion joint contract with five European NATO member states to manufacture over 400 CV90 infantry fighting vehicles. The collective acquisition represents one of the largest combined European mechanized procurement programs in recent history. The agreement aims to standardize heavy armored capabilities and replenish front-line inventory along NATO's eastern frontier.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory?traffic_source=rss"
+        "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
+        "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
       ]
     },
     {
       "rank": 3,
-      "title": "Trilateral Mecca Pact Allies Condemn Houthi Strikes and Pledge Joint Security in Islamabad",
-      "region": "Middle East / South Asia",
+      "title": "Russia Unveils Hypersonic-Armed Nuclear Submarine",
+      "region": "Russia & CIS",
       "threat_level": "HIGH",
-      "synthesis": "Senior diplomatic and defense officials from Saudi Arabia, Pakistan, and Turkey convened in Islamabad under the Mecca Pact framework to coordinate regional defense responses. The trilateral summit issued a joint communique strongly condemning recent Houthi missile and drone incursions targeting Saudi sovereign territory. The allied representatives formally reaffirmed their collective commitment to safeguarding Saudi territorial integrity and deterring asymmetric maritime and aerial aggression across the Red Sea corridor. The talks mark a significant consolidation of non-Western defense coordination spanning the Gulf and South Asia.",
+      "synthesis": "Russian President Vladimir Putin unveiled a new nuclear-powered submarine equipped with hypersonic strike weapons during a naval showcase. Moscow announced plans to construct and commission five additional advanced nuclear submarines by 2030 to bolster fleet readiness. The ceremony highlights Russia's sustained prioritization of naval strategic nuclear deterrence amid prolonged standoff conditions with the West.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons"
       ]
     },
     {
       "rank": 4,
-      "title": "Baghdad Seals Key Border Crossings in Oil Smuggling Crackdown with US Backing",
+      "title": "Italian Foreign Ministry Attributes Deadly Kuwait Strike to Iranian-Made Drone",
       "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi federal authorities enforced the unilateral closure of several key border crossings to disrupt illicit oil smuggling networks operating between federal territory and regional markets. The enforcement campaign received public backing from the United States, with President Trump explicitly praising Baghdad's anti-smuggling directives. However, the action has inflamed domestic friction with the Kurdistan Regional Government, which denounced the border shutdowns as constitutional overreach and demanded emergency bilateral talks. The standoff threatens internal economic stability while impacting unregulated energy distribution routes across the northern border.",
+      "threat_level": "HIGH",
+      "synthesis": "Italian Foreign Minister Antonio Tajani announced that forensic analysis identified an Iranian-manufactured drone as the weapon used in a fatal attack on Kuwaiti territory. The declaration heightens international pressure on Tehran regarding regional weapons proliferation and proxy operations. The finding coincides with active maritime interdiction missions across the northern Persian Gulf.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown?traffic_source=rss",
-        "https://www.longwarjournal.org/archives/2026/11/baghdad-bargains-the-houthis-advance.php"
+        "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran"
       ]
     },
     {
       "rank": 5,
-      "title": "US CENTCOM Praises Syrian Drug Interdictions and Explores Mine Clearance Cooperation",
-      "region": "Middle East",
+      "title": "Kyiv Offers Black Sea Ceasefire as Front-Line 'Bear Trap' Operation Inflicts Losses",
+      "region": "Eastern Europe",
       "threat_level": "ELEVATED",
-      "synthesis": "United States Central Command issued a public commendation recognizing Syrian security services for intercepting millions of illicit Captagon pills and preventing weapons shipments bound for Lebanon. In tandem with these interdictions, Washington is assessing a multilateral program to train Syrian units in humanitarian and operational mine-clearing techniques. The initiative indicates a calibrated expansion of tactical de-escalation channels between US military planners and Syrian authorities despite broader diplomatic sanctions. The development comes as regional actors seek to stabilize cross-border logistical lines and curtail proxy-driven illicit financing.",
+      "synthesis": "Ukrainian President Volodymyr Zelenskyy proposed a targeted maritime ceasefire framework in the Black Sea to protect critical commercial agricultural shipping routes. Simultaneously, the Ukrainian military reported significant Russian armored and personnel casualties resulting from an active tactical trap along the eastern front lines. Zelenskyy expressed continued frustration with international peace mediation and ongoing Russian strikes against civilian infrastructure.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/11/centcom-praises-syria-for-thwarting-drug-and-weapons-smuggling.php"
+        "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy",
+        "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory",
+        "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
       ]
     },
     {
       "rank": 6,
-      "title": "Mexico Lodges Diplomatic Protest with Washington Over DEA Cross-Border Tip Line",
-      "region": "North America / Latin America",
-      "threat_level": "MODERATE",
-      "synthesis": "The Mexican Foreign Ministry submitted a formal diplomatic protest to the US government regarding a recently expanded Drug Enforcement Administration tip line targeting Mexican cartel leadership. Mexico City condemned the initiative as a direct infringement on national sovereignty and bilateral intelligence-sharing protocols. The dispute highlights escalating friction between Mexican sovereignty assertions and assertive US law enforcement operations along the shared frontier. Bilateral security dialogues risk stagnation as Mexican officials demand strict adherence to reciprocal jurisdictional boundaries.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Executive Intervention in Nvidia Leadership Sparks Backlash Among Congressional Republicans",
-      "region": "North America",
+      "title": "Taiwan Takes Delivery of Final Tuo Chiang-Class Missile Corvette",
+      "region": "East Asia",
       "threat_level": "ELEVATED",
-      "synthesis": "President Trump's direct political intervention that facilitated the reinstatement of Jensen Huang at Nvidia has precipitated sharp resistance from congressional Republicans. Party defense and trade hawks voiced concern over executive meddling in private enterprise and sensitive critical technology supply chains. Former administration officials warned that the unprecedented pressure campaign sets a hazardous precedent for semiconductor export enforcement and artificial intelligence oversight. The dispute underscores deepening ideological rifts within the GOP concerning government industrial management versus free-market orthodoxy.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/playing-with-fire-republicans-incensed-after-trump-gets-huang-reinstated?traffic_source=rss",
-        "https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Taiwan Completes Asymmetric Fleet Delivery with 12th Tuo Chiang-Class Guided Missile Corvette",
-      "region": "Indo-Pacific",
-      "threat_level": "ELEVATED",
-      "synthesis": "The Republic of China Navy formally accepted delivery of ROCS Bao Jiang, the twelfth and final catamaran missile corvette under the Tuo Chiang-class production program. Built by Lungteh Shipbuilding, the 600-ton vessel features advanced anti-ship and air-defense capabilities tailored for asymmetric coastal interdiction. The milestone concludes a decade-long naval modernization effort intended to counter maritime blockade maneuvers and surface task forces deployed by the People's Liberation Army Navy. The induction solidifies Taipei's distributed lethality strategy across the Taiwan Strait and littoral sea lanes.",
+      "synthesis": "The Republic of China Navy commissioned the ROCS Bao Jiang, the twelfth and final vessel in its Tuo Chiang-class fast-attack missile corvette program. The 600-ton wave-piercing catamaran is equipped with Sky Bow 2N surface-to-air missiles and advanced anti-ship batteries for asymmetric littoral defense. The delivery concludes a decade-long domestic shipbuilding schedule intended to counter high-tonnage Chinese naval vessels in the Taiwan Strait.",
       "source_urls": [
         "https://news.usni.org/2026/11/26/taiwan-navy-receives-last-tuo-chiang-class-missile-corvettes"
       ]
     },
     {
-      "rank": 9,
-      "title": "Israeli Coalition Negotiations Stall as Eisenkot Accuses Likud of Engineering Political Impasse",
-      "region": "Middle East",
+      "rank": 7,
+      "title": "Mecca Pact Allies Convene in Islamabad to Condemn Houthi Strikes on Saudi Arabia",
+      "region": "Middle East / South Asia",
       "threat_level": "ELEVATED",
-      "synthesis": "Yashar party leader Gadi Eisenkot publicly accused Benjamin Netanyahu's Likud party of intentionally stalling power-sharing negotiations to drag Israel into renewed legislative elections. Eisenkot is facing intense scrutiny from allies and opposition blocs over whether entering a compromised coalition violates previous electoral commitments. The deadlock threatens to prolong executive instability while critical war management and regional security decisions remain pending. Likud officials have rejected allegations of bad-faith bargaining, but cross-party consensus on key defense portfolios remains elusive.",
+      "synthesis": "Senior defense officials from Saudi Arabia, Pakistan, and Turkey held trilateral security talks in Islamabad under the Mecca Pact architecture. The delegates jointly condemned ongoing Houthi missile and drone strikes against Saudi infrastructure and reaffirmed tripartite defense mutual assistance commitments. The summit emphasized joint surveillance and ballistic defense cooperation to stabilize Arabian Peninsula airspace.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/11/27/eisenkot-navigates-tricky-waters-as-he-tests-power-sharing-with-netanyahu?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Venezuela Initiates Repeal of Law Banning Opposition Politicians from Office",
+      "region": "Latin America",
+      "threat_level": "MODERATE",
+      "synthesis": "The Venezuelan government announced plans to repeal statutory restrictions that have barred opposition leaders from running for public office. The policy reversal comes one month after prominent opposition figure Maria Corina Machado returned to Venezuela. The move reflects evolving political recalibration in Caracas under ongoing international sanctions pressure.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Costa Rica Bars Entry to UN Special Rapporteur Francesca Albanese",
+      "region": "Latin America",
+      "threat_level": "MODERATE",
+      "synthesis": "Costa Rican immigration authorities barred UN Special Rapporteur Francesca Albanese from entering the country, citing national security grounds. Albanese strongly condemned the decision as political defamation and formally demanded an official apology from the Costa Rican administration. The incident highlights diplomatic polarization across Latin America regarding multilateral positions on the Gaza conflict.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/27/un-gaza-rapporteur-francesca-albanese-denied-entry-into-costa-rica",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban"
       ]
     },
     {
       "rank": 10,
-      "title": "Spanish Prime Minister Closes General Election Campaign Centered on Housing and Economic Reforms",
+      "title": "Spanish Political Leadership Concludes Campaign Rallies for Sunday General Election",
       "region": "Western Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Spanish Prime Minister Pedro Sánchez held final campaign rallies ahead of Sunday's general election, relying on public interventions in the housing crisis to motivate left-wing voter turnout against conservative challengers. Polling indicates an extremely tight contest between the incumbent socialist-led coalition and the center-right People's Party backed by regional conservative blocs. The election outcome holds substantial implications for European Union social policy alignment, defense budget commitments, and immigration control strategies across the western Mediterranean. Spanish electoral authorities are preparing for intense scrutiny over urban and regional seat distributions.",
+      "threat_level": "LOW",
+      "synthesis": "Prime Minister Pedro Sánchez and rival political factions held final campaign rallies across major Spanish cities ahead of nationwide voting scheduled for Sunday. Political debates centered heavily on the domestic housing affordability crisis, economic redistribution, and potential coalition pacts. Election authorities and public broadcasters finalized logistics for ballot monitoring and instant exit polling.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo",
+        "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls",
         "https://foreignpolicy.com/2026/11/26/spain-election-housing-crisis-sanchez-feijoo/"
       ]
     }
@@ -154,51 +156,6 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261127-043",
-      "created_at": "2026-11-27T00:54:31.674167+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-28",
-      "target_region": "East Asia (South Korea)",
-      "prediction": "The South Korean National Assembly will receive a formal joint impeachment motion against Supreme Court Chief Justice Jo Hee-de registered on the official parliamentary docket by 2026-11-28.",
-      "rationale": "Given escalating domestic political confrontation and opposition announcements regarding judicial overreach, the Democratic Party is preparing formal impeachment filings to maintain legislative momentum before the weekend. However, inter-party procedural coordination and final drafting routinely defer formal registration beyond immediate 24-hour windows. In accordance with calibration constraints on formal institutional filings, rapid bureaucratic execution remains heavily constrained.",
-      "metric": "The official bill information system of the South Korean National Assembly (likms.assembly.go.kr) or Yonhap News Agency will confirm the official filing of an impeachment motion against Chief Justice Jo Hee-de by 23:59 KST on 2026-11-28.",
-      "confidence_score": 0.2,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261127-044",
-      "created_at": "2026-11-27T00:54:31.674167+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-28",
-      "target_region": "North America (United States / Trade)",
-      "prediction": "The Office of the United States Trade Representative (USTR) will publish an official Federal Register notice initiating a formal public comment docket for the newly proposed Section 301 tariffs on 14 economies by 2026-11-28.",
-      "rationale": "Given the executive rollout of proposed Section 301 tariffs against the European Union, China, and India, statutory implementation under the Trade Act of 1974 requires administrative publication in the Federal Register. However, standard interagency legal vetting and publication lead times routinely enforce multi-day delays between policy speeches and formal gazetting. Official bulletin finalization latencies dictate a low probability of verified publication within 24 hours.",
-      "metric": "The Federal Register (federalregister.gov) or USTR.gov will publish a formal notice or docket opening public commentary on the new Section 301 tariff investigations by 23:59 EST on 2026-11-28.",
-      "confidence_score": 0.18,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261127-045",
-      "created_at": "2026-11-27T00:54:31.674167+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-28",
-      "target_region": "South Asia (Bangladesh)",
-      "prediction": "The Ministry of Home Affairs of Bangladesh will issue an official gazette notification imposing Section 144 movement restrictions or a military curfew across the industrial belts of Ashulia and Gazipur by 2026-11-28.",
-      "rationale": "Given concurrent garment factory strikes and escalating political protests over Awami League leadership documentation, civil unrest threatens key export manufacturing hubs. However, the interim administration relies on tripartite stakeholder negotiations with factory owners and labor unions prior to resorting to formal emergency decrees. Administrative decision latency and security council clearance enforce mandatory pauses on nationwide emergency declarations within 24-hour cycles.",
-      "metric": "The Ministry of Home Affairs of Bangladesh or major news agencies (Dhaka Tribune or The Daily Star) will confirm a gazetted Section 144 order or curfew enforced in Gazipur or Ashulia by 23:59 BST on 2026-11-28.",
-      "confidence_score": 0.19,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
       "forecast_id": "FC-20261127-046",
       "created_at": "2026-11-27T00:54:31.674167+00:00",
       "horizon": "1-week",
@@ -242,12 +199,57 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261128-049",
+      "created_at": "2026-11-28T00:50:48.185323+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-29",
+      "target_region": "Western Europe",
+      "prediction": "Spain will conduct voting in its parliamentary election on November 29, 2026, and national public broadcaster RTVE or major international wires (Reuters or AP) will publish preliminary exit poll projections before 23:59 UTC on November 29, 2026.",
+      "rationale": "Given the conclusion of official campaign rallies on November 27 ahead of the scheduled Sunday national vote, preliminary exit poll projections are expected to be broadcast immediately upon poll closures because Spanish broadcast networks and polling institutes utilize coordinated precinct sampling methodologies. This will provide the earliest quantitative indicator of whether Prime Minister Pedro Sánchez's coalition or the conservative opposition secures a parliamentary plurality.",
+      "metric": "RTVE, Reuters, or AP will report national exit poll results or preliminary parliamentary seat projections from Spain's general election by 23:59 UTC on 2026-11-29.",
+      "confidence_score": 0.7,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261128-050",
+      "created_at": "2026-11-28T00:50:48.185323+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-29",
+      "target_region": "East Asia",
+      "prediction": "Taiwan's Central Election Commission will complete tabulations and officially report the national vote count for the nuclear power referendum by 23:59 UTC on November 29, 2026.",
+      "rationale": "Given that nationwide balloting on Taiwan's nuclear-free homeland policy takes place on Saturday, November 28, 2026, the final certified outcome is expected by November 29 because the Central Election Commission maintains rapid, centralized electronic tabulation procedures. Immediate certification is prioritized to resolve regulatory uncertainty for energy planning and industrial semiconductor operations.",
+      "metric": "Taiwan's Central Election Commission, Focus Taiwan (CNA), or Reuters will publish the certified or preliminary national vote results of the nuclear policy referendum by 23:59 UTC on 2026-11-29.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261128-051",
+      "created_at": "2026-11-28T00:50:48.185323+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-11-29",
+      "target_region": "Eastern Europe",
+      "prediction": "Commercial bulk shipping will continue through Ukraine's maritime corridor, with tracking reports verifying the movement of at least one merchant cargo vessel into or out of Greater Odesa ports by 23:59 UTC on November 29, 2026.",
+      "rationale": "Given Ukraine's diplomatic initiative to protect agricultural transit and the persistent demand for Black Sea grain flows, maritime transport is expected to proceed uninterrupted because commercial carriers routinely leverage Romanian and Bulgarian territorial waters under established risk-mitigation corridors. Daily vessel schedules indicate regular port turns despite ongoing military friction.",
+      "metric": "Lloyd's List, Reuters, or MarineTraffic AIS tracking data will confirm the arrival or departure of at least one commercial cargo vessel at the ports of Odesa, Chornomorsk, or Pivdennyi between 00:00 UTC on 2026-11-28 and 23:59 UTC on 2026-11-29.",
+      "confidence_score": 0.68,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 28.2,
-    "mean_brier_score": 0.3339,
-    "total_evaluated": 39,
+    "rolling_accuracy_pct": 33.3,
+    "mean_brier_score": 0.3126,
+    "total_evaluated": 42,
     "evaluation_window": "90 days"
   }
 }

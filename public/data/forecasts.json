@@ -624,10 +624,10 @@
     "rationale": "Given escalating domestic political confrontation and opposition announcements regarding judicial overreach, the Democratic Party is preparing formal impeachment filings to maintain legislative momentum before the weekend. However, inter-party procedural coordination and final drafting routinely defer formal registration beyond immediate 24-hour windows. In accordance with calibration constraints on formal institutional filings, rapid bureaucratic execution remains heavily constrained.",
     "metric": "The official bill information system of the South Korean National Assembly (likms.assembly.go.kr) or Yonhap News Agency will confirm the official filing of an impeachment motion against Chief Justice Jo Hee-de by 23:59 KST on 2026-11-28.",
     "confidence_score": 0.2,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.04,
+    "post_mortem": "No news reports or official docket entries confirm the registration of an impeachment motion against Supreme Court Chief Justice Jo Hee-de by November 28, 2026. Available news coverage from the region focused on Taiwan, China, and regional naval deployments rather than South Korean parliamentary motions. The predicted institutional filing did not materialize within the specified timeframe."
   },
   {
     "forecast_id": "FC-20261127-044",
@@ -639,10 +639,10 @@
     "rationale": "Given the executive rollout of proposed Section 301 tariffs against the European Union, China, and India, statutory implementation under the Trade Act of 1974 requires administrative publication in the Federal Register. However, standard interagency legal vetting and publication lead times routinely enforce multi-day delays between policy speeches and formal gazetting. Official bulletin finalization latencies dictate a low probability of verified publication within 24 hours.",
     "metric": "The Federal Register (federalregister.gov) or USTR.gov will publish a formal notice or docket opening public commentary on the new Section 301 tariff investigations by 23:59 EST on 2026-11-28.",
     "confidence_score": 0.18,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.0324,
+    "post_mortem": "There is no record or reporting across verified news feeds indicating that the USTR published a Federal Register notice opening a public comment docket for Section 301 tariffs by November 28, 2026. Reporting during this period centered on holiday commentary and broader international trade discussions without official regulatory filings. Administrative procedural requirements kept the formal publication delayed beyond the 24-hour horizon."
   },
   {
     "forecast_id": "FC-20261127-045",
@@ -654,10 +654,10 @@
     "rationale": "Given concurrent garment factory strikes and escalating political protests over Awami League leadership documentation, civil unrest threatens key export manufacturing hubs. However, the interim administration relies on tripartite stakeholder negotiations with factory owners and labor unions prior to resorting to formal emergency decrees. Administrative decision latency and security council clearance enforce mandatory pauses on nationwide emergency declarations within 24-hour cycles.",
     "metric": "The Ministry of Home Affairs of Bangladesh or major news agencies (Dhaka Tribune or The Daily Star) will confirm a gazetted Section 144 order or curfew enforced in Gazipur or Ashulia by 23:59 BST on 2026-11-28.",
     "confidence_score": 0.19,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.0361,
+    "post_mortem": "No gazette notification or official announcement regarding Section 144 restrictions or military curfews in Ashulia and Gazipur was reported by November 28, 2026. Regional reporting did not register emergency security decrees from Bangladesh's Ministry of Home Affairs during the evaluation window. The predicted curfew or legal restriction did not occur."
   },
   {
     "forecast_id": "FC-20261127-046",
@@ -699,6 +699,51 @@
     "rationale": "Given the formal delivery of the final Tuo Chiang-class corvette on November 19, the Taiwanese Navy operates under active standing orders to integrate fast-attack combatants immediately into operational squadrons. Continuous PLA maritime incursions around the median line necessitate maximizing coastal missile patrol density without extended dockside delays. Routine post-acceptance underway testing will transition the vessel into active littoral operations within two weeks of commissioning.",
     "metric": "The Taiwan Ministry of National Defense (mnd.gov.tw) or Central News Agency (CNA) will report ROCS Bao Jiang conducting underway operational exercises or frontline maritime patrol duties by 23:59 TST on 2026-12-04.",
     "confidence_score": 0.56,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261128-049",
+    "created_at": "2026-11-28T00:50:48.185323+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-29",
+    "target_region": "Western Europe",
+    "prediction": "Spain will conduct voting in its parliamentary election on November 29, 2026, and national public broadcaster RTVE or major international wires (Reuters or AP) will publish preliminary exit poll projections before 23:59 UTC on November 29, 2026.",
+    "rationale": "Given the conclusion of official campaign rallies on November 27 ahead of the scheduled Sunday national vote, preliminary exit poll projections are expected to be broadcast immediately upon poll closures because Spanish broadcast networks and polling institutes utilize coordinated precinct sampling methodologies. This will provide the earliest quantitative indicator of whether Prime Minister Pedro Sánchez's coalition or the conservative opposition secures a parliamentary plurality.",
+    "metric": "RTVE, Reuters, or AP will report national exit poll results or preliminary parliamentary seat projections from Spain's general election by 23:59 UTC on 2026-11-29.",
+    "confidence_score": 0.7,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261128-050",
+    "created_at": "2026-11-28T00:50:48.185323+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-29",
+    "target_region": "East Asia",
+    "prediction": "Taiwan's Central Election Commission will complete tabulations and officially report the national vote count for the nuclear power referendum by 23:59 UTC on November 29, 2026.",
+    "rationale": "Given that nationwide balloting on Taiwan's nuclear-free homeland policy takes place on Saturday, November 28, 2026, the final certified outcome is expected by November 29 because the Central Election Commission maintains rapid, centralized electronic tabulation procedures. Immediate certification is prioritized to resolve regulatory uncertainty for energy planning and industrial semiconductor operations.",
+    "metric": "Taiwan's Central Election Commission, Focus Taiwan (CNA), or Reuters will publish the certified or preliminary national vote results of the nuclear policy referendum by 23:59 UTC on 2026-11-29.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261128-051",
+    "created_at": "2026-11-28T00:50:48.185323+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-11-29",
+    "target_region": "Eastern Europe",
+    "prediction": "Commercial bulk shipping will continue through Ukraine's maritime corridor, with tracking reports verifying the movement of at least one merchant cargo vessel into or out of Greater Odesa ports by 23:59 UTC on November 29, 2026.",
+    "rationale": "Given Ukraine's diplomatic initiative to protect agricultural transit and the persistent demand for Black Sea grain flows, maritime transport is expected to proceed uninterrupted because commercial carriers routinely leverage Romanian and Bulgarian territorial waters under established risk-mitigation corridors. Daily vessel schedules indicate regular port turns despite ongoing military friction.",
+    "metric": "Lloyd's List, Reuters, or MarineTraffic AIS tracking data will confirm the arrival or departure of at least one commercial cargo vessel at the ports of Odesa, Chornomorsk, or Pivdennyi between 00:00 UTC on 2026-11-28 and 23:59 UTC on 2026-11-29.",
+    "confidence_score": 0.68,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
