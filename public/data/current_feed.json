@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T06:51:55.160112+00:00",
+  "last_updated": "2026-11-29T12:47:15.889340+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Five European NATO Nations Sign Record $6B Joint Procurement Deal for CV90 Infantry Fighting Vehicles",
+      "title": "Five European NATO Nations Announce Record $6 Billion Joint CV90 Procurement",
       "region": "Europe",
       "threat_level": "MODERATE",
-      "synthesis": "BAE Hägglunds secured a record $6 billion joint procurement contract from five NATO member states for over 400 CV90 armored combat vehicles. The multinational acquisition underscores a deepening European defense integration and a sustained push to recapitalize heavy mechanized land forces amid ongoing regional security tensions. The large-scale order represents one of the single largest joint land-systems purchases in recent European history.",
+      "synthesis": "BAE Hägglunds has secured a record $6 billion joint procurement contract from five NATO nations for over 400 CV90 infantry fighting vehicles. This major armored fleet expansion reflects European allies accelerating heavy combat vehicle modernization and interoperability amidst persistent regional security threats. The joint acquisition underscores a growing preference for pooled European defense procurement programs.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
         "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
@@ -14,97 +14,97 @@
     },
     {
       "rank": 2,
-      "title": "Israeli Political Stalemate Triggers Rotational Premiership Proposal Between Netanyahu and Eisenkot",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Caretaker Israeli Prime Minister Benjamin Netanyahu proposed a rotational government arrangement to opposition figure Gadi Eisenkot as political deadlock persists. Eisenkot, who holds a narrow window to assemble a functioning administration, agreed to hold critical coalition talks with Netanyahu to test the seriousness of the power-sharing offer. The negotiations come amid intense domestic pressure and concurrent military operations in Gaza and along northern fronts.",
+      "title": "Spain Holds High-Stakes Snap General Election Dominated by Housing and Immigration",
+      "region": "Western Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Millions of Spanish voters are heading to the polls in a snap general election called by Prime Minister Pedro Sánchez after parliamentary deadlocks over housing laws. The high-stakes contest features a tight race between Sánchez's government and conservative opponents, with the far-right Vox party eyeing substantial gains. The election outcome threatens to shift Spain's political alignment significantly regarding immigration and domestic economic policy.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
-        "https://www.bbc.co.uk/news/articles/cmd7122nrnygo",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-fights-for-survival"
+        "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+        "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election"
       ]
     },
     {
       "rank": 3,
-      "title": "OpenAI Counter-Sues Apple Amid Escalating Legal and Industrial Warfare over AI Trade Secrets",
+      "title": "Pakistan Deploys Troops to Saudi Arabia Amid Escalating Houthi Red Sea Clashes",
+      "region": "Middle East / South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Pakistan has dispatched military forces to Saudi Arabia to bolster the kingdom's defenses against escalating Houthi missile and drone threats. This deployment coincides with Saudi-led coalition airstrikes targeting vital Houthi resources and missile production facilities in Yemen, including strikes near Ras Isa port. The move deepens Islamabad's security commitment to Riyadh as cross-border missile and maritime asymmetric engagements intensify.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI Counter-Sues Apple Over Alleged Theft of Artificial Intelligence Trade Secrets",
       "region": "North America",
       "threat_level": "LOW",
-      "synthesis": "OpenAI filed a formal counter-suit against Apple in federal court, accusing the consumer electronics giant of illegally misappropriating proprietary trade secrets through the recruitment of a former employee. The legal confrontation marks a significant escalation in corporate friction between major artificial intelligence developers and dominant platform ecosystem providers. The dispute highlights intense competition over talent and foundational algorithmic architecture within the tech sector.",
+      "synthesis": "The legal battle between major artificial intelligence developers and tech conglomerates escalated as OpenAI filed a counter-suit against Apple. OpenAI alleges that the tech giant systematically misappropriated critical trade secrets through a former employee. The unfolding legal conflict highlights intensifying corporate espionage concerns and fierce intellectual property competition within the global generative AI sector.",
       "source_urls": [
         "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
       ]
     },
     {
-      "rank": 4,
-      "title": "Russian Military Deploys IL-38 Maritime Patrol Aircraft to Hunt Ukrainian Sea-Drone Mothership Near Libya",
-      "region": "North Africa / Mediterranean",
-      "threat_level": "HIGH",
-      "synthesis": "The Russian military dispatched an IL-38 maritime patrol aircraft to North African waters to locate and track a suspected Ukrainian auxiliary mothership linked to recent uncrewed surface vessel (USV) attacks in Benghazi. The hunt reflects Moscow's broader strategic push to secure its logistics lines and military footprint across Libya and the southern Mediterranean. The operation highlights the expanding geographical theater of asymmetric drone warfare originating from the Russo-Ukrainian conflict.",
-      "source_urls": [
-        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
-      ]
-    },
-    {
       "rank": 5,
-      "title": "Zelenskyy Rejects US-Mediated Settlement Proposal Requiring Ukraine to Pay War Costs",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian President Volodymyr Zelenskyy publicly rejected a United States-backed diplomatic settlement framework, stating Kyiv will not accept terms that compel Ukraine to financially bear the cost of Russia's invasion. The rejection underscores acute friction between Kyiv's war aims and emerging external diplomatic pressures for a negotiated settlement ahead of a punishing winter campaign. Ukraine remains heavily reliant on Western aid while facing intense kinetic attrition along the eastern and southern contact lines.",
+      "title": "International Criminal Court Trial Opens for Former Philippine President Rodrigo Duterte",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Former Philippine President Rodrigo Duterte is due in court for the opening day of his International Criminal Court trial for crimes against humanity. The proceedings center on the thousands of extrajudicial killings committed during his violent anti-drug crackdown. The landmark trial offers long-sought accountability to victims' families while reopening deep political and social divisions across the Philippines.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for"
+        "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open",
+        "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
       ]
     },
     {
       "rank": 6,
-      "title": "Deadly Explosion Rocks Afghan School in Kunar Province as Casualties Mount",
+      "title": "Deadly Clashes Erupt in Bangladesh Following Tensions Over Ousted Premier Hasina's Return Plan",
       "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "An explosion adjacent to a school in Afghanistan's Kunar province resulted in at least 10 fatalities and over 110 injuries among students and civilians. While local interior ministry spokesmen attributed the blast to accidental storage procedures at a nearby explosives depot, the incident underscores the pervasive post-conflict dangers affecting civilian populations. Humanitarian organizations and local monitors continue to report high casualties from unsecured munitions across rural Afghan districts.",
+      "synthesis": "Political violence broke out in Bangladesh, resulting in at least two deaths amidst mounting tensions surrounding exiled former Prime Minister Sheikh Hasina's reported return plans. Clashes erupted between supporters of Hasina and members of the governing Bangladesh Nationalist Party (BNP). The unrest underscores fragile transitional stability and the acute polarization gripping domestic politics.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126",
-        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
+        "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
       ]
     },
     {
       "rank": 7,
-      "title": "Eight European Nations Issue Joint Demand for Palestinian Authority Legislative Elections in Early 2027",
-      "region": "Middle East",
-      "threat_level": "MODERATE",
-      "synthesis": "A coalition of eight European governments issued a formal diplomatic demarche calling on the Palestinian Authority to schedule legislative and presidential elections during the first quarter of 2027. The proposed timeline accelerates the vote ahead of the September date previously floated by Palestinian President Mahmoud Abbas. The diplomatic push aims to revitalize governance legitimacy and establish a representative framework for post-conflict administration in the Palestinian territories.",
+      "title": "Russian Forces Hunt Alleged Ukrainian Sea Drone Mothership Operating Off Libyan Coast",
+      "region": "North Africa / Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Russian military forces have deployed an IL-38 maritime patrol aircraft to hunt down a suspected Ukrainian mothership linked to recent sea drone attacks staged near Benghazi, Libya. Moscow's expanding naval footprint and air patrols in North Africa reflect an effort to secure vital regional interests and counter asymmetrical maritime threats originating from the ongoing Russo-Ukrainian conflict. Ukrainian President Volodymyr Zelenskyy maintained that recent operations respect Libyan sovereignty.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections"
+        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+        "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
       ]
     },
     {
       "rank": 8,
-      "title": "Australia's Labor Party Suffers Landslide Defeat in Victoria State Elections to Liberal-National Coalition",
-      "region": "Oceania",
-      "threat_level": "LOW",
-      "synthesis": "Australia's ruling Labor Party sustained a heavy defeat in a traditional heartland contest during the Victoria state elections, losing its majority as the opposition Liberal-National coalition secured at least 49 seats in the lower house. The electoral swing reflects growing voter dissatisfaction with economic pressures and incumbent state administrations. The result serves as a significant domestic political setback for federal Labor leadership ahead of national cycle dynamics.",
+      "title": "Explosion at Afghanistan Explosives Depot Kills 10 Students and Injures Over 100",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "A catastrophic explosion near a student facility in Afghanistan resulted in the deaths of 10 students and left over 100 injured. Taliban interior ministry spokespersons attributed the blast to negligence and improper storage at a nearby munitions depot. The incident highlights ongoing hazards posed by unsecured ordnance and wartime materiel caches left in populated civilian areas.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election"
+        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
       ]
     },
     {
       "rank": 9,
-      "title": "Taiwan's Ruling DPP Secures Key Regional Poll Gains While Opposition Holds Taipei Mayoralty",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Local elections in Taiwan concluded with the opposition successfully retaining the Taipei mayoralty while the ruling Democratic Progressive Party (DPP) made notable electoral gains in other strategic districts. Beijing immediately reiterated its hardline stance on eventual 'reunification' following the poll results, prompting Taipei to urge pragmatic dialogue and peaceful engagement. The local election results highlight the complex interplay between domestic municipal governance and cross-strait security tensions.",
+      "title": "Russian Aerial Strikes Kill Three in Ukraine While Moscow Claims Strategic Village Capture",
+      "region": "Eastern Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "Intensified Russian aerial glide bomb strikes hit Zaporizhzhia's city center and other Ukrainian regions, killing at least three civilians. Simultaneously, the Russian Ministry of Defense claimed the tactical capture of another frontline village as grinding attritional combat persists. Ukrainian air defenses remain hard-pressed against combined missile and drone salvos.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
-        "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+        "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
       ]
     },
     {
       "rank": 10,
-      "title": "Iran Claims US Drone Strike Hits Fishing Vessel off Iranian Coast Amid Heightened Gulf Tensions",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Iranian state media and military authorities reported that a United States military drone launched a kinetic strike against an Iranian fishing boat carrying three crew members off the coast of Sirik in the Strait of Hormuz sector. The reported incident occurs against a backdrop of intensified maritime skirmishes, tanker fires, and ongoing anti-smuggling crackdowns across Iraq and regional waterways. Washington and CENTCOM have faced escalating asymmetric friction with Iranian proxies and forces in the Persian Gulf theater.",
+      "title": "Argentina Fails to Block UK-Israeli Joint Venture Falklands Oil and Gas Drilling Plans",
+      "region": "South America / South Atlantic",
+      "threat_level": "MODERATE",
+      "synthesis": "An Argentine legal and diplomatic bid to halt offshore oil and gas exploration around the Falkland Islands has been formally rejected. A joint venture involving British and Israeli energy firms is proceeding with scheduled drilling operations. The ruling preserves commercial offshore development despite persistent sovereignty disputes between Buenos Aires and London.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
-        "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown"
+        "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
       ]
     }
   ],
