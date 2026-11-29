@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T12:47:15.889340+00:00",
+  "last_updated": "2026-11-29T18:37:30.279967+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Five European NATO Nations Announce Record $6 Billion Joint CV90 Procurement",
+      "title": "European NATO Allies Sign Record $6B CV90 Armored Vehicle Procurement Deal",
       "region": "Europe",
       "threat_level": "MODERATE",
-      "synthesis": "BAE Hägglunds has secured a record $6 billion joint procurement contract from five NATO nations for over 400 CV90 infantry fighting vehicles. This major armored fleet expansion reflects European allies accelerating heavy combat vehicle modernization and interoperability amidst persistent regional security threats. The joint acquisition underscores a growing preference for pooled European defense procurement programs.",
+      "synthesis": "Five European NATO nations have jointly finalized a record $6 billion procurement agreement with BAE Systems Hägglunds for over 400 CV90 infantry fighting vehicles. This collective acquisition highlights a major push towards defense industrial integration and heavy armored fleet modernization across allied European states. The standardized fleet will significantly bolster combined land maneuver capabilities in northern and eastern European sectors.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
         "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
@@ -14,97 +14,97 @@
     },
     {
       "rank": 2,
-      "title": "Spain Holds High-Stakes Snap General Election Dominated by Housing and Immigration",
-      "region": "Western Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Millions of Spanish voters are heading to the polls in a snap general election called by Prime Minister Pedro Sánchez after parliamentary deadlocks over housing laws. The high-stakes contest features a tight race between Sánchez's government and conservative opponents, with the far-right Vox party eyeing substantial gains. The election outcome threatens to shift Spain's political alignment significantly regarding immigration and domestic economic policy.",
+      "title": "Russia Deploys IL-38 Maritime Patrol Aircraft to Hunt Ukrainian Sea Drone Motherships in Libya",
+      "region": "North Africa / Mediterranean",
+      "threat_level": "HIGH",
+      "synthesis": "The Russian military has deployed an IL-38 maritime patrol aircraft to North Africa to track suspected Ukrainian motherships linked to recent sea drone attacks off Benghazi. This deployment reflects Moscow's expanding military footprint in Libya and its determination to secure vital Mediterranean logistics nodes against asymmetric surface threats. The operation marks a notable geographic extension of the Russia-Ukraine kinetic conflict into North African maritime domains.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
-        "https://www.bbc.co.uk/news/articles/cxvg29m9393do",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election"
+        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
       ]
     },
     {
       "rank": 3,
-      "title": "Pakistan Deploys Troops to Saudi Arabia Amid Escalating Houthi Red Sea Clashes",
-      "region": "Middle East / South Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Pakistan has dispatched military forces to Saudi Arabia to bolster the kingdom's defenses against escalating Houthi missile and drone threats. This deployment coincides with Saudi-led coalition airstrikes targeting vital Houthi resources and missile production facilities in Yemen, including strikes near Ras Isa port. The move deepens Islamabad's security commitment to Riyadh as cross-border missile and maritime asymmetric engagements intensify.",
+      "title": "Myanmar Military Air Raids Kill Dozens of Civilians Across Multiple Provinces",
+      "region": "Southeast Asia",
+      "threat_level": "CRITICAL",
+      "synthesis": "A series of intensive air raids conducted by the Myanmar military government has resulted in the deaths of at least 70 civilians, including children, across the country. Strikes directly impacted populated areas, a school, and a wedding venue, intensifying humanitarian distress amid ongoing civil conflict. International condemnation has mounted as the junta increasingly relies on indiscriminate aerial bombardment against opposition strongholds.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen"
+        "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
+        "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
       ]
     },
     {
       "rank": 4,
-      "title": "OpenAI Counter-Sues Apple Over Alleged Theft of Artificial Intelligence Trade Secrets",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The legal battle between major artificial intelligence developers and tech conglomerates escalated as OpenAI filed a counter-suit against Apple. OpenAI alleges that the tech giant systematically misappropriated critical trade secrets through a former employee. The unfolding legal conflict highlights intensifying corporate espionage concerns and fierce intellectual property competition within the global generative AI sector.",
+      "title": "Switzerland Votes in Referendum to Ease Strict Arms Export Regulations",
+      "region": "Western Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "Swiss voters have approved a referendum measure easing the country's historic and stringent arms export rules. The policy shift will permit weapon sales to 36 designated Western nations, even if those countries are actively engaged in armed conflicts. While proponents argue the move safeguards the Swiss defense industrial base, critics warn it fundamentally compromises the nation's foundational neutrality.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+        "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
       ]
     },
     {
       "rank": 5,
-      "title": "International Criminal Court Trial Opens for Former Philippine President Rodrigo Duterte",
-      "region": "Southeast Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Former Philippine President Rodrigo Duterte is due in court for the opening day of his International Criminal Court trial for crimes against humanity. The proceedings center on the thousands of extrajudicial killings committed during his violent anti-drug crackdown. The landmark trial offers long-sought accountability to victims' families while reopening deep political and social divisions across the Philippines.",
+      "title": "Mass Migrant Influx Strains Greek Authorities as Over 2,000 Arrive in Crete",
+      "region": "Eastern Mediterranean",
+      "threat_level": "HIGH",
+      "synthesis": "Greek emergency services and coast guard units have rescued and processed over 2,000 refugees and migrants arriving by boat on the island of Crete over a 48-hour period. Described by officials as the most challenging maritime influx of the year, the surge coincides with severe weather warnings, including heavy rain and gale-force winds. Two fatalities were confirmed following a shipwreck during the perilous crossing.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open",
-        "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+        "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete",
+        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
       ]
     },
     {
       "rank": 6,
-      "title": "Deadly Clashes Erupt in Bangladesh Following Tensions Over Ousted Premier Hasina's Return Plan",
-      "region": "South Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Political violence broke out in Bangladesh, resulting in at least two deaths amidst mounting tensions surrounding exiled former Prime Minister Sheikh Hasina's reported return plans. Clashes erupted between supporters of Hasina and members of the governing Bangladesh Nationalist Party (BNP). The unrest underscores fragile transitional stability and the acute polarization gripping domestic politics.",
+      "title": "Magnitude 5.0 Earthquake Strikes Los Angeles, Disrupting Aviation and Infrastructure",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "A magnitude 5.0 earthquake accompanied by multiple aftershocks rattled the Los Angeles metropolitan area, causing structural damage to local stores, shattering windows at Los Angeles International Airport (LAX), and forcing arriving aircraft to momentarily abort landings. Local emergency services mobilized to inspect critical infrastructure and utility lines for secondary hazards. No catastrophic casualties were immediately reported.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan"
+        "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+        "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo"
       ]
     },
     {
       "rank": 7,
-      "title": "Russian Forces Hunt Alleged Ukrainian Sea Drone Mothership Operating Off Libyan Coast",
-      "region": "North Africa / Eastern Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Russian military forces have deployed an IL-38 maritime patrol aircraft to hunt down a suspected Ukrainian mothership linked to recent sea drone attacks staged near Benghazi, Libya. Moscow's expanding naval footprint and air patrols in North Africa reflect an effort to secure vital regional interests and counter asymmetrical maritime threats originating from the ongoing Russo-Ukrainian conflict. Ukrainian President Volodymyr Zelenskyy maintained that recent operations respect Libyan sovereignty.",
+      "title": "International Tribunal Rejects Argentina’s Bid to Halt Falkland Islands Oil Drilling",
+      "region": "South America / South Atlantic",
+      "threat_level": "ELEVATED",
+      "synthesis": "An international tribunal has dismissed Argentina's legal petition seeking to block a joint US-Israeli offshore oil and gas drilling project near the Falkland Islands. Buenos Aires had contested the exploration venture as a direct violation of its undisputed sovereignty claims over the Malvinas. The ruling clears the path for commercial energy development to proceed in the disputed South Atlantic waters.",
       "source_urls": [
-        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
-        "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling",
+        "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
       ]
     },
     {
       "rank": 8,
-      "title": "Explosion at Afghanistan Explosives Depot Kills 10 Students and Injures Over 100",
-      "region": "South Asia",
+      "title": "Iran’s Currency Plummets Past Grim Milestone of 3 Million Rial to the US Dollar",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "A catastrophic explosion near a student facility in Afghanistan resulted in the deaths of 10 students and left over 100 injured. Taliban interior ministry spokespersons attributed the blast to negligence and improper storage at a nearby munitions depot. The incident highlights ongoing hazards posed by unsecured ordnance and wartime materiel caches left in populated civilian areas.",
+      "synthesis": "The Iranian rial has depreciated past the threshold of 3 million rials per U.S. dollar amid compounding economic isolation and aggressive money printing by Tehran to cover widening state budget deficits. The collapsing currency has intensified inflationary pressures and domestic economic discontent. This financial degradation underscores the severe structural strain facing the Iranian regime.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
+        "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
       ]
     },
     {
       "rank": 9,
-      "title": "Russian Aerial Strikes Kill Three in Ukraine While Moscow Claims Strategic Village Capture",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Intensified Russian aerial glide bomb strikes hit Zaporizhzhia's city center and other Ukrainian regions, killing at least three civilians. Simultaneously, the Russian Ministry of Defense claimed the tactical capture of another frontline village as grinding attritional combat persists. Ukrainian air defenses remain hard-pressed against combined missile and drone salvos.",
+      "title": "Bosnia and Herzegovina Expels Four Iranian Nationals Over Espionage Concerns",
+      "region": "Eastern Europe / Balkans",
+      "threat_level": "ELEVATED",
+      "synthesis": "Security authorities in Bosnia and Herzegovina have formally expelled four Iranian nationals, including three individuals holding official diplomatic status at the Iranian embassy in Sarajevo, on suspicion of espionage and activities incompatible with their diplomatic accreditation. The coordinated expulsion highlights heightened counterintelligence vigilance across the Balkans regarding Iranian covert operations. Sarajevo's move underscores growing security alignment with Western counter-intelligence frameworks.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village"
+        "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage"
       ]
     },
     {
       "rank": 10,
-      "title": "Argentina Fails to Block UK-Israeli Joint Venture Falklands Oil and Gas Drilling Plans",
-      "region": "South America / South Atlantic",
-      "threat_level": "MODERATE",
-      "synthesis": "An Argentine legal and diplomatic bid to halt offshore oil and gas exploration around the Falkland Islands has been formally rejected. A joint venture involving British and Israeli energy firms is proceeding with scheduled drilling operations. The ruling preserves commercial offshore development despite persistent sovereignty disputes between Buenos Aires and London.",
+      "title": "Spaniards Head to Polls in High-Stakes General Election Amid Far-Right Surge",
+      "region": "Western Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Voters across Spain are casting ballots in a critical general election that could potentially propel the far-right Vox party into national government coalition power. The ballot follows a tense campaign centered on economic anxiety, immigration pressures, and national identity. The election outcome is expected to profoundly influence Spain's domestic trajectory and its alignment within European Union governance.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election",
+        "https://www.bbc.co.uk/news/videos/cke8905v712no"
       ]
     }
   ],
