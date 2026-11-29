@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-28T18:35:07.707886+00:00",
-  "rolling_brier_score": 0.3126,
-  "accuracy_percentage": 33.3,
-  "total_evaluated": 42,
+  "last_updated": "2026-11-29T00:41:39.134496+00:00",
+  "rolling_brier_score": 0.3254,
+  "accuracy_percentage": 31.1,
+  "total_evaluated": 45,
   "rules": [
     {
       "rule_id": "R-001",
@@ -22,42 +22,42 @@
       "rule_id": "R-003",
       "category": "Statutory, Gazette, and Regulatory Docket Latency",
       "rule": "Do not forecast same-day statutory filings, legal gazette notices, or regulatory docket actions (e.g., impeachment motion registrations, Federal Register notices, emergency curfew decrees) without prior public calendaring. Bureaucratic drafting and procedural publication gates make 1-day realization near zero; cap confidence at <=0.10.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043 (RoK impeachment motion docket), FC-20261127-044 (USTR Section 301 Federal Register notice), FC-20261127-045 (Bangladesh Section 144 gazette notification).",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045.",
       "active": true
     },
     {
       "rule_id": "R-004",
       "category": "1-Day Horizon Confidence Hard Ceiling",
       "rule": "Cap confidence at <=0.15 for any 1-day horizon forecast requiring unannounced bureaucratic, legislative, or administrative milestones. Assigning 0.18-0.25 to low-base-rate 24-hour procedural resolutions creates systemic Brier score drag when outcomes are reliably negative.",
-      "learned_from": "FC-20261121-025, FC-20261124-034, FC-20261127-043, FC-20261127-044, FC-20261127-045: Repeated Brier losses from assigning 0.18-0.20 to zero-probability 24-hour administrative actions.",
+      "learned_from": "FC-20261121-025, FC-20261124-034, FC-20261127-043, FC-20261127-044, FC-20261127-045.",
       "active": true
     },
     {
       "rule_id": "R-005",
       "category": "Novel Theater Kinetic Expansion Discount",
       "rule": "Do not forecast novel geographic or domain expansions of asymmetric warfare (e.g., naval mining, unheralded USV deployments outside established fronts) on horizons under 48 hours without verified forward-staging; cap confidence at 0.15.",
-      "learned_from": "FC-20261124-034 (Hormuz naval mines) & FC-20261124-036 (Ukrainian USVs in Baltic/Mediterranean): Erroneously projected radical theater expansions on 1-day horizons.",
+      "learned_from": "FC-20261124-034 & FC-20261124-036: Erroneously projected radical theater expansions on 1-day horizons.",
       "active": true
     },
     {
       "rule_id": "R-006",
       "category": "Narrative-to-Volatility Conflation Bias",
       "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership and sectors does not imply sharp short-term quantitative price movement. Cap confidence at 0.20 on 1-day forecasts requiring specific market volatility thresholds based purely on narrative volume.",
-      "learned_from": "FC-20261123-031 ($82 Brent), FC-20261123-032 (KOSPI drop), FC-20261124-035 (Nvidia/Huang narrative failing to induce >1.5% sector index volatility).",
+      "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035.",
       "active": true
     },
     {
       "rule_id": "R-007",
-      "category": "Compound Kinetic-Diplomatic Resolution Drag",
-      "rule": "When a resolution requires both an unannounced kinetic action AND an official foreign or defense ministry statement within 24 hours, apply a joint-probability latency discount; cap confidence strictly at 0.10 due to compounding operational secrecy and diplomatic drafting lags.",
-      "learned_from": "FC-20261124-036: Predicted simultaneous occurrence of novel maritime drone operations and Russian MoD condemnation within a single 24-hour evaluation cycle.",
+      "category": "Scheduled Electoral & Referendum Result Latency",
+      "rule": "Do not assign high confidence (>0.60) to the immediate release of exit polls, certified vote counts, or referendum results within a 24-hour window when official tabulation, legal reporting freezes, or preliminary processing delays frequently push announcements past the expiration window. Cap confidence at 0.30.",
+      "learned_from": "FC-20261128-049 & FC-20261128-050: Overconfident forecasting of immediate electoral/referendum data publications within compressed 1-day windows.",
       "active": true
     },
     {
       "rule_id": "R-008",
-      "category": "Analytical Trend Extrapolation Overconfidence",
-      "rule": "Do not assign confidence >0.50 to specific localized tactical actions (e.g., air scrambles, infrastructure sabotage, local emergency decrees) based solely on broad macro tensions without concrete, local triggering precursors.",
-      "learned_from": "FC-20261120-017, FC-20261120-021, FC-20261126-040, FC-20261126-041, FC-20261126-042, FC-20261127-045: Erroneously mapped macro tension onto unannounced local tactical events.",
+      "category": "High-Frequency Logistics & Tracking Verification Gap",
+      "rule": "Do not forecast specific operational commercial logistics movements (e.g., specific maritime cargo transits via AIS tracking) on short horizons with high confidence (>0.60) in the absence of real-time verified manifest data, as missing telemetry or port authority reporting lags routinely invalidate short-term window predictions.",
+      "learned_from": "FC-20261128-051: Assumed high probability for commercial vessel tracking outcomes without verified telemetry confirmation within the evaluation window.",
       "active": true
     }
   ]

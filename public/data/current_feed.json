@@ -1,24 +1,22 @@
 {
-  "last_updated": "2026-11-28T18:35:07.707886+00:00",
+  "last_updated": "2026-11-29T00:41:39.134496+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russian Hunt for Ukrainian Maritime Mothership & Escalated Energy Strikes",
-      "region": "Eastern Europe / North Africa",
+      "title": "Commercial Tanker Catches Fire Following Naval Mine Detonation off Strait of Hormuz",
+      "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "Russia has deployed an Il-38 maritime patrol aircraft to hunt for a suspected Ukrainian mothership involved in recent sea drone attacks off Benghazi, Libya, signaling an expanding Mediterranean asymmetric front. Meanwhile, intensive reciprocal strikes between Russia and Ukraine continue to batter critical energy infrastructure as the conflict approaches its fifth anniversary, resulting in at least 10 deaths. Concurrently, President Vladimir Putin presided over the commissioning ceremony of a new nuclear-powered attack submarine.",
+      "synthesis": "An oil tanker caught fire after striking a naval mine east of the Strait of Hormuz, according to Iranian naval announcements. The explosion occurs amid severe regional military tensions and persistent commercial maritime disruptions linked to the conflict in Yemen. Regional naval and salvage assets initiated emergency response operations to assist the disabled vessel. The incident severely elevates shipping security risks along one of the world's most vital energy export bottlenecks.",
       "source_urls": [
-        "https://www.twz.com/uncategorized/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
-        "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine"
+        "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "Major NATO Joint Procurement: Record $6B CV90 Armored Vehicle Deal",
+      "title": "Five NATO Nations Finalize Record $6 Billion Joint Order for BAE CV90 Fighting Vehicles",
       "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "BAE Hägglunds secured a record-breaking $6 billion joint procurement contract from five NATO nations for over 400 CV90 infantry fighting vehicles. This massive multinational order underscores European defense consolidation and accelerated heavy armored fleet recapitalization amid ongoing continental security pressures.",
+      "synthesis": "Five European NATO member states entered into a record $6 billion joint procurement contract with BAE Systems Hägglunds to acquire over 400 CV90 infantry fighting vehicles. The coordinated multinational procurement is designed to achieve economies of scale and accelerate post-Cold War mechanized force modernization. The acquisition cements the CV90 as a standard armored combat platform across northern and central European defense establishments. The deal reflects sustained European defense investment driven by prolonged high-intensity warfare in Ukraine.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
         "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
@@ -26,10 +24,10 @@
     },
     {
       "rank": 3,
-      "title": "Deadly Myanmar Military Air Strikes Hit Wedding Venue and School",
+      "title": "Myanmar Military Air Blitz Strikes Wedding Venue, School, and Displaced Persons Camps",
       "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "Myanmar's military government launched a devastating series of air strikes targeting civilian infrastructure, including a wedding party, a school, a monastery, and a displaced persons camp. Human rights monitors and local reports confirm that dozens of civilians have been killed across the country in the latest round of aerial bombardments.",
+      "synthesis": "Myanmar's military junta carried out a series of intensive airstrikes across multiple townships, striking civilian gathering sites including a wedding party, a school, a monastery, and a displacement camp. Rights organizations and local monitors confirmed that at least 21 people were killed at the wedding celebration alone, with total casualties across all targeted locations exceeding several dozen. The escalating aerial campaign highlights the military regime's growing reliance on standoff bombardment to counter expanding anti-junta resistance offensives. The operations reflect worsening civilian vulnerability as ground territorial control remains contested.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks",
         "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
@@ -37,76 +35,74 @@
     },
     {
       "rank": 4,
-      "title": "Middle East Escalation Fallout: Iranian Blame on Europe & Aviation Disruption",
-      "region": "Middle East / Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Iran has publicly pointed to European involvement in the war following an incident in Kuwait where Italian nationals were killed by a suspected Iranian drone strike, while Italy and Kuwait confirmed Tehran's involvement. The broader Strait of Hormuz crisis continues to devastate global commercial aviation, forcing Norwegian budget carrier Norse Atlantic to suspend operations entirely due to soaring fuel costs.",
+      "title": "Russian Military Deploys IL-38 Maritime Patrol Aircraft to Hunt Ukrainian Drone Mothership in Libya",
+      "region": "North Africa / Mediterranean",
+      "threat_level": "HIGH",
+      "synthesis": "The Russian military deployed an IL-38 maritime patrol aircraft to locate and track a Ukrainian naval drone mothership operating off the coast of Benghazi, Libya. The reconnaissance operation comes in response to Ukrainian asymmetric surface drone strikes targeting Russian maritime logistics staging points in eastern Libya. The development marks a significant geographic expansion of Ukrainian naval strike capabilities into the central Mediterranean. It also underscores Moscow's commitment to defending its critical North African military footholds.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
-        "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation"
+        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
       ]
     },
     {
       "rank": 5,
-      "title": "International Court Rejects Argentina's Falklands Oil Drilling Injunction",
-      "region": "South America / South Atlantic",
-      "threat_level": "MODERATE",
-      "synthesis": "An international tribunal has formally rejected Argentina's legal application to halt UK oil and gas exploration activity near the Falkland Islands. The ruling gives a definitive green light to the joint UK-Israeli venture to proceed with drilling operations in the disputed South Atlantic waters, defying Buenos Aires's sovereignty claims.",
+      "title": "Reciprocal Long-Range Strikes Batter Russian and Ukrainian Energy Infrastructure",
+      "region": "Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Russian and Ukrainian armed forces conducted reciprocal deep strikes against critical power and energy distribution facilities, killing at least 10 people and disrupting local electrical grids. The sustained targeting reflects a coordinated winter attritional campaign aimed at crippling logistical nodes, industrial power generation, and civilian heating capacity. Both sides continue to deploy hybrid mixes of long-range attack drones and guided missiles to overcome layered air defense systems. The reciprocal damage accelerates the urgency of emergency grid repair operations ahead of sub-zero temperatures.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
-        "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+        "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
       ]
     },
     {
       "rank": 6,
-      "title": "OpenAI Counter-Sues Apple Over Alleged Trade Secret Theft",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The legal battle between major artificial intelligence developers and tech giants intensified as ChatGPT-maker OpenAI filed a counter-suit against Apple. OpenAI alleges that the tech titan unlawfully acquired proprietary trade secrets through a former employee.",
+      "title": "Caretaker PM Netanyahu and Gadi Eisenkot Open Talks on Coalition Rotation Framework",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Israeli caretaker Prime Minister Benjamin Netanyahu and prime ministerial challenger Gadi Eisenkot agreed to hold direct coalition negotiations to explore a premiership rotation agreement. The overture follows months of political gridlock and fragile parliamentary arithmetic amid ongoing multi-front security operations. Preliminary discussions scheduled for Sunday aim to determine whether an emergency national unity coalition can be assembled to defer snap elections. Success remains precarious due to deep ideological divides between rival coalition factions.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+        "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness"
       ]
     },
     {
       "rank": 7,
-      "title": "Violent Clashes Erupt at Anti-Government Protests in Albania",
-      "region": "Southern Europe",
+      "title": "France Unveils 80,000-Ton Nuclear-Powered Aircraft Carrier Program 'FS France Libre'",
+      "region": "Western Europe",
       "threat_level": "ELEVATED",
-      "synthesis": "Thousands of anti-government protesters clashed with police in Tirana during mass demonstrations demanding the resignation of Prime Minister Edi Rama. The unrest marks the latest escalation in a protracted series of political protests challenging the Albanian government.",
+      "synthesis": "The French Ministry of the Armed Forces revealed detailed operational parameters for its future nuclear-powered carrier, designated FS France Libre. Planned at 80,000 tons displacement, the ship will become the largest warship in French naval history upon its planned delivery to the Marine Nationale. The platform is designed to operate next-generation carrier-borne fighters and advanced uncrewed combat aerial vehicles. The program cements France's long-term defense policy prioritizing high-end independent expeditionary power projection.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania",
-        "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+        "https://news.usni.org/2026/11/27/80000-tons-of-liberte"
       ]
     },
     {
       "rank": 8,
-      "title": "Deadly Kabul Explosion Kills Students and Injures Over 100",
+      "title": "Explosion at Munitions Depot Destroys Afghan School in Kunar Province",
       "region": "South Asia",
-      "threat_level": "HIGH",
-      "synthesis": "An explosion in Afghanistan resulted in the deaths of 10 students and left over 100 people injured. Afghanistan's interior ministry attributed the catastrophic blast to negligence at an adjacent explosives depot.",
+      "threat_level": "ELEVATED",
+      "synthesis": "A catastrophic explosion adjacent to an explosives storage facility destroyed a primary school in eastern Afghanistan's Kunar province, killing at least 10 students and injuring over 110 people. Taliban interior ministry representatives stated that the detonation was caused by mishandling and negligence at an ordnance storage depot. The incident emphasizes the severe, unresolved hazards posed by unexploded ordnance and unsecured armories across Afghanistan. It also highlights ongoing institutional deficiencies in public safety and infrastructure oversight under Taliban administration.",
       "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
         "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
       ]
     },
     {
       "rank": 9,
-      "title": "Canada Supreme Court Upholds Quebec Public Servant Religious Symbols Ban",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "Canada's top court has largely upheld Quebec's controversial secularism law prohibiting public servants from wearing religious symbols. The ruling dismissed challenges from Muslim, Sikh, and Catholic teachers who argued the statute violated fundamental constitutional rights.",
+      "title": "USAF F-35A Fighters in Middle East Equipped with Low-Observable AIM-9X Missiles",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. Air Force F-35A Lightning II multirole fighters deployed within the U.S. Central Command area of responsibility were documented carrying unique variants of the AIM-9X Sidewinder missile. Analysts assess the modified ordnance incorporates specialized coatings or geometries designed to minimize radar reflectivity on external wing pylons. The operational appearance reflects theater adjustments aimed at countering persistent drone swarms while preserving stealth survivability against sophisticated adversary air defense arrays. The deployment signals heightened air defense readiness across the Persian Gulf and Levant theaters.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
+        "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east"
       ]
     },
     {
       "rank": 10,
-      "title": "Spanish Prime Minister Sánchez Faces Tight Final Push Ahead of General Election",
-      "region": "Western Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Spanish Prime Minister Pedro Sánchez and his conservative and far-right rivals made their final electoral pitches to voters ahead of a polarized general election. Opinion polls indicate a tight contest that could see the conservative PP and far-right Vox coalition reach a parliamentary majority.",
+      "title": "Severe El Niño Floods Devastate Peru and Ecuador; Rescue Helicopter Crashes",
+      "region": "Latin America",
+      "threat_level": "ELEVATED",
+      "synthesis": "Destructive flash floods and mudslides driven by El Niño weather patterns battered coastal and northern regions of Peru and Ecuador, killing at least 34 people and forcing emergency evacuations. The humanitarian emergency intensified when a Peruvian military helicopter crashed during a flood rescue sortie in a remote drug-trafficking zone, killing eight personnel. Emergency management agencies in both countries declared regional states of emergency as vital infrastructure and transportation routes collapsed. Forecasters warned that intense downpours will persist across the Pacific Andean basin over coming weeks.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
-        "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo"
+        "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+        "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o"
       ]
     }
   ],
@@ -202,14 +198,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261128-049",
-      "created_at": "2026-11-28T00:50:48.185323+00:00",
+      "forecast_id": "FC-20261129-052",
+      "created_at": "2026-11-29T00:41:39.134496+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-29",
-      "target_region": "Western Europe",
-      "prediction": "Spain will conduct voting in its parliamentary election on November 29, 2026, and national public broadcaster RTVE or major international wires (Reuters or AP) will publish preliminary exit poll projections before 23:59 UTC on November 29, 2026.",
-      "rationale": "Given the conclusion of official campaign rallies on November 27 ahead of the scheduled Sunday national vote, preliminary exit poll projections are expected to be broadcast immediately upon poll closures because Spanish broadcast networks and polling institutes utilize coordinated precinct sampling methodologies. This will provide the earliest quantitative indicator of whether Prime Minister Pedro Sánchez's coalition or the conservative opposition secures a parliamentary plurality.",
-      "metric": "RTVE, Reuters, or AP will report national exit poll results or preliminary parliamentary seat projections from Spain's general election by 23:59 UTC on 2026-11-29.",
+      "evaluation_date": "2026-11-30",
+      "target_region": "Middle East",
+      "prediction": "The United Kingdom Maritime Trade Operations (UKMTO) or the International Maritime Security Construct (IMSC) will maintain or issue an active maritime security advisory or incident report regarding vessel transit risks in the Gulf of Oman or Strait of Hormuz.",
+      "rationale": "Given the confirmed naval mine detonation and fire aboard a commercial tanker east of the Strait of Hormuz on November 29, maritime watch organizations are expected to maintain formal navigation warnings because established standard operating procedures require active safety advisories to commercial shipping following verified kinetic or mine strikes in international transit corridors.",
+      "metric": "UKMTO or IMSC official portals/bulletins will display an active maritime security warning, advisory, or incident notice referencing maritime security risks or mine hazards near the Strait of Hormuz or Gulf of Oman by 23:59 UTC on 2026-11-30.",
       "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
@@ -217,14 +213,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261128-050",
-      "created_at": "2026-11-28T00:50:48.185323+00:00",
+      "forecast_id": "FC-20261129-053",
+      "created_at": "2026-11-29T00:41:39.134496+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-29",
-      "target_region": "East Asia",
-      "prediction": "Taiwan's Central Election Commission will complete tabulations and officially report the national vote count for the nuclear power referendum by 23:59 UTC on November 29, 2026.",
-      "rationale": "Given that nationwide balloting on Taiwan's nuclear-free homeland policy takes place on Saturday, November 28, 2026, the final certified outcome is expected by November 29 because the Central Election Commission maintains rapid, centralized electronic tabulation procedures. Immediate certification is prioritized to resolve regulatory uncertainty for energy planning and industrial semiconductor operations.",
-      "metric": "Taiwan's Central Election Commission, Focus Taiwan (CNA), or Reuters will publish the certified or preliminary national vote results of the nuclear policy referendum by 23:59 UTC on 2026-11-29.",
+      "evaluation_date": "2026-11-30",
+      "target_region": "Eastern Europe",
+      "prediction": "Ukraine's state electricity grid operator Ukrenergo will publish and enforce scheduled consumption restrictions or hourly rolling blackout graphs across multiple Ukrainian oblasts for November 30, 2026.",
+      "rationale": "Given the reciprocal deep strikes damaging power generation and transmission facilities across Ukraine on November 28, national energy authorities are expected to enforce scheduled consumption limits because physical grid damage directly creates generation capacity deficits that necessitate rationing to avoid uncontrolled regional blackouts.",
+      "metric": "Ukrenergo's official Telegram channel or website will confirm the execution of hourly power limitation schedules (hourly outage graphs) applied to at least three Ukrainian oblasts for the date of November 30, 2026.",
       "confidence_score": 0.75,
       "status": "PENDING",
       "actual_outcome": null,
@@ -232,15 +228,15 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261128-051",
-      "created_at": "2026-11-28T00:50:48.185323+00:00",
+      "forecast_id": "FC-20261129-054",
+      "created_at": "2026-11-29T00:41:39.134496+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-29",
-      "target_region": "Eastern Europe",
-      "prediction": "Commercial bulk shipping will continue through Ukraine's maritime corridor, with tracking reports verifying the movement of at least one merchant cargo vessel into or out of Greater Odesa ports by 23:59 UTC on November 29, 2026.",
-      "rationale": "Given Ukraine's diplomatic initiative to protect agricultural transit and the persistent demand for Black Sea grain flows, maritime transport is expected to proceed uninterrupted because commercial carriers routinely leverage Romanian and Bulgarian territorial waters under established risk-mitigation corridors. Daily vessel schedules indicate regular port turns despite ongoing military friction.",
-      "metric": "Lloyd's List, Reuters, or MarineTraffic AIS tracking data will confirm the arrival or departure of at least one commercial cargo vessel at the ports of Odesa, Chornomorsk, or Pivdennyi between 00:00 UTC on 2026-11-28 and 23:59 UTC on 2026-11-29.",
-      "confidence_score": 0.68,
+      "evaluation_date": "2026-11-30",
+      "target_region": "Latin America",
+      "prediction": "Peru's National Civil Defense Institute (INDECI) or Ecuador's Risk Management Secretariat (SGR) will maintain an active red or orange extreme weather/flood warning for at least one coastal or northern province.",
+      "rationale": "Given the severe El Niño storm system that caused over 34 deaths and extensive flooding in Peru and Ecuador on November 28, civil defense authorities are expected to sustain high-tier emergency alerts because saturated soil and ongoing heavy rainfall forecasts present immediate, continuous landslide and river overflow hazards.",
+      "metric": "Official bulletins or alert dashboards from INDECI (Peru) or the SGR (Ecuador) will document an active Red or Orange weather/flood risk alert for at least one department or province on November 30, 2026.",
+      "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -248,9 +244,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 33.3,
-    "mean_brier_score": 0.3126,
-    "total_evaluated": 42,
+    "rolling_accuracy_pct": 31.1,
+    "mean_brier_score": 0.3254,
+    "total_evaluated": 45,
     "evaluation_window": "90 days"
   }
 }
