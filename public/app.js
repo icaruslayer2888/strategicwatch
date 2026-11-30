@@ -12,6 +12,7 @@
   let forecastsData = null;
   let calibData     = null;
   let activeFilter  = null;      // source id filter
+  let activeForecastTab = "all"; // "all" | "1-day" | "1-week" | "1-month"
   let activeOutcomeTab = "all";  // "all" | "1-day" | "1-week" | "1-month"
 
   // Horizon config
@@ -166,6 +167,7 @@
         renderSources();
         renderEvents();
         updateFilterUI();
+        if (activeFilter) setActiveView("occurrences-view");
       });
     });
   }
@@ -190,7 +192,34 @@
     renderOutcomeTabs();
   }
 
-  // Active forecasts — grouped by horizon with sub-headers
+  function compareMostRecentFirst(a, b) {
+    const tA = Date.parse(a.created_at || a.evaluation_date || "") || 0;
+    const tB = Date.parse(b.created_at || b.evaluation_date || "") || 0;
+    if (tB !== tA) return tB - tA;
+    return String(b.forecast_id || "").localeCompare(String(a.forecast_id || ""));
+  }
+
+  function renderHorizonFilterBar(tabBar, items, activeHorizon, onSelect) {
+    const counts = {};
+    HORIZONS.forEach(h => { counts[h] = items.filter(f => (f.horizon || "1-week") === h).length; });
+
+    tabBar.innerHTML = `
+      <button class="outcome-tab ${activeHorizon === 'all' ? 'active' : ''}" data-htab="all">
+        All <span class="badge">${items.length}</span>
+      </button>
+      ${HORIZONS.map(h => `
+        <button class="outcome-tab ${activeHorizon === h ? 'active' : ''}" data-htab="${h}">
+          ${HORIZON_LABELS[h]} <span class="badge">${counts[h]}</span>
+        </button>
+      `).join("")}
+    `;
+
+    tabBar.querySelectorAll(".outcome-tab").forEach(btn => {
+      btn.addEventListener("click", () => onSelect(btn.dataset.htab));
+    });
+  }
+
+  // Active forecasts — sorted most recent to least recent with horizon filter pills
   function renderActiveForecasts() {
     // Pull live PENDING forecasts from the full ledger (source of truth),
     // falling back to current_feed active_forecasts for initial seed display.
@@ -201,94 +230,72 @@
     const merged = [
       ...allPending,
       ...feedPending.filter(f => !ledgerIds.has(f.forecast_id)),
-    ];
+    ].sort(compareMostRecentFirst);
 
-    // Count per horizon for the badge
-    const countByHorizon = {};
-    HORIZONS.forEach(h => { countByHorizon[h] = 0; });
-    merged.forEach(f => { if (f.horizon && countByHorizon[f.horizon] != null) countByHorizon[f.horizon]++; });
     const total = merged.length;
     $("#active-count").textContent = total;
+    const predBadge = $("#predictions-count");
+    if (predBadge) predBadge.textContent = total;
 
-    const panel = $("#active-forecasts");
-    if (merged.length === 0) {
-      panel.innerHTML = '<div class="empty-state">No active forecasts</div>';
+    renderHorizonFilterBar($("#active-tab-bar"), merged, activeForecastTab, (htab) => {
+      activeForecastTab = htab;
+      renderActiveForecasts();
+    });
+
+    const filtered = activeForecastTab === "all"
+      ? merged
+      : merged.filter(f => (f.horizon || "1-week") === activeForecastTab);
+
+    const listEl = $("#active-forecasts-list");
+    if (filtered.length === 0) {
+      listEl.innerHTML = `<div class="empty-state">No active predictions${activeForecastTab !== 'all' ? ' for this horizon' : ''}</div>`;
       return;
     }
 
-    let html = "";
-    HORIZONS.forEach(h => {
-      const group = merged.filter(f => (f.horizon || "1-week") === h)
-                          .sort((a, b) => new Date(a.evaluation_date) - new Date(b.evaluation_date));
-      if (group.length === 0) return;
-
-      const colors = { "1-day": "var(--accent-red)", "1-week": "var(--accent-amber)", "1-month": "var(--accent-purple)" };
-      html += `<div class="horizon-group-header" style="color:${colors[h] || 'var(--text-secondary)'};">
-        ${horizonBadgeHtml(h)} <span style="font-size:0.75rem;color:var(--text-muted);margin-left:6px;">${group.length} pending</span>
-      </div>`;
-
-      group.forEach(fc => {
-        const daysLeft = Math.ceil((new Date(fc.evaluation_date) - new Date()) / 86400000);
-        const urgency  = daysLeft <= 1 ? "var(--accent-red)" : daysLeft <= 3 ? "var(--accent-amber)" : "var(--text-muted)";
-        html += `
-          <div class="forecast-card">
-            <div class="forecast-header">
-              <div class="forecast-prediction">${escHtml(fc.prediction)}</div>
-              <span class="forecast-region">${escHtml(fc.target_region)}</span>
+    listEl.innerHTML = filtered.map(fc => {
+      const daysLeft = Math.ceil((new Date(fc.evaluation_date) - new Date()) / 86400000);
+      const urgency  = daysLeft <= 1 ? "var(--accent-red)" : daysLeft <= 3 ? "var(--accent-amber)" : "var(--text-muted)";
+      return `
+        <div class="forecast-card">
+          <div class="forecast-header">
+            <div class="forecast-prediction">${escHtml(fc.prediction)}</div>
+            <span class="forecast-region">${escHtml(fc.target_region)}</span>
+          </div>
+          <div class="forecast-meta" style="align-items:center;gap:10px;flex-wrap:wrap;">
+            ${horizonBadgeHtml(fc.horizon || "1-week")}
+            <span>Created: ${shortTs(fc.created_at)}</span>
+            <span>Eval: <strong>${fc.evaluation_date}</strong></span>
+            <span style="color:${urgency};">${daysLeft > 0 ? daysLeft + "d left" : "due today"}</span>
+            <span style="color:var(--text-muted);font-size:0.72rem;">${fc.forecast_id}</span>
+          </div>
+          <div class="confidence-bar-wrap">
+            <div class="confidence-track">
+              <div class="confidence-fill" style="
+                width: ${(fc.confidence_score * 100).toFixed(0)}%;
+                background: ${confidenceColor(fc.confidence_score)};
+              "></div>
             </div>
-            <div class="forecast-meta">
-              <span>Eval: <strong>${fc.evaluation_date}</strong></span>
-              <span style="color:${urgency};">${daysLeft > 0 ? daysLeft + "d left" : "due today"}</span>
-              <span style="color:var(--text-muted);font-size:0.72rem;">${fc.forecast_id}</span>
-            </div>
-            <div class="confidence-bar-wrap">
-              <div class="confidence-track">
-                <div class="confidence-fill" style="
-                  width: ${(fc.confidence_score * 100).toFixed(0)}%;
-                  background: ${confidenceColor(fc.confidence_score)};
-                "></div>
-              </div>
-              <span class="confidence-label" style="color: ${confidenceColor(fc.confidence_score)}">
-                ${(fc.confidence_score * 100).toFixed(0)}%
-              </span>
-            </div>
-            <div style="font-size:0.72rem;color:var(--text-muted);margin-top:8px;line-height:1.4;">
-              <strong style="color:var(--text-secondary);">Metric:</strong> ${escHtml(fc.metric)}
-            </div>
-            ${fc.rationale ? `<div style="font-size:0.72rem;color:var(--text-secondary);margin-top:6px;line-height:1.5;border-left:2px solid var(--border-subtle);padding-left:8px;"><strong style="color:var(--accent-amber);">Why:</strong> ${escHtml(fc.rationale)}</div>` : ""}
-          </div>`;
-      });
-    });
-
-    panel.innerHTML = html;
+            <span class="confidence-label" style="color: ${confidenceColor(fc.confidence_score)}">
+              ${(fc.confidence_score * 100).toFixed(0)}%
+            </span>
+          </div>
+          <div style="font-size:0.72rem;color:var(--text-muted);margin-top:8px;line-height:1.4;">
+            <strong style="color:var(--text-secondary);">Metric:</strong> ${escHtml(fc.metric)}
+          </div>
+          ${fc.rationale ? `<div style="font-size:0.72rem;color:var(--text-secondary);margin-top:6px;line-height:1.5;border-left:2px solid var(--border-subtle);padding-left:8px;"><strong style="color:var(--accent-amber);">Why:</strong> ${escHtml(fc.rationale)}</div>` : ""}
+        </div>`;
+    }).join("");
   }
 
   // Outcomes tabs — All / 1-day / 1-week / 1-month
   function renderOutcomeTabs() {
-    const past = forecastsData.filter(f => f.status === "EVALUATED");
+    const past = forecastsData.filter(f => f.status === "EVALUATED").sort(compareMostRecentFirst);
+    const pastBadge = $("#past-count");
+    if (pastBadge) pastBadge.textContent = past.length;
 
-    // Render tab bar
-    const tabBar = $("#outcome-tab-bar");
-    const countAll = past.length;
-    const counts = {};
-    HORIZONS.forEach(h => { counts[h] = past.filter(f => (f.horizon || "1-week") === h).length; });
-
-    tabBar.innerHTML = `
-      <button class="outcome-tab ${activeOutcomeTab === 'all' ? 'active' : ''}" data-htab="all">
-        All <span class="badge">${countAll}</span>
-      </button>
-      ${HORIZONS.map(h => `
-        <button class="outcome-tab ${activeOutcomeTab === h ? 'active' : ''}" data-htab="${h}">
-          ${HORIZON_LABELS[h]} <span class="badge">${counts[h]}</span>
-        </button>
-      `).join("")}
-    `;
-
-    tabBar.querySelectorAll(".outcome-tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        activeOutcomeTab = btn.dataset.htab;
-        renderOutcomeTabs();
-      });
+    renderHorizonFilterBar($("#outcome-tab-bar"), past, activeOutcomeTab, (htab) => {
+      activeOutcomeTab = htab;
+      renderOutcomeTabs();
     });
 
     // Filter by selected tab
@@ -296,14 +303,13 @@
       ? past
       : past.filter(f => (f.horizon || "1-week") === activeOutcomeTab);
 
-    const panel = $("#past-forecasts");
+    const listEl = $("#past-forecasts-list");
     if (filtered.length === 0) {
-      panel.innerHTML = `<div class="empty-state">No evaluated forecasts yet${activeOutcomeTab !== 'all' ? ' for this horizon' : ''}</div>`;
+      listEl.innerHTML = `<div class="empty-state">No evaluated forecasts yet${activeOutcomeTab !== 'all' ? ' for this horizon' : ''}</div>`;
       return;
     }
 
-    panel.innerHTML = filtered
-      .sort((a, b) => new Date(b.evaluation_date) - new Date(a.evaluation_date))
+    listEl.innerHTML = filtered
       .map(fc => {
         const isCorrect = (fc.confidence_score >= 0.5 && fc.actual_outcome === 1)
                        || (fc.confidence_score <  0.5 && fc.actual_outcome === 0);
@@ -364,6 +370,9 @@
         );
       }
     }
+
+    const eventsBadge = $("#events-count");
+    if (eventsBadge) eventsBadge.textContent = filtered.length;
 
     if (filtered.length === 0) {
       container.innerHTML = activeFilter
@@ -444,6 +453,21 @@
     return escHtml(str).replace(/"/g, "&quot;");
   }
 
+  function setActiveView(viewId) {
+    $$("#main-tab-bar .main-tab").forEach(tab => {
+      const isActive = tab.dataset.view === viewId;
+      tab.classList.toggle("active", isActive);
+      tab.setAttribute("aria-selected", String(isActive));
+    });
+    $$(".main-panel").forEach(panel => {
+      panel.classList.toggle("active", panel.id === viewId);
+    });
+    const hash = viewId === "predictions-view" ? "#predictions" : "#occurrences";
+    if (window.location.hash !== hash) {
+      history.replaceState(null, "", hash);
+    }
+  }
+
   // ── Event Bindings ──
   function bindEvents() {
     $("#sidebar-toggle").addEventListener("click", () => {
@@ -454,11 +478,22 @@
       $("#sidebar").classList.remove("open");
     });
 
-    // Main tabs (Active / Past)
-    $$(".tab").forEach(tab => {
+    // Top-level tabs (Top 10 Strategic Occurrences / Predictions)
+    $$("#main-tab-bar .main-tab").forEach(tab => {
       tab.addEventListener("click", () => {
-        $$(".tab").forEach(t => t.classList.remove("active"));
-        $$(".tab-panel").forEach(p => p.classList.remove("active"));
+        setActiveView(tab.dataset.view);
+      });
+    });
+
+    if (window.location.hash === "#predictions") {
+      setActiveView("predictions-view");
+    }
+
+    // Prediction sub-tabs (Active / Past)
+    $$("#prediction-tab-bar .tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        $$("#prediction-tab-bar .tab").forEach(t => t.classList.remove("active"));
+        $$("#predictions-view .tab-panel").forEach(p => p.classList.remove("active"));
         tab.classList.add("active");
         const panel = $(`#${tab.dataset.tab}`);
         if (panel) panel.classList.add("active");

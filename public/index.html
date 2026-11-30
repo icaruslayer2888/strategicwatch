@@ -68,29 +68,47 @@
     <!-- ─── Main Content ─── -->
     <main id="main-content" class="main-content">
 
-      <!-- Forecast Banner -->
-      <section class="card forecast-section">
-        <div class="tab-bar">
-          <button class="tab active" data-tab="active-forecasts">
-            Active Forecasts <span class="badge" id="active-count">0</span>
-          </button>
-          <button class="tab" data-tab="past-forecasts">
-            Past Forecasts &amp; Outcomes
-          </button>
-        </div>
-        <div id="active-forecasts" class="tab-panel active"></div>
-        <div id="past-forecasts" class="tab-panel">
-          <div id="outcome-tab-bar" class="outcome-tab-bar"></div>
-        </div>
-      </section>
+      <!-- Top-Level View Tabs -->
+      <nav id="main-tab-bar" class="main-tab-bar" aria-label="Dashboard sections">
+        <button class="main-tab active" data-view="occurrences-view" aria-selected="true">
+          <span class="card-icon">▣</span>
+          Top 10 Strategic Occurrences
+          <span class="badge" id="events-count">0</span>
+        </button>
+        <button class="main-tab" data-view="predictions-view" aria-selected="false">
+          <span class="card-icon">◈</span>
+          Predictions
+          <span class="badge" id="predictions-count">0</span>
+        </button>
+      </nav>
 
-      <!-- Top 10 Events -->
-      <section class="card events-section">
+      <!-- Top 10 Events View -->
+      <section id="occurrences-view" class="card events-section main-panel active">
         <h2 class="card-title">
           <span class="card-icon">▣</span> Top 10 Strategic Occurrences
           <span id="filter-label" class="filter-label" style="display:none;"></span>
         </h2>
         <div id="events-feed"></div>
+      </section>
+
+      <!-- Predictions View -->
+      <section id="predictions-view" class="card forecast-section main-panel">
+        <div id="prediction-tab-bar" class="tab-bar">
+          <button class="tab active" data-tab="active-forecasts">
+            Active Predictions <span class="badge" id="active-count">0</span>
+          </button>
+          <button class="tab" data-tab="past-forecasts">
+            Past Predictions &amp; Outcomes <span class="badge badge-muted" id="past-count">0</span>
+          </button>
+        </div>
+        <div id="active-forecasts" class="tab-panel active">
+          <div id="active-tab-bar" class="outcome-tab-bar"></div>
+          <div id="active-forecasts-list"></div>
+        </div>
+        <div id="past-forecasts" class="tab-panel">
+          <div id="outcome-tab-bar" class="outcome-tab-bar"></div>
+          <div id="past-forecasts-list"></div>
+        </div>
       </section>
     </main>
   </div>
