@@ -1,110 +1,110 @@
 {
-  "last_updated": "2026-11-29T18:37:30.279967+00:00",
+  "last_updated": "2026-11-30T00:46:59.442461+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "European NATO Allies Sign Record $6B CV90 Armored Vehicle Procurement Deal",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Five European NATO nations have jointly finalized a record $6 billion procurement agreement with BAE Systems Hägglunds for over 400 CV90 infantry fighting vehicles. This collective acquisition highlights a major push towards defense industrial integration and heavy armored fleet modernization across allied European states. The standardized fleet will significantly bolster combined land maneuver capabilities in northern and eastern European sectors.",
+      "title": "Israeli Cabinet Approves Pilot Deployment of International Stabilization Force into Gaza",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Israeli security cabinet approved the pilot entry of an initial contingent of a United States-backed International Stabilization Force (ISF) into the Gaza Strip. The mission is ostensibly tasked with initiating the disarmament of Hamas and securing specific designated zones. The move represents a major transition toward multilateral stabilization architecture, though operational parameters, rules of engagement, and local Palestinian compliance remain contentious.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/",
-        "https://www.twz.com/land/europe-bets-big-on-cv90-armored-fighting-vehicle"
+        "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
       ]
     },
     {
       "rank": 2,
-      "title": "Russia Deploys IL-38 Maritime Patrol Aircraft to Hunt Ukrainian Sea Drone Motherships in Libya",
-      "region": "North Africa / Mediterranean",
+      "title": "Cross-Border Strikes Escalate Between Saudi-Led Coalition and Houthis Following Ras Isa Raid",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The Russian military has deployed an IL-38 maritime patrol aircraft to North Africa to track suspected Ukrainian motherships linked to recent sea drone attacks off Benghazi. This deployment reflects Moscow's expanding military footprint in Libya and its determination to secure vital Mediterranean logistics nodes against asymmetric surface threats. The operation marks a notable geographic extension of the Russia-Ukraine kinetic conflict into North African maritime domains.",
+      "synthesis": "Saudi-led coalition air forces conducted targeted strikes against the Houthi-controlled Yemeni port terminal of Ras Isa. In response, the Houthi movement launched retaliatory missile and drone operations claiming to target Saudi gas facilities and maritime infrastructure at the Port of Jeddah. Concurrently, Iranian Foreign Minister Abbas Araghchi stated that indirect diplomatic talks with the United States remain stalled without progress, dimming near-term de-escalation prospects.",
       "source_urls": [
-        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
+        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+        "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations"
       ]
     },
     {
       "rank": 3,
-      "title": "Myanmar Military Air Raids Kill Dozens of Civilians Across Multiple Provinces",
-      "region": "Southeast Asia",
-      "threat_level": "CRITICAL",
-      "synthesis": "A series of intensive air raids conducted by the Myanmar military government has resulted in the deaths of at least 70 civilians, including children, across the country. Strikes directly impacted populated areas, a school, and a wedding venue, intensifying humanitarian distress amid ongoing civil conflict. International condemnation has mounted as the junta increasingly relies on indiscriminate aerial bombardment against opposition strongholds.",
+      "title": "Right-Wing Coalition Triumphs in Spanish General Election as Sánchez Concedes",
+      "region": "Western Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "Spanish Prime Minister Pedro Sánchez formally conceded defeat following snap general election returns that delivered a parliamentary majority to the conservative People's Party (PP) and the right-wing Vox party. Vox leader Santiago Abascal and PP leadership celebrated the victory, which positions Alberto Núñez Feijóo to attempt government formation. The result marks a significant rightward political shift for Spain, with potential implications for European Union immigration, defense, and economic policy.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
-        "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat"
       ]
     },
     {
       "rank": 4,
-      "title": "Switzerland Votes in Referendum to Ease Strict Arms Export Regulations",
+      "title": "Switzerland Votes to Relax Strict Arms Export Controls Amid European Security Shift",
       "region": "Western Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Swiss voters have approved a referendum measure easing the country's historic and stringent arms export rules. The policy shift will permit weapon sales to 36 designated Western nations, even if those countries are actively engaged in armed conflicts. While proponents argue the move safeguards the Swiss defense industrial base, critics warn it fundamentally compromises the nation's foundational neutrality.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Swiss citizens voted in a national referendum to ease the country's longstanding statutory restrictions on arms exports, approving weapons transfers to 36 allied Western nations even during active conflicts. The reform seeks to protect the domestic Swiss defense manufacturing base and align more closely with European security procurement networks. Critics and neutrality advocates warned that the decision erodes Switzerland's historic geopolitical neutrality and risks drawing the country closer to NATO-aligned defense obligations.",
       "source_urls": [
         "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
       ]
     },
     {
       "rank": 5,
-      "title": "Mass Migrant Influx Strains Greek Authorities as Over 2,000 Arrive in Crete",
-      "region": "Eastern Mediterranean",
+      "title": "Russian Maritime Patrol Aircraft Deployed to Hunt Ukrainian Drone Mothership in Eastern Libya",
+      "region": "North Africa",
       "threat_level": "HIGH",
-      "synthesis": "Greek emergency services and coast guard units have rescued and processed over 2,000 refugees and migrants arriving by boat on the island of Crete over a 48-hour period. Described by officials as the most challenging maritime influx of the year, the surge coincides with severe weather warnings, including heavy rain and gale-force winds. Two fatalities were confirmed following a shipwreck during the perilous crossing.",
+      "synthesis": "Russian military forces deployed an IL-38 maritime patrol aircraft over the eastern Mediterranean off Benghazi, Libya, to search for a Ukrainian mothership vessel reportedly linked to recent uncrewed surface vessel (USV) strikes. The operation underscores the geographic expansion of Ukrainian asymmetric maritime operations targeting Russian logistics outside the Black Sea. It also reflects Moscow's determination to safeguard its growing logistical and expeditionary footprint in eastern Libya under the auspices of the Africa Corps.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete",
-        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
       ]
     },
     {
       "rank": 6,
-      "title": "Magnitude 5.0 Earthquake Strikes Los Angeles, Disrupting Aviation and Infrastructure",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "A magnitude 5.0 earthquake accompanied by multiple aftershocks rattled the Los Angeles metropolitan area, causing structural damage to local stores, shattering windows at Los Angeles International Airport (LAX), and forcing arriving aircraft to momentarily abort landings. Local emergency services mobilized to inspect critical infrastructure and utility lines for secondary hazards. No catastrophic casualties were immediately reported.",
+      "title": "Salvadoran President Bukele Issues Ultimatum to Haitian Gangs Over Detained Technicians",
+      "region": "Latin America & Caribbean",
+      "threat_level": "HIGH",
+      "synthesis": "President Nayib Bukele of El Salvador issued a direct public ultimatum warning Haitian criminal gangs to surrender weapons and immediately release missing Salvadoran technical personnel operating in Port-au-Prince. Bukele cautioned that failure to comply would trigger severe unstated consequences, signaling potential expeditionary or security enforcement escalation. The standoff highlights growing international friction and operational vulnerabilities surrounding foreign technical and security support missions deployed inside Haiti.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
-        "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo"
+        "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
       ]
     },
     {
       "rank": 7,
-      "title": "International Tribunal Rejects Argentina’s Bid to Halt Falkland Islands Oil Drilling",
-      "region": "South America / South Atlantic",
-      "threat_level": "ELEVATED",
-      "synthesis": "An international tribunal has dismissed Argentina's legal petition seeking to block a joint US-Israeli offshore oil and gas drilling project near the Falkland Islands. Buenos Aires had contested the exploration venture as a direct violation of its undisputed sovereignty claims over the Malvinas. The ruling clears the path for commercial energy development to proceed in the disputed South Atlantic waters.",
+      "title": "Gunmen Massacre 11 Coal Miners in Targeted Attack in Southwestern Pakistan",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Unidentified armed militants stormed a mining facility in Pakistan's restive Balochistan province, killing 11 coal miners and wounding several others in a targeted assault. The killings fit an established pattern of insurgent violence directed against non-local laborers and critical infrastructure workers in the mineral-rich province. Security forces cordoned off the area and launched sweeping search operations as regional tensions surrounding resource exploitation and separatist insurgency intensify.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling",
-        "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+        "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan"
       ]
     },
     {
       "rank": 8,
-      "title": "Iran’s Currency Plummets Past Grim Milestone of 3 Million Rial to the US Dollar",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "The Iranian rial has depreciated past the threshold of 3 million rials per U.S. dollar amid compounding economic isolation and aggressive money printing by Tehran to cover widening state budget deficits. The collapsing currency has intensified inflationary pressures and domestic economic discontent. This financial degradation underscores the severe structural strain facing the Iranian regime.",
+      "title": "Greek Island of Crete Overwhelmed by Massive 48-Hour Influx of Libyan Migration Vessels",
+      "region": "Southern Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Greek maritime and migration authorities reported that between 1,000 and 2,000 migrants crossed from eastern Libya and arrived on the island of Crete within a 48-hour window. The Greek Migration Minister described the influx as the most severe surge of the year, heavily straining municipal emergency shelter and processing capacities in Chania and Heraklion. The sharp volume spike reinforces concerns that human smuggling networks in eastern Libya are systematically exploiting stable Mediterranean weather windows to establish new maritime transit routes.",
       "source_urls": [
-        "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar"
+        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast"
       ]
     },
     {
       "rank": 9,
-      "title": "Bosnia and Herzegovina Expels Four Iranian Nationals Over Espionage Concerns",
-      "region": "Eastern Europe / Balkans",
+      "title": "Israeli Unity Government Talks Stall as Eisenkot Downplays Compromise with Netanyahu",
+      "region": "Middle East",
       "threat_level": "ELEVATED",
-      "synthesis": "Security authorities in Bosnia and Herzegovina have formally expelled four Iranian nationals, including three individuals holding official diplomatic status at the Iranian embassy in Sarajevo, on suspicion of espionage and activities incompatible with their diplomatic accreditation. The coordinated expulsion highlights heightened counterintelligence vigilance across the Balkans regarding Iranian covert operations. Sarajevo's move underscores growing security alignment with Western counter-intelligence frameworks.",
+      "synthesis": "Direct political negotiations between Israeli caretaker Prime Minister Benjamin Netanyahu and key opposition figure Gadi Eisenkot concluded without establishing a path toward a national emergency unity government. Following a businesslike meeting in which Netanyahu proposed power-sharing arrangements, Eisenkot downplayed prospects of an accord, citing substantial unbridgeable differences over war conduct and governance. Reports indicated that no follow-on negotiation sessions are scheduled, solidifying domestic political fragmentation during active regional conflicts.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage"
+        "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+        "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
       ]
     },
     {
       "rank": 10,
-      "title": "Spaniards Head to Polls in High-Stakes General Election Amid Far-Right Surge",
-      "region": "Western Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Voters across Spain are casting ballots in a critical general election that could potentially propel the far-right Vox party into national government coalition power. The ballot follows a tense campaign centered on economic anxiety, immigration pressures, and national identity. The election outcome is expected to profoundly influence Spain's domestic trajectory and its alignment within European Union governance.",
+      "title": "Taiwan Local Elections Yield Split Mandate with Opposition Retaining Taipei Mayoralty",
+      "region": "East Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Taiwan's municipal and local election returns resulted in a divided mandate, with the opposition Kuomintang (KMT) successfully defending the high-profile Taipei mayoralty against Beijing-critical challengers. However, the ruling Democratic Progressive Party (DPP) made notable gains in traditional opposition strongholds across other administrative districts. The split outcome demonstrates a persistent balance between domestic governance priorities and cross-strait security alignments ahead of broader national legislative positioning.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election",
-        "https://www.bbc.co.uk/news/videos/cke8905v712no"
+        "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
       ]
     }
   ],
@@ -200,45 +200,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261129-052",
-      "created_at": "2026-11-29T00:41:39.134496+00:00",
+      "forecast_id": "FC-20261130-055",
+      "created_at": "2026-11-30T00:46:59.442461+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-11-30",
+      "evaluation_date": "2026-12-01",
+      "target_region": "Western Europe",
+      "prediction": "People's Party leader Alberto Núñez Feijóo will publicly declare that he is initiating consultations to build a parliamentary majority and seek the mandate for the prime ministerial investiture vote.",
+      "rationale": "Given the election victory of the conservative People's Party and Pedro Sánchez's formal concession, Feijóo is expected to assert his claim to form the next government because Spanish constitutional custom dictates that the leader of the plurality party immediately positions himself for the royal investiture mandate on the first business day following the vote.",
+      "metric": "Reuters, AP, EFE, or El País will confirm by 2026-12-01 23:59 UTC that Alberto Núñez Feijóo has publicly announced his intention to seek investiture as Prime Minister or lead government-formation consultations.",
+      "confidence_score": 0.7,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261130-056",
+      "created_at": "2026-11-30T00:46:59.442461+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-01",
+      "target_region": "Southern Europe",
+      "prediction": "Greek authorities will initiate or officially announce the emergency maritime transfer of at least 200 newly arrived migrants from Crete to reception and identification facilities on the Greek mainland.",
+      "rationale": "Given that over 1,000 to 2,000 migrants reached Crete in under 48 hours and overwhelmed municipal holding infrastructure, Greek migration authorities are expected to order rapid decompression transfers because Crete lacks closed long-term holding centers and standard crisis protocol mandates moving arrivals to mainland camps.",
+      "metric": "The Greek Ministry of Migration and Asylum, the Hellenic Coast Guard, or major media (AMNA, Kathimerini, or Reuters) will report by 2026-12-01 23:59 UTC that Greek authorities have begun or officially ordered the transfer of at least 200 migrants from Crete to mainland reception facilities.",
+      "confidence_score": 0.65,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261130-057",
+      "created_at": "2026-11-30T00:46:59.442461+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-01",
       "target_region": "Middle East",
-      "prediction": "The United Kingdom Maritime Trade Operations (UKMTO) or the International Maritime Security Construct (IMSC) will maintain or issue an active maritime security advisory or incident report regarding vessel transit risks in the Gulf of Oman or Strait of Hormuz.",
-      "rationale": "Given the confirmed naval mine detonation and fire aboard a commercial tanker east of the Strait of Hormuz on November 29, maritime watch organizations are expected to maintain formal navigation warnings because established standard operating procedures require active safety advisories to commercial shipping following verified kinetic or mine strikes in international transit corridors.",
-      "metric": "UKMTO or IMSC official portals/bulletins will display an active maritime security warning, advisory, or incident notice referencing maritime security risks or mine hazards near the Strait of Hormuz or Gulf of Oman by 23:59 UTC on 2026-11-30.",
-      "confidence_score": 0.7,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261129-053",
-      "created_at": "2026-11-29T00:41:39.134496+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-30",
-      "target_region": "Eastern Europe",
-      "prediction": "Ukraine's state electricity grid operator Ukrenergo will publish and enforce scheduled consumption restrictions or hourly rolling blackout graphs across multiple Ukrainian oblasts for November 30, 2026.",
-      "rationale": "Given the reciprocal deep strikes damaging power generation and transmission facilities across Ukraine on November 28, national energy authorities are expected to enforce scheduled consumption limits because physical grid damage directly creates generation capacity deficits that necessitate rationing to avoid uncontrolled regional blackouts.",
-      "metric": "Ukrenergo's official Telegram channel or website will confirm the execution of hourly power limitation schedules (hourly outage graphs) applied to at least three Ukrainian oblasts for the date of November 30, 2026.",
-      "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261129-054",
-      "created_at": "2026-11-29T00:41:39.134496+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-11-30",
-      "target_region": "Latin America",
-      "prediction": "Peru's National Civil Defense Institute (INDECI) or Ecuador's Risk Management Secretariat (SGR) will maintain an active red or orange extreme weather/flood warning for at least one coastal or northern province.",
-      "rationale": "Given the severe El Niño storm system that caused over 34 deaths and extensive flooding in Peru and Ecuador on November 28, civil defense authorities are expected to sustain high-tier emergency alerts because saturated soil and ongoing heavy rainfall forecasts present immediate, continuous landslide and river overflow hazards.",
-      "metric": "Official bulletins or alert dashboards from INDECI (Peru) or the SGR (Ecuador) will document an active Red or Orange weather/flood risk alert for at least one department or province on November 30, 2026.",
-      "confidence_score": 0.7,
+      "prediction": "The United Kingdom Maritime Trade Operations (UKMTO) or the Joint Maritime Information Center (JMIC) will issue an official advisory, warning, or security update to commercial shipping concerning transit risks off the coast of Yemen or in the Southern Red Sea.",
+      "rationale": "Given the verified kinetic strikes on Yemen's Ras Isa terminal and retaliatory Houthi missile and drone launches toward the Port of Jeddah, regional maritime security bodies are expected to update commercial mariner guidance because standard naval monitoring protocols require safety notices following kinetic incidents near critical sea lanes.",
+      "metric": "UKMTO or JMIC will publish at least one advisory, warning, or security update referencing heightened threat levels, military strikes, or cautionary navigation instructions in the Red Sea or coastal Yemeni waters by 2026-12-01 23:59 UTC.",
+      "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -246,9 +246,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 31.1,
-    "mean_brier_score": 0.3254,
-    "total_evaluated": 45,
+    "rolling_accuracy_pct": 31.2,
+    "mean_brier_score": 0.3289,
+    "total_evaluated": 48,
     "evaluation_window": "90 days"
   }
 }

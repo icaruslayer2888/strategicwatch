@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-29T18:37:30.279967+00:00",
-  "rolling_brier_score": 0.3254,
-  "accuracy_percentage": 31.1,
-  "total_evaluated": 45,
+  "last_updated": "2026-11-30T00:46:59.442461+00:00",
+  "rolling_brier_score": 0.3289,
+  "accuracy_percentage": 31.2,
+  "total_evaluated": 48,
   "rules": [
     {
       "rule_id": "R-001",
@@ -48,16 +48,9 @@
     },
     {
       "rule_id": "R-007",
-      "category": "Scheduled Electoral & Referendum Result Latency",
-      "rule": "Do not assign high confidence (>0.60) to the immediate release of exit polls, certified vote counts, or referendum results within a 24-hour window when official tabulation, legal reporting freezes, or preliminary processing delays frequently push announcements past the expiration window. Cap confidence at 0.30.",
-      "learned_from": "FC-20261128-049 & FC-20261128-050: Overconfident forecasting of immediate electoral/referendum data publications within compressed 1-day windows.",
-      "active": true
-    },
-    {
-      "rule_id": "R-008",
-      "category": "High-Frequency Logistics & Tracking Verification Gap",
-      "rule": "Do not forecast specific operational commercial logistics movements (e.g., specific maritime cargo transits via AIS tracking) on short horizons with high confidence (>0.60) in the absence of real-time verified manifest data, as missing telemetry or port authority reporting lags routinely invalidate short-term window predictions.",
-      "learned_from": "FC-20261128-051: Assumed high probability for commercial vessel tracking outcomes without verified telemetry confirmation within the evaluation window.",
+      "category": "Scheduled Utility and Infrastructure Schedule Verification",
+      "rule": "Do not assign high confidence (>0.50) to specific future utility restrictions, load-shedding schedules, or civil protection alerts (e.g., Ukrenergo blackouts, civil defense warnings) unless immediate publication triggers or preliminary notices are explicitly verified in current feeds. Avoid extrapolating long-term structural crises into specific short-term announcement dates.",
+      "learned_from": "FC-20261129-053 & FC-20261129-054: Overestimated likelihood of specific routine utility and disaster response notices without baseline tracking support.",
       "active": true
     }
   ]
