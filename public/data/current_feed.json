@@ -1,109 +1,107 @@
 {
-  "last_updated": "2026-11-30T07:13:09.170877+00:00",
+  "last_updated": "2026-11-30T12:57:23.415508+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Spain Shifts Right in National Elections as People's Party Wins and Far-Right Vox Nears Power",
-      "region": "Western Europe",
+      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial",
+      "region": "Southeast Asia / Netherlands",
       "threat_level": "HIGH",
-      "synthesis": "Prime Minister Pedro Sanchez has conceded defeat in Spain's general election after a swing to the right that positioned conservative People's Party leader Alberto Nunez Feijoo for victory. The far-right Vox party secured a potential kingmaker role, bringing it within reach of national government participation for the first time since the return to democracy in 1975. The outcome drew immediate praise from US President Donald Trump and exposed deep domestic political divisions regarding Sanchez's legacy.",
+      "synthesis": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court (ICC) to plead not guilty to crimes against humanity charges linked to his controversial 'war on drugs'. Rights groups estimate the campaign claimed up to 30,000 lives. The high-profile proceedings mark a landmark moment for international accountability regarding state-sponsored narcotics crackdowns.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great"
+        "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
+        "https://www.bbc.co.uk/news/videos/ckz74pv3q38no"
       ]
     },
     {
       "rank": 2,
-      "title": "Escalation in the Persian Gulf: US Destroys Iranian Mine-Laying Vessel as Strait of Hormuz Standoff Persists",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "The United States military reported destroying an Iranian mine-laying vessel in the Strait of Hormuz amid escalating maritime hostilities. Iranian officials confirmed that three oil tankers struck mines in the strait, blaming misleading US security assurances, while Tehran maintained its diplomatic 'two-day proposal' to open the waterway even as indirect talks remain deadlocked.",
+      "title": "Spain Shifts Right as Prime Minister Pedro Sanchez Defeated in National Election",
+      "region": "Western Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Spain's conservative People's Party (PP), alongside the far-right Vox party, has secured a dominant position in national elections, ending the tenure of Socialist Prime Minister Pedro Sanchez. The outcome marks the first time Spain's far right is poised to play a direct role in national governance in over 50 years. International leaders, including U.S. President Donald Trump, quickly weighed in on the seismic European political shift.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
-        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+        "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right",
+        "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo"
       ]
     },
     {
       "rank": 3,
-      "title": "Cross-Border Strikes Intensify Between Saudi-Led Coalition and Yemeni Houthis",
-      "region": "Middle East",
+      "title": "Pakistan Deploys Military Troops to Saudi Arabia Amid Houthi Escalation",
+      "region": "Middle East / South Asia",
       "threat_level": "HIGH",
-      "synthesis": "The Houthis launched drone and missile attacks targeting Saudi gas facilities and the port of Jeddah. In response, Saudi-led coalition forces conducted retaliatory air strikes against the Houthi-controlled Yemeni port of Ras Isa, while Yemeni President Rashad al-Alimi vowed to continue military operations across Marib, Taiz, Saada, and Hodeidah until the Houthi movement is defeated.",
+      "synthesis": "Pakistan's military has officially dispatched troops to Saudi Arabia to assist in defensive operations against ongoing drone and missile attacks originating from Houthi-controlled regions in Yemen. The deployment coincides with broader diplomatic maneuvers, including Pakistani Prime Minister Shehbaz Sharif's high-level visit to Moscow to balance regional partnerships amidst lingering U.S. sanctions and Afghan tensions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
-        "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis",
+        "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
       ]
     },
     {
       "rank": 4,
-      "title": "Israel Approves Pilot Entry of International Stabilization Force Into Gaza",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "The Israeli cabinet cleared the entry of the first contingent of a US-backed International Stabilization Force into Palestinian territory. The pilot initiative aims to facilitate the disarmament of Hamas within Gaza, marking a significant shift in post-conflict security arrangements.",
+      "title": "Kim Jong Un Plans State Visit to China Following Series of Strategic Engagements",
+      "region": "East Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "North Korean state media announced that leader Kim Jong Un will visit China for his second summit with President Xi Jinping this year. The diplomatic trip underscores tightening Beijing-Pyongyang alignment amid shifting geopolitical dynamics and ongoing speculation regarding potential future interactions with Washington.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+        "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+        "https://www.bbc.co.uk/news/videos/cqy0eywzln33o"
       ]
     },
     {
       "rank": 5,
-      "title": "Papua New Guinea Closes Taiwan Office to Secure Beijing's UN Support and Bougainville Leverage",
-      "region": "Asia-Pacific",
-      "threat_level": "MODERATE",
-      "synthesis": "Papua New Guinea Prime Minister James Marape publicly confirmed that his government closed its trade office representing Taiwan in order to secure China's diplomatic backing at the United Nations. Marape tied the geopolitical realignment to domestic imperatives regarding Bougainville’s ongoing push for independence ahead of a critical parliamentary vote.",
+      "title": "Ghana Restricts Bank Withdrawals Following Critical Cyberattack on Financial Infrastructure",
+      "region": "West Africa",
+      "threat_level": "HIGH",
+      "synthesis": "Ghanaian authorities have instituted strict limits on bank withdrawals following days of widespread disruption across digital payment platforms caused by a sophisticated cyberattack targeting the national financial system. The disruption highlights critical vulnerabilities in emerging digital economies as they face escalating, systemic cyber threats.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing"
+        "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
       ]
     },
     {
       "rank": 6,
-      "title": "Magnitude 5.0 Earthquake Strikes Los Angeles, Disrupting Regional Infrastructure",
+      "title": "Los Angeles Grapples with Over 100 Aftershocks Following Magnitude 5.0 Earthquake",
       "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "A magnitude 5.0 earthquake accompanied by multiple aftershocks struck the Los Angeles metropolitan area. The seismic event shattered windows at Los Angeles International Airport (LAX) and forced a Delta Air Lines flight to abort its landing, alongside localized structural and retail damage.",
+      "synthesis": "Seismologists report that over 100 aftershocks have rattled the Los Angeles metropolitan area following a magnitude 5.0 earthquake that disrupted regional transit over the weekend, temporarily forcing aborted landings at LAX. Experts warn that follow-up tremors are expected to persist for up to two weeks while gradually diminishing in intensity.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+        "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o",
         "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo"
       ]
     },
     {
       "rank": 7,
-      "title": "Switzerland Approves Referendum Easing Strict Arms Export Regulations",
-      "region": "Western Europe",
+      "title": "India Tables Revised Bill to Redraw Electoral Map and Expand Parliament Seats",
+      "region": "South Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Swiss voters approved a legislative measure to relax historical neutrality constraints on military exports. The policy change permits arms sales to 36 designated Western nations even when those countries are actively engaged in armed conflict, drawing warnings from domestic opponents regarding the erosion of Swiss neutrality.",
+      "synthesis": "Prime Minister Narendra Modi's government has formally tabled a revised legislative bill aimed at significantly increasing the number of seats in the Indian parliament and redrawing the country's political boundaries. The sweeping electoral map overhaul has drawn intense scrutiny from opposition parties over regional representation balance.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+        "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
       ]
     },
     {
       "rank": 8,
-      "title": "Severe Migrant Surge Hits Greek Island of Crete Amid Dangerous Atlantic Crossings",
-      "region": "Southern Europe / North Africa",
-      "threat_level": "ELEVATED",
-      "synthesis": "Greek authorities reported the arrival of approximately 2,000 migrants by boat in Crete over the weekend, marking the most severe influx of the year according to the nation's migration minister. Simultaneously, maritime rescue operations highlighted ongoing migrant deaths along perilous Atlantic crossing routes from West Africa to the Canary Islands.",
+      "title": "Record Migrant Influx Strains Reception Infrastructure on Greek Island of Crete",
+      "region": "Southern Europe / Mediterranean",
+      "threat_level": "HIGH",
+      "synthesis": "Greek migration officials reported that approximately 2,000 migrants arrived by boat on the island of Crete over the weekend, marking the most challenging maritime influx of the year for local authorities. The surge underscores persistent, high-risk migration pressures across Mediterranean transit routes as winter approaches.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
-        "https://www.bbc.co.uk/news/articles/cm792ldwj01do"
+        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
       ]
     },
     {
       "rank": 9,
-      "title": "El Salvador Deploys Security Forces and Robot Dogs in Anti-Gang Operations in Haiti",
-      "region": "Latin America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Salvadoran security forces participating in international anti-gang operations in Haiti deployed advanced tactical equipment, including robot dogs during a raid. President Nayib Bukele issued an ultimatum demanding that Haitian gangs disarm and return missing technicians or face severe military repercussions.",
+      "title": "Disclosures Reveal Near-Miss Incident Involving AI-Assisted Targeting During Spring 2026 Middle East Hostilities",
+      "region": "Middle East / Global",
+      "threat_level": "HIGH",
+      "synthesis": "Newly published defense analyses revealed that during spring 2026 hostilities with Iran, U.S. forces nearly boarded a Chinese vessel in the Middle East due to an erroneous AI-assisted intelligence assessment. The incident exposed critical algorithmic vulnerabilities, showing how chatbot integration of open-source and classified data can fabricate non-existent nuclear weapons program components.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs",
-        "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
+        "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/"
       ]
     },
     {
       "rank": 10,
-      "title": "Russia Hunts Ukrainian Sea Drone Mothership Operating Near Libya",
+      "title": "Russian Military Hunts Ukrainian Sea Drone 'Mothership' Operating Near Libya",
       "region": "North Africa / Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "Russian military forces deployed an Il-38 maritime patrol aircraft to track a suspected Ukrainian mothership linked to recent sea drone attacks staged near Benghazi, Libya. The operation reflects Moscow's broader strategic campaign to secure its military and logistical footprint across North Africa.",
+      "synthesis": "Russian forces deployed an Il-38 maritime patrol aircraft to hunt down a suspected Ukrainian mothership linked to recent sea drone attacks staged near Benghazi, Libya. The operation highlights the expanding geographical theater of the Russo-Ukrainian war into North Africa as Moscow moves to protect its strategic Libyan infrastructure.",
       "source_urls": [
         "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
       ]
