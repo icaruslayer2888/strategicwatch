@@ -1,109 +1,111 @@
 {
-  "last_updated": "2026-11-30T12:57:23.415508+00:00",
+  "last_updated": "2026-11-30T18:55:33.185364+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial",
-      "region": "Southeast Asia / Netherlands",
+      "title": "Israel Approves Gaza Stabilization Force as Kosovo, Albania, and Morocco Sign On",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court (ICC) to plead not guilty to crimes against humanity charges linked to his controversial 'war on drugs'. Rights groups estimate the campaign claimed up to 30,000 lives. The high-profile proceedings mark a landmark moment for international accountability regarding state-sponsored narcotics crackdowns.",
+      "synthesis": "Israel officially approved the deployment of a United States-backed International Stabilization Force to the Gaza Strip to oversee disarmament operations. The US-sponsored Board of Peace body confirmed that Kosovo, Albania, and Morocco have signed onto the multinational stabilization initiative. The announcement came amid ongoing Israeli strikes across the Gaza Strip and political debates within Tel Aviv regarding authorization timelines.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
-        "https://www.bbc.co.uk/news/videos/ckz74pv3q38no"
+        "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "Spain Shifts Right as Prime Minister Pedro Sanchez Defeated in National Election",
-      "region": "Western Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Spain's conservative People's Party (PP), alongside the far-right Vox party, has secured a dominant position in national elections, ending the tenure of Socialist Prime Minister Pedro Sanchez. The outcome marks the first time Spain's far right is poised to play a direct role in national governance in over 50 years. International leaders, including U.S. President Donald Trump, quickly weighed in on the seismic European political shift.",
+      "title": "Pakistan Agrees to Deploy Troops to Saudi Arabia Amid Escalating Houthi Attacks",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Pakistan announced an agreement to send military personnel to Saudi Arabia to bolster territorial defense against ongoing attacks from Yemen's Houthi movement. Islamabad maintained that the deployed forces will operate within an advisory and defensive perimeter rather than entering kinetic combat in Yemen. The deployment comes as Riyadh seeks to stabilize southern border security amidst fractured regional ceasefire discussions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right",
-        "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo"
+        "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/",
+        "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "Pakistan Deploys Military Troops to Saudi Arabia Amid Houthi Escalation",
-      "region": "Middle East / South Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Pakistan's military has officially dispatched troops to Saudi Arabia to assist in defensive operations against ongoing drone and missile attacks originating from Houthi-controlled regions in Yemen. The deployment coincides with broader diplomatic maneuvers, including Pakistani Prime Minister Shehbaz Sharif's high-level visit to Moscow to balance regional partnerships amidst lingering U.S. sanctions and Afghan tensions.",
+      "title": "Spain Shifts Right as Popular Party Explores Coalition With Vox Following Election Defeat",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "Alberto Núñez Feijóo's People's Party initiated coalition discussions with the far-right Vox party after securing an electoral plurality in Spain's general election. The incumbent prime minister resigned as party leader following the center-left coalition's sweeping electoral defeat. A governing partnership with Vox would mark Spain's sharpest rightward policy pivot since its democratic transition, with immediate implications for EU-wide migration and foreign policy stances.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis",
-        "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/",
+        "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Kim Jong Un Plans State Visit to China Following Series of Strategic Engagements",
-      "region": "East Asia",
+      "title": "US Navy George Washington Carrier Strike Group Enters South China Sea",
+      "region": "Indo-Pacific",
       "threat_level": "ELEVATED",
-      "synthesis": "North Korean state media announced that leader Kim Jong Un will visit China for his second summit with President Xi Jinping this year. The diplomatic trip underscores tightening Beijing-Pyongyang alignment amid shifting geopolitical dynamics and ongoing speculation regarding potential future interactions with Washington.",
+      "synthesis": "The USS George Washington (CVN-73) Carrier Strike Group transited the Singapore Strait and entered the South China Sea following operational rotations in the Middle East. The strike group includes guided-missile destroyers USS John Finn, USS Milius, and USS Higgins. The repositioning restores persistent US capital-ship presence in the contested maritime theater to reinforce regional freedom of navigation operations.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-        "https://www.bbc.co.uk/news/videos/cqy0eywzln33o"
+        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+        "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026"
       ]
     },
     {
       "rank": 5,
-      "title": "Ghana Restricts Bank Withdrawals Following Critical Cyberattack on Financial Infrastructure",
-      "region": "West Africa",
-      "threat_level": "HIGH",
-      "synthesis": "Ghanaian authorities have instituted strict limits on bank withdrawals following days of widespread disruption across digital payment platforms caused by a sophisticated cyberattack targeting the national financial system. The disruption highlights critical vulnerabilities in emerging digital economies as they face escalating, systemic cyber threats.",
+      "title": "Estonia Prepares Closure of Russian Border Crossings After Sabotage Plot",
+      "region": "Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Estonia announced preparations to suspend traffic and close border checkpoints along its frontier with the Russian Federation. Tallinn justified the emergency measures as vital for national defense following a disrupted Moscow-backed sabotage operation on Estonian soil. The planned border closures follow similar restrictive measures instituted by neighboring Baltic and Nordic states to curb hybrid threats.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+        "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
       ]
     },
     {
       "rank": 6,
-      "title": "Los Angeles Grapples with Over 100 Aftershocks Following Magnitude 5.0 Earthquake",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Seismologists report that over 100 aftershocks have rattled the Los Angeles metropolitan area following a magnitude 5.0 earthquake that disrupted regional transit over the weekend, temporarily forcing aborted landings at LAX. Experts warn that follow-up tremors are expected to persist for up to two weeks while gradually diminishing in intensity.",
+      "title": "Uzbekistan Enacts First Standalone Mobilization Law",
+      "region": "Central Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, establishing statutory guidelines for national defense readiness. The law authorizes the Uzbek presidency to declare partial or full mobilization to safeguard state sovereignty or satisfy international treaty commitments. Regional defense analysts noted the statutory framework provides legal mechanisms to react rapidly to shifting Central Asian security dynamics.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o",
-        "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo"
+        "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
       "rank": 7,
-      "title": "India Tables Revised Bill to Redraw Electoral Map and Expand Parliament Seats",
-      "region": "South Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "Prime Minister Narendra Modi's government has formally tabled a revised legislative bill aimed at significantly increasing the number of seats in the Indian parliament and redrawing the country's political boundaries. The sweeping electoral map overhaul has drawn intense scrutiny from opposition parties over regional representation balance.",
+      "title": "Lebanon Arrests Syrian General Wanted for 2013 Ghouta Chemical Strikes",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Lebanese security authorities detained former Syrian military commander General Bassam al-Hassan pursuant to an international arrest warrant issued by French judicial authorities. Al-Hassan faces war crimes charges regarding his direct role in the August 2013 Ghouta chemical weapons attacks outside Damascus. The arrest represents a rare execution of universal jurisdiction against high-ranking Syrian figures within neighboring jurisdictions.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
+        "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
       ]
     },
     {
       "rank": 8,
-      "title": "Record Migrant Influx Strains Reception Infrastructure on Greek Island of Crete",
-      "region": "Southern Europe / Mediterranean",
+      "title": "Bolivia Deploys Military Nationwide Following Indefinite Fuel Subsidy Strike",
+      "region": "Latin America",
       "threat_level": "HIGH",
-      "synthesis": "Greek migration officials reported that approximately 2,000 migrants arrived by boat on the island of Crete over the weekend, marking the most challenging maritime influx of the year for local authorities. The surge underscores persistent, high-risk migration pressures across Mediterranean transit routes as winter approaches.",
+      "synthesis": "The Bolivian government ordered the nationwide deployment of armed forces to protect critical transportation arteries and infrastructure from escalating unrest. The military mobilization was triggered by an indefinite, nationwide strike organized by national transport unions in response to sharp diesel price hikes. Troops have been tasked with clearing transit bottlenecks as commercial supply chains face severe domestic disruptions.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+        "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss"
       ]
     },
     {
       "rank": 9,
-      "title": "Disclosures Reveal Near-Miss Incident Involving AI-Assisted Targeting During Spring 2026 Middle East Hostilities",
-      "region": "Middle East / Global",
-      "threat_level": "HIGH",
-      "synthesis": "Newly published defense analyses revealed that during spring 2026 hostilities with Iran, U.S. forces nearly boarded a Chinese vessel in the Middle East due to an erroneous AI-assisted intelligence assessment. The incident exposed critical algorithmic vulnerabilities, showing how chatbot integration of open-source and classified data can fabricate non-existent nuclear weapons program components.",
+      "title": "Iran Undertakes Security Council and Intelligence Apparatus Restructuring",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iran initiated a sweeping institutional overhaul of its Supreme National Security Council and the Ministry of Intelligence. The restructuring introduced new command positions directly accountable to the Supreme Leader's office. Intelligence analysts assess the internal consolidation aims to eliminate operational redundancies, curb domestic dissent, and prevent intelligence leaks amidst regional escalation.",
       "source_urls": [
-        "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/"
+        "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "Russian Military Hunts Ukrainian Sea Drone 'Mothership' Operating Near Libya",
-      "region": "North Africa / Eastern Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Russian forces deployed an Il-38 maritime patrol aircraft to hunt down a suspected Ukrainian mothership linked to recent sea drone attacks staged near Benghazi, Libya. The operation highlights the expanding geographical theater of the Russo-Ukrainian war into North Africa as Moscow moves to protect its strategic Libyan infrastructure.",
+      "title": "North Korea Expels Swiss Diplomat and Closes Liaison Office Over Sanctions",
+      "region": "East Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Pyongyang expelled a Swiss diplomatic envoy and shuttered the newly reestablished Swiss diplomatic presence in North Korea. The abrupt closure occurred only weeks after the mission was reopened and was enacted in retaliation for Bern's decision to place a North Korean state youth camp on its sanctions registry. The move terminates one of the few European humanitarian and diplomatic conduits operating inside the DPRK.",
       "source_urls": [
-        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
+        "https://thediplomat.com/2026/11/why-north-korea-expelled-a-swiss-diplomat/"
       ]
     }
   ],
