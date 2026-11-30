@@ -1,110 +1,111 @@
 {
-  "last_updated": "2026-11-30T00:46:59.442461+00:00",
+  "last_updated": "2026-11-30T07:13:09.170877+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Israeli Cabinet Approves Pilot Deployment of International Stabilization Force into Gaza",
+      "title": "Spain Shifts Right in National Elections as People's Party Wins and Far-Right Vox Nears Power",
+      "region": "Western Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Prime Minister Pedro Sanchez has conceded defeat in Spain's general election after a swing to the right that positioned conservative People's Party leader Alberto Nunez Feijoo for victory. The far-right Vox party secured a potential kingmaker role, bringing it within reach of national government participation for the first time since the return to democracy in 1975. The outcome drew immediate praise from US President Donald Trump and exposed deep domestic political divisions regarding Sanchez's legacy.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Escalation in the Persian Gulf: US Destroys Iranian Mine-Laying Vessel as Strait of Hormuz Standoff Persists",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The United States military reported destroying an Iranian mine-laying vessel in the Strait of Hormuz amid escalating maritime hostilities. Iranian officials confirmed that three oil tankers struck mines in the strait, blaming misleading US security assurances, while Tehran maintained its diplomatic 'two-day proposal' to open the waterway even as indirect talks remain deadlocked.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Cross-Border Strikes Intensify Between Saudi-Led Coalition and Yemeni Houthis",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The Israeli security cabinet approved the pilot entry of an initial contingent of a United States-backed International Stabilization Force (ISF) into the Gaza Strip. The mission is ostensibly tasked with initiating the disarmament of Hamas and securing specific designated zones. The move represents a major transition toward multilateral stabilization architecture, though operational parameters, rules of engagement, and local Palestinian compliance remain contentious.",
+      "synthesis": "The Houthis launched drone and missile attacks targeting Saudi gas facilities and the port of Jeddah. In response, Saudi-led coalition forces conducted retaliatory air strikes against the Houthi-controlled Yemeni port of Ras Isa, while Yemeni President Rashad al-Alimi vowed to continue military operations across Marib, Taiz, Saada, and Hodeidah until the Houthi movement is defeated.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+        "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Israel Approves Pilot Entry of International Stabilization Force Into Gaza",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Israeli cabinet cleared the entry of the first contingent of a US-backed International Stabilization Force into Palestinian territory. The pilot initiative aims to facilitate the disarmament of Hamas within Gaza, marking a significant shift in post-conflict security arrangements.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
       ]
     },
     {
-      "rank": 2,
-      "title": "Cross-Border Strikes Escalate Between Saudi-Led Coalition and Houthis Following Ras Isa Raid",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Saudi-led coalition air forces conducted targeted strikes against the Houthi-controlled Yemeni port terminal of Ras Isa. In response, the Houthi movement launched retaliatory missile and drone operations claiming to target Saudi gas facilities and maritime infrastructure at the Port of Jeddah. Concurrently, Iranian Foreign Minister Abbas Araghchi stated that indirect diplomatic talks with the United States remain stalled without progress, dimming near-term de-escalation prospects.",
+      "rank": 5,
+      "title": "Papua New Guinea Closes Taiwan Office to Secure Beijing's UN Support and Bougainville Leverage",
+      "region": "Asia-Pacific",
+      "threat_level": "MODERATE",
+      "synthesis": "Papua New Guinea Prime Minister James Marape publicly confirmed that his government closed its trade office representing Taiwan in order to secure China's diplomatic backing at the United Nations. Marape tied the geopolitical realignment to domestic imperatives regarding Bougainville’s ongoing push for independence ahead of a critical parliamentary vote.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-        "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations"
+        "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing"
       ]
     },
     {
-      "rank": 3,
-      "title": "Right-Wing Coalition Triumphs in Spanish General Election as Sánchez Concedes",
+      "rank": 6,
+      "title": "Magnitude 5.0 Earthquake Strikes Los Angeles, Disrupting Regional Infrastructure",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "A magnitude 5.0 earthquake accompanied by multiple aftershocks struck the Los Angeles metropolitan area. The seismic event shattered windows at Los Angeles International Airport (LAX) and forced a Delta Air Lines flight to abort its landing, alongside localized structural and retail damage.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+        "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Switzerland Approves Referendum Easing Strict Arms Export Regulations",
       "region": "Western Europe",
       "threat_level": "MODERATE",
-      "synthesis": "Spanish Prime Minister Pedro Sánchez formally conceded defeat following snap general election returns that delivered a parliamentary majority to the conservative People's Party (PP) and the right-wing Vox party. Vox leader Santiago Abascal and PP leadership celebrated the victory, which positions Alberto Núñez Feijóo to attempt government formation. The result marks a significant rightward political shift for Spain, with potential implications for European Union immigration, defense, and economic policy.",
-      "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Switzerland Votes to Relax Strict Arms Export Controls Amid European Security Shift",
-      "region": "Western Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Swiss citizens voted in a national referendum to ease the country's longstanding statutory restrictions on arms exports, approving weapons transfers to 36 allied Western nations even during active conflicts. The reform seeks to protect the domestic Swiss defense manufacturing base and align more closely with European security procurement networks. Critics and neutrality advocates warned that the decision erodes Switzerland's historic geopolitical neutrality and risks drawing the country closer to NATO-aligned defense obligations.",
+      "synthesis": "Swiss voters approved a legislative measure to relax historical neutrality constraints on military exports. The policy change permits arms sales to 36 designated Western nations even when those countries are actively engaged in armed conflict, drawing warnings from domestic opponents regarding the erosion of Swiss neutrality.",
       "source_urls": [
         "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
       ]
     },
     {
-      "rank": 5,
-      "title": "Russian Maritime Patrol Aircraft Deployed to Hunt Ukrainian Drone Mothership in Eastern Libya",
-      "region": "North Africa",
-      "threat_level": "HIGH",
-      "synthesis": "Russian military forces deployed an IL-38 maritime patrol aircraft over the eastern Mediterranean off Benghazi, Libya, to search for a Ukrainian mothership vessel reportedly linked to recent uncrewed surface vessel (USV) strikes. The operation underscores the geographic expansion of Ukrainian asymmetric maritime operations targeting Russian logistics outside the Black Sea. It also reflects Moscow's determination to safeguard its growing logistical and expeditionary footprint in eastern Libya under the auspices of the Africa Corps.",
-      "source_urls": [
-        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Salvadoran President Bukele Issues Ultimatum to Haitian Gangs Over Detained Technicians",
-      "region": "Latin America & Caribbean",
-      "threat_level": "HIGH",
-      "synthesis": "President Nayib Bukele of El Salvador issued a direct public ultimatum warning Haitian criminal gangs to surrender weapons and immediately release missing Salvadoran technical personnel operating in Port-au-Prince. Bukele cautioned that failure to comply would trigger severe unstated consequences, signaling potential expeditionary or security enforcement escalation. The standoff highlights growing international friction and operational vulnerabilities surrounding foreign technical and security support missions deployed inside Haiti.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Gunmen Massacre 11 Coal Miners in Targeted Attack in Southwestern Pakistan",
-      "region": "South Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Unidentified armed militants stormed a mining facility in Pakistan's restive Balochistan province, killing 11 coal miners and wounding several others in a targeted assault. The killings fit an established pattern of insurgent violence directed against non-local laborers and critical infrastructure workers in the mineral-rich province. Security forces cordoned off the area and launched sweeping search operations as regional tensions surrounding resource exploitation and separatist insurgency intensify.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "Greek Island of Crete Overwhelmed by Massive 48-Hour Influx of Libyan Migration Vessels",
-      "region": "Southern Europe",
+      "title": "Severe Migrant Surge Hits Greek Island of Crete Amid Dangerous Atlantic Crossings",
+      "region": "Southern Europe / North Africa",
       "threat_level": "ELEVATED",
-      "synthesis": "Greek maritime and migration authorities reported that between 1,000 and 2,000 migrants crossed from eastern Libya and arrived on the island of Crete within a 48-hour window. The Greek Migration Minister described the influx as the most severe surge of the year, heavily straining municipal emergency shelter and processing capacities in Chania and Heraklion. The sharp volume spike reinforces concerns that human smuggling networks in eastern Libya are systematically exploiting stable Mediterranean weather windows to establish new maritime transit routes.",
+      "synthesis": "Greek authorities reported the arrival of approximately 2,000 migrants by boat in Crete over the weekend, marking the most severe influx of the year according to the nation's migration minister. Simultaneously, maritime rescue operations highlighted ongoing migrant deaths along perilous Atlantic crossing routes from West Africa to the Canary Islands.",
       "source_urls": [
         "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast"
+        "https://www.bbc.co.uk/news/articles/cm792ldwj01do"
       ]
     },
     {
       "rank": 9,
-      "title": "Israeli Unity Government Talks Stall as Eisenkot Downplays Compromise with Netanyahu",
-      "region": "Middle East",
+      "title": "El Salvador Deploys Security Forces and Robot Dogs in Anti-Gang Operations in Haiti",
+      "region": "Latin America",
       "threat_level": "ELEVATED",
-      "synthesis": "Direct political negotiations between Israeli caretaker Prime Minister Benjamin Netanyahu and key opposition figure Gadi Eisenkot concluded without establishing a path toward a national emergency unity government. Following a businesslike meeting in which Netanyahu proposed power-sharing arrangements, Eisenkot downplayed prospects of an accord, citing substantial unbridgeable differences over war conduct and governance. Reports indicated that no follow-on negotiation sessions are scheduled, solidifying domestic political fragmentation during active regional conflicts.",
+      "synthesis": "Salvadoran security forces participating in international anti-gang operations in Haiti deployed advanced tactical equipment, including robot dogs during a raid. President Nayib Bukele issued an ultimatum demanding that Haitian gangs disarm and return missing technicians or face severe military repercussions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
-        "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs",
+        "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
       ]
     },
     {
       "rank": 10,
-      "title": "Taiwan Local Elections Yield Split Mandate with Opposition Retaining Taipei Mayoralty",
-      "region": "East Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "Taiwan's municipal and local election returns resulted in a divided mandate, with the opposition Kuomintang (KMT) successfully defending the high-profile Taipei mayoralty against Beijing-critical challengers. However, the ruling Democratic Progressive Party (DPP) made notable gains in traditional opposition strongholds across other administrative districts. The split outcome demonstrates a persistent balance between domestic governance priorities and cross-strait security alignments ahead of broader national legislative positioning.",
+      "title": "Russia Hunts Ukrainian Sea Drone Mothership Operating Near Libya",
+      "region": "North Africa / Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Russian military forces deployed an Il-38 maritime patrol aircraft to track a suspected Ukrainian mothership linked to recent sea drone attacks staged near Benghazi, Libya. The operation reflects Moscow's broader strategic campaign to secure its military and logistical footprint across North Africa.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+        "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
       ]
     }
   ],
