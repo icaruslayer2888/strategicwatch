@@ -1,86 +1,85 @@
 {
-  "last_updated": "2026-12-01T13:51:48.885321+00:00",
+  "last_updated": "2026-12-01T19:46:23.642667+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Spain Shifts Right in Snap General Elections",
-      "region": "Europe",
+      "title": "U.S. Forces Conduct First Caribbean Counter-Narcotics Strike in Over a Month",
+      "region": "Caribbean / Latin America",
       "threat_level": "HIGH",
-      "synthesis": "Spain's recent snap general elections have yielded a decisive rightward shift, placing the conservative party and potentially the far-right Vox party in a position to co-hold national power for the first time since the Franco era. Analysts warn this political transition will substantially alter Madrid's domestic trajectory and foreign policy posture, moving the country from a leftist anchor in Southern Europe to a right-wing focal point. Coalition negotiations are anticipated to dominate regional political dynamics in the coming weeks.",
+      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug-smuggling go-fast vessel in the Caribbean, killing six individuals. This operation breaks a more than one-month operational lull in strikes and elevates total recorded fatalities from U.S. counter-narcotics maritime strikes to at least 244 under the current administration.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Australia and Solomon Islands Sign New Security Pact as China Security Ties Lapse",
+      "region": "Oceania",
+      "threat_level": "HIGH",
+      "synthesis": "Solomon Islands Prime Minister Matthew Wale has indicated that Honiara will let its controversial 2022 security pact with China lapse. Concurrently, Australia and the Solomon Islands formally signed a new security treaty, restoring Australia as the nation's primary security partner.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "USS George Washington Carrier Strike Group Relocates to the South China Sea",
+      "region": "South China Sea",
+      "threat_level": "HIGH",
+      "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following previous operations in the Middle East. The strike group, comprising the flagship CVN-73 alongside guided-missile destroyers USS John Finn, USS Milius, and USS Higgins, transited eastward through the Singapore Strait.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial Opening",
+      "region": "Southeast Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "Former Philippine President Rodrigo Duterte entered a plea of not guilty as his trial officially opened before the International Criminal Court. Prosecutors formally charged Duterte with criminal responsibility for thousands of extrajudicial killings committed during his tenure's flagship anti-drug campaign.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Spanish Snap Elections Propel Far-Right Vox Toward Potential Government Role",
+      "region": "Western Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Spain's snap general elections concluded with a sharp conservative and rightward lurch, placing the far-right Vox party in a position to potentially co-hold national power for the first time since the Franco dictatorship. The political shift signals a profound realignment in Spanish domestic governance and foreign policy orientation.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
         "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/"
       ]
     },
     {
-      "rank": 2,
-      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Opening Trial",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Former Philippine President Rodrigo Duterte entered a plea of not guilty as his long-awaited trial officially opened at the International Criminal Court. Prosecutors have asserted that Duterte bears direct criminal responsibility for thousands of extrajudicial killings committed during his controversial flagship anti-drug campaign. The proceedings represent a landmark accountability test for a former Southeast Asian head of state.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "USS George Washington Carrier Strike Group Enters the South China Sea",
-      "region": "Indo-Pacific",
-      "threat_level": "HIGH",
-      "synthesis": "The USS George Washington Carrier Strike Group has arrived in the South China Sea following the completion of its operational rotation in the Middle East. Flagship USS George Washington, accompanied by guided-missile destroyers including USS John Finn, USS Milius, and USS Higgins, transited the region amid heightened territorial frictions. Concurrently, Chinese fighters and bombers have maintained active patrol loops near disputed features such as Scarborough Shoal.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-        "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "General Atomics YFQ-42A Vengeance Conducts First Weapons Bay Missile Test",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "General Atomics achieved a significant milestone in autonomous military aviation by successfully firing an air-to-air missile from the internal weapons bay of the YFQ-42A Vengeance drone. The test marks a major advancement for Collaborative Combat Aircraft (CCA) capabilities, demonstrating the platform's capacity to deliver kinetic effects while preserving stealth profiles. The development underscores accelerating integration timelines for unmanned combat systems.",
-      "source_urls": [
-        "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Pakistan Deploys Troops to Saudi Arabia Amid Houthi Escalation",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "In response to renewed regional security demands and persistent Houthi cross-border attacks, Islamabad has authorized a deployment of Pakistani military personnel to Saudi Arabia. The arrangement bolsters Riyadh's defensive architecture as Gulf states grapple with asymmetric aerial threats. This move underlines evolving security alignments across South Asia and the Middle East.",
-      "source_urls": [
-        "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
-      ]
-    },
-    {
       "rank": 6,
-      "title": "Ukraine Unveils Saab 340 Airborne Early Warning Aircraft",
-      "region": "Eastern Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Kyiv publicly showcased one of its most critical capability enhancements to date: the Saab 340 Airborne Early Warning and Control aircraft equipped with the Erieye radar. Operating as a critical force multiplier, the platform significantly enhances Ukraine's ability to detect, track, and intercept long-range Russian cruise missiles and loitering munitions. The disclosure highlights the expanding scope of specialized Western-supplied hardware integrated into Ukrainian air defense networks.",
+      "title": "India's BJP Government Advances Controversial Delimitation Bill Through Parliament",
+      "region": "South Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "More than six months after initial legislative setbacks, the Indian government successfully secured a comfortable majority to pass the controversial Delimitation Bill in parliament. The legislative milestone clears a major hurdle toward its enactment into federal law.",
       "source_urls": [
-        "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
+        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
       ]
     },
     {
       "rank": 7,
-      "title": "UK Commits Additional $2.9 Billion to Ajax Program Following Review",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "The United Kingdom Ministry of Defence announced an additional $2.9 billion injection into the troubled Ajax armored vehicle program while releasing the Simcock Review, which cleared senior leadership of intentionally concealing safety defects. The substantial financial rescue aims to resolve persistent engineering and vibration issues that have plagued the procurement pipeline for years. The program remains a central pillar of British Army modernization efforts.",
+      "title": "Baghdad Convenes National Dialogue Amid Escalating Tensions with Kurdistan Region",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting addressing friction over federal Prime Minister Ali al-Zaidi's efforts to assert central control over border crossings and suppress oil smuggling in the Kurdistan Region. The talks occurred alongside renewed coalition-building among major Kurdish factions and diplomatic outreach by U.S. envoys.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/"
+        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     },
     {
       "rank": 8,
-      "title": "Migrant Vessel Capsizes Off Mauritania, Resulting in Over 100 Fatalities",
-      "region": "North Africa",
-      "threat_level": "HIGH",
-      "synthesis": "A wooden boat carrying migrants from Senegal bound for Spain capsized off the coast of Mauritania, resulting in a humanitarian disaster with more than 100 lives lost. The tragedy underscores the ongoing lethality of the Atlantic maritime migration route toward Europe. Emergency response and search-and-operation efforts have faced severe constraints in coastal waters.",
+      "title": "USS Colorado Completes 37-Day Maintenance Period at HMAS Stirling in Australia",
+      "region": "Oceania / Indo-Pacific",
+      "threat_level": "MODERATE",
+      "synthesis": "The U.S. Navy Virginia-class fast attack submarine USS Colorado (SSN-788) departed HMAS Stirling in Western Australia following the successful completion of a 37-day maintenance and repair period. Colorado marks the fourth rotational U.S. submarine to undergo scheduled upkeep at the Australian naval facility under the AUKUS Optimal Pathway framework.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+        "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
       ]
     },
     {
@@ -88,19 +87,19 @@
       "title": "Uzbekistan Enacts First Standalone National Mobilization Legislation",
       "region": "Central Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, granting the presidency expanded legal authority to declare partial or full national mobilization. The statute empowers the state to enact emergency measures in defense of national sovereignty or to fulfill international treaty obligations. The move reflects a broader regional trend toward hardening domestic defense preparedness across Central Asia.",
+      "synthesis": "Uzbekistan formally passed its first standalone mobilization law, granting the presidency expanded statutory authority to decree full or partial military mobilization for national defense or international treaty obligations. The move underscores heightened strategic preparedness across Central Asian states amid regional power rivalries.",
       "source_urls": [
         "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
       "rank": 10,
-      "title": "EDGE Group Unveils Shaheen Drone Interceptor in the UAE",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "The United Arab Emirates' EDGE Group formally unveiled the Shaheen counter-unmanned aerial system (C-UAS) interceptor following the successful completion of flight trials. Designed to protect vital infrastructure from low-altitude drone threats, the system highlights the Gulf's accelerating indigenous defense manufacturing sector. The launch coincides with expanding regional defense cooperation frameworks across the GCC.",
+      "title": "Chinese Air Assets Continue Aggressive Patrols and Intercepts at Scarborough Shoal",
+      "region": "South China Sea",
+      "threat_level": "HIGH",
+      "synthesis": "The People's Liberation Army Air Force sustained regular fighter and bomber patrols over Scarborough Shoal, continuing active intercepts of Philippine aircraft and patrol vessels. Monthly review data released by Beijing highlights persistent enforcement of territorial claims 120 nautical miles off the Philippine coast.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/"
+        "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
       ]
     }
   ],
