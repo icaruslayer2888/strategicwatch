@@ -1,104 +1,106 @@
 {
-  "last_updated": "2026-12-01T08:08:46.176175+00:00",
+  "last_updated": "2026-12-01T13:51:48.885321+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "North Korean Leader Kim Jong Un Arrives in Beijing for State Visit",
-      "region": "East Asia",
+      "title": "Spain Shifts Right in Snap General Elections",
+      "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "North Korean leader Kim Jong Un has arrived in Beijing for his first official state visit, meeting with Chinese President Xi Jinping. The leaders are slated to discuss bilateral strategic trust, regional security issues, and economic cooperation amidst shifting geopolitical alignments.",
+      "synthesis": "Spain's recent snap general elections have yielded a decisive rightward shift, placing the conservative party and potentially the far-right Vox party in a position to co-hold national power for the first time since the Franco era. Analysts warn this political transition will substantially alter Madrid's domestic trajectory and foreign policy posture, moving the country from a leftist anchor in Southern Europe to a right-wing focal point. Coalition negotiations are anticipated to dominate regional political dynamics in the coming weeks.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
+        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/"
       ]
     },
     {
       "rank": 2,
-      "title": "US Strike on Alleged Drug Boat in Caribbean Sea Kills Six",
-      "region": "Caribbean / Latin America",
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. military confirmed that a kinetic strike on an alleged drug-smuggling vessel in the Caribbean Sea resulted in six fatalities. This engagement brings total casualties from similar counter-narcotics maritime strikes since September of last year to at least 246.",
+      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Opening Trial",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Former Philippine President Rodrigo Duterte entered a plea of not guilty as his long-awaited trial officially opened at the International Criminal Court. Prosecutors have asserted that Duterte bears direct criminal responsibility for thousands of extrajudicial killings committed during his controversial flagship anti-drug campaign. The proceedings represent a landmark accountability test for a former Southeast Asian head of state.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea"
+        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
       ]
     },
     {
       "rank": 3,
-      "title": "Spain Lurches Right in Snap National Elections",
-      "region": "Western Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Spain's snap general elections concluded with a sharp rightward shift, opening the possibility for the far-right Vox party to co-hold national power for the first time since the Franco dictatorship. The political realignment signals a prospective overhaul of Spanish foreign and domestic policy.",
+      "title": "USS George Washington Carrier Strike Group Enters the South China Sea",
+      "region": "Indo-Pacific",
+      "threat_level": "HIGH",
+      "synthesis": "The USS George Washington Carrier Strike Group has arrived in the South China Sea following the completion of its operational rotation in the Middle East. Flagship USS George Washington, accompanied by guided-missile destroyers including USS John Finn, USS Milius, and USS Higgins, transited the region amid heightened territorial frictions. Concurrently, Chinese fighters and bombers have maintained active patrol loops near disputed features such as Scarborough Shoal.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/"
+        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+        "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
       ]
     },
     {
       "rank": 4,
-      "title": "USS George Washington Carrier Strike Group Enters South China Sea",
-      "region": "South China Sea",
-      "threat_level": "HIGH",
-      "synthesis": "The USS George Washington Carrier Strike Group has entered the South China Sea following the conclusion of operations in the Middle East. The deployment adds significant U.S. naval capital assets to a theater already experiencing intense friction from Chinese aerial and naval patrols around contested features like Scarborough Shoal.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "General Atomics YFQ-42A Vengeance Executes First Weapons Bay Missile Shot",
+      "title": "General Atomics YFQ-42A Vengeance Conducts First Weapons Bay Missile Test",
       "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "General Atomics achieved a major milestone in autonomous combat aviation by successfully firing an air-to-air missile directly from the internal weapons bay of the YFQ-42A Vengeance. This test marks a critical advancement in the development and operational capability of Collaborative Combat Aircraft (CCA) systems.",
+      "threat_level": "MODERATE",
+      "synthesis": "General Atomics achieved a significant milestone in autonomous military aviation by successfully firing an air-to-air missile from the internal weapons bay of the YFQ-42A Vengeance drone. The test marks a major advancement for Collaborative Combat Aircraft (CCA) capabilities, demonstrating the platform's capacity to deliver kinetic effects while preserving stealth profiles. The development underscores accelerating integration timelines for unmanned combat systems.",
       "source_urls": [
         "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
       ]
     },
     {
-      "rank": 6,
-      "title": "Pakistan to Deploy Troops to Saudi Arabia Amid Houthi Escalation",
-      "region": "Middle East / South Asia",
+      "rank": 5,
+      "title": "Pakistan Deploys Troops to Saudi Arabia Amid Houthi Escalation",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Pakistan announced plans to deploy military troops to Saudi Arabia to assist Riyadh in reinforcing air defenses and territorial security against ongoing Houthi drone and missile attacks. The move underscores expanding bilateral security cooperation and regional defense pacts among regional partners.",
+      "synthesis": "In response to renewed regional security demands and persistent Houthi cross-border attacks, Islamabad has authorized a deployment of Pakistani military personnel to Saudi Arabia. The arrangement bolsters Riyadh's defensive architecture as Gulf states grapple with asymmetric aerial threats. This move underlines evolving security alignments across South Asia and the Middle East.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
       ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Ukraine Unveils Saab 340 Airborne Early Warning Aircraft",
       "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Ukraine has publicly displayed its operational Saab 340 airborne early warning aircraft equipped with Erieye radar for the first time. The platform serves as a vital force multiplier, enhancing Kyiv's integrated air defense network against long-range Russian cruise missiles and loitering munitions.",
+      "threat_level": "HIGH",
+      "synthesis": "Kyiv publicly showcased one of its most critical capability enhancements to date: the Saab 340 Airborne Early Warning and Control aircraft equipped with the Erieye radar. Operating as a critical force multiplier, the platform significantly enhances Ukraine's ability to detect, track, and intercept long-range Russian cruise missiles and loitering munitions. The disclosure highlights the expanding scope of specialized Western-supplied hardware integrated into Ukrainian air defense networks.",
       "source_urls": [
         "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
       ]
     },
     {
-      "rank": 8,
-      "title": "UK Allocates Additional $2.9B to Ajax Program and Clears Leadership",
-      "region": "Western Europe",
-      "threat_level": "LOW",
-      "synthesis": "The United Kingdom government injected an additional $2.9 billion into the troubled Ajax armored vehicle program while releasing the Simcock Review, which cleared program leaders of deliberately concealing safety deficiencies. The funding aims to finally resolve long-standing developmental bottlenecks for the platform.",
+      "rank": 7,
+      "title": "UK Commits Additional $2.9 Billion to Ajax Program Following Review",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "The United Kingdom Ministry of Defence announced an additional $2.9 billion injection into the troubled Ajax armored vehicle program while releasing the Simcock Review, which cleared senior leadership of intentionally concealing safety defects. The substantial financial rescue aims to resolve persistent engineering and vibration issues that have plagued the procurement pipeline for years. The program remains a central pillar of British Army modernization efforts.",
       "source_urls": [
         "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/"
       ]
     },
     {
+      "rank": 8,
+      "title": "Migrant Vessel Capsizes Off Mauritania, Resulting in Over 100 Fatalities",
+      "region": "North Africa",
+      "threat_level": "HIGH",
+      "synthesis": "A wooden boat carrying migrants from Senegal bound for Spain capsized off the coast of Mauritania, resulting in a humanitarian disaster with more than 100 lives lost. The tragedy underscores the ongoing lethality of the Atlantic maritime migration route toward Europe. Emergency response and search-and-operation efforts have faced severe constraints in coastal waters.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania"
+      ]
+    },
+    {
       "rank": 9,
-      "title": "Uzbekistan Enacts First Standalone Mobilization Legislation",
+      "title": "Uzbekistan Enacts First Standalone National Mobilization Legislation",
       "region": "Central Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Uzbekistan passed its first standalone mobilization law, granting the country's president the statutory authority to declare full or partial national mobilization for territorial defense or fulfillment of international treaty obligations. The legislative step formalizes heightened state readiness protocols across Central Asia.",
+      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, granting the presidency expanded legal authority to declare partial or full national mobilization. The statute empowers the state to enact emergency measures in defense of national sovereignty or to fulfill international treaty obligations. The move reflects a broader regional trend toward hardening domestic defense preparedness across Central Asia.",
       "source_urls": [
         "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
       "rank": 10,
-      "title": "Canada Reports Trade Portal Disruption Due to AI-Enabled Cyberattacks",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "The Canadian government announced that several official websites, including its national trade portal, experienced temporary suspensions following sophisticated 'AI-enabled' cyber intrusions. Canadian officials highlighted the growing threat landscape posed by automated cyber operations targeting critical state infrastructure.",
+      "title": "EDGE Group Unveils Shaheen Drone Interceptor in the UAE",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "The United Arab Emirates' EDGE Group formally unveiled the Shaheen counter-unmanned aerial system (C-UAS) interceptor following the successful completion of flight trials. Designed to protect vital infrastructure from low-altitude drone threats, the system highlights the Gulf's accelerating indigenous defense manufacturing sector. The launch coincides with expanding regional defense cooperation frameworks across the GCC.",
       "source_urls": [
-        "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
+        "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/"
       ]
     }
   ],
