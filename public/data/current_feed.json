@@ -1,108 +1,104 @@
 {
-  "last_updated": "2026-12-01T01:11:19.703552+00:00",
+  "last_updated": "2026-12-01T08:08:46.176175+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Houthi Drone Attack Hits Private Gas Facility in Southern Saudi Arabia",
-      "region": "Middle East",
+      "title": "North Korean Leader Kim Jong Un Arrives in Beijing for State Visit",
+      "region": "East Asia",
       "threat_level": "HIGH",
-      "synthesis": "Yemen's Houthi movement claimed responsibility for a drone strike targeting a private gas facility located in southern Saudi Arabia. The incident comes amid escalating regional friction and ongoing cross-border aerial attacks from Yemen. Concurrently, regional defense postures are shifting, with Pakistan announcing plans to deploy troops to Saudi Arabia to assist in fending off Houthi assaults.",
+      "synthesis": "North Korean leader Kim Jong Un has arrived in Beijing for his first official state visit, meeting with Chinese President Xi Jinping. The leaders are slated to discuss bilateral strategic trust, regional security issues, and economic cooperation amidst shifting geopolitical alignments.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
-        "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
+        "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
       ]
     },
     {
       "rank": 2,
-      "title": "Spain Shifts Right in Snap General Election",
-      "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Spain's snap general election resulted in a major defeat for incumbent leftist Prime Minister Pedro Sánchez, with the conservative People's Party and the far-right Vox party securing a parliamentary majority. The outcome paves the way for the far-right to co-hold national power for the first time since the Franco dictatorship, signaling a radical departure in Madrid's domestic and foreign policies, particularly regarding European alignment and Middle Eastern diplomacy.",
+      "title": "US Strike on Alleged Drug Boat in Caribbean Sea Kills Six",
+      "region": "Caribbean / Latin America",
+      "threat_level": "MODERATE",
+      "synthesis": "The U.S. military confirmed that a kinetic strike on an alleged drug-smuggling vessel in the Caribbean Sea resulted in six fatalities. This engagement brings total casualties from similar counter-narcotics maritime strikes since September of last year to at least 246.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-        "https://foreignpolicy.com/2026/11/30/spains-rightward-turn-will-mean-a-very-different-foreign-policy",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?"
+        "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea"
       ]
     },
     {
       "rank": 3,
-      "title": "USS George Washington Carrier Strike Group Enters South China Sea",
-      "region": "Asia-Pacific",
-      "threat_level": "HIGH",
-      "synthesis": "The USS George Washington Carrier Strike Group arrived in the South China Sea following operations in the Middle East. The deployment places the carrier and its accompanying guided-missile destroyers directly within the contested maritime zone, intersecting with ongoing Chinese fighter and bomber patrols intercepting Philippine aircraft and patrol vessels near Scarborough Shoal.",
+      "title": "Spain Lurches Right in Snap National Elections",
+      "region": "Western Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "Spain's snap general elections concluded with a sharp rightward shift, opening the possibility for the far-right Vox party to co-hold national power for the first time since the Franco dictatorship. The political realignment signals a prospective overhaul of Spanish foreign and domestic policy.",
       "source_urls": [
-        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-        "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
+        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/"
       ]
     },
     {
       "rank": 4,
+      "title": "USS George Washington Carrier Strike Group Enters South China Sea",
+      "region": "South China Sea",
+      "threat_level": "HIGH",
+      "synthesis": "The USS George Washington Carrier Strike Group has entered the South China Sea following the conclusion of operations in the Middle East. The deployment adds significant U.S. naval capital assets to a theater already experiencing intense friction from Chinese aerial and naval patrols around contested features like Scarborough Shoal.",
+      "source_urls": [
+        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "General Atomics YFQ-42A Vengeance Executes First Weapons Bay Missile Shot",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "General Atomics achieved a major milestone in autonomous combat aviation by successfully firing an air-to-air missile directly from the internal weapons bay of the YFQ-42A Vengeance. This test marks a critical advancement in the development and operational capability of Collaborative Combat Aircraft (CCA) systems.",
+      "source_urls": [
+        "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Pakistan to Deploy Troops to Saudi Arabia Amid Houthi Escalation",
+      "region": "Middle East / South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Pakistan announced plans to deploy military troops to Saudi Arabia to assist Riyadh in reinforcing air defenses and territorial security against ongoing Houthi drone and missile attacks. The move underscores expanding bilateral security cooperation and regional defense pacts among regional partners.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "Ukraine Unveils Saab 340 Airborne Early Warning Aircraft",
       "region": "Eastern Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Ukraine publicly displayed its Saab 340 aircraft equipped with Erieye radar for the first time. The specialized platform functions as a critical force multiplier for Kyiv's air defense network, designed to enhance detection and interception capabilities against long-range Russian drones and cruise missiles.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Ukraine has publicly displayed its operational Saab 340 airborne early warning aircraft equipped with Erieye radar for the first time. The platform serves as a vital force multiplier, enhancing Kyiv's integrated air defense network against long-range Russian cruise missiles and loitering munitions.",
       "source_urls": [
         "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
       ]
     },
     {
-      "rank": 5,
-      "title": "Nine Nations Sign Charter Establishing World's First Global Defence Bank",
-      "region": "Global",
-      "threat_level": "MODERATE",
-      "synthesis": "Canada championed the creation of the Defence Security Resilience Bank (DSRB), securing approximately $4 billion to finance defense infrastructure and industrial projects among participating member states. The institution represents a novel multilateral architecture designed to pool resources for allied security production.",
+      "rank": 8,
+      "title": "UK Allocates Additional $2.9B to Ajax Program and Clears Leadership",
+      "region": "Western Europe",
+      "threat_level": "LOW",
+      "synthesis": "The United Kingdom government injected an additional $2.9 billion into the troubled Ajax armored vehicle program while releasing the Simcock Review, which cleared program leaders of deliberately concealing safety deficiencies. The funding aims to finally resolve long-standing developmental bottlenecks for the platform.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
+        "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/"
       ]
     },
     {
-      "rank": 6,
-      "title": "Uzbekistan Enacts First Standalone Mobilization Law",
+      "rank": 9,
+      "title": "Uzbekistan Enacts First Standalone Mobilization Legislation",
       "region": "Central Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, granting the president authority to declare full or partial mobilization to ensure domestic defense or fulfill international treaty obligations. The legislative milestone raises regional questions regarding potential alignment shifts and crisis preparedness in Central Asia.",
+      "threat_level": "MODERATE",
+      "synthesis": "Uzbekistan passed its first standalone mobilization law, granting the country's president the statutory authority to declare full or partial national mobilization for territorial defense or fulfillment of international treaty obligations. The legislative step formalizes heightened state readiness protocols across Central Asia.",
       "source_urls": [
         "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
-      "rank": 7,
-      "title": "Germany and Italy Caution Ukraine Against Widening War Following Overseas Strikes",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "European allies Germany and Italy voiced caution to Kyiv regarding the geographical expansion of asymmetric strikes following recent operations in Libya and the Baltic region. While reiterating steadfast support for Ukraine's defense, Berlin and Rome expressed acute concern over unintended escalation dynamics and a widening conflict with Russia.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Bolivia Deploys Military Nationwide Amid Indefinite Fuel Strike",
-      "region": "Latin America",
-      "threat_level": "HIGH",
-      "synthesis": "The Bolivian government deployed the army nationwide following the announcement of an indefinite general strike by transport unions protesting a steep diesel price hike. The nationwide industrial action paralyzed major supply routes, prompting immediate deployment of security forces to manage civil unrest.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "UAE EDGE Group Unveils Shaheen C-UAS Drone Interceptor",
-      "region": "Middle East",
-      "threat_level": "MODERATE",
-      "synthesis": "The United Arab Emirates' EDGE Group officially unveiled the Shaheen counter-unmanned aerial systems (C-UAS) drone interceptor following completed flight trials. The indigenous platform is engineered to protect vital national infrastructure against low-cost loitering munitions and asymmetric drone swarms.",
-      "source_urls": [
-        "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "US Issues Investment Advisory Warning of Deteriorating Climate in China",
-      "region": "Asia-Pacific",
+      "title": "Canada Reports Trade Portal Disruption Due to AI-Enabled Cyberattacks",
+      "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "The United States government issued a formal advisory warning domestic and international businesses of a significant deterioration in China's investment climate. The advisory highlights mounting operational risks driven by recent regulatory decrees and economic measures enacted by Beijing.",
+      "synthesis": "The Canadian government announced that several official websites, including its national trade portal, experienced temporary suspensions following sophisticated 'AI-enabled' cyber intrusions. Canadian officials highlighted the growing threat landscape posed by automated cyber operations targeting critical state infrastructure.",
       "source_urls": [
-        "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+        "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks"
       ]
     }
   ],
