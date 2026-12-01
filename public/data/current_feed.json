@@ -1,60 +1,58 @@
 {
-  "last_updated": "2026-11-30T18:55:33.185364+00:00",
+  "last_updated": "2026-12-01T01:11:19.703552+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Israel Approves Gaza Stabilization Force as Kosovo, Albania, and Morocco Sign On",
+      "title": "Houthi Drone Attack Hits Private Gas Facility in Southern Saudi Arabia",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Israel officially approved the deployment of a United States-backed International Stabilization Force to the Gaza Strip to oversee disarmament operations. The US-sponsored Board of Peace body confirmed that Kosovo, Albania, and Morocco have signed onto the multinational stabilization initiative. The announcement came amid ongoing Israeli strikes across the Gaza Strip and political debates within Tel Aviv regarding authorization timelines.",
+      "synthesis": "Yemen's Houthi movement claimed responsibility for a drone strike targeting a private gas facility located in southern Saudi Arabia. The incident comes amid escalating regional friction and ongoing cross-border aerial attacks from Yemen. Concurrently, regional defense postures are shifting, with Pakistan announcing plans to deploy troops to Saudi Arabia to assist in fending off Houthi assaults.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss"
+        "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+        "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
       ]
     },
     {
       "rank": 2,
-      "title": "Pakistan Agrees to Deploy Troops to Saudi Arabia Amid Escalating Houthi Attacks",
-      "region": "Middle East",
+      "title": "Spain Shifts Right in Snap General Election",
+      "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "Pakistan announced an agreement to send military personnel to Saudi Arabia to bolster territorial defense against ongoing attacks from Yemen's Houthi movement. Islamabad maintained that the deployed forces will operate within an advisory and defensive perimeter rather than entering kinetic combat in Yemen. The deployment comes as Riyadh seeks to stabilize southern border security amidst fractured regional ceasefire discussions.",
+      "synthesis": "Spain's snap general election resulted in a major defeat for incumbent leftist Prime Minister Pedro Sánchez, with the conservative People's Party and the far-right Vox party securing a parliamentary majority. The outcome paves the way for the far-right to co-hold national power for the first time since the Franco dictatorship, signaling a radical departure in Madrid's domestic and foreign policies, particularly regarding European alignment and Middle Eastern diplomacy.",
       "source_urls": [
-        "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/",
-        "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss"
+        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
+        "https://foreignpolicy.com/2026/11/30/spains-rightward-turn-will-mean-a-very-different-foreign-policy",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?"
       ]
     },
     {
       "rank": 3,
-      "title": "Spain Shifts Right as Popular Party Explores Coalition With Vox Following Election Defeat",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Alberto Núñez Feijóo's People's Party initiated coalition discussions with the far-right Vox party after securing an electoral plurality in Spain's general election. The incumbent prime minister resigned as party leader following the center-left coalition's sweeping electoral defeat. A governing partnership with Vox would mark Spain's sharpest rightward policy pivot since its democratic transition, with immediate implications for EU-wide migration and foreign policy stances.",
+      "title": "USS George Washington Carrier Strike Group Enters South China Sea",
+      "region": "Asia-Pacific",
+      "threat_level": "HIGH",
+      "synthesis": "The USS George Washington Carrier Strike Group arrived in the South China Sea following operations in the Middle East. The deployment places the carrier and its accompanying guided-missile destroyers directly within the contested maritime zone, intersecting with ongoing Chinese fighter and bomber patrols intercepting Philippine aircraft and patrol vessels near Scarborough Shoal.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/",
-        "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss"
+        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+        "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
       ]
     },
     {
       "rank": 4,
-      "title": "US Navy George Washington Carrier Strike Group Enters South China Sea",
-      "region": "Indo-Pacific",
-      "threat_level": "ELEVATED",
-      "synthesis": "The USS George Washington (CVN-73) Carrier Strike Group transited the Singapore Strait and entered the South China Sea following operational rotations in the Middle East. The strike group includes guided-missile destroyers USS John Finn, USS Milius, and USS Higgins. The repositioning restores persistent US capital-ship presence in the contested maritime theater to reinforce regional freedom of navigation operations.",
+      "title": "Ukraine Unveils Saab 340 Airborne Early Warning Aircraft",
+      "region": "Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Ukraine publicly displayed its Saab 340 aircraft equipped with Erieye radar for the first time. The specialized platform functions as a critical force multiplier for Kyiv's air defense network, designed to enhance detection and interception capabilities against long-range Russian drones and cruise missiles.",
       "source_urls": [
-        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
-        "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026"
+        "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time"
       ]
     },
     {
       "rank": 5,
-      "title": "Estonia Prepares Closure of Russian Border Crossings After Sabotage Plot",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Estonia announced preparations to suspend traffic and close border checkpoints along its frontier with the Russian Federation. Tallinn justified the emergency measures as vital for national defense following a disrupted Moscow-backed sabotage operation on Estonian soil. The planned border closures follow similar restrictive measures instituted by neighboring Baltic and Nordic states to curb hybrid threats.",
+      "title": "Nine Nations Sign Charter Establishing World's First Global Defence Bank",
+      "region": "Global",
+      "threat_level": "MODERATE",
+      "synthesis": "Canada championed the creation of the Defence Security Resilience Bank (DSRB), securing approximately $4 billion to finance defense infrastructure and industrial projects among participating member states. The institution represents a novel multilateral architecture designed to pool resources for allied security production.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
       ]
     },
     {
@@ -62,50 +60,49 @@
       "title": "Uzbekistan Enacts First Standalone Mobilization Law",
       "region": "Central Asia",
       "threat_level": "ELEVATED",
-      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, establishing statutory guidelines for national defense readiness. The law authorizes the Uzbek presidency to declare partial or full mobilization to safeguard state sovereignty or satisfy international treaty commitments. Regional defense analysts noted the statutory framework provides legal mechanisms to react rapidly to shifting Central Asian security dynamics.",
+      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, granting the president authority to declare full or partial mobilization to ensure domestic defense or fulfill international treaty obligations. The legislative milestone raises regional questions regarding potential alignment shifts and crisis preparedness in Central Asia.",
       "source_urls": [
         "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
       "rank": 7,
-      "title": "Lebanon Arrests Syrian General Wanted for 2013 Ghouta Chemical Strikes",
-      "region": "Middle East",
+      "title": "Germany and Italy Caution Ukraine Against Widening War Following Overseas Strikes",
+      "region": "Europe",
       "threat_level": "ELEVATED",
-      "synthesis": "Lebanese security authorities detained former Syrian military commander General Bassam al-Hassan pursuant to an international arrest warrant issued by French judicial authorities. Al-Hassan faces war crimes charges regarding his direct role in the August 2013 Ghouta chemical weapons attacks outside Damascus. The arrest represents a rare execution of universal jurisdiction against high-ranking Syrian figures within neighboring jurisdictions.",
+      "synthesis": "European allies Germany and Italy voiced caution to Kyiv regarding the geographical expansion of asymmetric strikes following recent operations in Libya and the Baltic region. While reiterating steadfast support for Ukraine's defense, Berlin and Rome expressed acute concern over unintended escalation dynamics and a widening conflict with Russia.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes"
       ]
     },
     {
       "rank": 8,
-      "title": "Bolivia Deploys Military Nationwide Following Indefinite Fuel Subsidy Strike",
+      "title": "Bolivia Deploys Military Nationwide Amid Indefinite Fuel Strike",
       "region": "Latin America",
       "threat_level": "HIGH",
-      "synthesis": "The Bolivian government ordered the nationwide deployment of armed forces to protect critical transportation arteries and infrastructure from escalating unrest. The military mobilization was triggered by an indefinite, nationwide strike organized by national transport unions in response to sharp diesel price hikes. Troops have been tasked with clearing transit bottlenecks as commercial supply chains face severe domestic disruptions.",
+      "synthesis": "The Bolivian government deployed the army nationwide following the announcement of an indefinite general strike by transport unions protesting a steep diesel price hike. The nationwide industrial action paralyzed major supply routes, prompting immediate deployment of security forces to manage civil unrest.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike"
       ]
     },
     {
       "rank": 9,
-      "title": "Iran Undertakes Security Council and Intelligence Apparatus Restructuring",
+      "title": "UAE EDGE Group Unveils Shaheen C-UAS Drone Interceptor",
       "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iran initiated a sweeping institutional overhaul of its Supreme National Security Council and the Ministry of Intelligence. The restructuring introduced new command positions directly accountable to the Supreme Leader's office. Intelligence analysts assess the internal consolidation aims to eliminate operational redundancies, curb domestic dissent, and prevent intelligence leaks amidst regional escalation.",
+      "threat_level": "MODERATE",
+      "synthesis": "The United Arab Emirates' EDGE Group officially unveiled the Shaheen counter-unmanned aerial systems (C-UAS) drone interceptor following completed flight trials. The indigenous platform is engineered to protect vital national infrastructure against low-cost loitering munitions and asymmetric drone swarms.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss"
+        "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/"
       ]
     },
     {
       "rank": 10,
-      "title": "North Korea Expels Swiss Diplomat and Closes Liaison Office Over Sanctions",
-      "region": "East Asia",
+      "title": "US Issues Investment Advisory Warning of Deteriorating Climate in China",
+      "region": "Asia-Pacific",
       "threat_level": "MODERATE",
-      "synthesis": "Pyongyang expelled a Swiss diplomatic envoy and shuttered the newly reestablished Swiss diplomatic presence in North Korea. The abrupt closure occurred only weeks after the mission was reopened and was enacted in retaliation for Bern's decision to place a North Korean state youth camp on its sanctions registry. The move terminates one of the few European humanitarian and diplomatic conduits operating inside the DPRK.",
+      "synthesis": "The United States government issued a formal advisory warning domestic and international businesses of a significant deterioration in China's investment climate. The advisory highlights mounting operational risks driven by recent regulatory decrees and economic measures enacted by Beijing.",
       "source_urls": [
-        "https://thediplomat.com/2026/11/why-north-korea-expelled-a-swiss-diplomat/"
+        "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
       ]
     }
   ],
@@ -201,45 +198,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261130-055",
-      "created_at": "2026-11-30T00:46:59.442461+00:00",
+      "forecast_id": "FC-20261201-058",
+      "created_at": "2026-12-01T01:11:19.703552+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-01",
-      "target_region": "Western Europe",
-      "prediction": "People's Party leader Alberto Núñez Feijóo will publicly declare that he is initiating consultations to build a parliamentary majority and seek the mandate for the prime ministerial investiture vote.",
-      "rationale": "Given the election victory of the conservative People's Party and Pedro Sánchez's formal concession, Feijóo is expected to assert his claim to form the next government because Spanish constitutional custom dictates that the leader of the plurality party immediately positions himself for the royal investiture mandate on the first business day following the vote.",
-      "metric": "Reuters, AP, EFE, or El País will confirm by 2026-12-01 23:59 UTC that Alberto Núñez Feijóo has publicly announced his intention to seek investiture as Prime Minister or lead government-formation consultations.",
-      "confidence_score": 0.7,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261130-056",
-      "created_at": "2026-11-30T00:46:59.442461+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-01",
-      "target_region": "Southern Europe",
-      "prediction": "Greek authorities will initiate or officially announce the emergency maritime transfer of at least 200 newly arrived migrants from Crete to reception and identification facilities on the Greek mainland.",
-      "rationale": "Given that over 1,000 to 2,000 migrants reached Crete in under 48 hours and overwhelmed municipal holding infrastructure, Greek migration authorities are expected to order rapid decompression transfers because Crete lacks closed long-term holding centers and standard crisis protocol mandates moving arrivals to mainland camps.",
-      "metric": "The Greek Ministry of Migration and Asylum, the Hellenic Coast Guard, or major media (AMNA, Kathimerini, or Reuters) will report by 2026-12-01 23:59 UTC that Greek authorities have begun or officially ordered the transfer of at least 200 migrants from Crete to mainland reception facilities.",
-      "confidence_score": 0.65,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261130-057",
-      "created_at": "2026-11-30T00:46:59.442461+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-01",
+      "evaluation_date": "2026-12-02",
       "target_region": "Middle East",
-      "prediction": "The United Kingdom Maritime Trade Operations (UKMTO) or the Joint Maritime Information Center (JMIC) will issue an official advisory, warning, or security update to commercial shipping concerning transit risks off the coast of Yemen or in the Southern Red Sea.",
-      "rationale": "Given the verified kinetic strikes on Yemen's Ras Isa terminal and retaliatory Houthi missile and drone launches toward the Port of Jeddah, regional maritime security bodies are expected to update commercial mariner guidance because standard naval monitoring protocols require safety notices following kinetic incidents near critical sea lanes.",
-      "metric": "UKMTO or JMIC will publish at least one advisory, warning, or security update referencing heightened threat levels, military strikes, or cautionary navigation instructions in the Red Sea or coastal Yemeni waters by 2026-12-01 23:59 UTC.",
-      "confidence_score": 0.65,
+      "prediction": "The Saudi Ministry of Energy will release a formal security assessment regarding the Houthi drone strike on the southern gas facility.",
+      "rationale": "Given the confirmed Houthi drone strike against private energy infrastructure in southern Saudi Arabia, an official ministerial security appraisal is expected because critical asset attacks routinely trigger mandatory public and regulatory briefings to calm international energy markets.",
+      "metric": "Reuters or AP will confirm the release of a Saudi energy security statement or infrastructure status report by 2026-12-02.",
+      "confidence_score": 0.15,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261201-059",
+      "created_at": "2026-12-01T01:11:19.703552+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-02",
+      "target_region": "Europe",
+      "prediction": "European Union trade commissioners will convene an emergency preparatory meeting to evaluate the geopolitical implications of Spain's right-wing election shift.",
+      "rationale": "Given the unexpected rightward lurch and victory of Vox and the People's Party in Spain's snap elections, an informal or formal bureaucratic consultation among EU trade and foreign policy directorates is expected because Brussels routinely scrambles to assess member state policy divergence on core green and regional initiatives.",
+      "metric": "Politico Europe or Reuters will confirm an emergency EU-level preparatory consultation concerning Spanish political realignment by 2026-12-02.",
+      "confidence_score": 0.15,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261201-060",
+      "created_at": "2026-12-01T01:11:19.703552+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-02",
+      "target_region": "Asia-Pacific",
+      "prediction": "The Philippine Department of Foreign Affairs will issue a diplomatic demarche protesting recent Chinese bomber and fighter patrols near Scarborough Shoal.",
+      "rationale": "Given the active Chinese military patrols and intercept missions documented around Scarborough Shoal, Manila's foreign ministry will issue a formal diplomatic protest because routine escalation in contested maritime zones consistently prompts prompt diplomatic pushback.",
+      "metric": "AP or Reuters will confirm the issuance of a Philippine diplomatic protest over Scarborough Shoal operations by 2026-12-02.",
+      "confidence_score": 0.15,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -247,9 +244,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 31.2,
-    "mean_brier_score": 0.3289,
-    "total_evaluated": 48,
+    "rolling_accuracy_pct": 31.4,
+    "mean_brier_score": 0.3298,
+    "total_evaluated": 51,
     "evaluation_window": "90 days"
   }
 }
