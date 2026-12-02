@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01T19:46:23.642667+00:00",
-  "rolling_brier_score": 0.3298,
-  "accuracy_percentage": 31.4,
-  "total_evaluated": 51,
+  "last_updated": "2026-12-02T01:36:42.250959+00:00",
+  "rolling_brier_score": 0.3128,
+  "accuracy_percentage": 35.2,
+  "total_evaluated": 54,
   "rules": [
     {
       "rule_id": "R-001",
@@ -14,8 +14,8 @@
     {
       "rule_id": "R-002",
       "category": "Official Reaction & Statement Latency",
-      "rule": "Formal state condemnations, frontbench demarches, or treaty rejections require 48-72 hours to navigate institutional clearance. Do not forecast official ministerial or party-line responses within <=24 hours; cap confidence at 0.20.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261121-026, FC-20261125-038: Official foreign ministry and leadership responses routinely lagged initial triggers beyond 24 hours.",
+      "rule": "Formal state condemnations, frontbench demarches, or treaty rejections require 48-72 hours to navigate institutional clearance. Do not forecast official ministerial or diplomatic demarches (e.g., DFA patrols responses) within <=24 hours; cap confidence at 0.20.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, and FC-20261201-060: Official foreign ministry responses and formal demarches routinely lag initial triggers beyond 24 hours.",
       "active": true
     },
     {
@@ -42,8 +42,8 @@
     {
       "rule_id": "R-006",
       "category": "Narrative-to-Volatility Conflation Bias",
-      "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership and sectors does not imply sharp short-term quantitative price movement. Cap confidence at 0.20 on 1-day forecasts requiring specific market volatility thresholds based purely on narrative volume.",
-      "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035.",
+      "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership, energy security, and sectors does not imply sharp short-term quantitative price movement or same-day formal technical reporting. Cap confidence at 0.20 on 1-day forecasts requiring specific market volatility or assessment milestones based purely on narrative volume.",
+      "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035, and FC-20261201-058.",
       "active": true
     },
     {
@@ -55,9 +55,9 @@
     },
     {
       "rule_id": "R-008",
-      "category": "Post-Election Political Process Latency",
-      "rule": "Do not forecast immediate post-election political declarations, investiture talks, or policy shifts within 24 hours of an election outcome. Coalition negotiations and leadership confirmations require preparatory procedural time, incurring severe false-positive drag when assigned high confidence.",
-      "learned_from": "FC-20261130-055 & FC-20261130-056: Overestimated the velocity of immediate political maneuvers and administrative emergency transfers following major political catalysts.",
+      "category": "Multilateral & Emergency Convening Latency",
+      "rule": "Do not forecast immediate emergency meetings, convening of specialized commission panels (e.g., EU trade commissioners), or rapid administrative sessions within 24 hours of a geopolitical shift or analytical commentary release. Intergovernmental scheduling and quorum requirements prevent same-day realizations.",
+      "learned_from": "FC-20261201-059: Overestimated the velocity of emergency administrative sessions and international commissioner meetings in response to political shifts.",
       "active": true
     }
   ]

@@ -1,105 +1,105 @@
 {
-  "last_updated": "2026-12-01T19:46:23.642667+00:00",
+  "last_updated": "2026-12-02T01:36:42.250959+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "U.S. Forces Conduct First Caribbean Counter-Narcotics Strike in Over a Month",
-      "region": "Caribbean / Latin America",
+      "title": "US Forces Strike Alleged Drug Vessel in the Caribbean, Killing Six",
+      "region": "Caribbean Sea / Latin America",
       "threat_level": "HIGH",
-      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug-smuggling go-fast vessel in the Caribbean, killing six individuals. This operation breaks a more than one-month operational lull in strikes and elevates total recorded fatalities from U.S. counter-narcotics maritime strikes to at least 244 under the current administration.",
+      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere carried out a kinetic strike against an alleged drug boat in the Caribbean on Monday. The engagement resulted in six fatalities, marking the first U.S. strike in over a month and elevating the total death toll from such operations to at least 244 under the current administration. The action underscores continued kinetic interdiction efforts in regional waters.",
       "source_urls": [
         "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
       ]
     },
     {
       "rank": 2,
-      "title": "Australia and Solomon Islands Sign New Security Pact as China Security Ties Lapse",
-      "region": "Oceania",
-      "threat_level": "HIGH",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale has indicated that Honiara will let its controversial 2022 security pact with China lapse. Concurrently, Australia and the Solomon Islands formally signed a new security treaty, restoring Australia as the nation's primary security partner.",
+      "title": "USS John F. Kennedy Supplies Nuclear-Generated Electricity to Naval Station Norfolk",
+      "region": "North America / United States",
+      "threat_level": "LOW",
+      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. Two months into its pier-side deployment, the carrier assumed power-provision duties from Dominion Energy. This milestone demonstrates the operational utility of naval nuclear reactors in supporting shore infrastructure.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Australia and Solomon Islands Sign New Security Treaty",
+      "region": "Oceania / Southwest Pacific",
+      "threat_level": "ELEVATED",
+      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated a major strategic realignment by signing a new security treaty with Australia and announcing that the country will let its 2022 security pact with China lapse. The move restores Australia as the primary security partner for Honiara. This shift marks a notable diplomatic success for Canberra in the South Pacific.",
       "source_urls": [
         "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
       ]
     },
     {
-      "rank": 3,
-      "title": "USS George Washington Carrier Strike Group Relocates to the South China Sea",
-      "region": "South China Sea",
-      "threat_level": "HIGH",
-      "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following previous operations in the Middle East. The strike group, comprising the flagship CVN-73 alongside guided-missile destroyers USS John Finn, USS Milius, and USS Higgins, transited eastward through the Singapore Strait.",
-      "source_urls": [
-        "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
-      ]
-    },
-    {
       "rank": 4,
-      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial Opening",
-      "region": "Southeast Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "Former Philippine President Rodrigo Duterte entered a plea of not guilty as his trial officially opened before the International Criminal Court. Prosecutors formally charged Duterte with criminal responsibility for thousands of extrajudicial killings committed during his tenure's flagship anti-drug campaign.",
+      "title": "George Washington Carrier Strike Group Enters South China Sea",
+      "region": "South China Sea / Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following previous operations in the Middle East, with its flagship transiting the Singapore Strait. Accompanied by guided-missile destroyers USS John Finn, USS Milius, and USS Higgins, the group's presence reinforces American naval posture amid ongoing regional territorial disputes involving Chinese forces.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
+        "https://news.usni.org/2026/12/01/george-washington-carrier-strike-group-now-in-the-south-china-sea"
       ]
     },
     {
       "rank": 5,
-      "title": "Spanish Snap Elections Propel Far-Right Vox Toward Potential Government Role",
-      "region": "Western Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Spain's snap general elections concluded with a sharp conservative and rightward lurch, placing the far-right Vox party in a position to potentially co-hold national power for the first time since the Franco dictatorship. The political shift signals a profound realignment in Spanish domestic governance and foreign policy orientation.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "India's BJP Government Advances Controversial Delimitation Bill Through Parliament",
-      "region": "South Asia",
+      "title": "India's BJP Government Clears Controversial Delimitation Bill",
+      "region": "South Asia / India",
       "threat_level": "MODERATE",
-      "synthesis": "More than six months after initial legislative setbacks, the Indian government successfully secured a comfortable majority to pass the controversial Delimitation Bill in parliament. The legislative milestone clears a major hurdle toward its enactment into federal law.",
+      "synthesis": "The Indian government secured a comfortable parliamentary majority to pass a controversial delimitation bill, overcoming a major hurdle six months after it stalled in the Lok Sabha. The legislative victory advances the ruling BJP's domestic agenda despite facing significant regional and political opposition over future electoral constituency restructuring.",
       "source_urls": [
         "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
       ]
     },
     {
+      "rank": 6,
+      "title": "Former Philippine President Duterte Pleads Not Guilty at ICC Trial",
+      "region": "Southeast Asia / Philippines",
+      "threat_level": "MODERATE",
+      "synthesis": "Former Philippine President Rodrigo Duterte entered a not-guilty plea as his trial officially opened before the International Criminal Court. Prosecutors argue he bears criminal responsibility for thousands of killings committed during his tenure's flagship anti-drug campaign. The proceedings represent a high-profile accountability test for international tribunals involving former heads of state.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
+      ]
+    },
+    {
       "rank": 7,
-      "title": "Baghdad Convenes National Dialogue Amid Escalating Tensions with Kurdistan Region",
-      "region": "Middle East",
+      "title": "Iraqi Political Leaders Convene for National Dialogue Amid Kurdish Tensions",
+      "region": "Middle East / Iraq",
       "threat_level": "HIGH",
-      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting addressing friction over federal Prime Minister Ali al-Zaidi's efforts to assert central control over border crossings and suppress oil smuggling in the Kurdistan Region. The talks occurred alongside renewed coalition-building among major Kurdish factions and diplomatic outreach by U.S. envoys.",
+      "synthesis": "Iraqi political factions gathered in Baghdad for a national dialogue meeting called to address escalating friction with the Kurdistan Region. The tensions stem from Prime Minister Ali al-Zaidi's initiatives to enforce federal oversight over border crossings and curb oil smuggling. The discussions coincide with renewed alignment between major Kurdish political parties.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     },
     {
       "rank": 8,
-      "title": "USS Colorado Completes 37-Day Maintenance Period at HMAS Stirling in Australia",
-      "region": "Oceania / Indo-Pacific",
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. Navy Virginia-class fast attack submarine USS Colorado (SSN-788) departed HMAS Stirling in Western Australia following the successful completion of a 37-day maintenance and repair period. Colorado marks the fourth rotational U.S. submarine to undergo scheduled upkeep at the Australian naval facility under the AUKUS Optimal Pathway framework.",
+      "title": "Spain Faces Far-Right Surge Following Snap Elections",
+      "region": "Western Europe / Spain",
+      "threat_level": "ELEVATED",
+      "synthesis": "Spain's recent snap elections resulted in significant gains for the right, bringing the far-right Vox party to the threshold of national government power for the first time since the Franco era. Political analysts project a sharp departure in Spanish foreign policy and domestic governance as coalition talks proceed between conservative and nationalist factions.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
+        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
+        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/"
       ]
     },
     {
       "rank": 9,
-      "title": "Uzbekistan Enacts First Standalone National Mobilization Legislation",
-      "region": "Central Asia",
+      "title": "Uzbekistan Passes First Standalone Mobilization Law",
+      "region": "Central Asia / Uzbekistan",
       "threat_level": "MODERATE",
-      "synthesis": "Uzbekistan formally passed its first standalone mobilization law, granting the presidency expanded statutory authority to decree full or partial military mobilization for national defense or international treaty obligations. The move underscores heightened strategic preparedness across Central Asian states amid regional power rivalries.",
+      "synthesis": "Uzbekistan's legislature enacted the country's first standalone mobilization law, granting the president executive authority to declare full or partial mobilization for national defense or international treaty commitments. The statutory expansion raises regional questions regarding Tashkent's preparedness postures amid broader Central Asian geopolitical shifts.",
       "source_urls": [
         "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
       "rank": 10,
-      "title": "Chinese Air Assets Continue Aggressive Patrols and Intercepts at Scarborough Shoal",
-      "region": "South China Sea",
-      "threat_level": "HIGH",
-      "synthesis": "The People's Liberation Army Air Force sustained regular fighter and bomber patrols over Scarborough Shoal, continuing active intercepts of Philippine aircraft and patrol vessels. Monthly review data released by Beijing highlights persistent enforcement of territorial claims 120 nautical miles off the Philippine coast.",
+      "title": "USS Colorado Concludes Maintenance Period at HMAS Stirling",
+      "region": "Oceania / Australia",
+      "threat_level": "LOW",
+      "synthesis": "The nuclear-powered fast attack submarine USS Colorado (SSN-788) departed HMAS Stirling in Western Australia after successfully completing a 37-day repair and maintenance cycle. Colorado is the fourth submarine to undergo scheduled upkeep at the Australian naval facility under the AUKUS Optimal Pathway framework, demonstrating growing allied maintenance interoperability.",
       "source_urls": [
-        "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
+        "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
       ]
     }
   ],
@@ -195,14 +195,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261201-058",
-      "created_at": "2026-12-01T01:11:19.703552+00:00",
+      "forecast_id": "FC-20261202-061",
+      "created_at": "2026-12-02T01:36:42.250959+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-02",
-      "target_region": "Middle East",
-      "prediction": "The Saudi Ministry of Energy will release a formal security assessment regarding the Houthi drone strike on the southern gas facility.",
-      "rationale": "Given the confirmed Houthi drone strike against private energy infrastructure in southern Saudi Arabia, an official ministerial security appraisal is expected because critical asset attacks routinely trigger mandatory public and regulatory briefings to calm international energy markets.",
-      "metric": "Reuters or AP will confirm the release of a Saudi energy security statement or infrastructure status report by 2026-12-02.",
+      "evaluation_date": "2026-12-03",
+      "target_region": "Caribbean Sea",
+      "prediction": "U.S. Southern Command will release follow-up operational imagery or social media updates regarding the Caribbean drug boat interdiction.",
+      "rationale": "Given the recent kinetic strike on December 1 against an alleged drug vessel, public affairs releases typically follow within 24 to 48 hours to showcase counter-narcotics metrics because SOUTHCOM maintains an active public information campaign surrounding maritime interdictions.",
+      "metric": "SOUTHCOM official channels on X or its public press portal will publish additional operational details or imagery regarding the Caribbean strike by 2026-12-03.",
       "confidence_score": 0.15,
       "status": "PENDING",
       "actual_outcome": null,
@@ -210,14 +210,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261201-059",
-      "created_at": "2026-12-01T01:11:19.703552+00:00",
+      "forecast_id": "FC-20261202-062",
+      "created_at": "2026-12-02T01:36:42.250959+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-02",
-      "target_region": "Europe",
-      "prediction": "European Union trade commissioners will convene an emergency preparatory meeting to evaluate the geopolitical implications of Spain's right-wing election shift.",
-      "rationale": "Given the unexpected rightward lurch and victory of Vox and the People's Party in Spain's snap elections, an informal or formal bureaucratic consultation among EU trade and foreign policy directorates is expected because Brussels routinely scrambles to assess member state policy divergence on core green and regional initiatives.",
-      "metric": "Politico Europe or Reuters will confirm an emergency EU-level preparatory consultation concerning Spanish political realignment by 2026-12-02.",
+      "evaluation_date": "2026-12-03",
+      "target_region": "South China Sea",
+      "prediction": "The People's Liberation Army Navy will track or shadow the newly arrived George Washington Carrier Strike Group via reconnaissance aircraft.",
+      "rationale": "Given the arrival of the USS George Washington strike group into the disputed waters of the South China Sea, PLAN forces routinely deploy shadowing assets and surveillance flights because Beijing consistently monitors foreign capital ships entering its contested maritime zones.",
+      "metric": "Defense ministry or open-source intelligence trackers will report PLAN shadowing activity involving the George Washington CSG by 2026-12-03.",
       "confidence_score": 0.15,
       "status": "PENDING",
       "actual_outcome": null,
@@ -225,14 +225,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261201-060",
-      "created_at": "2026-12-01T01:11:19.703552+00:00",
+      "forecast_id": "FC-20261202-063",
+      "created_at": "2026-12-02T01:36:42.250959+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-02",
-      "target_region": "Asia-Pacific",
-      "prediction": "The Philippine Department of Foreign Affairs will issue a diplomatic demarche protesting recent Chinese bomber and fighter patrols near Scarborough Shoal.",
-      "rationale": "Given the active Chinese military patrols and intercept missions documented around Scarborough Shoal, Manila's foreign ministry will issue a formal diplomatic protest because routine escalation in contested maritime zones consistently prompts prompt diplomatic pushback.",
-      "metric": "AP or Reuters will confirm the issuance of a Philippine diplomatic protest over Scarborough Shoal operations by 2026-12-02.",
+      "evaluation_date": "2026-12-03",
+      "target_region": "Canberra, Australia",
+      "prediction": "Australian Department of Foreign Affairs and Trade officials will brief domestic media on the implementation timeline for the newly signed security treaty with the Solomon Islands.",
+      "rationale": "Given the high-profile formalization of the security pact replacing the 2022 Chinese agreement, DFAT will schedule explanatory media backgrounders because Canberra aims to rapidly consolidate its renewed strategic foothold in the South Pacific.",
+      "metric": "Australian media outlets will publish reports citing DFAT background briefings on the Solomon Islands treaty implementation by 2026-12-03.",
       "confidence_score": 0.15,
       "status": "PENDING",
       "actual_outcome": null,
@@ -241,9 +241,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 31.4,
-    "mean_brier_score": 0.3298,
-    "total_evaluated": 51,
+    "rolling_accuracy_pct": 35.2,
+    "mean_brier_score": 0.3128,
+    "total_evaluated": 54,
     "evaluation_window": "90 days"
   }
 }
