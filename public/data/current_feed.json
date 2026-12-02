@@ -1,108 +1,104 @@
 {
-  "last_updated": "2026-12-02T13:48:54.316934+00:00",
+  "last_updated": "2026-12-02T19:45:56.142756+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial Opening",
-      "region": "Southeast Asia / International",
+      "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
+      "region": "Middle East / Arabian Sea",
       "threat_level": "HIGH",
-      "synthesis": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial formally opened before the International Criminal Court in The Hague. Prosecutors stated that Duterte bears criminal responsibility for thousands of deaths during his flagship anti-drug campaign. Meanwhile, the trial continues to generate domestic political resonance and polarization within the Philippines.",
+      "synthesis": "Spanish Navy frigate ESPS Santa María, operating under European Union Naval Force Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU forces have intercepted a suspected Russian shadow fleet tanker in these waters over suspicions of lacking nationality. The action highlights escalating maritime enforcement efforts against sanctions evasion networks operating oil transport routes.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Nvidia CEO Jensen Huang Testifies Before Congress Amid Smuggling and Intelligence Scrutiny",
+      "region": "North America / United States",
+      "threat_level": "HIGH",
+      "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before congressional lawmakers in Washington regarding a growing technology smuggling and intelligence controversy. The hearings follow recent disclosures regarding alleged security and intelligence entanglements involving corporate figures and foreign networks. Lawmakers are intensifying scrutiny over technology export controls and supply chain security as the U.S. weighs sweeping restrictions on Chinese infrastructure.",
+      "source_urls": [
+        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
+        "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Opening Trial",
+      "region": "Southeast Asia / Philippines",
+      "threat_level": "ELEVATED",
+      "synthesis": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial officially opened before the International Criminal Court. Prosecutors argue Duterte bears criminal responsibility for thousands of killings carried out during his administration's flagship anti-drug campaign. While facing international prosecution, Duterte continues to maintain a significant and resilient base of political popularity at home.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
         "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
       ]
     },
     {
-      "rank": 2,
-      "title": "Solomon Islands Signs New Security Treaty with Australia, Let Lapses Pact with China",
-      "region": "Oceania",
-      "threat_level": "ELEVATED",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the nation will allow its controversial 2022 security pact with China to lapse, signing a new security treaty with Australia instead. This strategic pivot restores Australia as the primary security partner for Honiara, marking a significant geopolitical shift in the South Pacific.",
+      "rank": 4,
+      "title": "Australia and Solomon Islands Sign New Security Treaty as Beijing Pact Lapses",
+      "region": "Oceania / Solomon Islands",
+      "threat_level": "MODERATE",
+      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the country's 2022 security pact with China will lapse, paving the way for a new security treaty with Australia. The agreement solidifies Australia's return as Honiara's primary security partner. This diplomatic shift represents a significant recalibration of geopolitical alignment in the South Pacific.",
       "source_urls": [
         "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
       ]
     },
     {
-      "rank": 3,
-      "title": "Nvidia CEO Jensen Huang Testifies Before U.S. Congress Amid Smuggling and Intelligence Scrutiny",
-      "region": "North America / East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Nvidia co-founder and CEO Jensen Huang faced intense questioning from U.S. lawmakers in Washington amidst a sprawling political and industrial controversy involving export controls and alleged intelligence entanglements. The high-profile hearings coincide with escalating bipartisan tension over supply chain dependencies and advanced artificial intelligence restrictions.",
-      "source_urls": [
-        "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/",
-        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-        "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/",
-        "https://foreignpolicy.com/2026/12/01/rubio-trump-putin-nvidia-resign/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "USS George Washington Carrier Strike Group Enters the South China Sea",
-      "region": "East Asia / South China Sea",
-      "threat_level": "HIGH",
-      "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following operational rotations in the Middle East. Concurrently, the People's Liberation Army Air Force maintained active fighter and bomber patrols near Scarborough Shoal, underscoring ongoing friction in contested maritime domains.",
-      "source_urls": [
-        "https://usni.com/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
-        "https://usni.com/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
-      ]
-    },
-    {
       "rank": 5,
-      "title": "India's BJP Government Passes Controversial Delimitation Bill",
-      "region": "South Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "The Indian government successfully secured passage of its controversial Delimitation Bill in Parliament with a comfortable majority, overcoming a legislative hurdle that had stalled the measure for over six months. The legislation marks a major domestic milestone for Prime Minister Narendra Modi's administration.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "U.S. Forces Conduct First Caribbean Anti-Drug Strike in Over a Month, Killing Six",
-      "region": "Caribbean / Latin America",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug smuggling vessel in the Caribbean, killing six individuals. The engagement represents the first reported strike in over a month and raises total fatalities under the ongoing counter-narcotics campaign.",
-      "source_urls": [
-        "https://usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Baghdad Hosts National Dialogue Amid Centralization Disputes with Kurdistan Region",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting addressing heightened friction between the central government and the Kurdistan Regional Government. The talks center on Prime Minister Ali al-Zaidi's efforts to enforce federal control over border checkpoints and curb unauthorized oil smuggling.",
+      "title": "Baghdad Hosts National Dialogue Meeting Amid Tensions with Kurdistan Region",
+      "region": "Middle East / Iraq",
+      "threat_level": "HIGH",
+      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting to address mounting disputes over federal control of border crossings and oil smuggling in the Kurdistan Region. The high-level talks occurred against a backdrop of renewed cooperation between Iraq's main Kurdish factions and active diplomatic engagement by U.S. envoys. Prime Minister Ali al-Zaidi's administration is pushing to consolidate federal authority amid complex regional pressures.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     },
     {
-      "rank": 8,
-      "title": "Spanish Far-Right Vox Gains Ground in Snap General Elections",
-      "region": "Western Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "Spain's snap general elections resulted in significant gains for the right and far-right Vox party, placing the political grouping in a position to potentially co-hold national power for the first time since the Franco era. The electoral shift signals a major realignment in Spanish foreign and domestic policy trajectories.",
+      "rank": 6,
+      "title": "U.S. Forces Conduct First Caribbean Strike on Alleged Drug Boat in Over a Month",
+      "region": "Caribbean / Latin America",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere struck an alleged drug boat in the Caribbean, resulting in six fatalities. The engagement broke a month-long operational pause in kinetic counter-narcotics strikes. The total death toll from U.S. strikes has reached at least 244 since the administration's campaign announcement.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-        "https://foreignpolicy.com/2026/11/30/spain-s-rightward-turn-will-mean-a-very-different-foreign-policy"
+        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Israeli Defense Giants Announce Industrial Partnerships with Morocco's Al Nasr Industries",
+      "region": "Middle East / North Africa",
+      "threat_level": "MODERATE",
+      "synthesis": "Major Israeli defense manufacturers announced formal industrial partnerships and cooperative agreements with Morocco's Al Nasr Industries. The joint ventures expand defense-industrial collaboration between the two nations following the normalization of bilateral ties. The agreements focus on advanced defense technology production and regional security manufacturing capabilities.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Turkey's Aselsan and Chilean Shipbuilder Unveil First Jointly Developed USV",
+      "region": "South America / Turkey",
+      "threat_level": "MODERATE",
+      "synthesis": "Turkish defense firm Aselsan and a Chilean shipbuilder officially unveiled the first jointly developed unmanned surface vessel (USV) at a regional naval exhibition. The collaborative platform demonstrates growing cross-hemispheric defense technology transfers and maritime autonomous systems development. The vessel is designed to enhance littoral surveillance and modular naval warfare capabilities.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/"
       ]
     },
     {
       "rank": 9,
-      "title": "USS Colorado Completes Maintenance Period at HMAS Stirling in Western Australia",
-      "region": "Oceania / Indo-Pacific",
+      "title": "Indian Parliament Clears Controversial Delimitation Bill",
+      "region": "South Asia / India",
       "threat_level": "MODERATE",
-      "synthesis": "The U.S. Navy Virginia-class fast-attack submarine USS Colorado departed HMAS Stirling in Western Australia following a 37-day repair and maintenance period. The deployment underlines the practical implementation of the AUKUS Optimal Pathway framework for allied submarine rotational presence.",
+      "synthesis": "The BJP government secured parliamentary approval for its controversial delimitation bill, passing the major legislative hurdle with a comfortable majority in the Lok Sabha. The legislation, which stalled months prior, alters electoral constituencies and shifts political weight across federal administrative zones. The bill's passage has sparked intense debate over federalism and regional political representation.",
       "source_urls": [
-        "https://usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
+        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
       ]
     },
     {
       "rank": 10,
-      "title": "Future USS John F. Kennedy Supplies Nuclear-Generated Electricity to Naval Station Norfolk",
-      "region": "North America",
+      "title": "USCIS Carrier John F. Kennedy Hooks Nuclear Reactors into Naval Station Norfolk Grid",
+      "region": "North America / United States",
       "threat_level": "LOW",
-      "synthesis": "The aircraft carrier future USS John F. Kennedy successfully integrated its onboard nuclear reactors into the electrical grid of Naval Station Norfolk, supplying auxiliary power and offsetting local commercial energy demand from Dominion Energy two months into its pier-side operations.",
+      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. Two months into its pierside residency, the carrier began supplying shore power to the naval base, relieving local utility provider Dominion Energy. The milestone highlights auxiliary nuclear utility integration for capital warships during extended maintenance and pier periods.",
       "source_urls": [
         "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
       ]
