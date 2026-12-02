@@ -1,105 +1,107 @@
 {
-  "last_updated": "2026-12-02T01:36:42.250959+00:00",
+  "last_updated": "2026-12-02T08:04:43.333650+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Forces Strike Alleged Drug Vessel in the Caribbean, Killing Six",
-      "region": "Caribbean Sea / Latin America",
+      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial",
+      "region": "Southeast Asia / International",
       "threat_level": "HIGH",
-      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere carried out a kinetic strike against an alleged drug boat in the Caribbean on Monday. The engagement resulted in six fatalities, marking the first U.S. strike in over a month and elevating the total death toll from such operations to at least 244 under the current administration. The action underscores continued kinetic interdiction efforts in regional waters.",
+      "synthesis": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court (ICC) to plead not guilty to charges of crimes against humanity relating to thousands of deaths during his flagship anti-drug campaign. Prosecutors argue he bears ultimate criminal responsibility, while Duterte maintains strong domestic popularity as his legal battle unfolds.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
+        "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
+        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
       ]
     },
     {
       "rank": 2,
-      "title": "USS John F. Kennedy Supplies Nuclear-Generated Electricity to Naval Station Norfolk",
-      "region": "North America / United States",
-      "threat_level": "LOW",
-      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. Two months into its pier-side deployment, the carrier assumed power-provision duties from Dominion Energy. This milestone demonstrates the operational utility of naval nuclear reactors in supporting shore infrastructure.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Australia and Solomon Islands Sign New Security Treaty",
-      "region": "Oceania / Southwest Pacific",
-      "threat_level": "ELEVATED",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated a major strategic realignment by signing a new security treaty with Australia and announcing that the country will let its 2022 security pact with China lapse. The move restores Australia as the primary security partner for Honiara. This shift marks a notable diplomatic success for Canberra in the South Pacific.",
+      "title": "Australia and Solomon Islands Sign New Bilateral Security Treaty",
+      "region": "Oceania",
+      "threat_level": "HIGH",
+      "synthesis": "Australia and the Solomon Islands have signed a comprehensive new security treaty, with Prime Minister Matthew Wale signaling that Honiara will let its controversial 2022 security pact with China lapse. The agreement restores Canberra as the primary security partner for the Pacific island nation, marking a significant geopolitical shift in regional security alignment.",
       "source_urls": [
         "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
       ]
     },
     {
-      "rank": 4,
-      "title": "George Washington Carrier Strike Group Enters South China Sea",
-      "region": "South China Sea / Southeast Asia",
+      "rank": 3,
+      "title": "USS George Washington Carrier Strike Group Enters the South China Sea",
+      "region": "Indo-Pacific / South China Sea",
       "threat_level": "HIGH",
-      "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following previous operations in the Middle East, with its flagship transiting the Singapore Strait. Accompanied by guided-missile destroyers USS John Finn, USS Milius, and USS Higgins, the group's presence reinforces American naval posture amid ongoing regional territorial disputes involving Chinese forces.",
+      "synthesis": "The USS George Washington Carrier Strike Group arrived in the South China Sea following operations in the Middle East, transiting the Singapore Strait alongside its escort destroyers. The redeployment underscores ongoing U.S. naval presence and power projection amid persistent territorial friction and Chinese bomber and fighter patrols near contested features like Scarborough Shoal.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/george-washington-carrier-strike-group-now-in-the-south-china-sea"
+        "https://usni.com/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
+        "https://usni.com/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
+      "region": "North America / Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Senate Democrats have formally proposed attaching strict funding restrictions regarding military operations against Iran to the upcoming federal continuing resolution. The legislative maneuver aims to curb executive war-making powers and inject partisan budget battles into ongoing defense appropriations debates.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
       ]
     },
     {
       "rank": 5,
-      "title": "India's BJP Government Clears Controversial Delimitation Bill",
-      "region": "South Asia / India",
+      "title": "India's Lok Sabha Passes Controversial Delimitation Bill",
+      "region": "South Asia",
       "threat_level": "MODERATE",
-      "synthesis": "The Indian government secured a comfortable parliamentary majority to pass a controversial delimitation bill, overcoming a major hurdle six months after it stalled in the Lok Sabha. The legislative victory advances the ruling BJP's domestic agenda despite facing significant regional and political opposition over future electoral constituency restructuring.",
+      "synthesis": "The BJP-led Indian government successfully secured passage of its highly controversial Delimitation Bill in the Lok Sabha with a comfortable majority, overcoming legislative hurdles that stalled the measure six months prior. The bill reshapes electoral constituencies and sets the stage for significant domestic political realignment.",
       "source_urls": [
         "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
       ]
     },
     {
       "rank": 6,
-      "title": "Former Philippine President Duterte Pleads Not Guilty at ICC Trial",
-      "region": "Southeast Asia / Philippines",
-      "threat_level": "MODERATE",
-      "synthesis": "Former Philippine President Rodrigo Duterte entered a not-guilty plea as his trial officially opened before the International Criminal Court. Prosecutors argue he bears criminal responsibility for thousands of killings committed during his tenure's flagship anti-drug campaign. The proceedings represent a high-profile accountability test for international tribunals involving former heads of state.",
+      "title": "U.S. Forces Strike Caribbean Drug Boat, Resulting in Six Fatalities",
+      "region": "Caribbean / Latin America",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug trafficking go-fast vessel in the Caribbean, killing six individuals. The action marks the first confirmed U.S. counter-narcotics strike in over a month, elevating cumulative casualties in the ongoing campaign.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
+        "https://usni.com/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
       ]
     },
     {
       "rank": 7,
-      "title": "Iraqi Political Leaders Convene for National Dialogue Amid Kurdish Tensions",
+      "title": "Baghdad Hosts National Dialogue Amid Central-Kurdish Regional Tensions",
       "region": "Middle East / Iraq",
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi political factions gathered in Baghdad for a national dialogue meeting called to address escalating friction with the Kurdistan Region. The tensions stem from Prime Minister Ali al-Zaidi's initiatives to enforce federal oversight over border crossings and curb oil smuggling. The discussions coincide with renewed alignment between major Kurdish political parties.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting addressing escalating tensions over Prime Minister Ali al-Zaidi's efforts to enforce federal control over border crossings and curb oil smuggling in the Kurdistan Region. The talks occurred amid revived inter-Kurdish political cooperation and U.S. diplomatic engagement.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     },
     {
       "rank": 8,
-      "title": "Spain Faces Far-Right Surge Following Snap Elections",
+      "title": "Spain Lurches Right in Snap Elections Amid Far-Right Gains",
       "region": "Western Europe / Spain",
       "threat_level": "ELEVATED",
-      "synthesis": "Spain's recent snap elections resulted in significant gains for the right, bringing the far-right Vox party to the threshold of national government power for the first time since the Franco era. Political analysts project a sharp departure in Spanish foreign policy and domestic governance as coalition talks proceed between conservative and nationalist factions.",
+      "synthesis": "Spain's snap general elections resulted in a major rightward swing, positioning the far-right Vox party to potentially share national power for the first time since the Franco dictatorship. The political shift signals a profound transformation in Madrid's domestic governance and future European foreign policy orientation.",
       "source_urls": [
         "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-        "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/"
+        "https://foreignpolicy.com/2026/11/30/spain-s-rightward-turn-will-mean-a-very-different-foreign-policy"
       ]
     },
     {
       "rank": 9,
-      "title": "Uzbekistan Passes First Standalone Mobilization Law",
-      "region": "Central Asia / Uzbekistan",
+      "title": "Uzbekistan Passes First Standalone National Mobilization Law",
+      "region": "Central Asia",
       "threat_level": "MODERATE",
-      "synthesis": "Uzbekistan's legislature enacted the country's first standalone mobilization law, granting the president executive authority to declare full or partial mobilization for national defense or international treaty commitments. The statutory expansion raises regional questions regarding Tashkent's preparedness postures amid broader Central Asian geopolitical shifts.",
+      "synthesis": "Uzbekistan's legislature passed the country's first standalone mobilization bill, granting the president authority to declare full or partial mobilization for national defense or international treaty commitments. The legislation highlights Tashkent's institutional hardening amid broader regional geopolitical competition.",
       "source_urls": [
         "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
       ]
     },
     {
       "rank": 10,
-      "title": "USS Colorado Concludes Maintenance Period at HMAS Stirling",
-      "region": "Oceania / Australia",
+      "title": "USS John F. Kennedy Powers Naval Station Norfolk via Nuclear Reactors",
+      "region": "North America / United States",
       "threat_level": "LOW",
-      "synthesis": "The nuclear-powered fast attack submarine USS Colorado (SSN-788) departed HMAS Stirling in Western Australia after successfully completing a 37-day repair and maintenance cycle. Colorado is the fourth submarine to undergo scheduled upkeep at the Australian naval facility under the AUKUS Optimal Pathway framework, demonstrating growing allied maintenance interoperability.",
+      "synthesis": "The U.S. Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The vessel assumed local shore power duties from Dominion Energy, demonstrating auxiliary logistical capabilities while pier-side.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
+        "https://usni.com/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
       ]
     }
   ],
