@@ -1,104 +1,105 @@
 {
-  "last_updated": "2026-12-03T08:08:24.803538+00:00",
+  "last_updated": "2026-12-03T13:52:30.111111+00:00",
   "top_events": [
     {
       "rank": 1,
       "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-      "region": "Middle East / Indian Ocean",
+      "region": "Middle East / Arabian Sea",
       "threat_level": "HIGH",
-      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EUNAVFOR Atalanta, intercepted and conducted a flag verification boarding of the Mozambique-flagged shadow fleet tanker MT Soufia 1 in the Arabian Sea on December 2. This marks the first time EU forces have targeted a suspected Russian shadow fleet vessel in the region over lack of nationality suspicions. The action underscores escalating maritime enforcement against sanction-evading oil transport networks linked to Russian operations.",
+      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EU Naval Force Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea on suspicions of lacking nationality. This marks the first time EU forces have intercepted a suspected Russian shadow fleet tanker in the region. The boarding underscores escalating multilateral enforcement efforts against vessels suspected of evading maritime sanctions.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
     },
     {
       "rank": 2,
-      "title": "President Trump Signs Determination Declaring Syria Eligible for U.S. Military Assistance",
-      "region": "Middle East",
+      "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
+      "region": "Middle East / Syria",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump issued a presidential determination on December 2 declaring Syria eligible for U.S. military assistance. The major policy shift coincides with ongoing political and diplomatic restructuring in Damascus, including efforts to integrate Kurdish political factions into national governance structures and strengthen bilateral security ties with Jordan. This move signals a profound potential realignment in Washington's approach to post-conflict stabilization in the Levant.",
+      "synthesis": "President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The decision coincides with ongoing diplomatic and political shifts in Damascus, including efforts to integrate Kurdish political figures into national institutions, strengthen bilateral ties with Jordan, and secure international backing for Syria's position on regional territorial disputes.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
       ]
     },
     {
       "rank": 3,
-      "title": "NSA Urges Immediate Migration to Post-Quantum Cryptography for National Security Systems",
-      "region": "North America",
-      "threat_level": "CRITICAL",
-      "synthesis": "The U.S. National Security Agency issued urgent guidance on December 2 calling for an immediate operational shift toward post-quantum encryption standards across all National Security Systems. The directive reflects mounting urgency within the defense intelligence community regarding the impending cryptographic vulnerabilities posed by adversarial quantum computing capabilities. Agencies and defense contractors face compressed timelines to overhaul legacy asymmetric key exchange protocols.",
+      "title": "USSOUTHCOM Strike in the Caribbean Kills Six on Alleged Drug Boat",
+      "region": "Latin America / Caribbean",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere conducted a strike on an alleged drug boat in the Caribbean, resulting in six fatalities. The action breaks a month-long lull in strike activity and brings total reported deaths from U.S. counternarcotics strikes to at least 244 since the initiative was announced.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
       ]
     },
     {
       "rank": 4,
-      "title": "Solomon Islands and Australia Sign New Security Pact, Displacing Chinese Agreement",
-      "region": "Oceania",
+      "title": "Solomon Islands Signs New Security Treaty with Australia, Ending 2022 China Pact",
+      "region": "Oceania / Solomon Islands",
       "threat_level": "MODERATE",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale announced that the nation will let its controversial 2022 security pact with China lapse, formalizing a new bilateral security treaty with Australia. The diplomatic pivot restores Canberra as the primary security partner for Honiara, marking a significant strategic setback for Beijing's security footprint in the South Pacific. The realignment follows sustained diplomatic engagement by regional allies to curb Chinese naval expansion.",
+      "synthesis": "Solomon Islands Prime Minister Matthew Wale announced that the country will allow its 2022 security pact with China to lapse, establishing a new security treaty with Australia. The agreement reinstates Australia as the primary security partner for Honiara, marking a significant geopolitical realignment in the South Pacific.",
       "source_urls": [
         "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
       ]
     },
     {
       "rank": 5,
-      "title": "U.S. Southern Command Resumes Lethal Kinetic Strikes Against Caribbean Narcotics Vessels",
-      "region": "Latin America / Caribbean",
+      "title": "Jensen Huang Testifies Before Congress Amid Geopolitical and Tech Scrutiny",
+      "region": "North America / United States",
       "threat_level": "ELEVATED",
-      "synthesis": "Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug smuggling go-fast vessel in the Caribbean on December 1, resulting in six fatalities. The operation breaks a month-long operational pause in maritime interdiction strikes and brings cumulative deaths from the campaign to at least 244. The strike highlights sustained U.S. militarized counter-narcotics posture across Western Hemisphere approaches.",
+      "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before U.S. lawmakers for hours regarding export controls, supply chain security, and intelligence controversies. The high-profile congressional grilling occurred concurrently with industry conferences in Washington, highlighting deepening tensions between American tech leadership and federal regulatory oversight.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
+        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
+        "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
       ]
     },
     {
       "rank": 6,
-      "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The Senate Armed Services Committee voted on December 2 to advance the nominations of Acting Navy Secretary Hung Cao, Undersecretary nominee Bill Toti, and Assistant Secretary nominee Richard Breckenridge to the full Senate. The clearance overcomes a key legislative hurdle for the Department of the Navy's senior civilian command structure. A full floor vote is expected to solidify permanent leadership amid ongoing naval modernization demands.",
+      "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
+      "region": "North America / Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Senate Democrats formally proposed attaching legislative restrictions on Iran War funding to the upcoming Continuing Resolution. The push reflects mounting partisan friction in Washington over ongoing military commitments and executive war powers in the Middle East.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
+        "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
       ]
     },
     {
       "rank": 7,
-      "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid of Naval Station Norfolk on December 1. Moored pier-side, the carrier's reactors assumed local shore power duties previously supplied by Dominion Energy. This milestone demonstrates the operational utility of nuclear-powered vessels in providing emergency base infrastructure support.",
+      "title": "NSA Urges Immediate Transition to Post-Quantum Encryption for National Security Systems",
+      "region": "North America / United States",
+      "threat_level": "HIGH",
+      "synthesis": "The National Security Agency issued urgent guidance directing federal agencies and defense contractors responsible for National Security Systems to immediately accelerate their transition to post-quantum cryptography. The directive highlights growing apprehension regarding near-term decryption threats posed by advancing quantum computing capabilities.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
+        "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
       ]
     },
     {
       "rank": 8,
-      "title": "Israeli Defense Firms Forge Industrial Partnership with Morocco’s Al Nasr Industries",
+      "title": "Israeli Defense Firms Announce Strategic Industrial Partnerships with Morocco",
       "region": "Middle East / North Africa",
-      "threat_level": "ELEVATED",
-      "synthesis": "Major Israeli defense contractors announced formal industrial partnerships with Morocco’s Al Nasr Industries on December 2. The joint ventures expand defense-industrial collaboration between Rabat and Tel Aviv, focusing on advanced military manufacturing and technology transfer. The agreements reinforce Morocco's strategic modernization path amidst broader regional security alignments.",
+      "threat_level": "MODERATE",
+      "synthesis": "Major Israeli defense manufacturers announced formal industrial partnerships with Morocco's Al Nasr Industries. The agreements expand defense-industrial cooperation between Jerusalem and Rabat, reinforcing bilateral strategic ties established under regional normalization frameworks.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
       ]
     },
     {
       "rank": 9,
-      "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "Senate Democrats introduced legislative amendments on December 2 seeking to attach strict funding restrictions regarding ongoing U.S. military operations against Iran to the impending federal continuing resolution. The legislative maneuver aims to constrain executive military authority and force a congressional debate over war expenditures. The move highlights deepening partisan polarization on Capitol Hill over Middle East military entanglements.",
+      "title": "Baghdad Convenes National Dialogue Amid Federal-Kurdistan Border and Oil Disputes",
+      "region": "Middle East / Iraq",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue session aimed at defusing friction between federal authorities and the Kurdistan Regional Government. The talks address disputes over Prime Minister Ali al-Zaidi's efforts to exert federal control over border crossings and curtail illicit oil smuggling.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     },
     {
       "rank": 10,
-      "title": "Baghdad Convenes National Dialogue Amid Federal-Kurdistan Border and Oil Tensions",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi political leaders convened a national dialogue meeting in Baghdad on December 1 to address mounting friction between the federal government and the Kurdistan Regional Government. The talks center on Prime Minister Ali al-Zaidi's initiatives to assert central administrative control over border crossings and suppress illicit oil smuggling in the northern region. The diplomatic engagement seeks to avert a broader domestic political rupture between Baghdad and Erbil.",
+      "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
+      "region": "North America / United States",
+      "threat_level": "LOW",
+      "synthesis": "The aircraft carrier future USS John F. Kennedy (CVN-79) successfully integrated its four atomic-powered steam turbines with the shore electrical grid at Naval Station Norfolk. The carrier temporarily assumed power-provision duties for the naval base, marking a milestone in operational nuclear propulsion testing while pierside.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
+        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
       ]
     }
   ],
