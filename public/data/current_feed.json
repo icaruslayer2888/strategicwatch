@@ -1,106 +1,105 @@
 {
-  "last_updated": "2026-12-02T19:45:56.142756+00:00",
+  "last_updated": "2026-12-03T01:55:44.790686+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-      "region": "Middle East / Arabian Sea",
+      "title": "U.S. Declares Syria Eligible for Military Assistance",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Spanish Navy frigate ESPS Santa María, operating under European Union Naval Force Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU forces have intercepted a suspected Russian shadow fleet tanker in these waters over suspicions of lacking nationality. The action highlights escalating maritime enforcement efforts against sanctions evasion networks operating oil transport routes.",
+      "synthesis": "President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The decision coincides with ongoing diplomatic and political initiatives inside Syria, including efforts to integrate Kurdish political figures into national institutions, strengthen bilateral ties with Jordan, and build international backing for Damascus's regional positions.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "EU Naval Forces Intercept Russian Shadow Fleet Tanker in Arabian Sea",
+      "region": "Middle East / Indian Ocean",
+      "threat_level": "HIGH",
+      "synthesis": "For the first time, European Union naval forces intercepted a suspected Russian shadow fleet tanker in the Arabian Sea. The Spanish Navy frigate ESPS Santa María conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 over suspicions that the vessel operated without a valid nationality.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
     },
     {
-      "rank": 2,
-      "title": "Nvidia CEO Jensen Huang Testifies Before Congress Amid Smuggling and Intelligence Scrutiny",
-      "region": "North America / United States",
+      "rank": 3,
+      "title": "Australia and Solomon Islands Sign New Security Treaty",
+      "region": "Asia-Pacific",
+      "threat_level": "MODERATE",
+      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the country will let its 2022 security pact with China lapse following the signing of a new security treaty with Australia. The agreement effectively restores Australia as the Solomon Islands' primary security partner, marking a significant geopolitical realignment in the South Pacific.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "U.S. Strike in Caribbean Kills Six on Alleged Drug Boat",
+      "region": "Latin America / Caribbean",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere carried out a strike against an alleged drug boat in the Caribbean, killing six people. The engagement marked the first strike in over a month and brought total fatalities from U.S. counter-narcotics strikes to at least 244 since the initiative was announced.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Jensen Huang Testifies Before Congress Amid Nvidia Geopolitical Controversy",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before congressional lawmakers in Washington regarding a growing technology smuggling and intelligence controversy. The hearings follow recent disclosures regarding alleged security and intelligence entanglements involving corporate figures and foreign networks. Lawmakers are intensifying scrutiny over technology export controls and supply chain security as the U.S. weighs sweeping restrictions on Chinese infrastructure.",
+      "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before congressional lawmakers for hours regarding export controls, supply chain security, and a burgeoning intelligence and smuggling controversy. The hearing occurred concurrently with Nvidia's major Washington conference, highlighting intense political scrutiny on tech executives and semiconductor supply chains.",
       "source_urls": [
         "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
         "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
       ]
     },
     {
-      "rank": 3,
-      "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Opening Trial",
-      "region": "Southeast Asia / Philippines",
-      "threat_level": "ELEVATED",
-      "synthesis": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial officially opened before the International Criminal Court. Prosecutors argue Duterte bears criminal responsibility for thousands of killings carried out during his administration's flagship anti-drug campaign. While facing international prosecution, Duterte continues to maintain a significant and resilient base of political popularity at home.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
-        "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Australia and Solomon Islands Sign New Security Treaty as Beijing Pact Lapses",
-      "region": "Oceania / Solomon Islands",
-      "threat_level": "MODERATE",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the country's 2022 security pact with China will lapse, paving the way for a new security treaty with Australia. The agreement solidifies Australia's return as Honiara's primary security partner. This diplomatic shift represents a significant recalibration of geopolitical alignment in the South Pacific.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Baghdad Hosts National Dialogue Meeting Amid Tensions with Kurdistan Region",
-      "region": "Middle East / Iraq",
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting to address mounting disputes over federal control of border crossings and oil smuggling in the Kurdistan Region. The high-level talks occurred against a backdrop of renewed cooperation between Iraq's main Kurdish factions and active diplomatic engagement by U.S. envoys. Prime Minister Ali al-Zaidi's administration is pushing to consolidate federal authority amid complex regional pressures.",
-      "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-      ]
-    },
-    {
       "rank": 6,
-      "title": "U.S. Forces Conduct First Caribbean Strike on Alleged Drug Boat in Over a Month",
-      "region": "Caribbean / Latin America",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere struck an alleged drug boat in the Caribbean, resulting in six fatalities. The engagement broke a month-long operational pause in kinetic counter-narcotics strikes. The total death toll from U.S. strikes has reached at least 244 since the administration's campaign announcement.",
+      "title": "NSA Urges Immediate Shift to Post-Quantum Encryption",
+      "region": "North America",
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. National Security Agency issued urgent guidance directing an immediate transition to post-quantum cryptography for all National Security Systems. The directive underscores growing fears regarding advanced state-sponsored cyber espionage and quantum computing capabilities threatening legacy encryption standards.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
+        "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
       ]
     },
     {
       "rank": 7,
-      "title": "Israeli Defense Giants Announce Industrial Partnerships with Morocco's Al Nasr Industries",
+      "title": "Israeli Defense Giants Form Strategic Partnerships with Morocco's Al Nasr Industries",
       "region": "Middle East / North Africa",
       "threat_level": "MODERATE",
-      "synthesis": "Major Israeli defense manufacturers announced formal industrial partnerships and cooperative agreements with Morocco's Al Nasr Industries. The joint ventures expand defense-industrial collaboration between the two nations following the normalization of bilateral ties. The agreements focus on advanced defense technology production and regional security manufacturing capabilities.",
+      "synthesis": "Major Israeli defense contractors announced formal industrial partnerships with Morocco's Al Nasr Industries. The agreements deepen military-industrial cooperation between Jerusalem and Rabat, expanding regional defense manufacturing networks.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
       ]
     },
     {
       "rank": 8,
-      "title": "Turkey's Aselsan and Chilean Shipbuilder Unveil First Jointly Developed USV",
-      "region": "South America / Turkey",
-      "threat_level": "MODERATE",
-      "synthesis": "Turkish defense firm Aselsan and a Chilean shipbuilder officially unveiled the first jointly developed unmanned surface vessel (USV) at a regional naval exhibition. The collaborative platform demonstrates growing cross-hemispheric defense technology transfers and maritime autonomous systems development. The vessel is designed to enhance littoral surveillance and modular naval warfare capabilities.",
+      "title": "Iraqi Leaders Convene National Dialogue Amid Kurdistan Revenue and Border Disputes",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi political leaders held a national dialogue meeting in Baghdad to address mounting friction between the federal government and the Kurdistan Region. The tensions stem from Prime Minister Ali al-Zaidi’s efforts to assert central control over border crossings and suppress illicit oil smuggling.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/"
+        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     },
     {
       "rank": 9,
-      "title": "Indian Parliament Clears Controversial Delimitation Bill",
-      "region": "South Asia / India",
-      "threat_level": "MODERATE",
-      "synthesis": "The BJP government secured parliamentary approval for its controversial delimitation bill, passing the major legislative hurdle with a comfortable majority in the Lok Sabha. The legislation, which stalled months prior, alters electoral constituencies and shifts political weight across federal administrative zones. The bill's passage has sparked intense debate over federalism and regional political representation.",
+      "title": "USS John F. Kennedy Powers Naval Station Norfolk via Onboard Nuclear Reactors",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The U.S. Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The vessel took over baseline power provision from local utility Dominion Energy while pierside.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
+        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
       ]
     },
     {
       "rank": 10,
-      "title": "USCIS Carrier John F. Kennedy Hooks Nuclear Reactors into Naval Station Norfolk Grid",
-      "region": "North America / United States",
-      "threat_level": "LOW",
-      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. Two months into its pierside residency, the carrier began supplying shore power to the naval base, relieving local utility provider Dominion Energy. The milestone highlights auxiliary nuclear utility integration for capital warships during extended maintenance and pier periods.",
+      "title": "Indian Parliament Clears Controversial Delimitation Bill",
+      "region": "South Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "The BJP government secured a comfortable majority in the Lok Sabha to pass a controversial delimitation bill after it previously stalled months prior. The legislative milestone marks a major step forward for the ruling party's domestic restructuring agenda.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
+        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
       ]
     }
   ],
@@ -196,45 +195,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261202-061",
-      "created_at": "2026-12-02T01:36:42.250959+00:00",
+      "forecast_id": "FC-20261203-064",
+      "created_at": "2026-12-03T01:55:44.790686+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-03",
-      "target_region": "Caribbean Sea",
-      "prediction": "U.S. Southern Command will release follow-up operational imagery or social media updates regarding the Caribbean drug boat interdiction.",
-      "rationale": "Given the recent kinetic strike on December 1 against an alleged drug vessel, public affairs releases typically follow within 24 to 48 hours to showcase counter-narcotics metrics because SOUTHCOM maintains an active public information campaign surrounding maritime interdictions.",
-      "metric": "SOUTHCOM official channels on X or its public press portal will publish additional operational details or imagery regarding the Caribbean strike by 2026-12-03.",
-      "confidence_score": 0.15,
+      "evaluation_date": "2026-12-04",
+      "target_region": "North America",
+      "prediction": "The full United States Senate will debate and confirm at least one of the SASC-cleared Navy civilian leadership nominees.",
+      "rationale": "Given that the Senate Armed Services Committee advanced the nominations of Hung Cao, Bill Toti, and Richard Breckenridge, floor action is expected because leadership vacancies create strong administrative incentives for rapid bipartisan confirmation.",
+      "metric": "Reuters, AP, or USNI News will confirm the Senate confirmation vote on at least one nominee by 2026-12-04.",
+      "confidence_score": 0.08,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261202-062",
-      "created_at": "2026-12-02T01:36:42.250959+00:00",
+      "forecast_id": "FC-20261203-065",
+      "created_at": "2026-12-03T01:55:44.790686+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-03",
-      "target_region": "South China Sea",
-      "prediction": "The People's Liberation Army Navy will track or shadow the newly arrived George Washington Carrier Strike Group via reconnaissance aircraft.",
-      "rationale": "Given the arrival of the USS George Washington strike group into the disputed waters of the South China Sea, PLAN forces routinely deploy shadowing assets and surveillance flights because Beijing consistently monitors foreign capital ships entering its contested maritime zones.",
-      "metric": "Defense ministry or open-source intelligence trackers will report PLAN shadowing activity involving the George Washington CSG by 2026-12-03.",
-      "confidence_score": 0.15,
+      "evaluation_date": "2026-12-04",
+      "target_region": "Asia-Pacific",
+      "prediction": "Official Chinese state media will publish editorial commentary condemning the newly signed Australia-Solomon Islands security treaty.",
+      "rationale": "Given that the Solomon Islands formally signaled its intent to let its security pact with Beijing lapse in favor of an Australian treaty, Beijing is expected to respond rhetorically because losing a strategic Pacific security foothold directly challenges its regional ambitions.",
+      "metric": "Xinhua or Global Times will publish an official editorial or foreign ministry statement referencing the Australia-Solomon Islands security pact by 2026-12-04.",
+      "confidence_score": 0.08,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261202-063",
-      "created_at": "2026-12-02T01:36:42.250959+00:00",
+      "forecast_id": "FC-20261203-066",
+      "created_at": "2026-12-03T01:55:44.790686+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-03",
-      "target_region": "Canberra, Australia",
-      "prediction": "Australian Department of Foreign Affairs and Trade officials will brief domestic media on the implementation timeline for the newly signed security treaty with the Solomon Islands.",
-      "rationale": "Given the high-profile formalization of the security pact replacing the 2022 Chinese agreement, DFAT will schedule explanatory media backgrounders because Canberra aims to rapidly consolidate its renewed strategic foothold in the South Pacific.",
-      "metric": "Australian media outlets will publish reports citing DFAT background briefings on the Solomon Islands treaty implementation by 2026-12-03.",
-      "confidence_score": 0.15,
+      "evaluation_date": "2026-12-04",
+      "target_region": "Middle East",
+      "prediction": "The Syrian Ministry of Defense will issue a formal statement outlining initial priority categories for prospective U.S. military assistance.",
+      "rationale": "Given that President Trump signed a determination making Syria eligible for U.S. military assistance, Damascus is expected to outline its procurement and capacity-building desires because institutional actors rapidly mobilize administrative requests following executive sanction relaxations.",
+      "metric": "Reuters or AP will report on Syrian official statements regarding U.S. military assistance plans by 2026-12-04.",
+      "confidence_score": 0.08,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -242,9 +241,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 35.2,
-    "mean_brier_score": 0.3128,
-    "total_evaluated": 54,
+    "rolling_accuracy_pct": 38.6,
+    "mean_brier_score": 0.2975,
+    "total_evaluated": 57,
     "evaluation_window": "90 days"
   }
 }

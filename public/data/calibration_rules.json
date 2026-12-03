@@ -1,63 +1,56 @@
 {
-  "last_updated": "2026-12-02T19:45:56.142756+00:00",
-  "rolling_brier_score": 0.3128,
-  "accuracy_percentage": 35.2,
-  "total_evaluated": 54,
+  "last_updated": "2026-12-03T01:55:44.790686+00:00",
+  "rolling_brier_score": 0.2975,
+  "accuracy_percentage": 38.6,
+  "total_evaluated": 57,
   "rules": [
     {
       "rule_id": "R-001",
-      "category": "Post-Kinetic Retaliation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes or major force posture announcements within 24-48 hours of an initial engagement; battle damage assessments and political clearance enforce operational pauses. Cap confidence below 0.25 on 1-day follow-ons.",
-      "learned_from": "FC-20261120-016 & FC-20261120-019: Overestimated probability of immediate CENTCOM retaliatory strikes within 24 hours.",
+      "category": "Post-Kinetic Retaliation & Theater Escalation Lag",
+      "rule": "Do not forecast follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement; battle damage assessments and operational clearance enforce mandatory pauses. Cap confidence at <=0.15.",
+      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, and FC-20261124-036.",
       "active": true
     },
     {
       "rule_id": "R-002",
-      "category": "Official Reaction & Statement Latency",
-      "rule": "Formal state condemnations, frontbench demarches, or treaty rejections require 48-72 hours to navigate institutional clearance. Do not forecast official ministerial or diplomatic demarches (e.g., DFA patrols responses) within <=24 hours; cap confidence at 0.20.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, and FC-20261201-060: Official foreign ministry responses and formal demarches routinely lag initial triggers beyond 24 hours.",
+      "category": "Diplomatic Reaction & Implementation Briefing Latency",
+      "rule": "Formal state demarches, ministerial condemnations, and specific implementation briefings (even following major treaty signings) require 48-72 hours to clear institutional channels. Do not forecast secondary diplomatic press briefings or demarches within <=24 hours; cap confidence at <=0.10.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, and FC-20261202-063.",
       "active": true
     },
     {
       "rule_id": "R-003",
       "category": "Statutory, Gazette, and Regulatory Docket Latency",
-      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or regulatory docket actions (e.g., impeachment motion registrations, Federal Register notices, emergency curfew decrees) without prior public calendaring. Bureaucratic drafting and procedural publication gates make 1-day realization near zero; cap confidence at <=0.10.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045.",
+      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or regulatory docket actions without prior public calendaring. Bureaucratic drafting and procedural publication gates make 1-day realization near zero; cap confidence at <=0.05.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, and FC-20261127-045.",
       "active": true
     },
     {
       "rule_id": "R-004",
-      "category": "1-Day Horizon Confidence Hard Ceiling",
-      "rule": "Cap confidence at <=0.15 for any 1-day horizon forecast requiring unannounced bureaucratic, legislative, or administrative milestones. Assigning 0.18-0.25 to low-base-rate 24-hour procedural resolutions creates systemic Brier score drag when outcomes are reliably negative.",
-      "learned_from": "FC-20261121-025, FC-20261124-034, FC-20261127-043, FC-20261127-044, FC-20261127-045.",
+      "category": "Military Public Affairs & Tactical Declassification Latency",
+      "rule": "Combatant commands and foreign defense ministries rarely declassify operational imagery, tactical interdiction press releases, or specific open-source ISR shadowing details within 24 hours of an event. Do not forecast public military proof-of-engagement on 1-day horizons; cap confidence at <=0.08.",
+      "learned_from": "FC-20261202-061 and FC-20261202-062: SOUTHCOM interdiction imagery and PLAN SCS shadowing details were completely absent from 24-hour reporting streams.",
       "active": true
     },
     {
       "rule_id": "R-005",
-      "category": "Novel Theater Kinetic Expansion Discount",
-      "rule": "Do not forecast novel geographic or domain expansions of asymmetric warfare (e.g., naval mining, unheralded USV deployments outside established fronts) on horizons under 48 hours without verified forward-staging; cap confidence at 0.15.",
-      "learned_from": "FC-20261124-034 & FC-20261124-036: Erroneously projected radical theater expansions on 1-day horizons.",
+      "category": "1-Day Horizon Hard Confidence Ceiling",
+      "rule": "Strictly cap confidence at <=0.08 (down from prior 0.15 ceiling) for any 1-day horizon forecast dependent on unannounced administrative, tactical military ISR, or press disclosure milestones. Repeated 0.15 assignments to negative outcomes generate cumulative Brier score drag.",
+      "learned_from": "FC-20261121-025, FC-20261127-043, FC-20261202-061, FC-20261202-062, and FC-20261202-063.",
       "active": true
     },
     {
       "rule_id": "R-006",
       "category": "Narrative-to-Volatility Conflation Bias",
-      "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership, energy security, and sectors does not imply sharp short-term quantitative price movement or same-day formal technical reporting. Cap confidence at 0.20 on 1-day forecasts requiring specific market volatility or assessment milestones based purely on narrative volume.",
+      "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership, energy security, and sectors does not imply sharp short-term quantitative price movement or same-day formal technical reporting. Cap confidence at <=0.15 on 1-day forecasts requiring specific market volatility or assessment milestones based purely on narrative volume.",
       "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035, and FC-20261201-058.",
       "active": true
     },
     {
       "rule_id": "R-007",
-      "category": "Scheduled Utility and Infrastructure Schedule Verification",
-      "rule": "Do not assign high confidence (>0.50) to specific future utility restrictions, load-shedding schedules, or civil protection alerts (e.g., Ukrenergo blackouts, civil defense warnings) unless immediate publication triggers or preliminary notices are explicitly verified in current feeds. Avoid extrapolating long-term structural crises into specific short-term announcement dates.",
-      "learned_from": "FC-20261129-053 & FC-20261129-054: Overestimated likelihood of specific routine utility and disaster response notices without baseline tracking support.",
-      "active": true
-    },
-    {
-      "rule_id": "R-008",
-      "category": "Multilateral & Emergency Convening Latency",
-      "rule": "Do not forecast immediate emergency meetings, convening of specialized commission panels (e.g., EU trade commissioners), or rapid administrative sessions within 24 hours of a geopolitical shift or analytical commentary release. Intergovernmental scheduling and quorum requirements prevent same-day realizations.",
-      "learned_from": "FC-20261201-059: Overestimated the velocity of emergency administrative sessions and international commissioner meetings in response to political shifts.",
+      "category": "Multilateral & Administrative Convening Latency",
+      "rule": "Do not forecast emergency multilateral sessions, specialized panel convenings (e.g., EU commissioners), or unscheduled utility curtailment notices within 24 hours without explicit preliminary dockets. Intergovernmental quorum and utility notice standards prevent same-day resolution; cap confidence at <=0.10.",
+      "learned_from": "FC-20261129-053, FC-20261129-054, and FC-20261201-059.",
       "active": true
     }
   ]
