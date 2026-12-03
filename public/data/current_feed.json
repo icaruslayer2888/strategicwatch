@@ -1,105 +1,105 @@
 {
-  "last_updated": "2026-12-03T13:52:30.111111+00:00",
+  "last_updated": "2026-12-03T19:40:59.699892+00:00",
   "top_events": [
     {
       "rank": 1,
       "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-      "region": "Middle East / Arabian Sea",
+      "region": "Middle East / Indian Ocean",
       "threat_level": "HIGH",
-      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EU Naval Force Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea on suspicions of lacking nationality. This marks the first time EU forces have intercepted a suspected Russian shadow fleet tanker in the region. The boarding underscores escalating multilateral enforcement efforts against vessels suspected of evading maritime sanctions.",
+      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EUNAVFOR Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU naval forces have intercepted a suspected Russian shadow fleet tanker. The boarding stems from suspicions regarding the vessel's nationality amidst broader western enforcement against sanctions evasion.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
     },
     {
       "rank": 2,
-      "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
-      "region": "Middle East / Syria",
+      "title": "U.S. President Trump Declares Syria Eligible for Military Assistance",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The decision coincides with ongoing diplomatic and political shifts in Damascus, including efforts to integrate Kurdish political figures into national institutions, strengthen bilateral ties with Jordan, and secure international backing for Syria's position on regional territorial disputes.",
+      "synthesis": "U.S. President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The policy shift coincides with ongoing diplomatic initiatives to integrate Kurdish political figures into national institutions, strengthen ties with Jordan, and garner international backing for Damascus.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
       ]
     },
     {
       "rank": 3,
-      "title": "USSOUTHCOM Strike in the Caribbean Kills Six on Alleged Drug Boat",
-      "region": "Latin America / Caribbean",
+      "title": "Nvidia CEO Jensen Huang Testifies Before Congress Amid Geopolitical Controversy",
+      "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere conducted a strike on an alleged drug boat in the Caribbean, resulting in six fatalities. The action breaks a month-long lull in strike activity and brings total reported deaths from U.S. counternarcotics strikes to at least 244 since the initiative was announced.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Solomon Islands Signs New Security Treaty with Australia, Ending 2022 China Pact",
-      "region": "Oceania / Solomon Islands",
-      "threat_level": "MODERATE",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale announced that the country will allow its 2022 security pact with China to lapse, establishing a new security treaty with Australia. The agreement reinstates Australia as the primary security partner for Honiara, marking a significant geopolitical realignment in the South Pacific.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Jensen Huang Testifies Before Congress Amid Geopolitical and Tech Scrutiny",
-      "region": "North America / United States",
-      "threat_level": "ELEVATED",
-      "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before U.S. lawmakers for hours regarding export controls, supply chain security, and intelligence controversies. The high-profile congressional grilling occurred concurrently with industry conferences in Washington, highlighting deepening tensions between American tech leadership and federal regulatory oversight.",
+      "synthesis": "Nvidia CEO Jensen Huang faced hours of intense questioning from U.S. lawmakers on Capitol Hill regarding an unfolding smuggling and intelligence controversy. The hearings run concurrently with industry events and follow reports highlighting complex regulatory and security anxieties surrounding advanced semiconductor supply chains.",
       "source_urls": [
         "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
         "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
       ]
     },
     {
-      "rank": 6,
-      "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
-      "region": "North America / Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Senate Democrats formally proposed attaching legislative restrictions on Iran War funding to the upcoming Continuing Resolution. The push reflects mounting partisan friction in Washington over ongoing military commitments and executive war powers in the Middle East.",
+      "rank": 4,
+      "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The carrier has temporarily taken over providing shore power from Dominion Energy while docked.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Seventeen Killed in Clashes Across Indonesia's Papua Region",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Violence erupted across Indonesia's Papua region, resulting in 17 deaths during clashes following independence protests. The unrest broke out a day after student demonstrators marked the anniversary of Papua's declaration of independence from Dutch colonial rule.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The Senate Armed Services Committee cleared the nominations for the Navy's top three civilian leadership roles, sending them to the full Senate for a vote. The advancing nominees include Acting Navy Secretary Hung Cao, Navy Undersecretary nominee Bill Toti, and assistant secretary nominee Richard Breckenridge.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
       ]
     },
     {
       "rank": 7,
-      "title": "NSA Urges Immediate Transition to Post-Quantum Encryption for National Security Systems",
-      "region": "North America / United States",
-      "threat_level": "HIGH",
-      "synthesis": "The National Security Agency issued urgent guidance directing federal agencies and defense contractors responsible for National Security Systems to immediately accelerate their transition to post-quantum cryptography. The directive highlights growing apprehension regarding near-term decryption threats posed by advancing quantum computing capabilities.",
+      "title": "Anduril Selects Ursa Major as Second Solid Motor Source for Missile Program",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Defense technology firm Anduril has chosen Ursa Major as a second-source supplier of solid rocket motors for its mystery missile development program. The multi-source agreement is designed to shore up industrial base capacity and mitigate supply chain bottlenecks.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+        "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
       ]
     },
     {
       "rank": 8,
-      "title": "Israeli Defense Firms Announce Strategic Industrial Partnerships with Morocco",
-      "region": "Middle East / North Africa",
-      "threat_level": "MODERATE",
-      "synthesis": "Major Israeli defense manufacturers announced formal industrial partnerships with Morocco's Al Nasr Industries. The agreements expand defense-industrial cooperation between Jerusalem and Rabat, reinforcing bilateral strategic ties established under regional normalization frameworks.",
+      "title": "U.S. Coast Guard Cutter Polar Star Deploys for Operation Deep Freeze",
+      "region": "Antarctica / North America",
+      "threat_level": "LOW",
+      "synthesis": "The U.S. Coast Guard heavy icebreaker Polar Star departed Seattle for Antarctica to commence the service's annual Operation Deep Freeze. Over a five-month deployment, the vessel will carve channels through ice to deliver vital personnel, cargo, food, and fuel to U.S. research stations.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
+        "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
       ]
     },
     {
       "rank": 9,
-      "title": "Baghdad Convenes National Dialogue Amid Federal-Kurdistan Border and Oil Disputes",
-      "region": "Middle East / Iraq",
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue session aimed at defusing friction between federal authorities and the Kurdistan Regional Government. The talks address disputes over Prime Minister Ali al-Zaidi's efforts to exert federal control over border crossings and curtail illicit oil smuggling.",
+      "title": "Cambodian Prime Minister Orders Probe Into Nationals Conscripted in Ukraine",
+      "region": "Southeast Asia",
+      "threat_level": "MODERATE",
+      "synthesis": "The Cambodian Prime Minister ordered an official investigation after a viral video emerged featuring a Cambodian man pleading for assistance and claiming he was forcibly conscripted into the Russian army to fight in Ukraine.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
+        "https://thediplomat.com/2026/12/cambodian-pm-orders-investigation-into-nationals-reportedly-duped-into-fighting-for-russia-in-ukraine/"
       ]
     },
     {
       "rank": 10,
-      "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
-      "region": "North America / United States",
+      "title": "CNO Adm. Daryl Caudle Issues 'Navy Deterrence Concept' C-Note",
+      "region": "North America",
       "threat_level": "LOW",
-      "synthesis": "The aircraft carrier future USS John F. Kennedy (CVN-79) successfully integrated its four atomic-powered steam turbines with the shore electrical grid at Naval Station Norfolk. The carrier temporarily assumed power-provision duties for the naval base, marking a milestone in operational nuclear propulsion testing while pierside.",
+      "synthesis": "Chief of Naval Operations Adm. Daryl Caudle released C-Note #15 to the fleet, outlining the new 'Navy Deterrence Concept'. The directive serves as the 15th installment in a series of guidance messages intended to direct service strategy amid great power competition.",
       "source_urls": [
-        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
+        "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet"
       ]
     }
   ],
