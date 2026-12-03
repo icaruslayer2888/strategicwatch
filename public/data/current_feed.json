@@ -1,105 +1,104 @@
 {
-  "last_updated": "2026-12-03T01:55:44.790686+00:00",
+  "last_updated": "2026-12-03T08:08:24.803538+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "U.S. Declares Syria Eligible for Military Assistance",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The decision coincides with ongoing diplomatic and political initiatives inside Syria, including efforts to integrate Kurdish political figures into national institutions, strengthen bilateral ties with Jordan, and build international backing for Damascus's regional positions.",
-      "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "EU Naval Forces Intercept Russian Shadow Fleet Tanker in Arabian Sea",
+      "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
       "region": "Middle East / Indian Ocean",
       "threat_level": "HIGH",
-      "synthesis": "For the first time, European Union naval forces intercepted a suspected Russian shadow fleet tanker in the Arabian Sea. The Spanish Navy frigate ESPS Santa María conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 over suspicions that the vessel operated without a valid nationality.",
+      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EUNAVFOR Atalanta, intercepted and conducted a flag verification boarding of the Mozambique-flagged shadow fleet tanker MT Soufia 1 in the Arabian Sea on December 2. This marks the first time EU forces have targeted a suspected Russian shadow fleet vessel in the region over lack of nationality suspicions. The action underscores escalating maritime enforcement against sanction-evading oil transport networks linked to Russian operations.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
     },
     {
+      "rank": 2,
+      "title": "President Trump Signs Determination Declaring Syria Eligible for U.S. Military Assistance",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump issued a presidential determination on December 2 declaring Syria eligible for U.S. military assistance. The major policy shift coincides with ongoing political and diplomatic restructuring in Damascus, including efforts to integrate Kurdish political factions into national governance structures and strengthen bilateral security ties with Jordan. This move signals a profound potential realignment in Washington's approach to post-conflict stabilization in the Levant.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
+      ]
+    },
+    {
       "rank": 3,
-      "title": "Australia and Solomon Islands Sign New Security Treaty",
-      "region": "Asia-Pacific",
-      "threat_level": "MODERATE",
-      "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the country will let its 2022 security pact with China lapse following the signing of a new security treaty with Australia. The agreement effectively restores Australia as the Solomon Islands' primary security partner, marking a significant geopolitical realignment in the South Pacific.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "U.S. Strike in Caribbean Kills Six on Alleged Drug Boat",
-      "region": "Latin America / Caribbean",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere carried out a strike against an alleged drug boat in the Caribbean, killing six people. The engagement marked the first strike in over a month and brought total fatalities from U.S. counter-narcotics strikes to at least 244 since the initiative was announced.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Jensen Huang Testifies Before Congress Amid Nvidia Geopolitical Controversy",
+      "title": "NSA Urges Immediate Migration to Post-Quantum Cryptography for National Security Systems",
       "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before congressional lawmakers for hours regarding export controls, supply chain security, and a burgeoning intelligence and smuggling controversy. The hearing occurred concurrently with Nvidia's major Washington conference, highlighting intense political scrutiny on tech executives and semiconductor supply chains.",
-      "source_urls": [
-        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-        "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "NSA Urges Immediate Shift to Post-Quantum Encryption",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. National Security Agency issued urgent guidance directing an immediate transition to post-quantum cryptography for all National Security Systems. The directive underscores growing fears regarding advanced state-sponsored cyber espionage and quantum computing capabilities threatening legacy encryption standards.",
+      "threat_level": "CRITICAL",
+      "synthesis": "The U.S. National Security Agency issued urgent guidance on December 2 calling for an immediate operational shift toward post-quantum encryption standards across all National Security Systems. The directive reflects mounting urgency within the defense intelligence community regarding the impending cryptographic vulnerabilities posed by adversarial quantum computing capabilities. Agencies and defense contractors face compressed timelines to overhaul legacy asymmetric key exchange protocols.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
       ]
     },
     {
-      "rank": 7,
-      "title": "Israeli Defense Giants Form Strategic Partnerships with Morocco's Al Nasr Industries",
-      "region": "Middle East / North Africa",
+      "rank": 4,
+      "title": "Solomon Islands and Australia Sign New Security Pact, Displacing Chinese Agreement",
+      "region": "Oceania",
       "threat_level": "MODERATE",
-      "synthesis": "Major Israeli defense contractors announced formal industrial partnerships with Morocco's Al Nasr Industries. The agreements deepen military-industrial cooperation between Jerusalem and Rabat, expanding regional defense manufacturing networks.",
+      "synthesis": "Solomon Islands Prime Minister Matthew Wale announced that the nation will let its controversial 2022 security pact with China lapse, formalizing a new bilateral security treaty with Australia. The diplomatic pivot restores Canberra as the primary security partner for Honiara, marking a significant strategic setback for Beijing's security footprint in the South Pacific. The realignment follows sustained diplomatic engagement by regional allies to curb Chinese naval expansion.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
+        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
       ]
     },
     {
-      "rank": 8,
-      "title": "Iraqi Leaders Convene National Dialogue Amid Kurdistan Revenue and Border Disputes",
-      "region": "Middle East",
+      "rank": 5,
+      "title": "U.S. Southern Command Resumes Lethal Kinetic Strikes Against Caribbean Narcotics Vessels",
+      "region": "Latin America / Caribbean",
       "threat_level": "ELEVATED",
-      "synthesis": "Iraqi political leaders held a national dialogue meeting in Baghdad to address mounting friction between the federal government and the Kurdistan Region. The tensions stem from Prime Minister Ali al-Zaidi’s efforts to assert central control over border crossings and suppress illicit oil smuggling.",
+      "synthesis": "Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug smuggling go-fast vessel in the Caribbean on December 1, resulting in six fatalities. The operation breaks a month-long operational pause in maritime interdiction strikes and brings cumulative deaths from the campaign to at least 244. The strike highlights sustained U.S. militarized counter-narcotics posture across Western Hemisphere approaches.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
+        "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
       ]
     },
     {
-      "rank": 9,
-      "title": "USS John F. Kennedy Powers Naval Station Norfolk via Onboard Nuclear Reactors",
+      "rank": 6,
+      "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
       "region": "North America",
       "threat_level": "LOW",
-      "synthesis": "The U.S. Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The vessel took over baseline power provision from local utility Dominion Energy while pierside.",
+      "synthesis": "The Senate Armed Services Committee voted on December 2 to advance the nominations of Acting Navy Secretary Hung Cao, Undersecretary nominee Bill Toti, and Assistant Secretary nominee Richard Breckenridge to the full Senate. The clearance overcomes a key legislative hurdle for the Department of the Navy's senior civilian command structure. A full floor vote is expected to solidify permanent leadership amid ongoing naval modernization demands.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/01/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid of Naval Station Norfolk on December 1. Moored pier-side, the carrier's reactors assumed local shore power duties previously supplied by Dominion Energy. This milestone demonstrates the operational utility of nuclear-powered vessels in providing emergency base infrastructure support.",
       "source_urls": [
         "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
       ]
     },
     {
-      "rank": 10,
-      "title": "Indian Parliament Clears Controversial Delimitation Bill",
-      "region": "South Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "The BJP government secured a comfortable majority in the Lok Sabha to pass a controversial delimitation bill after it previously stalled months prior. The legislative milestone marks a major step forward for the ruling party's domestic restructuring agenda.",
+      "rank": 8,
+      "title": "Israeli Defense Firms Forge Industrial Partnership with Morocco’s Al Nasr Industries",
+      "region": "Middle East / North Africa",
+      "threat_level": "ELEVATED",
+      "synthesis": "Major Israeli defense contractors announced formal industrial partnerships with Morocco’s Al Nasr Industries on December 2. The joint ventures expand defense-industrial collaboration between Rabat and Tel Aviv, focusing on advanced military manufacturing and technology transfer. The agreements reinforce Morocco's strategic modernization path amidst broader regional security alignments.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
+        "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
+      "region": "North America",
+      "threat_level": "HIGH",
+      "synthesis": "Senate Democrats introduced legislative amendments on December 2 seeking to attach strict funding restrictions regarding ongoing U.S. military operations against Iran to the impending federal continuing resolution. The legislative maneuver aims to constrain executive military authority and force a congressional debate over war expenditures. The move highlights deepening partisan polarization on Capitol Hill over Middle East military entanglements.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Baghdad Convenes National Dialogue Amid Federal-Kurdistan Border and Oil Tensions",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "Iraqi political leaders convened a national dialogue meeting in Baghdad on December 1 to address mounting friction between the federal government and the Kurdistan Regional Government. The talks center on Prime Minister Ali al-Zaidi's initiatives to assert central administrative control over border crossings and suppress illicit oil smuggling in the northern region. The diplomatic engagement seeks to avert a broader domestic political rupture between Baghdad and Erbil.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
       ]
     }
   ],
