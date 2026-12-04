@@ -1,105 +1,105 @@
 {
-  "last_updated": "2026-12-04T06:58:45.318096+00:00",
+  "last_updated": "2026-12-04T13:04:33.488585+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Nvidia CEO Jensen Huang Testifies Before U.S. Senate",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. Senate for an extensive three-hour hearing addressing a growing smuggling and intelligence controversy surrounding his links to China and advanced chip exports. Lawmakers intensely questioned Huang regarding corporate compliance and oversight in light of allegations tying executive relationships to Chinese intelligence networks. The high-profile Capitol Hill appearance marks a major escalation in Washington's scrutiny of the semiconductor sector's cross-border exposure.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
-        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Russian Strike on Kyiv Damages German Embassy",
+      "title": "Russian Strike on Kyiv Damages German Embassy Amid Intensifying Aerial Campaign",
       "region": "Eastern Europe",
       "threat_level": "CRITICAL",
-      "synthesis": "A Russian kinetic strike targeting Kyiv resulted in direct structural damage to the German Embassy during a major security conference. European diplomats strongly berated Moscow over the attack and the broader conduct of the war in Ukraine. The incident underscores the persistent hazard to diplomatic missions operating within Ukraine amid escalating strategic bombardment.",
+      "synthesis": "A Russian drone and missile strike targeting Kyiv struck and damaged the German embassy compound, triggering sharp diplomatic condemnation across European capitals. The strike coincided with high-level European security talks where allied officials confronted Russian representatives over expanded strategic bombardments. The incident marks an acute escalation in physical risk to NATO-member diplomatic infrastructure situated inside Ukraine.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
       ]
     },
     {
-      "rank": 3,
-      "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-      "region": "Middle East / Indian Ocean",
+      "rank": 2,
+      "title": "Prabowo Acknowledges Overlapping Maritime Claims with China in South China Sea",
+      "region": "East Asia / Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "The Spanish Navy frigate ESPS Santa María (F81), operating under European Union Naval Force Atalanta, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU naval forces have intervened against a suspected Russian shadow fleet tanker outside European waters. The boarding was conducted under suspicions that the vessel was operating without proper national registration, challenging enforcement evasion tactics.",
+      "synthesis": "Indonesian President Prabowo Subianto stated publicly that Jakarta and Beijing maintain 'overlapping claims' in the South China Sea, signaling a departure from Indonesia's longstanding legal doctrine that rejected Chinese nine-dash line maritime claims around the Natuna Islands. The statement has drawn scrutiny from regional security analysts concerned about potential concessions regarding exclusive economic zone sovereign rights. The shift complicates ASEAN's collective maritime stance against Beijing's expansive regional claims.",
       "source_urls": [
-        "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
+        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
       ]
     },
     {
-      "rank": 4,
-      "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
+      "rank": 3,
+      "title": "Trump Declares Syria Eligible for US Military Assistance Under Presidential Determination",
       "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. President Donald Trump issued a presidential determination declaring Syria eligible for American military assistance. The policy shift coincides with ongoing diplomatic initiatives to integrate Kurdish political figures into national governance structures, strengthen bilateral ties with Jordan, and build international consensus on Damascus's regional positions. The move signals a potential pivot in Washington's stabilization framework for post-conflict Syria.",
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump signed a presidential determination designating Syria as eligible to receive direct U.S. military assistance. The major policy pivot follows recent efforts to reintegrate Kurdish factions into Damascus-governed national institutions and expand regional security alignments with Jordan. The determination represents an abrupt realignment of U.S. posture in the Levant, shifting from sanctions and isolated troop deployments toward engagement with national security structures.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
       ]
     },
     {
-      "rank": 5,
-      "title": "French Navy Establishes First Dedicated Naval Drone Unit",
-      "region": "Western Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "The French Navy formally transformed its existing mine countermeasures flotilla into the service's first dedicated naval drone unit, designated the 'Flottille Atlantique de Drones Navals' (FADN). Announced by French Navy Adm. Christophe Cluzel at the Brest Naval Base, the restructuring institutionalizes uncrewed systems into core operational clearance missions. This structural pivot reflects broader naval modernization priorities prioritizing autonomous mine warfare.",
+      "rank": 4,
+      "title": "EU Naval Forces Intercept Russian 'Shadow Fleet' Tanker in Arabian Sea",
+      "region": "Middle East / Indian Ocean",
+      "threat_level": "HIGH",
+      "synthesis": "The European Union Naval Force Atalanta, spearheaded by the Spanish Navy frigate ESPS Santa María, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea on suspicion of operating without nationality. The operation marks the first direct interdiction of suspected Russian sanctions-evading shadow fleet shipping outside European contiguous waters. The enforcement action demonstrates EU intent to project sanction enforcement into Indian Ocean and Middle Eastern maritime chokepoints.",
       "source_urls": [
-        "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
+        "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
     },
     {
-      "rank": 6,
-      "title": "Ukraine Moves to Consolidate Long-Range Strike Command",
+      "rank": 5,
+      "title": "Ukraine Establishes Unified Command for Strategic Deep-Strike Operations",
       "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Kyiv has initiated structural reforms to establish a unified command dedicated exclusively to long-range deep-strike operations. The consolidation is designed to streamline tactical coordination and maximize strike efficiency as the ongoing conflict increasingly centers on strategic bombardment. The newly centralized structure aims to optimize resource allocation across dispersed drone and missile units.",
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian defense authorities initiated the consolidation of all deep-strike capabilities—spanning long-range strike drones, indigenous cruise missiles, and Western-supplied munitions—under a unified operational command. The restructuring is intended to centralize targeting coordination, deconflict electromagnetic spectrum employment, and maximize the efficiency of retaliatory strategic campaigns inside Russian territory. The reorganization reflects a shift toward institutionalized long-range attrition as drone and missile warfare dominates operational priorities.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
       ]
     },
     {
-      "rank": 7,
-      "title": "Anduril Selects Ursa Major for Second Solid Rocket Motor Source",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Defense technology firm Anduril selected Ursa Major as a second-source supplier for solid propulsion systems for its developmental missile program. Under a multi-year agreement, the partnership aims to expand manufacturing capacity and mitigate supply chain vulnerabilities in critical missile component sectors. The contract highlights private defense innovators' push to diversify propulsion options for advanced tactical munitions.",
+      "rank": 6,
+      "title": "US and Philippines Conclude 5-Year Supply Chain and Critical Infrastructure Agreement",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "The United States and the Philippines signed the Economic Prosperity and Resilience Strategic Objective Agreement, formalizing a five-year pact aimed at fortifying Philippine critical infrastructure and supply chains. The bilateral agreement explicitly targets vulnerability reduction and diversification away from Chinese-dominated telecommunications and logistics networks. The pact complements expanding military basing and joint patrol access along the Luzon Strait.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
+        "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Senate Interrogates Nvidia Leadership Over Strategic AI Chip Transfers to China",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "Nvidia CEO Jensen Huang faced intense questioning during a three-hour Senate hearing regarding semiconductor distribution pathways, alleged export control evasion, and corporate exposure to the Chinese market. Lawmakers scrutinized potential circumvention networks facilitating advanced AI compute hardware transfers via third-party jurisdictions such as Malaysia. The bipartisan pressure signals imminent legislative tightening of export enforcement mechanisms governing next-generation dual-use semiconductors.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
+        "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/"
       ]
     },
     {
       "rank": 8,
-      "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominees",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The Senate Armed Services Committee cleared the nominations of the Navy's top three civilian leadership candidates, sending them to the full Senate for a confirmatory vote. The slate includes Acting Secretary of the Navy Hung Cao, Navy Undersecretary nominee Bill Toti, and assistant secretary for research, development, and acquisition nominee Richard Breckenridge. The advancement paves the way for permanent civilian oversight personnel to take office.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Indonesian Papuan Clashes Leave 17 Dead Following Independence Protests",
+      "title": "Violent Clashes in Indonesia's Papua Region Leave 17 Dead Following Protests",
       "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "Violent clashes erupted across Indonesia’s Papua region, resulting in 17 fatalities following student-led demonstrations marking the anniversary of Papua's historical declaration of independence from Dutch rule. Security forces mobilized to contain the unrest amid heightened regional tensions and enduring separatism pressures. The flare-up underscores severe underlying security challenges in Indonesia's eastern provinces.",
+      "synthesis": "Severe armed clashes erupted across Indonesia's Papua province following student-led demonstrations marking the anniversary of the region's historic 1961 declaration of independence, leaving at least 17 people dead. Indonesian security forces responded with kinetic clearing operations after confrontations turned violent in urban and highland districts. The surge in violence highlights persistent domestic instability in the resource-rich territory and complicates President Prabowo's regional security agenda.",
       "source_urls": [
         "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
       ]
     },
     {
-      "rank": 10,
-      "title": "USCGC Polar Star Deploys for Annual Operation Deep Freeze",
-      "region": "Antarctica",
-      "threat_level": "LOW",
-      "synthesis": "The U.S. Coast Guard heavy icebreaker USCGC Polar Star (WAGB-10) departed Seattle for Antarctica to commence Operation Deep Freeze. Over a five-month deployment, the vessel will carve navigation channels through heavy polar ice to deliver critical cargo, food, and fuel personnel to U.S. scientific stations on the continent. The mission underscores ongoing American polar operational commitments.",
+      "rank": 9,
+      "title": "NATO Advances Integrated Sensor-to-Shooter 'Kill Web' on Eastern Flank",
+      "region": "Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. and allied commanders confirmed NATO is operationalizing an interconnected Eastern Flank 'kill web' integrating multi-domain sensors, air defenses, and strike assets across the Baltic and Black Sea sectors. The initiative aims to dramatically reduce sensor-to-shooter latency against high-speed missile salvos, loitering munitions, and hybrid airspace incursions. The programmatic deployment consolidates tactical surveillance feeds among frontline allies to deter expanding Russian aerial harassment.",
       "source_urls": [
-        "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
+        "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "French Navy Launches First Operational Naval Drone Flotilla (FADN) in Brest",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "The French Navy officially stood up its first operational unmanned surface and sub-surface warfare formation, the Atlantic Naval Drone Flotilla (Flottille Atlantique de Drones Navals - FADN), based at Brest. The unit transitions traditional mine countermeasures into an autonomous robotic capability designed to operate across contested maritime domains. The move reflects European naval acceleration toward unmanned and autonomous platforms for critical subsea and coastal infrastructure protection.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
       ]
     }
   ],
