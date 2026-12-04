@@ -1,103 +1,102 @@
 {
-  "last_updated": "2026-12-04T13:04:33.488585+00:00",
+  "last_updated": "2026-12-04T18:53:43.134936+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russian Strike on Kyiv Damages German Embassy Amid Intensifying Aerial Campaign",
+      "title": "Russian Strike on Kyiv Damages German Embassy Complex",
       "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "A Russian drone and missile strike targeting Kyiv struck and damaged the German embassy compound, triggering sharp diplomatic condemnation across European capitals. The strike coincided with high-level European security talks where allied officials confronted Russian representatives over expanded strategic bombardments. The incident marks an acute escalation in physical risk to NATO-member diplomatic infrastructure situated inside Ukraine.",
+      "threat_level": "HIGH",
+      "synthesis": "A Russian missile and drone strike targeting central Kyiv caused physical damage to the German embassy compound during an ongoing European security conference. European diplomats condemned Moscow's escalated kinetic bombardment of government districts and critical infrastructure. The incident intensifies friction between Russia and NATO member states over the security of diplomatic missions and escalating long-range air strikes.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
       ]
     },
     {
       "rank": 2,
-      "title": "Prabowo Acknowledges Overlapping Maritime Claims with China in South China Sea",
-      "region": "East Asia / Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Indonesian President Prabowo Subianto stated publicly that Jakarta and Beijing maintain 'overlapping claims' in the South China Sea, signaling a departure from Indonesia's longstanding legal doctrine that rejected Chinese nine-dash line maritime claims around the Natuna Islands. The statement has drawn scrutiny from regional security analysts concerned about potential concessions regarding exclusive economic zone sovereign rights. The shift complicates ASEAN's collective maritime stance against Beijing's expansive regional claims.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Trump Declares Syria Eligible for US Military Assistance Under Presidential Determination",
+      "title": "Trump Declares Syria Eligible for US Military Assistance",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump signed a presidential determination designating Syria as eligible to receive direct U.S. military assistance. The major policy pivot follows recent efforts to reintegrate Kurdish factions into Damascus-governed national institutions and expand regional security alignments with Jordan. The determination represents an abrupt realignment of U.S. posture in the Levant, shifting from sanctions and isolated troop deployments toward engagement with national security structures.",
+      "synthesis": "U.S. President Donald Trump signed a presidential determination establishing Syria as eligible to receive U.S. military assistance. The policy shift occurs amid Damascus's evolving internal negotiations with Kurdish political entities and warming diplomatic ties with Jordan. The decision signals a profound strategic realignment of Washington's regional security posture and counterterrorism strategy in the Levant.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
       ]
     },
     {
-      "rank": 4,
-      "title": "EU Naval Forces Intercept Russian 'Shadow Fleet' Tanker in Arabian Sea",
-      "region": "Middle East / Indian Ocean",
-      "threat_level": "HIGH",
-      "synthesis": "The European Union Naval Force Atalanta, spearheaded by the Spanish Navy frigate ESPS Santa María, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea on suspicion of operating without nationality. The operation marks the first direct interdiction of suspected Russian sanctions-evading shadow fleet shipping outside European contiguous waters. The enforcement action demonstrates EU intent to project sanction enforcement into Indian Ocean and Middle Eastern maritime chokepoints.",
+      "rank": 3,
+      "title": "Indonesian President Acknowledges Overlapping South China Sea Claims With Beijing",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Indonesian President Prabowo Subianto publicly stated that Indonesia and China possess overlapping maritime claims in the South China Sea. The statement marks an abrupt departure from Jakarta's long-standing legal posture, which consistently rejected China's ten-dash line overlap with its exclusive economic zone near the Natuna Islands. The shift has sparked concerns regarding the erosion of maritime legal precedents and unity among ASEAN littoral nations.",
       "source_urls": [
-        "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
+        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Violent Clashes in Indonesia's Papua Region Leave 17 Dead",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Violent confrontations erupted between Indonesian security forces and demonstrators across the Papua region, leaving at least 17 people dead. The violence escalated following student-led rallies marking the historical anniversary of Papua's declaration of independence from Dutch rule. The deadly escalation highlights persistent separatist tensions and volatile civil unrest despite prolonged security operations.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
       ]
     },
     {
       "rank": 5,
-      "title": "Ukraine Establishes Unified Command for Strategic Deep-Strike Operations",
+      "title": "Ukraine Establishes Unified Long-Range Strike Command",
       "region": "Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian defense authorities initiated the consolidation of all deep-strike capabilities—spanning long-range strike drones, indigenous cruise missiles, and Western-supplied munitions—under a unified operational command. The restructuring is intended to centralize targeting coordination, deconflict electromagnetic spectrum employment, and maximize the efficiency of retaliatory strategic campaigns inside Russian territory. The reorganization reflects a shift toward institutionalized long-range attrition as drone and missile warfare dominates operational priorities.",
+      "synthesis": "The Ukrainian Armed Forces initiated steps to consolidate their deep-strike strike units under a single, centralized command structure. The reorganization aims to coordinate reconnaissance, targeting, and resource allocation across drone, cruise missile, and ballistic strike units from multiple military branches. This consolidation responds to the growing strategic reliance on deep bombardment against Russian logistical hubs and energy facilities.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
       ]
     },
     {
       "rank": 6,
-      "title": "US and Philippines Conclude 5-Year Supply Chain and Critical Infrastructure Agreement",
-      "region": "Southeast Asia",
+      "title": "Nvidia CEO Testifies Before US Senate Over China Technology Exposure",
+      "region": "North America",
       "threat_level": "ELEVATED",
-      "synthesis": "The United States and the Philippines signed the Economic Prosperity and Resilience Strategic Objective Agreement, formalizing a five-year pact aimed at fortifying Philippine critical infrastructure and supply chains. The bilateral agreement explicitly targets vulnerability reduction and diversification away from Chinese-dominated telecommunications and logistics networks. The pact complements expanding military basing and joint patrol access along the Luzon Strait.",
+      "synthesis": "Nvidia Chief Executive Jensen Huang was questioned for more than three hours by the U.S. Senate regarding the corporation's AI chip exports and business ties to China. Lawmakers pressed Huang on potential supply leaks to Chinese entities and national security compliance amidst tightening export restrictions. The high-profile hearing underscores mounting bipartisan pressure from Congress and the administration to enforce stringent barriers around sovereign artificial intelligence computing hardware.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Taliban Dramatically Expands Jihadi Madrasa Infrastructure Across Afghanistan",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Reporting verified that the Taliban has quadrupled the number of religious educational centers across Afghanistan since August 2021, creating roughly 1,100 specialized jihadi madrasas. The institutions are designed to indoctrinate youths and feed military recruitment pipelines, with parallel networks maintained by Al-Qaeda. The institutional expansion entrenches ideological radicalization and creates long-term structural risks of transnational militant staging grounds.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "US and Philippines Conclude 5-Year Supply Chain and Infrastructure Agreement",
+      "region": "Indo-Pacific",
+      "threat_level": "MODERATE",
+      "synthesis": "The United States and the Philippines signed the five-year Economic Prosperity and Resilience Strategic Objective Agreement. The pact focuses on securing critical national infrastructure and diversifying supply chains to insulate both nations from economic coercion. This agreement cements bilateral defense and economic alignment amid ongoing naval confrontations with China in the South China Sea.",
       "source_urls": [
         "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/"
       ]
     },
     {
-      "rank": 7,
-      "title": "Senate Interrogates Nvidia Leadership Over Strategic AI Chip Transfers to China",
-      "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Nvidia CEO Jensen Huang faced intense questioning during a three-hour Senate hearing regarding semiconductor distribution pathways, alleged export control evasion, and corporate exposure to the Chinese market. Lawmakers scrutinized potential circumvention networks facilitating advanced AI compute hardware transfers via third-party jurisdictions such as Malaysia. The bipartisan pressure signals imminent legislative tightening of export enforcement mechanisms governing next-generation dual-use semiconductors.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
-        "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Violent Clashes in Indonesia's Papua Region Leave 17 Dead Following Protests",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Severe armed clashes erupted across Indonesia's Papua province following student-led demonstrations marking the anniversary of the region's historic 1961 declaration of independence, leaving at least 17 people dead. Indonesian security forces responded with kinetic clearing operations after confrontations turned violent in urban and highland districts. The surge in violence highlights persistent domestic instability in the resource-rich territory and complicates President Prabowo's regional security agenda.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
-      ]
-    },
-    {
       "rank": 9,
-      "title": "NATO Advances Integrated Sensor-to-Shooter 'Kill Web' on Eastern Flank",
-      "region": "Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. and allied commanders confirmed NATO is operationalizing an interconnected Eastern Flank 'kill web' integrating multi-domain sensors, air defenses, and strike assets across the Baltic and Black Sea sectors. The initiative aims to dramatically reduce sensor-to-shooter latency against high-speed missile salvos, loitering munitions, and hybrid airspace incursions. The programmatic deployment consolidates tactical surveillance feeds among frontline allies to deter expanding Russian aerial harassment.",
+      "title": "US Space Force and DIU Launch Project Hydra for Resilient Ground Architecture",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "The U.S. Space Force and the Defense Innovation Unit unveiled Project Hydra to integrate previously fragmented military and commercial space ground systems. The project seeks to link disparate ground stations and antenna networks to ensure resilient, interoperable satellite telemetry and data downlinks. The initiative addresses known operational vulnerabilities in satellite command and control during contested space operations.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/"
+        "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/"
       ]
     },
     {
       "rank": 10,
-      "title": "French Navy Launches First Operational Naval Drone Flotilla (FADN) in Brest",
+      "title": "French Navy Stands Up First Specialized Maritime Drone Flotilla",
       "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "The French Navy officially stood up its first operational unmanned surface and sub-surface warfare formation, the Atlantic Naval Drone Flotilla (Flottille Atlantique de Drones Navals - FADN), based at Brest. The unit transitions traditional mine countermeasures into an autonomous robotic capability designed to operate across contested maritime domains. The move reflects European naval acceleration toward unmanned and autonomous platforms for critical subsea and coastal infrastructure protection.",
+      "threat_level": "LOW",
+      "synthesis": "The French Navy formally transformed its mine countermeasures unit into the Flottille Atlantique de Drones Navals at Brest Naval Base. Announced by Adm. Christophe Cluzel, the unit is the French Navy's first dedicated operational naval drone command. The transition reflects accelerated military adoption of uncrewed surface and sub-surface platforms to mitigate littoral mine warfare threats.",
       "source_urls": [
         "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
       ]
