@@ -1,105 +1,105 @@
 {
-  "last_updated": "2026-12-03T19:40:59.699892+00:00",
+  "last_updated": "2026-12-04T01:57:14.462730+00:00",
   "top_events": [
     {
       "rank": 1,
+      "title": "Jensen Huang Testifies Before U.S. Senate on China Ties",
+      "region": "United States",
+      "threat_level": "HIGH",
+      "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. Senate for a prolonged hearing lasting over three hours. Lawmakers grilled the executive regarding his alleged connections to Chinese intelligence and associated technology smuggling controversies. The high-profile inquiry reflects escalating bipartisan scrutiny over semiconductor supply chains and corporate leadership ties to Beijing.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
+        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Russian Strike on Kyiv Damages German Embassy",
+      "region": "Ukraine",
+      "threat_level": "CRITICAL",
+      "synthesis": "A Russian drone and missile strike targeting central Kyiv resulted in structural damage to the German Embassy compound. The kinetic event prompted immediate and sharp diplomatic rebukes from European officials who condemned Moscow's ongoing campaign of strategic bombardment. The incident underscores the persistent vulnerability of diplomatic infrastructure amid sustained long-range air strikes.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
+      ]
+    },
+    {
+      "rank": 3,
       "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
       "region": "Middle East / Indian Ocean",
       "threat_level": "HIGH",
-      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EUNAVFOR Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU naval forces have intercepted a suspected Russian shadow fleet tanker. The boarding stems from suspicions regarding the vessel's nationality amidst broader western enforcement against sanctions evasion.",
+      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under European Union Naval Force Atalanta, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first operational interception by EU forces of a suspected Russian shadow fleet vessel operating without clear nationality verification. The boarding highlights expanding maritime enforcement against sanctions-evading energy transit.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
     },
     {
-      "rank": 2,
-      "title": "U.S. President Trump Declares Syria Eligible for Military Assistance",
+      "rank": 4,
+      "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
       "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The policy shift coincides with ongoing diplomatic initiatives to integrate Kurdish political figures into national institutions, strengthen ties with Jordan, and garner international backing for Damascus.",
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. President Donald Trump issued a formal presidential determination declaring Syria eligible to receive American military assistance. The policy shift occurs amid complex domestic transitions in Damascus, including efforts to integrate Kurdish political factions into state structures and strengthen security coordination with regional partners like Jordan.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
       ]
     },
     {
-      "rank": 3,
-      "title": "Nvidia CEO Jensen Huang Testifies Before Congress Amid Geopolitical Controversy",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Nvidia CEO Jensen Huang faced hours of intense questioning from U.S. lawmakers on Capitol Hill regarding an unfolding smuggling and intelligence controversy. The hearings run concurrently with industry events and follow reports highlighting complex regulatory and security anxieties surrounding advanced semiconductor supply chains.",
-      "source_urls": [
-        "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-        "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The carrier has temporarily taken over providing shore power from Dominion Energy while docked.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-      ]
-    },
-    {
       "rank": 5,
-      "title": "Seventeen Killed in Clashes Across Indonesia's Papua Region",
+      "title": "Ukraine Moves to Establish Unified Command for Long-Range Strikes",
+      "region": "Ukraine",
+      "threat_level": "CRITICAL",
+      "synthesis": "Kiev has initiated structural defense reforms to consolidate its deep-strike and long-range offensive operations under a single unified command structure. The reorganization is designed to optimize tactical coordination, target prioritization, and operational efficiency as the conflict increasingly centers on strategic missile and drone warfare.",
+      "source_urls": [
+        "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Clashes in Indonesia's Papua Region Leave 17 Dead",
       "region": "Southeast Asia",
       "threat_level": "HIGH",
-      "synthesis": "Violence erupted across Indonesia's Papua region, resulting in 17 deaths during clashes following independence protests. The unrest broke out a day after student demonstrators marked the anniversary of Papua's declaration of independence from Dutch colonial rule.",
+      "synthesis": "Violent clashes erupted across Indonesia's Papua region, resulting in 17 fatalities following local demonstrations. The unrest broke out a day after student protesters marked the anniversary of Papua's historic declaration of independence from Dutch colonial administration, highlighting persistent separatist tensions.",
       "source_urls": [
         "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "The Senate Armed Services Committee cleared the nominations for the Navy's top three civilian leadership roles, sending them to the full Senate for a vote. The advancing nominees include Acting Navy Secretary Hung Cao, Navy Undersecretary nominee Bill Toti, and assistant secretary nominee Richard Breckenridge.",
+      "region": "United States",
+      "threat_level": "MODERATE",
+      "synthesis": "The Senate Armed Services Committee voted to advance key civilian nominees for the U.S. Navy's top leadership posts to the full Senate. The cleared slate includes Acting Navy Secretary Hung Cao, naval undersecretary nominee Bill Toti, and Richard Breckenridge for research, development, and acquisition.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
       ]
     },
     {
-      "rank": 7,
-      "title": "Anduril Selects Ursa Major as Second Solid Motor Source for Missile Program",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Defense technology firm Anduril has chosen Ursa Major as a second-source supplier of solid rocket motors for its mystery missile development program. The multi-source agreement is designed to shore up industrial base capacity and mitigate supply chain bottlenecks.",
+      "rank": 8,
+      "title": "Anduril Selects Ursa Major as Secondary Motor Source for Advanced Missile Program",
+      "region": "United States",
+      "threat_level": "ELEVATED",
+      "synthesis": "Defense technology firm Anduril has selected Ursa Major as a secondary solid rocket motor supplier for its confidential missile development program. The multi-source supply agreement reflects broader defense industrial base initiatives to mitigate propulsion bottlenecks and scale production capacity for next-generation munition systems.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
       ]
     },
     {
-      "rank": 8,
-      "title": "U.S. Coast Guard Cutter Polar Star Deploys for Operation Deep Freeze",
-      "region": "Antarctica / North America",
-      "threat_level": "LOW",
-      "synthesis": "The U.S. Coast Guard heavy icebreaker Polar Star departed Seattle for Antarctica to commence the service's annual Operation Deep Freeze. Over a five-month deployment, the vessel will carve channels through ice to deliver vital personnel, cargo, food, and fuel to U.S. research stations.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
-      ]
-    },
-    {
       "rank": 9,
-      "title": "Cambodian Prime Minister Orders Probe Into Nationals Conscripted in Ukraine",
+      "title": "Cambodian Prime Minister Orders Probe into Nationals Trafficked for Russian War",
       "region": "Southeast Asia",
       "threat_level": "MODERATE",
-      "synthesis": "The Cambodian Prime Minister ordered an official investigation after a viral video emerged featuring a Cambodian man pleading for assistance and claiming he was forcibly conscripted into the Russian army to fight in Ukraine.",
+      "synthesis": "Cambodia's prime minister has commanded a formal government investigation following the circulation of a viral video featuring a Cambodian national pleading for assistance. The victim reported being forcibly conscripted and duped into fighting alongside Russian forces in Ukraine, prompting official diplomatic concern over illicit transnational recruitment networks.",
       "source_urls": [
         "https://thediplomat.com/2026/12/cambodian-pm-orders-investigation-into-nationals-reportedly-duped-into-fighting-for-russia-in-ukraine/"
       ]
     },
     {
       "rank": 10,
-      "title": "CNO Adm. Daryl Caudle Issues 'Navy Deterrence Concept' C-Note",
-      "region": "North America",
-      "threat_level": "LOW",
-      "synthesis": "Chief of Naval Operations Adm. Daryl Caudle released C-Note #15 to the fleet, outlining the new 'Navy Deterrence Concept'. The directive serves as the 15th installment in a series of guidance messages intended to direct service strategy amid great power competition.",
+      "title": "French Navy Restructures Mine Countermeasures into Dedicated Drone Flotilla",
+      "region": "Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "During an official address at Brest Naval Base, French Navy Adm. Christophe Cluzel announced the formal transformation of the service's mine countermeasures unit into the 'Flottille Atlantique de Drones Navals' (FADN). The transition establishes the French Navy's first fully dedicated autonomous naval drone unit for mine clearance operations.",
       "source_urls": [
-        "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet"
+        "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
       ]
     }
   ],
@@ -150,29 +150,59 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261127-046",
-      "created_at": "2026-11-27T00:54:31.674167+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-12-04",
-      "target_region": "Middle East (Syria-Lebanon Border)",
-      "prediction": "Syrian security authorities will announce an additional interdiction operation seizing over 1 million Captagon pills or a dedicated weapons cache along western smuggling corridors by 2026-12-04.",
-      "rationale": "Given explicit public praise from U.S. CENTCOM and active diplomatic exploratory talks regarding international demining initiatives, Damascus has a strong political incentive to demonstrate sustained border enforcement. Intelligence-led sweeps against known trafficking corridors entering Lebanon will yield follow-on contraband interdictions. Sustained operational deployments over the seven-day window make verified public announcements highly probable.",
-      "metric": "Syrian state media (SANA) or the Syrian Observatory for Human Rights (SOHR) will report a Syrian security seizure of at least 1,000,000 Captagon pills or a significant illicit arms shipment between 2026-11-27 and 2026-12-04.",
-      "confidence_score": 0.58,
+      "forecast_id": "FC-20261204-067",
+      "created_at": "2026-12-04T01:57:14.462730+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-05",
+      "target_region": "United States",
+      "prediction": "The full U.S. Senate will not schedule a floor vote on the civilian Navy leadership nominations for Acting Secretary Hung Cao, Bill Toti, and Richard Breckenridge within the next 24 hours.",
+      "rationale": "Given that procedural Senate scheduling requires advance caucus notification and unanimous consent or cloture motions, immediate floor consideration on the day following committee clearance is practically impossible. Bureaucratic floor queues ensure that leadership confirmation votes will experience standard procedural delays.",
+      "metric": "Congress.gov or Reuters will confirm no floor vote occurred on these specific nominations by 2026-12-05.",
+      "confidence_score": 0.05,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261127-047",
-      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "forecast_id": "FC-20261204-068",
+      "created_at": "2026-12-04T01:57:14.462730+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-05",
+      "target_region": "Ukraine",
+      "prediction": "The Ukrainian Ministry of Defense will issue no formal operational deployment orders or sub-unit command assignments for the newly announced unified long-range strike command within the next 24 hours.",
+      "rationale": "Given the immediate aftermath of structural military reforms and recent kinetic strikes on Kyiv, battle damage assessments and operational clearance protocols enforce mandatory administrative pauses. Inter-service staff integration requires multi-day planning cycles before specific subordinate unit transfers are made public.",
+      "metric": "Reuters or AP will confirm no public operational clearance or staff assignment orders for the long-range strike command by 2026-12-05.",
+      "confidence_score": 0.08,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261204-069",
+      "created_at": "2026-12-04T01:57:14.462730+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-05",
+      "target_region": "Germany / Russia",
+      "prediction": "The German Foreign Office will not issue a formal bilateral diplomatic expulsion order targeting Russian diplomatic personnel within 24 hours of the embassy strike.",
+      "rationale": "Given that formal state demarches, ministerial condemnations, and specific implementation briefings require 48-72 hours to clear institutional channels, rapid punitive expulsions will not materialize same-day. Diplomatic protocol mandates inter-agency legal review before retaliatory measures are enacted.",
+      "metric": "Reuters or Deutsche Welle will confirm no formal Russian diplomat expulsions were announced by Berlin by 2026-12-05.",
+      "confidence_score": 0.08,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261204-070",
+      "created_at": "2026-12-04T01:57:14.462730+00:00",
       "horizon": "1-week",
-      "evaluation_date": "2026-12-04",
-      "target_region": "Europe (European Union)",
-      "prediction": "The European Commission's Directorate-General for Trade will convene an extraordinary meeting of the Trade Policy Committee to draft a unified retaliatory response to the proposed U.S. tariffs by 2026-12-04.",
-      "rationale": "Given the U.S. threat of unilateral Section 301 tariffs across 14 major trading partners including EU member states, Brussels must establish collective institutional alignment to maintain negotiation leverage. Standard European Commission protocol following unilateral trade actions involves convening national trade attachés within one week to harmonize counter-tariff lists. Institutional scheduling routines provide sufficient lead time to execute this consultation over a 7-day horizon.",
-      "metric": "Euractiv, Politico Europe, or an official European Commission press release will confirm the convening of an extraordinary Trade Policy Committee session or member-state consultation regarding U.S. tariff proposals by 23:59 CET on 2026-12-04.",
+      "evaluation_date": "2026-12-11",
+      "target_region": "United States / Indo-Pacific",
+      "prediction": "The U.S. Department of Defense will release a formal assessment outlining adjustments to the AUKUS submarine timeline due to ongoing domestic shipbuilding constraints before December 11, 2026.",
+      "rationale": "Given intense public debate and congressional scrutiny regarding U.S. naval industrial capacity and submarine delivery shortfalls, defense officials will face mounting pressure to address alliance milestones. Sustained policy commentary from analysts and lawmakers makes an official scoping statement or progress review likely within the week.",
+      "metric": "USNI News or Breaking Defense will report on an official DOD AUKUS timeline adjustment or programmatic review by 2026-12-11.",
       "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
@@ -180,60 +210,30 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261127-048",
-      "created_at": "2026-11-27T00:54:31.674167+00:00",
+      "forecast_id": "FC-20261204-071",
+      "created_at": "2026-12-04T01:57:14.462730+00:00",
       "horizon": "1-week",
-      "evaluation_date": "2026-12-04",
-      "target_region": "East Asia (Taiwan Strait)",
-      "prediction": "The Republic of China Navy will deploy the newly commissioned Tuo Chiang-class corvette ROCS Bao Jiang into initial operational fleet integration exercises or Taiwan Strait coastal patrols by 2026-12-04.",
-      "rationale": "Given the formal delivery of the final Tuo Chiang-class corvette on November 19, the Taiwanese Navy operates under active standing orders to integrate fast-attack combatants immediately into operational squadrons. Continuous PLA maritime incursions around the median line necessitate maximizing coastal missile patrol density without extended dockside delays. Routine post-acceptance underway testing will transition the vessel into active littoral operations within two weeks of commissioning.",
-      "metric": "The Taiwan Ministry of National Defense (mnd.gov.tw) or Central News Agency (CNA) will report ROCS Bao Jiang conducting underway operational exercises or frontline maritime patrol duties by 23:59 TST on 2026-12-04.",
-      "confidence_score": 0.56,
+      "evaluation_date": "2026-12-11",
+      "target_region": "Middle East / Europe",
+      "prediction": "The European Union Naval Force will release detailed inspection findings and registry verification documents regarding the intercepted shadow tanker MT Soufia 1 before December 11, 2026.",
+      "rationale": "Given the unprecedented nature of boarding a suspected Russian shadow fleet tanker in the Arabian Sea, international maritime legal teams will quickly compile evidentiary documentation. Public interest and sanctions enforcement mandates will drive EU naval public affairs to publish formal vessel status reports within a week.",
+      "metric": "EU NAVFOR official portal or maritime trade publications will publish verified inspection results for MT Soufia 1 by 2026-12-11.",
+      "confidence_score": 0.6,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261203-064",
-      "created_at": "2026-12-03T01:55:44.790686+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-04",
-      "target_region": "North America",
-      "prediction": "The full United States Senate will debate and confirm at least one of the SASC-cleared Navy civilian leadership nominees.",
-      "rationale": "Given that the Senate Armed Services Committee advanced the nominations of Hung Cao, Bill Toti, and Richard Breckenridge, floor action is expected because leadership vacancies create strong administrative incentives for rapid bipartisan confirmation.",
-      "metric": "Reuters, AP, or USNI News will confirm the Senate confirmation vote on at least one nominee by 2026-12-04.",
-      "confidence_score": 0.08,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261203-065",
-      "created_at": "2026-12-03T01:55:44.790686+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-04",
-      "target_region": "Asia-Pacific",
-      "prediction": "Official Chinese state media will publish editorial commentary condemning the newly signed Australia-Solomon Islands security treaty.",
-      "rationale": "Given that the Solomon Islands formally signaled its intent to let its security pact with Beijing lapse in favor of an Australian treaty, Beijing is expected to respond rhetorically because losing a strategic Pacific security foothold directly challenges its regional ambitions.",
-      "metric": "Xinhua or Global Times will publish an official editorial or foreign ministry statement referencing the Australia-Solomon Islands security pact by 2026-12-04.",
-      "confidence_score": 0.08,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261203-066",
-      "created_at": "2026-12-03T01:55:44.790686+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-04",
-      "target_region": "Middle East",
-      "prediction": "The Syrian Ministry of Defense will issue a formal statement outlining initial priority categories for prospective U.S. military assistance.",
-      "rationale": "Given that President Trump signed a determination making Syria eligible for U.S. military assistance, Damascus is expected to outline its procurement and capacity-building desires because institutional actors rapidly mobilize administrative requests following executive sanction relaxations.",
-      "metric": "Reuters or AP will report on Syrian official statements regarding U.S. military assistance plans by 2026-12-04.",
-      "confidence_score": 0.08,
+      "forecast_id": "FC-20261204-072",
+      "created_at": "2026-12-04T01:57:14.462730+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-11",
+      "target_region": "China",
+      "prediction": "Chinese state media or municipal discipline inspection organs will announce the formal opening of a corruption investigation against at least one additional high-ranking provincial or ministerial official before December 11, 2026.",
+      "rationale": "Given recent high-level purges and Xi Jinping's deliberate strategy of instilling insecurity among senior bureaucrats, the ongoing anti-corruption campaign maintains high momentum. Accelerated administrative enforcement cycles suggest further disciplinary announcements will follow recent leadership churn.",
+      "metric": "Xinhua or Reuters will report the formal investigation of a senior Chinese official by 2026-12-11.",
+      "confidence_score": 0.58,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -241,9 +241,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 38.6,
-    "mean_brier_score": 0.2975,
-    "total_evaluated": 57,
+    "rolling_accuracy_pct": 39.7,
+    "mean_brier_score": 0.2865,
+    "total_evaluated": 63,
     "evaluation_window": "90 days"
   }
 }
