@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-04T01:57:14.462730+00:00",
+  "last_updated": "2026-12-04T06:58:45.318096+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Jensen Huang Testifies Before U.S. Senate on China Ties",
-      "region": "United States",
+      "title": "Nvidia CEO Jensen Huang Testifies Before U.S. Senate",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. Senate for a prolonged hearing lasting over three hours. Lawmakers grilled the executive regarding his alleged connections to Chinese intelligence and associated technology smuggling controversies. The high-profile inquiry reflects escalating bipartisan scrutiny over semiconductor supply chains and corporate leadership ties to Beijing.",
+      "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. Senate for an extensive three-hour hearing addressing a growing smuggling and intelligence controversy surrounding his links to China and advanced chip exports. Lawmakers intensely questioned Huang regarding corporate compliance and oversight in light of allegations tying executive relationships to Chinese intelligence networks. The high-profile Capitol Hill appearance marks a major escalation in Washington's scrutiny of the semiconductor sector's cross-border exposure.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
         "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/"
@@ -15,9 +15,9 @@
     {
       "rank": 2,
       "title": "Russian Strike on Kyiv Damages German Embassy",
-      "region": "Ukraine",
+      "region": "Eastern Europe",
       "threat_level": "CRITICAL",
-      "synthesis": "A Russian drone and missile strike targeting central Kyiv resulted in structural damage to the German Embassy compound. The kinetic event prompted immediate and sharp diplomatic rebukes from European officials who condemned Moscow's ongoing campaign of strategic bombardment. The incident underscores the persistent vulnerability of diplomatic infrastructure amid sustained long-range air strikes.",
+      "synthesis": "A Russian kinetic strike targeting Kyiv resulted in direct structural damage to the German Embassy during a major security conference. European diplomats strongly berated Moscow over the attack and the broader conduct of the war in Ukraine. The incident underscores the persistent hazard to diplomatic missions operating within Ukraine amid escalating strategic bombardment.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
       ]
@@ -27,7 +27,7 @@
       "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
       "region": "Middle East / Indian Ocean",
       "threat_level": "HIGH",
-      "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under European Union Naval Force Atalanta, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first operational interception by EU forces of a suspected Russian shadow fleet vessel operating without clear nationality verification. The boarding highlights expanding maritime enforcement against sanctions-evading energy transit.",
+      "synthesis": "The Spanish Navy frigate ESPS Santa María (F81), operating under European Union Naval Force Atalanta, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU naval forces have intervened against a suspected Russian shadow fleet tanker outside European waters. The boarding was conducted under suspicions that the vessel was operating without proper national registration, challenging enforcement evasion tactics.",
       "source_urls": [
         "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
       ]
@@ -37,69 +37,69 @@
       "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
       "region": "Middle East",
       "threat_level": "ELEVATED",
-      "synthesis": "U.S. President Donald Trump issued a formal presidential determination declaring Syria eligible to receive American military assistance. The policy shift occurs amid complex domestic transitions in Damascus, including efforts to integrate Kurdish political factions into state structures and strengthen security coordination with regional partners like Jordan.",
+      "synthesis": "U.S. President Donald Trump issued a presidential determination declaring Syria eligible for American military assistance. The policy shift coincides with ongoing diplomatic initiatives to integrate Kurdish political figures into national governance structures, strengthen bilateral ties with Jordan, and build international consensus on Damascus's regional positions. The move signals a potential pivot in Washington's stabilization framework for post-conflict Syria.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
       ]
     },
     {
       "rank": 5,
-      "title": "Ukraine Moves to Establish Unified Command for Long-Range Strikes",
-      "region": "Ukraine",
+      "title": "French Navy Establishes First Dedicated Naval Drone Unit",
+      "region": "Western Europe",
+      "threat_level": "MODERATE",
+      "synthesis": "The French Navy formally transformed its existing mine countermeasures flotilla into the service's first dedicated naval drone unit, designated the 'Flottille Atlantique de Drones Navals' (FADN). Announced by French Navy Adm. Christophe Cluzel at the Brest Naval Base, the restructuring institutionalizes uncrewed systems into core operational clearance missions. This structural pivot reflects broader naval modernization priorities prioritizing autonomous mine warfare.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Ukraine Moves to Consolidate Long-Range Strike Command",
+      "region": "Eastern Europe",
       "threat_level": "CRITICAL",
-      "synthesis": "Kiev has initiated structural defense reforms to consolidate its deep-strike and long-range offensive operations under a single unified command structure. The reorganization is designed to optimize tactical coordination, target prioritization, and operational efficiency as the conflict increasingly centers on strategic missile and drone warfare.",
+      "synthesis": "Kyiv has initiated structural reforms to establish a unified command dedicated exclusively to long-range deep-strike operations. The consolidation is designed to streamline tactical coordination and maximize strike efficiency as the ongoing conflict increasingly centers on strategic bombardment. The newly centralized structure aims to optimize resource allocation across dispersed drone and missile units.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
       ]
     },
     {
-      "rank": 6,
-      "title": "Clashes in Indonesia's Papua Region Leave 17 Dead",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Violent clashes erupted across Indonesia's Papua region, resulting in 17 fatalities following local demonstrations. The unrest broke out a day after student protesters marked the anniversary of Papua's historic declaration of independence from Dutch colonial administration, highlighting persistent separatist tensions.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
-      ]
-    },
-    {
       "rank": 7,
-      "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
-      "region": "United States",
+      "title": "Anduril Selects Ursa Major for Second Solid Rocket Motor Source",
+      "region": "North America",
       "threat_level": "MODERATE",
-      "synthesis": "The Senate Armed Services Committee voted to advance key civilian nominees for the U.S. Navy's top leadership posts to the full Senate. The cleared slate includes Acting Navy Secretary Hung Cao, naval undersecretary nominee Bill Toti, and Richard Breckenridge for research, development, and acquisition.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Anduril Selects Ursa Major as Secondary Motor Source for Advanced Missile Program",
-      "region": "United States",
-      "threat_level": "ELEVATED",
-      "synthesis": "Defense technology firm Anduril has selected Ursa Major as a secondary solid rocket motor supplier for its confidential missile development program. The multi-source supply agreement reflects broader defense industrial base initiatives to mitigate propulsion bottlenecks and scale production capacity for next-generation munition systems.",
+      "synthesis": "Defense technology firm Anduril selected Ursa Major as a second-source supplier for solid propulsion systems for its developmental missile program. Under a multi-year agreement, the partnership aims to expand manufacturing capacity and mitigate supply chain vulnerabilities in critical missile component sectors. The contract highlights private defense innovators' push to diversify propulsion options for advanced tactical munitions.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
       ]
     },
     {
-      "rank": 9,
-      "title": "Cambodian Prime Minister Orders Probe into Nationals Trafficked for Russian War",
-      "region": "Southeast Asia",
-      "threat_level": "MODERATE",
-      "synthesis": "Cambodia's prime minister has commanded a formal government investigation following the circulation of a viral video featuring a Cambodian national pleading for assistance. The victim reported being forcibly conscripted and duped into fighting alongside Russian forces in Ukraine, prompting official diplomatic concern over illicit transnational recruitment networks.",
+      "rank": 8,
+      "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominees",
+      "region": "North America",
+      "threat_level": "LOW",
+      "synthesis": "The Senate Armed Services Committee cleared the nominations of the Navy's top three civilian leadership candidates, sending them to the full Senate for a confirmatory vote. The slate includes Acting Secretary of the Navy Hung Cao, Navy Undersecretary nominee Bill Toti, and assistant secretary for research, development, and acquisition nominee Richard Breckenridge. The advancement paves the way for permanent civilian oversight personnel to take office.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/cambodian-pm-orders-investigation-into-nationals-reportedly-duped-into-fighting-for-russia-in-ukraine/"
+        "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Indonesian Papuan Clashes Leave 17 Dead Following Independence Protests",
+      "region": "Southeast Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Violent clashes erupted across Indonesia’s Papua region, resulting in 17 fatalities following student-led demonstrations marking the anniversary of Papua's historical declaration of independence from Dutch rule. Security forces mobilized to contain the unrest amid heightened regional tensions and enduring separatism pressures. The flare-up underscores severe underlying security challenges in Indonesia's eastern provinces.",
+      "source_urls": [
+        "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
       ]
     },
     {
       "rank": 10,
-      "title": "French Navy Restructures Mine Countermeasures into Dedicated Drone Flotilla",
-      "region": "Europe",
-      "threat_level": "MODERATE",
-      "synthesis": "During an official address at Brest Naval Base, French Navy Adm. Christophe Cluzel announced the formal transformation of the service's mine countermeasures unit into the 'Flottille Atlantique de Drones Navals' (FADN). The transition establishes the French Navy's first fully dedicated autonomous naval drone unit for mine clearance operations.",
+      "title": "USCGC Polar Star Deploys for Annual Operation Deep Freeze",
+      "region": "Antarctica",
+      "threat_level": "LOW",
+      "synthesis": "The U.S. Coast Guard heavy icebreaker USCGC Polar Star (WAGB-10) departed Seattle for Antarctica to commence Operation Deep Freeze. Over a five-month deployment, the vessel will carve navigation channels through heavy polar ice to deliver critical cargo, food, and fuel personnel to U.S. scientific stations on the continent. The mission underscores ongoing American polar operational commitments.",
       "source_urls": [
-        "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
+        "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
       ]
     }
   ],
