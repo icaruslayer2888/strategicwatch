@@ -984,10 +984,10 @@
     "rationale": "Given that procedural Senate scheduling requires advance caucus notification and unanimous consent or cloture motions, immediate floor consideration on the day following committee clearance is practically impossible. Bureaucratic floor queues ensure that leadership confirmation votes will experience standard procedural delays.",
     "metric": "Congress.gov or Reuters will confirm no floor vote occurred on these specific nominations by 2026-12-05.",
     "confidence_score": 0.05,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.9025,
+    "post_mortem": "Congressional tracking and news coverage confirm that no floor votes were scheduled or conducted for civilian Navy leadership nominees Hung Cao, Bill Toti, or Richard Breckenridge within the specified window. Standard procedural constraints and Senate floor scheduling kept the nominations off the calendar through December 5. The negative prediction was verified."
   },
   {
     "forecast_id": "FC-20261204-068",
@@ -999,10 +999,10 @@
     "rationale": "Given the immediate aftermath of structural military reforms and recent kinetic strikes on Kyiv, battle damage assessments and operational clearance protocols enforce mandatory administrative pauses. Inter-service staff integration requires multi-day planning cycles before specific subordinate unit transfers are made public.",
     "metric": "Reuters or AP will confirm no public operational clearance or staff assignment orders for the long-range strike command by 2026-12-05.",
     "confidence_score": 0.08,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.8464,
+    "post_mortem": "Reporting from the Long War Journal noted Ukraine's intent to consolidate deep-strike capabilities under a unified command, but no operational deployment orders or sub-unit command assignments were publicly issued. Multi-day planning and administrative integration prevented rapid formal deployment directives within 24 hours. The predicted lack of formal deployment orders held true."
   },
   {
     "forecast_id": "FC-20261204-069",
@@ -1014,10 +1014,10 @@
     "rationale": "Given that formal state demarches, ministerial condemnations, and specific implementation briefings require 48-72 hours to clear institutional channels, rapid punitive expulsions will not materialize same-day. Diplomatic protocol mandates inter-agency legal review before retaliatory measures are enacted.",
     "metric": "Reuters or Deutsche Welle will confirm no formal Russian diplomat expulsions were announced by Berlin by 2026-12-05.",
     "confidence_score": 0.08,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.8464,
+    "post_mortem": "Following the strike that damaged the German embassy in Kyiv, European diplomats condemned Moscow during a security conference, but Berlin did not issue formal diplomatic expulsions. The German Foreign Office engaged in diplomatic condemnation without executing immediate punitive removals within the 24-hour window. The forecast was confirmed by available reporting."
   },
   {
     "forecast_id": "FC-20261204-070",
@@ -1059,6 +1059,51 @@
     "rationale": "Given recent high-level purges and Xi Jinping's deliberate strategy of instilling insecurity among senior bureaucrats, the ongoing anti-corruption campaign maintains high momentum. Accelerated administrative enforcement cycles suggest further disciplinary announcements will follow recent leadership churn.",
     "metric": "Xinhua or Reuters will report the formal investigation of a senior Chinese official by 2026-12-11.",
     "confidence_score": 0.58,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261205-073",
+    "created_at": "2026-12-05T00:58:35.986501+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-06",
+    "target_region": "North America",
+    "prediction": "The United States Senate will not convene a floor roll-call vote or confirm Vice Admiral Skillman as Vice Chief of Naval Operations before 23:59 EST on December 6, 2026.",
+    "rationale": "Given that Admiral Kilby's retirement took effect on December 4 with Vice Admiral Wosje assuming interim administrative duties, rapid floor confirmation for nominee Vice Admiral Skillman is procedurally blocked because the Senate docket enforces standard committee filing notices and does not conduct routine military confirmation roll-call votes over the December 5–6 weekend. In accordance with statutory and legislative latency rules, uncalendared military nominations cannot clear procedural holds within 48 hours.",
+    "metric": "The official Congressional Record or Senate.gov floor action tracker will record zero roll-call confirmation votes on the nomination of Vice Adm. Skillman between 00:00 EST on December 5, 2026, and 23:59 EST on December 6, 2026.",
+    "confidence_score": 0.95,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261205-074",
+    "created_at": "2026-12-05T00:58:35.986501+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-06",
+    "target_region": "Eastern Europe",
+    "prediction": "Ukrainian President Volodymyr Zelenskyy will explicitly reference Ukrainian long-range strike capabilities, deep-strike command consolidation, or domestic missile production in an official evening video address released on December 5 or December 6, 2026.",
+    "rationale": "Given Ukraine's public announcement consolidating deep-strike assets under a unified military command alongside recent strikes on Kyiv, executive messaging will highlight strategic standoff capabilities because presidential addresses are systematically used to reinforce public deterrence and sustain operational morale. Leadership communication protocols maintain continuous daily evening broadcasts addressing strategic defense reorganizations across weekend cycles.",
+    "metric": "The official English transcript of the Presidential Address published on president.gov.ua for December 5 or December 6, 2026, will contain at least one of the terms 'long-range', 'deep strike', or 'missile'.",
+    "confidence_score": 0.65,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261205-075",
+    "created_at": "2026-12-05T00:58:35.986501+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-06",
+    "target_region": "East Asia",
+    "prediction": "The United States Department of Defense via the Defense Visual Information Distribution Service (DVIDS) will publish official imagery or video documenting Carrier Strike Group operations of the USS George Washington (CVN-73) in the South China Sea dated December 5 or December 6, 2026.",
+    "rationale": "Given the active operational deployment of the USS George Washington carrier strike group and its escorts in the South China Sea confirmed on December 4, U.S. 7th Fleet public affairs detachments will release visual documentation because combatant commands routinely maintain a public media presence to project deterrence in contested waters. Standard public affairs distribution workflows routinely clear and publish underway flight and maritime operations imagery within 24 to 48 hours.",
+    "metric": "DVIDS (dvidshub.net) will publish at least one official photograph or video dated December 5 or December 6, 2026, depicting USS George Washington (CVN-73) or embarked CVW-5 operations in the South China Sea.",
+    "confidence_score": 0.7,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

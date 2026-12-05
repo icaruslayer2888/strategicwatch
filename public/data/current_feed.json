@@ -1,104 +1,107 @@
 {
-  "last_updated": "2026-12-04T18:53:43.134936+00:00",
+  "last_updated": "2026-12-05T00:58:35.986501+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russian Strike on Kyiv Damages German Embassy Complex",
+      "title": "Pentagon Confirms Chinese Test of Space-Based Interceptor",
+      "region": "East Asia",
+      "threat_level": "CRITICAL",
+      "synthesis": "A Pentagon spokesperson confirmed that China conducted a test of a space-based interceptor weapon system. The test highlights Beijing's advancing counter-space and orbital defense architectures aimed at neutralizing adversary space assets and missile capabilities. Defense officials and analysts view the development as a significant evolution in exo-atmospheric warfare dynamics, complicating US missile defense planning in the Indo-Pacific.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Russian Strike in Kyiv Damages German Embassy Amid Intensified Aerial Bombardment",
       "region": "Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "A Russian missile and drone strike targeting central Kyiv caused physical damage to the German embassy compound during an ongoing European security conference. European diplomats condemned Moscow's escalated kinetic bombardment of government districts and critical infrastructure. The incident intensifies friction between Russia and NATO member states over the security of diplomatic missions and escalating long-range air strikes.",
+      "synthesis": "A Russian drone and missile assault on Kyiv struck and damaged the German Embassy complex, triggering swift condemnations from European diplomats. The incident occurred during a major European security conference where diplomats were deliberating expanded defense assistance for Ukraine. The strike underscores persistent collateral risks to diplomatic infrastructure in Ukrainian urban centers as Russia sustains deep-strike campaigns.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
       ]
     },
     {
-      "rank": 2,
-      "title": "Trump Declares Syria Eligible for US Military Assistance",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump signed a presidential determination establishing Syria as eligible to receive U.S. military assistance. The policy shift occurs amid Damascus's evolving internal negotiations with Kurdish political entities and warming diplomatic ties with Jordan. The decision signals a profound strategic realignment of Washington's regional security posture and counterterrorism strategy in the Levant.",
-      "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-      ]
-    },
-    {
       "rank": 3,
-      "title": "Indonesian President Acknowledges Overlapping South China Sea Claims With Beijing",
-      "region": "Southeast Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Indonesian President Prabowo Subianto publicly stated that Indonesia and China possess overlapping maritime claims in the South China Sea. The statement marks an abrupt departure from Jakarta's long-standing legal posture, which consistently rejected China's ten-dash line overlap with its exclusive economic zone near the Natuna Islands. The shift has sparked concerns regarding the erosion of maritime legal precedents and unity among ASEAN littoral nations.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Violent Clashes in Indonesia's Papua Region Leave 17 Dead",
-      "region": "Southeast Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Violent confrontations erupted between Indonesian security forces and demonstrators across the Papua region, leaving at least 17 people dead. The violence escalated following student-led rallies marking the historical anniversary of Papua's declaration of independence from Dutch rule. The deadly escalation highlights persistent separatist tensions and volatile civil unrest despite prolonged security operations.",
-      "source_urls": [
-        "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Ukraine Establishes Unified Long-Range Strike Command",
+      "title": "Ukraine Initiates Creation of Unified Command for Long-Range Strikes",
       "region": "Eastern Europe",
       "threat_level": "HIGH",
-      "synthesis": "The Ukrainian Armed Forces initiated steps to consolidate their deep-strike strike units under a single, centralized command structure. The reorganization aims to coordinate reconnaissance, targeting, and resource allocation across drone, cruise missile, and ballistic strike units from multiple military branches. This consolidation responds to the growing strategic reliance on deep bombardment against Russian logistical hubs and energy facilities.",
+      "synthesis": "Ukrainian defense authorities announced concrete steps to consolidate deep-strike operations under a single, unified command structure. The restructuring is designed to streamline coordination and operational efficiency between military intelligence, specialized drone forces, and conventional missile units as long-range bombardment defines the ongoing conflict. Centralizing targeting and battle damage assessments reflects Kyiv's pivot toward systematic campaign-level strikes against Russian logistical and energy nodes.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
       ]
     },
     {
-      "rank": 6,
-      "title": "Nvidia CEO Testifies Before US Senate Over China Technology Exposure",
+      "rank": 4,
+      "title": "U.S. Navy VCNO Retires as Successor Remains Stalled in Senate",
       "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Nvidia Chief Executive Jensen Huang was questioned for more than three hours by the U.S. Senate regarding the corporation's AI chip exports and business ties to China. Lawmakers pressed Huang on potential supply leaks to Chinese entities and national security compliance amidst tightening export restrictions. The high-profile hearing underscores mounting bipartisan pressure from Congress and the administration to enforce stringent barriers around sovereign artificial intelligence computing hardware.",
+      "threat_level": "MODERATE",
+      "synthesis": "Vice Chief of Naval Operations Admiral James Kilby retired after 44 years of naval service during a ceremony at Joint Base Myer-Henderson Hall. Vice Admiral Michael Wosje was designated to perform the duties of the sea service's second-highest office in an interim capacity. The transition occurs while the formal nomination of Vice Admiral Skillman remains stalled pending floor confirmation in the United States Senate.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/"
+        "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
+        "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Commercial Shipping Increasingly Adopts Iranian-Regulated Hormuz Transit Route",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Maritime intelligence data revealed that approximately 30 percent of commercial vessels navigating the Strait of Hormuz are complying with transit routes specified by the newly established Persian Gulf Strait Authority. Despite having no direct corporate links to Iran, global shipping firms are opting into the Iranian reporting and toll mechanism to avoid harassment or kinetic interdiction. The development highlights growing de facto normalization of Iranian regulatory control across the critical maritime choke point.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
+        "https://warontherocks.com/bridges-blockades-and-political-banishment/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Moscow Cites Fabricated Western Phone Call to Reject European Participation in Peace Talks",
+      "region": "Eastern Europe",
+      "threat_level": "ELEVATED",
+      "synthesis": "Russian officials cited an allegedly fabricated phone conversation between UK politician Andy Burnham and French President Emmanuel Macron to formally reject European involvement in prospective Ukraine peace negotiations. Independent intelligence and digital forensic analysts assessed the audio recording to be an artificial intelligence deepfake manufactured to sow division among Western partners. The maneuver illustrates the Kremlin's weaponization of synthetic media to justify diplomatic stonewalling and manipulate bilateral negotiating frameworks.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
       ]
     },
     {
       "rank": 7,
-      "title": "Taliban Dramatically Expands Jihadi Madrasa Infrastructure Across Afghanistan",
-      "region": "South Asia",
+      "title": "Israeli Forces Neutralize Six Gunmen in Southern Syria Buffer Zone Infiltration",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Reporting verified that the Taliban has quadrupled the number of religious educational centers across Afghanistan since August 2021, creating roughly 1,100 specialized jihadi madrasas. The institutions are designed to indoctrinate youths and feed military recruitment pipelines, with parallel networks maintained by Al-Qaeda. The institutional expansion entrenches ideological radicalization and creates long-term structural risks of transnational militant staging grounds.",
+      "synthesis": "The Israel Defense Forces engaged and killed six unidentified armed militants attempting to infiltrate across the southern Syria security zone border. The clash occurred in an unstable frontier sector where Damascus has struggled to assert security control over fragmented militant cells. Israeli military units have intensified surveillance and defensive posture in the sector following repeated cross-border reconnaissance and attack attempts.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php"
+        "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
       ]
     },
     {
       "rank": 8,
-      "title": "US and Philippines Conclude 5-Year Supply Chain and Infrastructure Agreement",
-      "region": "Indo-Pacific",
+      "title": "United States and Philippines Finalize Five-Year Strategic Infrastructure Pact",
+      "region": "Southeast Asia",
       "threat_level": "MODERATE",
-      "synthesis": "The United States and the Philippines signed the five-year Economic Prosperity and Resilience Strategic Objective Agreement. The pact focuses on securing critical national infrastructure and diversifying supply chains to insulate both nations from economic coercion. This agreement cements bilateral defense and economic alignment amid ongoing naval confrontations with China in the South China Sea.",
+      "synthesis": "The United States and the Philippines signed the Economic Prosperity and Resilience Strategic Objective Agreement, establishing a five-year framework to secure critical infrastructure and supply chains. The pact forms part of Washington's broader Indo-Pacific initiative to fortify allied logistical resilience and decrease vulnerability to Chinese economic coercion. Manila reaffirmed that the cooperation will prioritize telecommunications, port development, and regional cyber resilience.",
       "source_urls": [
         "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/"
       ]
     },
     {
       "rank": 9,
-      "title": "US Space Force and DIU Launch Project Hydra for Resilient Ground Architecture",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. Space Force and the Defense Innovation Unit unveiled Project Hydra to integrate previously fragmented military and commercial space ground systems. The project seeks to link disparate ground stations and antenna networks to ensure resilient, interoperable satellite telemetry and data downlinks. The initiative addresses known operational vulnerabilities in satellite command and control during contested space operations.",
+      "title": "Indonesian President Acknowledges Overlapping Maritime Claims With China",
+      "region": "Southeast Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "Indonesian President Prabowo Subianto stated publicly that Indonesia and China have overlapping maritime claims in the South China Sea, marking a notable shift from Jakarta's traditional non-claimant stance. Historically, Indonesia has maintained that its Exclusive Economic Zone surrounding the Natuna Islands remains sovereign and undisputed despite China's nine-dash line encroachments. Regional security analysts caution that this concession could weaken ASEAN's unified legal posture under the 1982 UNCLOS framework.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/"
+        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
       ]
     },
     {
       "rank": 10,
-      "title": "French Navy Stands Up First Specialized Maritime Drone Flotilla",
-      "region": "Europe",
-      "threat_level": "LOW",
-      "synthesis": "The French Navy formally transformed its mine countermeasures unit into the Flottille Atlantique de Drones Navals at Brest Naval Base. Announced by Adm. Christophe Cluzel, the unit is the French Navy's first dedicated operational naval drone command. The transition reflects accelerated military adoption of uncrewed surface and sub-surface platforms to mitigate littoral mine warfare threats.",
+      "title": "Nvidia CEO Grilled in Senate Hearing Over Strategic Semiconductor Ties to China",
+      "region": "North America",
+      "threat_level": "ELEVATED",
+      "synthesis": "Nvidia Chief Executive Officer Jensen Huang testified for over three hours before the U.S. Senate regarding high-performance artificial intelligence chip exports and supply chain exposure to China. Lawmakers scrutinized corporate workarounds to circumvent Commerce Department export curbs and raised national security concerns regarding dual-use technology flows. The contentious hearing underscores mounting bipartisan momentum to tighten semiconductor export licensing and investigate offshore data center distribution hubs.",
       "source_urls": [
-        "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
+        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
+        "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/"
       ]
     }
   ],
@@ -149,51 +152,6 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261204-067",
-      "created_at": "2026-12-04T01:57:14.462730+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-05",
-      "target_region": "United States",
-      "prediction": "The full U.S. Senate will not schedule a floor vote on the civilian Navy leadership nominations for Acting Secretary Hung Cao, Bill Toti, and Richard Breckenridge within the next 24 hours.",
-      "rationale": "Given that procedural Senate scheduling requires advance caucus notification and unanimous consent or cloture motions, immediate floor consideration on the day following committee clearance is practically impossible. Bureaucratic floor queues ensure that leadership confirmation votes will experience standard procedural delays.",
-      "metric": "Congress.gov or Reuters will confirm no floor vote occurred on these specific nominations by 2026-12-05.",
-      "confidence_score": 0.05,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261204-068",
-      "created_at": "2026-12-04T01:57:14.462730+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-05",
-      "target_region": "Ukraine",
-      "prediction": "The Ukrainian Ministry of Defense will issue no formal operational deployment orders or sub-unit command assignments for the newly announced unified long-range strike command within the next 24 hours.",
-      "rationale": "Given the immediate aftermath of structural military reforms and recent kinetic strikes on Kyiv, battle damage assessments and operational clearance protocols enforce mandatory administrative pauses. Inter-service staff integration requires multi-day planning cycles before specific subordinate unit transfers are made public.",
-      "metric": "Reuters or AP will confirm no public operational clearance or staff assignment orders for the long-range strike command by 2026-12-05.",
-      "confidence_score": 0.08,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261204-069",
-      "created_at": "2026-12-04T01:57:14.462730+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-05",
-      "target_region": "Germany / Russia",
-      "prediction": "The German Foreign Office will not issue a formal bilateral diplomatic expulsion order targeting Russian diplomatic personnel within 24 hours of the embassy strike.",
-      "rationale": "Given that formal state demarches, ministerial condemnations, and specific implementation briefings require 48-72 hours to clear institutional channels, rapid punitive expulsions will not materialize same-day. Diplomatic protocol mandates inter-agency legal review before retaliatory measures are enacted.",
-      "metric": "Reuters or Deutsche Welle will confirm no formal Russian diplomat expulsions were announced by Berlin by 2026-12-05.",
-      "confidence_score": 0.08,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
       "forecast_id": "FC-20261204-070",
       "created_at": "2026-12-04T01:57:14.462730+00:00",
       "horizon": "1-week",
@@ -237,12 +195,57 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261205-073",
+      "created_at": "2026-12-05T00:58:35.986501+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-06",
+      "target_region": "North America",
+      "prediction": "The United States Senate will not convene a floor roll-call vote or confirm Vice Admiral Skillman as Vice Chief of Naval Operations before 23:59 EST on December 6, 2026.",
+      "rationale": "Given that Admiral Kilby's retirement took effect on December 4 with Vice Admiral Wosje assuming interim administrative duties, rapid floor confirmation for nominee Vice Admiral Skillman is procedurally blocked because the Senate docket enforces standard committee filing notices and does not conduct routine military confirmation roll-call votes over the December 5–6 weekend. In accordance with statutory and legislative latency rules, uncalendared military nominations cannot clear procedural holds within 48 hours.",
+      "metric": "The official Congressional Record or Senate.gov floor action tracker will record zero roll-call confirmation votes on the nomination of Vice Adm. Skillman between 00:00 EST on December 5, 2026, and 23:59 EST on December 6, 2026.",
+      "confidence_score": 0.95,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261205-074",
+      "created_at": "2026-12-05T00:58:35.986501+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-06",
+      "target_region": "Eastern Europe",
+      "prediction": "Ukrainian President Volodymyr Zelenskyy will explicitly reference Ukrainian long-range strike capabilities, deep-strike command consolidation, or domestic missile production in an official evening video address released on December 5 or December 6, 2026.",
+      "rationale": "Given Ukraine's public announcement consolidating deep-strike assets under a unified military command alongside recent strikes on Kyiv, executive messaging will highlight strategic standoff capabilities because presidential addresses are systematically used to reinforce public deterrence and sustain operational morale. Leadership communication protocols maintain continuous daily evening broadcasts addressing strategic defense reorganizations across weekend cycles.",
+      "metric": "The official English transcript of the Presidential Address published on president.gov.ua for December 5 or December 6, 2026, will contain at least one of the terms 'long-range', 'deep strike', or 'missile'.",
+      "confidence_score": 0.65,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261205-075",
+      "created_at": "2026-12-05T00:58:35.986501+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-06",
+      "target_region": "East Asia",
+      "prediction": "The United States Department of Defense via the Defense Visual Information Distribution Service (DVIDS) will publish official imagery or video documenting Carrier Strike Group operations of the USS George Washington (CVN-73) in the South China Sea dated December 5 or December 6, 2026.",
+      "rationale": "Given the active operational deployment of the USS George Washington carrier strike group and its escorts in the South China Sea confirmed on December 4, U.S. 7th Fleet public affairs detachments will release visual documentation because combatant commands routinely maintain a public media presence to project deterrence in contested waters. Standard public affairs distribution workflows routinely clear and publish underway flight and maritime operations imagery within 24 to 48 hours.",
+      "metric": "DVIDS (dvidshub.net) will publish at least one official photograph or video dated December 5 or December 6, 2026, depicting USS George Washington (CVN-73) or embarked CVW-5 operations in the South China Sea.",
+      "confidence_score": 0.7,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 39.7,
-    "mean_brier_score": 0.2865,
-    "total_evaluated": 63,
+    "rolling_accuracy_pct": 37.9,
+    "mean_brier_score": 0.3128,
+    "total_evaluated": 66,
     "evaluation_window": "90 days"
   }
 }
