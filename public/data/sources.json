@@ -4,7 +4,7 @@
     "name": "War on the Rocks",
     "url": "https://warontherocks.com/feed/",
     "category": "Defense Analysis",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
     "article_count": 1
   },
@@ -13,7 +13,7 @@
     "name": "Defense One",
     "url": "https://www.defenseone.com/rss/",
     "category": "Defense Policy",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "ERROR",
     "article_count": 0
   },
@@ -22,7 +22,7 @@
     "name": "Institute for the Study of War",
     "url": "https://www.understandingwar.org/rss.xml",
     "category": "Conflict Analysis",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "ERROR",
     "article_count": 0
   },
@@ -31,25 +31,25 @@
     "name": "Foreign Policy",
     "url": "https://foreignpolicy.com/feed/",
     "category": "Geopolitics",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
-    "article_count": 7
+    "article_count": 5
   },
   {
     "id": "diplomat",
     "name": "The Diplomat",
     "url": "https://thediplomat.com/feed/",
     "category": "Asia-Pacific",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
-    "article_count": 10
+    "article_count": 1
   },
   {
     "id": "reuters",
     "name": "Reuters World News",
     "url": "https://www.reutersagency.com/feed/",
     "category": "World News",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "ERROR",
     "article_count": 0
   },
@@ -58,7 +58,7 @@
     "name": "Chatham House",
     "url": "https://www.chathamhouse.org/feed",
     "category": "Policy Research",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "ERROR",
     "article_count": 0
   },
@@ -67,7 +67,7 @@
     "name": "Long War Journal",
     "url": "https://www.longwarjournal.org/feed",
     "category": "Counterterrorism",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
     "article_count": 2
   },
@@ -76,25 +76,25 @@
     "name": "USNI News",
     "url": "https://news.usni.org/feed",
     "category": "Naval & Maritime",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
-    "article_count": 3
+    "article_count": 2
   },
   {
     "id": "breakdef",
     "name": "Breaking Defense",
     "url": "https://breakingdefense.com/feed/",
     "category": "Defense Industry",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
-    "article_count": 15
+    "article_count": 10
   },
   {
     "id": "csis",
     "name": "CSIS",
     "url": "https://www.csis.org/analysis/feed",
     "category": "Strategic Studies",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "ERROR",
     "article_count": 0
   },
@@ -103,7 +103,7 @@
     "name": "RUSI",
     "url": "https://www.rusi.org/rss.xml",
     "category": "Security Research",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "ERROR",
     "article_count": 0
   },
@@ -112,16 +112,16 @@
     "name": "The War Zone",
     "url": "https://www.twz.com/feed",
     "category": "Military Technology",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
-    "article_count": 8
+    "article_count": 6
   },
   {
     "id": "aljazeera",
     "name": "Al Jazeera English",
     "url": "https://www.aljazeera.com/xml/rss/all.xml",
     "category": "World News",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
     "article_count": 25
   },
@@ -130,8 +130,8 @@
     "name": "BBC World",
     "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "category": "World News",
-    "last_polled": "2026-12-06T12:46:42.498646+00:00",
+    "last_polled": "2026-12-06T18:37:23.727359+00:00",
     "status": "OK",
-    "article_count": 26
+    "article_count": 32
   }
 ]
