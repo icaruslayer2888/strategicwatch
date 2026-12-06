@@ -1,112 +1,113 @@
 {
-  "last_updated": "2026-12-06T06:54:24.077094+00:00",
+  "last_updated": "2026-12-06T12:46:42.498646+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "China Conducts Orbital Test of Space-Based Anti-Missile Interceptor",
-      "region": "East Asia / Space",
+      "title": "Iran Seizes US Sea Drone Following F-16 Incident in Strait of Hormuz",
+      "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "The United States confirmed that China recently conducted a test firing of a space-based interceptor launched from an orbital satellite platform. Adm. Sam Paparo, commander of U.S. Indo-Pacific Command, publicly condemned the brazen weaponization of orbital space, noting the serious implications for strategic missile defense architectures. The test demonstrates Beijing's advancing counter-space and orbital interception capabilities designed to target ballistic and hypersonic trajectories above the atmosphere. Pentagon analysts continue to assess telemetry and performance data to determine whether the interceptor successfully destroyed its intended test target.",
+      "synthesis": "Following the crash of a U.S. F-16 fighter jet over the Strait of Hormuz where the pilot was rescued by an uncrewed surface vessel, Iranian forces successfully intercepted and seized the U.S. sea drone. The incident compounds ongoing friction over maritime security in the Persian Gulf, where roughly a third of commercial traffic navigates Iran's mandated routing system. Tehran has leveraged local smuggling networks and cove speedboats near Oman's Khasab to mask kinetic actions against shipping.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-        "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-        "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
+        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
+        "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "U.S. Air Force F-16 Crashes in Strait of Hormuz Amid Heightened Conflict with Iran",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "A U.S. Air Force F-16 fighter jet crashed in the Strait of Hormuz during operational patrols as military friction with Iranian forces intensified. The pilot safely ejected into contested waters and was successfully recovered by an autonomous uncrewed surface vessel operated by U.S. forces. The incident coincides with increased cross-strait skirmishes, drone engagements, and Iranian strikes against logistical infrastructure in Bahrain and Kuwait. U.S. Central Command is conducting an investigation into whether mechanical failure or hostile fire caused the downing.",
-      "source_urls": [
-        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-        "https://warontherocks.com/bridges-blockades-and-political-banishment/"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "North Korea Finalizes Construction of Its First Nuclear-Powered Submarine",
+      "title": "Pentagon Confirms Chinese Test of Orbital Space-Based Missile Interceptor",
       "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "South Korean military intelligence revealed that North Korea's first nuclear-powered submarine has entered the final phase of construction at the Sinpo shipyard. Intelligence assessments indicate Pyongyang made accelerated engineering strides with probable technological assistance from the Russian Federation following bilateral military cooperation agreements. The disclosure followed Kim Jong Un's high-profile state visit to Beijing, underscoring growing diplomatic and military confidence across the regime. Once launched, the submarine will significantly expand the Korean People's Navy's sea-based nuclear second-strike survivability.",
+      "threat_level": "CRITICAL",
+      "synthesis": "U.S. Indo-Pacific Command leadership and Pentagon spokespersons confirmed that China recently executed a test of a space-based anti-missile interceptor fired from an orbiting satellite. U.S. officials expressed alarm over the brazen weaponization of space. The event coincides with the public revelation of a novel, highly modular Chinese trimaran uncrewed arsenal ship designed for containerized weapons payloads.",
       "source_urls": [
-        "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-        "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Israeli Airstrike Kills Senior Hamas Commander Nafez Sabih in Gaza City",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "The Israel Defense Forces conducted a targeted precision strike against a residential building in Gaza City, killing senior Hamas commander Nafez Sabih. Medical officials at al-Shifa Hospital confirmed that at least four people were killed and several others wounded in the bombardment. The IDF identified Sabih as a pivotal operational planner responsible for directing ongoing insurgent attacks and re-establishing defensive cells in northern Gaza. The strike reflects an intensifying Israeli operational campaign to eliminate reconstituted mid-level and senior militant leadership across the strip.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Commercial Shipping Cedes De Facto Navigational Control to Iran in Strait of Hormuz",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Maritime intelligence data released by Lloyd's List revealed that nearly 30 percent of vessels navigating the Strait of Hormuz now comply with routing established by Iran's Persian Gulf Strait Authority despite having no Iranian commercial ties. Tehran has successfully imposed operational check-in procedures, effectively creating a sovereign toll and clearance corridor along the critical chokepoint. The compliance rate demonstrates commercial shipping firms' reluctance to risk interception by the Islamic Revolutionary Guard Corps Navy amid surging regional hostility. This institutionalization of Iranian maritime control poses a mounting operational challenge to U.S.-led maritime freedom-of-navigation missions.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-        "https://warontherocks.com/bridges-blockades-and-political-banishment/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "China Unveils Stealth Modular Drone Trimaran Arsenal Ship in Shanghai",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Satellite and shipyard imagery confirmed that China has constructed an uncrewed, low-observable trimaran arsenal ship at a major shipyard in Shanghai. The vessel's hull architecture is purpose-built to maximize payload capacity for modular, containerized anti-ship cruise missiles, air defense interceptors, and reconnaissance sensors. Defense analysts evaluate that this platform is engineered for distributed maritime operations in contested littoral waters surrounding Taiwan and the First Island Chain. The emergence of the trimaran highlights the People's Liberation Army Navy's aggressive integration of massed, attritable autonomous combat systems.",
-      "source_urls": [
+        "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+        "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
         "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
       ]
     },
     {
-      "rank": 7,
-      "title": "Russia Employs Fabricated Macron-Burnham Audio to Exclude Europe from Peace Talks",
-      "region": "Eastern Europe",
-      "threat_level": "ELEVATED",
-      "synthesis": "Russian officials and state intelligence apparatuses cited a fabricated phone recording between French President Emmanuel Macron and UK political figure Andy Burnham to formally reject European mediation in Ukraine peace talks. Western intelligence and digital forensics experts determined the audio was an AI-generated deepfake crafted to manufacture European diplomatic duplicity. Moscow leveraged the synthetic recording to assert that European capitals are untrustworthy negotiating partners, demanding direct bilateral channels with Washington instead. The incident marks an aggressive expansion of state-sponsored synthetic information warfare aimed at fragmenting transatlantic diplomatic unity.",
+      "rank": 3,
+      "title": "Defense Budget Clash: Trump Administration Pushes $1.5T Ask Amid Congressional Pushback",
+      "region": "North America",
+      "threat_level": "HIGH",
+      "synthesis": "At the Reagan National Defense Forum, OMB Director Russell Vought and Defense Secretary nominee Pete Hegseth defended a $1.5 trillion defense budget request as an absolute necessity to prevent industrial stagnation and support key submarine and munitions manufacturing lines. Congressional appropriators, including House Defense Appropriations Chairman Ken Calvert, warned that Republicans will need to pursue a piecemeal approach because Democrats view the massive funding increase as unrealistic.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
+        "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
+        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+        "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Russia Fabricates Phone Call to Exclude European Nations from Ukraine Peace Talks",
+      "region": "Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Intelligence and foreign policy experts revealed that a purported phone conversation between Western officials and French President Emmanuel Macron was entirely fabricated by Russia. Moscow utilized the fake dialogue as a pretext to systematically exclude European powers from participating in prospective Ukraine peace negotiations.",
       "source_urls": [
         "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
       ]
     },
     {
-      "rank": 8,
-      "title": "Israeli Forces Kill Six Armed Militants in Infiltration Attempt in Southern Syria",
+      "rank": 5,
+      "title": "Israeli Forces Eliminate Gunmen in Southern Syria Infiltration Attempt",
       "region": "Middle East",
       "threat_level": "ELEVATED",
-      "synthesis": "The Israeli military engaged and eliminated six unidentified armed gunmen attempting to cross into its designated security buffer zone in southern Syria. Military officials reported the encounter occurred in a sector where Iranian-aligned proxy cells and Sunni jihadist remnants continue to exploit Syrian governmental security vacuums. The infiltration attempt triggered localized artillery and air sweeps along the Golan frontier to verify whether additional hostile elements breached the line. The skirmish underscores persistent instability along Israel's northern theater as regional actors probe border defenses.",
+      "synthesis": "The Israel Defense Forces reported the killing of six unidentified gunmen near the security buffer zone in southern Syria during an apparent cross-border infiltration attempt. The incident highlights persistent security vacuums and active terrorist networks operating in southern Syrian territories where Damascus struggles to enforce institutional control.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
       ]
     },
     {
-      "rank": 9,
-      "title": "Pentagon and OMB Leadership Demand $1.5 Trillion Defense Budget at Reagan Forum",
-      "region": "North America",
+      "rank": 6,
+      "title": "Taliban Dramatically Expands Jihadi Madrasa Networks Across Afghanistan",
+      "region": "South Asia",
       "threat_level": "ELEVATED",
-      "synthesis": "At the Reagan National Defense Forum in California, Defense Secretary Pete Hegseth and OMB Director Russell Vought framed an unprecedented $1.5 trillion defense budget request as an absolute national security requirement. Defense leadership warned that current funding levels are insufficient to expand critical munitions lines, sustain submarine hull construction, and deter simultaneous peer aggression from China and Russia. Key congressional defense authorizers and appropriations leaders cautioned that statutory caps and bipartisan resistance make an unfragmented $1.5 trillion baseline unviable, setting up an intense legislative spending standoff.",
+      "synthesis": "Reports indicate the Taliban has more than quadrupled religious educational infrastructure across Afghanistan since August 2021, establishing roughly 1,100 ideological madrasas. These institutions function as primary indoctrination centers and recruitment pipelines for the regime, alongside parallel networks maintained by Al Qaeda.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-        "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
-        "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
-        "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/"
+        "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "U.S. Navy Leadership Transition: Adm. Kilby Retires as VCNO Amid Pending Senate Nominations",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "Vice Chief of Naval Operations Adm. James Kilby formally retired after 44 years of service during a ceremony at Joint Base Myer-Henderson Hall. Vice Adm. Michael Wosje stepped in to handle Vice Chief duties in an interim capacity while the nomination of Rear Adm. Ralph Skillman awaits confirmation in the U.S. Senate.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
+        "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Ecuadorian Local Election Results Deliver Sharp Rebuke to President Noboa",
+      "region": "Latin America",
+      "threat_level": "MODERATE",
+      "synthesis": "Voters in Ecuador delivered a significant political rebuke to President Daniel Noboa in recent municipal and local elections. The electoral setback underscores domestic public fatigue and backlash against his administration's hardline security alignment and joint maritime security operations with Washington.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/ecuador-elections-noboa-trump-us-security-boat-strikes/"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Air Force and DIU Select Seven Vendors for Mass-Market Attritable Aircraft Program",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "The Department of the Air Force and the Defense Innovation Unit selected seven defense tech contenders to advance in the Mass-Market Attritable (MMA) program. The initiative aims to develop low-cost uncrewed systems capable of replacing aging platforms like the MQ-9 Reaper.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
       ]
     },
     {
       "rank": 10,
-      "title": "Pro-Maduro Collectives Attack Venezuelan Opposition Leader Machado's Convoy",
-      "region": "Latin America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Violent pro-government armed civilian groups (colectivos) ambushed the vehicular convoy of Venezuelan opposition leader María Corina Machado during her 'Pilgrimage of Hope' toward a religious shrine. Attackers hurled projectiles and attempted to block the route, causing damage to security escorts and vehicles while state security forces stood by. The attack represents an escalatory suppression tactic by the Maduro regime as the opposition seeks to rally domestic and international pressure following contested electoral processes. Machado's campaign reiterated that political mobilization will persist despite escalating intimidation and threats to personal security.",
+      "title": "Lebanese President Aoun Urges Calm Amid Open-Ended Protests Called by Hezbollah",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Lebanese President Aoun publicly appealed for public restraint following days of intense pro-Hezbollah demonstrations. The unrest was triggered after Hezbollah leadership called for open-ended street mobilizations, raising domestic sectarian tensions across the country.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226"
+        "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
       ]
     }
   ],
