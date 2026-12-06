@@ -1,111 +1,111 @@
 {
-  "last_updated": "2026-12-05T18:40:46.389163+00:00",
+  "last_updated": "2026-12-06T00:45:25.168870+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "China Conducts Orbital Test of Satellite-Launched Anti-Missile Interceptor",
-      "region": "East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "The Pentagon confirmed that China conducted an exoatmospheric weapons test involving a space-based interceptor launched directly from an orbiting satellite. The test highlights the accelerating weaponization of orbital platforms and offensive counter-space capabilities by the People's Liberation Army. Western intelligence analysts assess the maneuver demonstrates nascent space-to-space interception architecture designed to neutralize ballistic or orbital threats. The event significantly escalates bilateral strategic competition between Washington and Beijing in the exoatmospheric defense domain.",
+      "title": "Five Oil Tankers Catch Fire in Strait of Hormuz",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) naval forces announced that five oil tankers caught fire in the Strait of Hormuz, claiming the vessels were transporting crude oil illicitly via unauthorized routes. This incident highlights severe friction and kinetic risks in the critical maritime choke point amid ongoing U.S.-Iran tensions. Lloyd's List Intelligence noted that roughly 30 percent of ships utilizing the Iranian-specified routing system are not Iranian-linked, reflecting commercial compliance under high-threat conditions.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-        "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
+        "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran"
       ]
     },
     {
       "rank": 2,
-      "title": "US F-16 Crashes in Strait of Hormuz as Maritime Standoff with Iran Escalates",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "An American F-16 fighter jet crashed in the Strait of Hormuz during operational sorties, prompting an immediate search and rescue operation where the pilot was recovered via an uncrewed surface vessel. The loss occurs alongside intensified skirmishes and harassment by Iranian forces against regional shipping and naval assets. Lloyd's List Intelligence reported that nearly a third of commercial ships transiting the strait have begun complying with Iran's unilateral maritime routing directives under the Persian Gulf Strait Authority. The operational tempo reflects acute friction as US sanctions pressure mounts and Tehran expands asymmetric littoral interdictions.",
+      "title": "China Tests Space-Based Orbital Missile Interceptor",
+      "region": "Asia-Pacific",
+      "threat_level": "CRITICAL",
+      "synthesis": "U.S. Indo-Pacific Command leadership and Pentagon spokespersons confirmed that China recently conducted a flight test of a space-based anti-missile interceptor launched from a satellite. Admiral Sam Paparo expressed strong concern regarding Beijing's brazenness in weaponizing orbital architecture. Analysts warn this milestone accelerates the militarization of space and challenges established strategic stability frameworks.",
       "source_urls": [
-        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-        "https://warontherocks.com/bridges-blockades-and-political-banishment/"
+        "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+        "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
       ]
     },
     {
       "rank": 3,
-      "title": "North Korea Enters Final Construction Stages of First Nuclear-Powered Submarine",
-      "region": "East Asia",
+      "title": "Pentagon Budget Clash Intensifies as OMB Chief Pushes $1.5T Ask",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "South Korean intelligence reported that North Korea has entered the final construction phase of its first nuclear-powered submarine at the Sinpo South Shipyard. The development follows substantial technical assistance suspected to have originated from Moscow in exchange for North Korean conventional munitions and personnel deployments. The disclosure coincides with Kim Jong Un concluding a high-profile state visit to Beijing intended to reinforce Pyongyang's diplomatic posture. Fielding an operational nuclear-powered hull would dramatically improve the survivability and endurance of North Korea's sea-based nuclear strike leg.",
+      "synthesis": "OMB Director Russell Vought and defense officials, including Pete Hegseth, defended a proposed $1.5 trillion defense budget as an absolute requirement for expanding production lines and submarine hull capacity. Congressional Democrats immediately signaled that the massive funding target is unrealistic given broader fiscal constraints. The standoff sets the stage for severe legislative battles over future defense authorizations and appropriations.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+        "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "North Korea's First Nuclear Submarine Nears Completion",
+      "region": "Asia-Pacific",
+      "threat_level": "HIGH",
+      "synthesis": "South Korean intelligence assessments revealed that North Korea's first nuclear-powered submarine has entered the final stages of construction. While building the hull represents a major industrial accomplishment, defense analysts question Pyongyang's current capacity to field a truly survivable and credible nuclear sea-based deterrent. The development aligns with high regional confidence following Kim Jong Un's recent state visit to China.",
       "source_urls": [
         "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
         "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/"
       ]
     },
     {
-      "rank": 4,
-      "title": "Russian Strike Damages German Embassy in Kyiv Amid Peace Process Obstruction",
-      "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "A coordinated Russian missile and drone assault targeting infrastructure in central Kyiv inflicted structural damage on the German embassy complex. European diplomats condemned the strike during an ongoing regional security conference, warning Moscow of severe diplomatic repercussions. Concurrently, Russian officials cited a fabricated telephone exchange between European leaders to justify rejecting European Union participation in potential peace negotiations. The dual actions highlight the Kremlin's hardening diplomatic obstructionism and willingness to risk direct damage to NATO member diplomatic installations.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
-        "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-      ]
-    },
-    {
       "rank": 5,
-      "title": "Ukraine Consolidates Deep-Strike Capabilities Under Unified Command Structure",
-      "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "The Ukrainian General Staff announced formal measures to centralize all long-range strike operations under a newly created unified command. The structural overhaul merges drone strike wings, long-range missile artillery, and special operations reconnaissance units into a single operational targeting cell. The consolidation is intended to streamline multi-domain synchronization and accelerate target cycle generation across Russian territory. Ukrainian military leadership stated the reform addresses coordination bottlenecks as strategic bombardment increasingly shapes the operational balance.",
+      "title": "F-16 Pilot Rescued in Strait of Hormuz Skirmish",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "A U.S. Air Force F-16 pilot was successfully rescued by an uncrewed drone boat after an aircraft crash occurred in the Strait of Hormuz. The mishap took place against the backdrop of rising tactical skirmishes between U.S. and Iranian forces in the vital waterway. The incident emphasizes the heavy operational tempo and reliance on autonomous recovery systems in contested littoral zones.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
+        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
       ]
     },
     {
       "rank": 6,
-      "title": "Indonesian President Acknowledges Overlapping Maritime Claims with China",
-      "region": "Indo-Pacific",
+      "title": "Prabowo Acknowledges Overlapping Claims in South China Sea",
+      "region": "Asia-Pacific",
       "threat_level": "ELEVATED",
-      "synthesis": "Indonesian President Prabowo Subianto publicly stated that Indonesia and China have overlapping maritime jurisdictional claims in the South China Sea. The statement departs from Jakarta's long-standing legal posture maintaining that Indonesia is a non-claimant state whose exclusive economic zone around the Natuna Islands simply intersects China's illegal ten-dash line. Regional defense analysts express concern that the shift concedes legitimacy to Beijing's expansive maritime boundaries. The diplomatic recalibration complicates ASEAN maritime solidarity in countering Chinese coast guard encroachments.",
+      "synthesis": "Indonesian President Prabowo Subianto publicly stated that China and Indonesia have 'overlapping claims' in the South China Sea. The remarks mark a notable rhetorical and policy shift in Jakarta's traditional positioning as a non-claimant state in maritime disputes. Meanwhile, the USS George Washington carrier strike group maintained operational presence across the region.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
+        "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/",
+        "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026"
       ]
     },
     {
       "rank": 7,
-      "title": "Israeli Military Neutralizes Armed Infiltration Unit in Southern Syria",
-      "region": "Middle East",
-      "threat_level": "ELEVATED",
-      "synthesis": "The Israel Defense Forces engaged and killed six unidentified armed militants attempting to infiltrate across the demarcation perimeter in southern Syria. The clash took place adjacent to the Israeli-controlled security zone where Iranian proxy networks and local militant cells remain active. The Damascus government has faced severe constraints in stabilizing the southern governorates and disarming non-state actors. The incident underscores fragile frontier dynamics and raises the potential for tactical escalation across the Syrian-Israeli border corridor.",
+      "title": "Russia Fabricates Phone Call to Exclude Europe from Peace Talks",
+      "region": "Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Western intelligence and foreign policy experts revealed that Russia cited a likely fabricated telephone conversation between officials Burnham and Macron to justify excluding European powers from Ukraine peace negotiations. The diplomatic maneuver aims to drive wedges between transatlantic allies and shape bilateral settlement frameworks favorable to Moscow. Concurrently, Lockheed Martin executives announced efforts to partner with European defense firms on ground-launched JASSM variants.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
+        "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/",
+        "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/"
       ]
     },
     {
       "rank": 8,
-      "title": "United States and Philippines Sign Five-Year Strategic Infrastructure Pact",
-      "region": "Indo-Pacific",
-      "threat_level": "ELEVATED",
-      "synthesis": "Washington and Manila signed the five-year Economic Prosperity and Resilience Strategic Objective Agreement to bolster Philippine critical infrastructure and logistical security. The bilateral pact focuses on developing resilient supply chain corridors, enhancing telecommunications security, and expanding port modernization. The initiative is a cornerstone of the broader US regional strategy to de-risk key industrial supply nodes from Chinese influence. The signing formalizes deeper operational and economic integration between the treaty allies amidst sustained maritime tensions.",
+      "title": "Ecuadorian Voters Rebuke President Noboa in Local Elections",
+      "region": "Latin America",
+      "threat_level": "MODERATE",
+      "synthesis": "Ecuadorian voters delivered a clear rebuke to President Daniel Noboa in nationwide local elections. The electoral setback highlights growing domestic discontent with his administration's economic policies and security strategies, which have closely aligned with Washington's counter-narcotics and security frameworks.",
       "source_urls": [
-        "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/"
+        "https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/"
       ]
     },
     {
       "rank": 9,
-      "title": "Nvidia CEO Testifies Before US Senate Over China Semiconductor Exposure",
+      "title": "VCNO Adm. James Kilby Retires; Interim Leadership Appointed",
       "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Nvidia Chief Executive Jensen Huang underwent more than three hours of sharp bipartisan questioning during a United States Senate committee hearing regarding high-end microchip sales and foreign supply chains. Lawmakers scrutinized the company's compliance with export control parameters and potential diversion pathways of advanced AI accelerator chips into China. The hearing reflected growing congressional resolve to restrict dual-use computational technologies critical to PLA modernization. The proceedings signal likely tightening of export licensing mechanisms for commercial frontier AI hardware.",
+      "threat_level": "MODERATE",
+      "synthesis": "Admiral James Kilby retired after 44 years of naval service, vacating his position as Vice Chief of Naval Operations during a ceremony at Joint Base Myer-Henderson Hall. Vice Admiral Michael Wosje will assume interim duties while the Senate considers the pending nomination of Admiral Skillman to fill the permanent vacancy.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
-        "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/"
+        "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
+        "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/"
       ]
     },
     {
       "rank": 10,
-      "title": "US Navy Vice Chief Retires Amid Unresolved Senate Confirmation Stalled Docket",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "Vice Chief of Naval Operations Admiral James Kilby retired after 44 years of naval service during a formal ceremony in Arlington, Virginia. With the Senate yet to confirm designated nominee Vice Admiral Skillman, Vice Admiral Michael Wosje has been designated to assume VCNO responsibilities in an interim capacity. The vacancy at the second-highest operational billet occurs during complex fleet force structure evaluations following the cancellation of the Constellation-class frigate. The leadership transition leaves key programmatic and operational oversight functions under temporary stewardship during critical budget cycles.",
+      "title": "Israeli Forces Eliminate Six Gunmen in Southern Syria",
+      "region": "Middle East",
+      "threat_level": "ELEVATED",
+      "synthesis": "The Israel Defense Forces reported that troops killed six unidentified gunmen during a suspected infiltration attempt near the security zone in southern Syria. The engagement underscores ongoing security vacuums and active militant networks in regions where Damascus struggles to assert territorial control.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
-        "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity"
+        "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
       ]
     }
   ],
@@ -201,45 +201,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261205-073",
-      "created_at": "2026-12-05T00:58:35.986501+00:00",
+      "forecast_id": "FC-20261206-076",
+      "created_at": "2026-12-06T00:45:25.168870+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-06",
+      "evaluation_date": "2026-12-07",
+      "target_region": "Middle East",
+      "prediction": "The Iranian Ministry of Foreign Affairs will issue a formal diplomatic protest statement condemning U.S. naval operations in the Strait of Hormuz following recent tanker fires.",
+      "rationale": "Given the recent tanker fires and mutual kinetic friction in the Strait of Hormuz, an official diplomatic demarche is expected because Tehran routinely leverages state rhetoric to counter U.S. maritime pressure.",
+      "metric": "Reuters or AP will publish an article confirming an official Iranian MFA protest statement regarding Strait of Hormuz operations by 2026-12-07.",
+      "confidence_score": 0.1,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261206-077",
+      "created_at": "2026-12-06T00:45:25.168870+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-07",
       "target_region": "North America",
-      "prediction": "The United States Senate will not convene a floor roll-call vote or confirm Vice Admiral Skillman as Vice Chief of Naval Operations before 23:59 EST on December 6, 2026.",
-      "rationale": "Given that Admiral Kilby's retirement took effect on December 4 with Vice Admiral Wosje assuming interim administrative duties, rapid floor confirmation for nominee Vice Admiral Skillman is procedurally blocked because the Senate docket enforces standard committee filing notices and does not conduct routine military confirmation roll-call votes over the December 5–6 weekend. In accordance with statutory and legislative latency rules, uncalendared military nominations cannot clear procedural holds within 48 hours.",
-      "metric": "The official Congressional Record or Senate.gov floor action tracker will record zero roll-call confirmation votes on the nomination of Vice Adm. Skillman between 00:00 EST on December 5, 2026, and 23:59 EST on December 6, 2026.",
-      "confidence_score": 0.95,
+      "prediction": "The Department of Defense will publish an updated operational safety advisory for commercial shipping operating in the Persian Gulf and Gulf of Oman.",
+      "rationale": "Given the active tanker fires and the recent F-16 rescue incident in the Strait of Hormuz, an updated maritime warning is expected because CENTCOM frequently issues navigational cautions following acute theater escalations.",
+      "metric": "USNI News or Breaking Defense will report the release of a new CENTCOM or MARAD advisory for the Persian Gulf by 2026-12-07.",
+      "confidence_score": 0.12,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261205-074",
-      "created_at": "2026-12-05T00:58:35.986501+00:00",
+      "forecast_id": "FC-20261206-078",
+      "created_at": "2026-12-06T00:45:25.168870+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-06",
-      "target_region": "Eastern Europe",
-      "prediction": "Ukrainian President Volodymyr Zelenskyy will explicitly reference Ukrainian long-range strike capabilities, deep-strike command consolidation, or domestic missile production in an official evening video address released on December 5 or December 6, 2026.",
-      "rationale": "Given Ukraine's public announcement consolidating deep-strike assets under a unified military command alongside recent strikes on Kyiv, executive messaging will highlight strategic standoff capabilities because presidential addresses are systematically used to reinforce public deterrence and sustain operational morale. Leadership communication protocols maintain continuous daily evening broadcasts addressing strategic defense reorganizations across weekend cycles.",
-      "metric": "The official English transcript of the Presidential Address published on president.gov.ua for December 5 or December 6, 2026, will contain at least one of the terms 'long-range', 'deep strike', or 'missile'.",
-      "confidence_score": 0.65,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261205-075",
-      "created_at": "2026-12-05T00:58:35.986501+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-06",
-      "target_region": "East Asia",
-      "prediction": "The United States Department of Defense via the Defense Visual Information Distribution Service (DVIDS) will publish official imagery or video documenting Carrier Strike Group operations of the USS George Washington (CVN-73) in the South China Sea dated December 5 or December 6, 2026.",
-      "rationale": "Given the active operational deployment of the USS George Washington carrier strike group and its escorts in the South China Sea confirmed on December 4, U.S. 7th Fleet public affairs detachments will release visual documentation because combatant commands routinely maintain a public media presence to project deterrence in contested waters. Standard public affairs distribution workflows routinely clear and publish underway flight and maritime operations imagery within 24 to 48 hours.",
-      "metric": "DVIDS (dvidshub.net) will publish at least one official photograph or video dated December 5 or December 6, 2026, depicting USS George Washington (CVN-73) or embarked CVW-5 operations in the South China Sea.",
-      "confidence_score": 0.7,
+      "evaluation_date": "2026-12-07",
+      "target_region": "Asia-Pacific",
+      "prediction": "The Japanese Ministry of Defense will release a formal monitoring report regarding Chinese naval movements near Miyako Strait following recent trimaran developments.",
+      "rationale": "Given the recent unveiling of China's advanced uncrewed trimaran and orbital interceptor tests, Japanese maritime surveillance units are expected to release tracking updates because Tokyo routinely logs PLA naval technological milestones near its southwestern islands.",
+      "metric": "The Japan Times or Reuters will publish a report citing a Japanese MoD release on Chinese naval tracking by 2026-12-07.",
+      "confidence_score": 0.14,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -247,9 +247,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 37.9,
-    "mean_brier_score": 0.3128,
-    "total_evaluated": 66,
+    "rolling_accuracy_pct": 37.7,
+    "mean_brier_score": 0.3124,
+    "total_evaluated": 69,
     "evaluation_window": "90 days"
   }
 }

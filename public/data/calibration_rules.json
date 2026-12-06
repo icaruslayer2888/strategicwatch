@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T18:40:46.389163+00:00",
-  "rolling_brier_score": 0.3128,
-  "accuracy_percentage": 37.9,
-  "total_evaluated": 66,
+  "last_updated": "2026-12-06T00:45:25.168870+00:00",
+  "rolling_brier_score": 0.3124,
+  "accuracy_percentage": 37.7,
+  "total_evaluated": 69,
   "rules": [
     {
       "rule_id": "R-001",
@@ -14,15 +14,15 @@
     {
       "rule_id": "R-002",
       "category": "Diplomatic Reaction & Punitive Expulsion Latency",
-      "rule": "Formal state demarches, ministerial condemnations, and retaliatory diplomatic expulsions (even following direct strikes on diplomatic premises) require 48-72 hours to clear institutional channels. Do not forecast emergency expulsions or implementation briefings within <=24 hours; cap occurrence confidence at <=0.10.",
+      "rule": "Formal state demarches, ministerial condemnations, and retaliatory diplomatic expulsions require 48-72 hours to clear institutional channels. Do not forecast emergency expulsions or implementation briefings within <=24 hours; cap occurrence confidence at <=0.10.",
       "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, and FC-20261204-069.",
       "active": true
     },
     {
       "rule_id": "R-003",
       "category": "Legislative Scheduling, Statutory, and Regulatory Docket Latency",
-      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or uncalendared legislative floor votes (including civilian defense nominee confirmations) within 24-48 hours. Senate floor scheduling and procedural publication gates make short-term realization near zero; cap occurrence confidence at <=0.05.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, and FC-20261204-067.",
+      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or uncalendared legislative floor votes (including defense nominee confirmations), particularly across weekend recesses, within 24-48 hours. Procedural calendars make short-term realization near zero; cap occurrence confidence at <=0.05.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, and FC-20261205-073.",
       "active": true
     },
     {
@@ -35,7 +35,7 @@
     {
       "rule_id": "R-005",
       "category": "Resolution Polarity and Directional Alignment",
-      "rule": "Verify question resolution polarity before assigning probabilities. When forecasting that an action will NOT occur (e.g., no floor votes, no deployment orders, no expulsions) on a contract where inaction resolves to 1 (YES), assign confidence >=0.92; do not assign low confidence (<=0.08) representing the probability of the underlying event, which causes severe Brier penalties.",
+      "rule": "Verify question resolution polarity before assigning probabilities. When forecasting that an action will NOT occur on a contract where inaction resolves to 1 (YES), assign confidence >=0.92; do not assign low confidence (<=0.08) representing the probability of the underlying event.",
       "learned_from": "FC-20261204-067, FC-20261204-068, and FC-20261204-069.",
       "active": true
     },
@@ -49,8 +49,15 @@
     {
       "rule_id": "R-007",
       "category": "Multilateral & Administrative Convening Latency",
-      "rule": "Do not forecast emergency multilateral sessions, specialized committee panels (e.g., EU Trade Policy Committees), or unscheduled utility curtailment notices within 1-week or 24-hour windows without explicit preliminary dockets. Intergovernmental quorum and procedural notice standards prevent rapid convening; cap confidence at <=0.50 for 1-week horizons and <=0.10 for 1-day horizons.",
+      "rule": "Do not forecast emergency multilateral sessions, specialized committee panels, or unscheduled utility curtailment notices within 1-week or 24-hour windows without explicit preliminary dockets. Intergovernmental quorum and procedural notice standards prevent rapid convening; cap confidence at <=0.50 for 1-week horizons and <=0.10 for 1-day horizons.",
       "learned_from": "FC-20261127-047, FC-20261129-053, FC-20261129-054, and FC-20261201-059.",
+      "active": true
+    },
+    {
+      "rule_id": "R-008",
+      "category": "Official Public Affairs & Executive Rhetoric Publication Latency",
+      "rule": "Do not assume confirmed theater presence or ongoing operations will yield specific public affairs multimedia releases (e.g., DVIDS imagery) or that head-of-state addresses will feature specific thematic criteria within 24-48 hours. Operational security holds, editorial review cycles, and discretionary political agendas suppress publication velocity; cap occurrence confidence at <=0.25 on <=48h horizons.",
+      "learned_from": "FC-20261205-074 and FC-20261205-075.",
       "active": true
     }
   ]
