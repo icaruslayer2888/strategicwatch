@@ -1,114 +1,114 @@
 {
-  "last_updated": "2026-12-06T18:37:23.727359+00:00",
+  "last_updated": "2026-12-07T00:45:47.281649+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US F-16 Crashes in Strait of Hormuz amid Escalating Clashes with Iran",
+      "title": "US Military Downed Own F-16 Over Strait of Hormuz in Friendly Fire Incident",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "A United States Air Force F-16 fighter jet crashed in the Strait of Hormuz during operational patrols amid sharply escalating military friction between US forces and Iran. The downed pilot was successfully recovered from the water using an uncrewed surface vessel in an operational combat search-and-rescue deployment. Iranian officials initially claimed credit for shooting down the aircraft before alleging US friendly fire, while the Pentagon confirmed an active investigation into the incident.",
+      "synthesis": "The US military confirmed that a US Air Force F-16 fighter jet operating near the Strait of Hormuz was downed due to 'incorrect targeting' by another US aircraft. The pilot ejected successfully and was rescued by an uncrewed surface vessel (drone boat) amidst heightened US-Iran maritime friction. The Pentagon and regional commands are conducting inquiries into the friendly fire engagement as skirmishes in the strategic waterway continue.",
       "source_urls": [
-        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-        "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire"
+        "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
       ]
     },
     {
       "rank": 2,
-      "title": "China Conducts Orbital Anti-Missile Space Interceptor Test",
-      "region": "East Asia",
+      "title": "Gadi Eisenkot Announces Coalition Agreement to Form New Israeli Government, Unseating Netanyahu",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The People's Republic of China carried out a space-based missile interceptor test launched directly from an orbital satellite, according to Pentagon and US Indo-Pacific Command assessments. Commander of US Indo-Pacific Command Adm. Sam Paparo expressed alarm over Beijing's brazen operationalization of weapons deployed from space. While the interceptor's target engagement outcome remains under assessment, Western defense analysts characterize the test as a major milestone in space warfare capabilities.",
+      "synthesis": "Israeli centrist Yashar party leader Gadi Eisenkot announced the formation of a new emergency government coalition, aiming to replace longtime Prime Minister Benjamin Netanyahu. Eisenkot presented the framework to the public and invited Likud to participate ahead of a formal confidence vote in the Knesset. If ratified, the coalition marks a historic transition in Israeli wartime leadership.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-        "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
-        "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
+        "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "North Korea Reaches Final Stages of Constructing First Nuclear-Powered Submarine",
-      "region": "East Asia",
+      "title": "Houthi Drone Strikes High-Rise Tower in Central Riyadh",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "South Korean intelligence assessments revealed that North Korea is in the final assembly stage of constructing its first nuclear-powered ballistic missile submarine. The development follows a high-profile state visit by Kim Jong Un to Beijing, highlighting Pyongyang's surging geopolitical confidence and accelerated strategic modernization. Defense analysts note that while operating a fully quieted sea-based nuclear deterrent presents technological hurdles, external technical assistance appears to have accelerated construction timelines significantly.",
+      "synthesis": "Yemen's Houthi movement launched an uncrewed aerial vehicle attack targeting a prominent tower in Riyadh, Saudi Arabia. The strike came directly following coalition airstrikes against Houthi targets in Sanaa, signaling rapid reciprocal escalation. The breach of Saudi capital air defense highlights expanding retaliatory strike reach across the Arabian Peninsula.",
       "source_urls": [
-        "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-        "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/"
+        "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Trump Administration and Pentagon Push $1.5 Trillion Defense Budget Target",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "At the Reagan National Defense Forum, Defense Secretary Pete Hegseth and OMB Director Russell Vought framed an unprecedented $1.5 trillion national defense budget request as an absolute national security requirement. Defense leadership argued that without this level of funding, key industrial expansion programs for naval shipbuilding and munitions lines cannot scale against great-power competitors. However, congressional appropriators signaled that the proposed fiscal expansion faces substantial resistance and will likely require a piecemeal legislative approach.",
+      "title": "Militant Car Bombing Hits Pakistan's Reko Diq Mining Camp, Killing Eight",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Militants conducted a massive vehicle-borne improvised explosive device (VBIED) assault against the Reko Diq copper-gold mining compound in Balochistan, Pakistan, detonating an explosive-packed car. The attack killed at least eight people, including three foreign nationals, while dozens of personnel were briefly held hostage. The strike severely threatens critical infrastructure and foreign resource extraction projects in western Pakistan.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-        "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
-        "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 5,
-      "title": "UN Report Confirms Taliban Integrating Foreign Terrorist Factions into State Apparatus",
-      "region": "South Asia",
+      "title": "US Pacific Commander Details Chinese Orbital Space Weapon Interceptor Test",
+      "region": "Indo-Pacific",
       "threat_level": "HIGH",
-      "synthesis": "A report from the United Nations Analytical Support and Sanctions Monitoring Team documented that the Afghan Taliban continues to harbor, support, and institutionalize foreign militant organizations, including Tehrik-i-Taliban Pakistan and the Turkistan Islamic Party. Taliban authorities have integrated foreign fighters directly into official security units and issued them Afghan national identification documents. This systematic safe-haven status directly contradicts Doha commitments and heightens regional cross-border terror threats across Central and South Asia.",
+      "synthesis": "US Indo-Pacific Command chief Adm. Sam Paparo disclosed operational details regarding a recent Chinese orbital missile interceptor test, expressing serious concern over Beijing's employment of space-based kinetic capabilities. Concurrently, naval analysts documented a new Chinese trimaran uncrewed surface combatant fitted for containerized offensive missile systems in Shanghai shipyards. The revelations demonstrate accelerated PLA efforts in counter-space doctrine and modular naval autonomy.",
+      "source_urls": [
+        "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+        "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Israeli Airstrike Kills Hamas Military Chief Nafez Sabih in Gaza",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Israel Defense Forces confirmed the targeted killing of Nafez Sabih, identified as a senior leader in Hamas's military wing, in an overnight precision strike in Gaza. The IDF stated the operation neutralized an imminent operational threat directing militia operations. The strike eliminates a key tactical commander amid ongoing urban combat operations across the enclave.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "UN Report Reveals Taliban Integrating Al-Qaeda Affiliates into Afghan Security Forces",
+      "region": "South Asia",
+      "threat_level": "ELEVATED",
+      "synthesis": "A United Nations Monitoring Team assessment confirmed that the Afghan Taliban continues to harbor, finance, and support transnational terrorist organizations, including Tehrik-i-Taliban Pakistan (TTP) and the Turkistan Islamic Party. The report details that the Taliban has issued national identity documents and absorbed foreign fighters into its formal security and administrative apparatus. The findings confirm systematic non-compliance with international counterterrorism commitments.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/taliban-continues-to-shelter-and-support-foreign-terrorist-groups-in-afghanistan.php"
       ]
     },
     {
-      "rank": 6,
-      "title": "Commercial Shipping Submits to Tehran Tollbooth as Iran Expands Hormuz Chokepoint Control",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Maritime intelligence data from Lloyd's List confirmed that approximately 30 percent of vessels navigating the Strait of Hormuz under Tehran's newly mandated transit lanes have no corporate or operational links to Iran, reflecting commercial capitulation to Iranian maritime control. Simultaneously, Iranian forces have used fast-boat smuggling coves along Oman's Khasab coastline to launch attacks against non-compliant commercial shipping. Iranian Foreign Minister Abbas Araghchi publicly defended the coercive regime, asserting that shipping disruption and blockades are legitimate measures to counter foreign economic sanctions.",
-      "source_urls": [
-        "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-        "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships",
-        "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "China Unveils Modular Stealth Trimaran Drone Arsenal Ship in Shanghai",
-      "region": "East Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "Imagery emerged confirming China has constructed an ultra-modular uncrewed trimaran warship at a shipyard in Shanghai, tailored for rapid containerized weapon and sensor employment. The vessel serves as a stealthy drone arsenal platform capable of launching anti-ship, land-attack, and air-defense missiles without risking crewed hulls. This development demonstrates the People's Liberation Army Navy's aggressive integration of distributed maritime operations and autonomous strike combatants in the Indo-Pacific.",
-      "source_urls": [
-        "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "Israeli Forces Neutralize Infiltration Cell in Southern Syria and Assassinate Hamas Commander in Gaza",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "The Israel Defense Forces killed six unidentified gunmen attempting to infiltrate its southern Syria security zone, where Damascus has struggled to pacify hostile militant networks. Concurrently, Israeli forces carried out the targeted killing of senior Hamas commander Nafez Sabih in the Gaza Strip. The strikes underscore Israel's proactive campaign to degrade command structures and secure border perimeters despite fragile regional ceasefire mechanisms.",
+      "title": "Trump Administration Officials Push Unprecedented $1.5 Trillion Defense Budget",
+      "region": "North America",
+      "threat_level": "MODERATE",
+      "synthesis": "At the Reagan National Defense Forum, top national security officials including Pete Hegseth and OMB Director Russell Vought framed an unprecedented $1.5 trillion defense spending request as an absolute necessity for industrial reconstitution. Key congressional leaders, including House Defense Appropriations Chairman Ken Calvert, responded that funding scaling must proceed piecemeal amid steep fiscal pushback from Democrats. The public debate outlines a looming Capitol Hill budget standoff over shipbuilding and munitions procurement.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php",
-        "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+        "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
+        "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
       ]
     },
     {
       "rank": 9,
-      "title": "Armed Clashes Erupt in Somalia's Baidoa Over Control of South West State",
+      "title": "Adama Barrow Wins Third Presidential Term in The Gambia",
       "region": "Africa",
-      "threat_level": "ELEVATED",
-      "synthesis": "Violent clashes broke out in the strategic southern Somali city of Baidoa between federal-backed government troops and armed fighters loyal to former South West State president Abdiaziz Hassan Mohamed Laftagareen. Heavy weapons fire and urban street fighting left at least one person dead and nearly thirty others wounded. The conflict highlights fragile federal-state political dynamics that threaten stability operations against al-Shabaab in central and southern Somalia.",
+      "threat_level": "MODERATE",
+      "synthesis": "Official election tallies in The Gambia confirmed incumbent President Adama Barrow won re-election to a third term with roughly 39 percent of the vote. Barrow narrowly defeated veteran opposition leader Ousainou Darboe in a competitive ballot. International observers monitored the process closely as the West African state maintains post-Jammeh democratic stability.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa"
+        "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "Moscow Leverages Fabricated Audio to Exclude European Nations from Ukraine Peace Framework",
-      "region": "Europe",
+      "title": "Armed Conflict Derails WHO Ebola Containment in Eastern DR Congo",
+      "region": "Africa",
       "threat_level": "ELEVATED",
-      "synthesis": "Russian diplomatic officials utilized a fabricated telephone conversation between French President Emmanuel Macron and UK political figure Andy Burnham to justify barring European powers from direct participation in Ukraine peace negotiations. Independent digital forensic experts determined the recorded dialogue was an artificial deepfake designed to sow division among Western allies. Moscow's weaponization of synthetic media signals an escalatory effort to bypass European diplomatic institutions in favor of bilateral diplomacy with Washington.",
+      "synthesis": "World Health Organization leadership warned that intensifying violence and militia activity in the eastern Democratic Republic of the Congo are actively crippling Ebola containment efforts. Simultaneously, Australian health authorities placed a traveler returning from the DRC into isolation for Ebola diagnostic evaluation after non-specific symptoms emerged. The dual developments highlight serious biosecurity containment vulnerabilities amid regional conflict.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
+        "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
       ]
     }
   ],
@@ -204,45 +204,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261206-076",
-      "created_at": "2026-12-06T00:45:25.168870+00:00",
+      "forecast_id": "FC-20261207-079",
+      "created_at": "2026-12-07T00:45:47.281649+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-07",
+      "evaluation_date": "2026-12-08",
       "target_region": "Middle East",
-      "prediction": "The Iranian Ministry of Foreign Affairs will issue a formal diplomatic protest statement condemning U.S. naval operations in the Strait of Hormuz following recent tanker fires.",
-      "rationale": "Given the recent tanker fires and mutual kinetic friction in the Strait of Hormuz, an official diplomatic demarche is expected because Tehran routinely leverages state rhetoric to counter U.S. maritime pressure.",
-      "metric": "Reuters or AP will publish an article confirming an official Iranian MFA protest statement regarding Strait of Hormuz operations by 2026-12-07.",
-      "confidence_score": 0.1,
+      "prediction": "The Israeli Knesset will not hold a formal floor confidence vote to swear in a Gadi Eisenkot-led government before the end of December 8, 2026.",
+      "rationale": "Given procedural scheduling requirements and coalition treaty drafting latency, legislative ratification cannot occur overnight because the Knesset speaker's docket requires formal statutory notice and text presentation before floor voting. Under Rule R-003 and R-005, inaction resolves positively, reflecting standard legislative delays.",
+      "metric": "The official Knesset record or major wire services (Reuters, AP) will confirm that no final floor swearing-in vote for a new governing coalition concluded by 23:59 UTC on 2026-12-08.",
+      "confidence_score": 0.93,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261206-077",
-      "created_at": "2026-12-06T00:45:25.168870+00:00",
+      "forecast_id": "FC-20261207-080",
+      "created_at": "2026-12-07T00:45:47.281649+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-07",
-      "target_region": "North America",
-      "prediction": "The Department of Defense will publish an updated operational safety advisory for commercial shipping operating in the Persian Gulf and Gulf of Oman.",
-      "rationale": "Given the active tanker fires and the recent F-16 rescue incident in the Strait of Hormuz, an updated maritime warning is expected because CENTCOM frequently issues navigational cautions following acute theater escalations.",
-      "metric": "USNI News or Breaking Defense will report the release of a new CENTCOM or MARAD advisory for the Persian Gulf by 2026-12-07.",
-      "confidence_score": 0.12,
+      "evaluation_date": "2026-12-08",
+      "target_region": "Middle East",
+      "prediction": "United States Central Command (CENTCOM) will not announce or carry out kinetic retaliatory strikes against Iranian territory before 23:59 UTC on 2026-12-08.",
+      "rationale": "Given the official finding that the F-16 downing was caused by a US friendly fire incident rather than Iranian defensive fires, kinetic retaliatory justification against Iran is legally and doctrinally paused. Under Rule R-001 and R-005, post-incident operational pauses prevent near-term cross-border theater strikes.",
+      "metric": "Official DoD/CENTCOM press releases or major news wire feeds (Reuters, AP) will confirm no US kinetic airstrikes took place inside Iranian sovereign territory between 2026-12-07 and 2026-12-08.",
+      "confidence_score": 0.94,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261206-078",
-      "created_at": "2026-12-06T00:45:25.168870+00:00",
+      "forecast_id": "FC-20261207-081",
+      "created_at": "2026-12-07T00:45:47.281649+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-07",
-      "target_region": "Asia-Pacific",
-      "prediction": "The Japanese Ministry of Defense will release a formal monitoring report regarding Chinese naval movements near Miyako Strait following recent trimaran developments.",
-      "rationale": "Given the recent unveiling of China's advanced uncrewed trimaran and orbital interceptor tests, Japanese maritime surveillance units are expected to release tracking updates because Tokyo routinely logs PLA naval technological milestones near its southwestern islands.",
-      "metric": "The Japan Times or Reuters will publish a report citing a Japanese MoD release on Chinese naval tracking by 2026-12-07.",
-      "confidence_score": 0.14,
+      "evaluation_date": "2026-12-08",
+      "target_region": "South Asia",
+      "prediction": "Pakistan's federal military leadership will officially announce the initiation of targeted kinetic counterterrorism sweep operations in the Chagai or wider Balochistan district targeting the perpetrators of the Reko Diq mine attack by 2026-12-08.",
+      "rationale": "Given the severity of the VBIED assault on foreign personnel at Reko Diq, immediate military clearing actions are standard operational procedure for Frontier Corps and regular army formations. The security forces will deploy local rapid-response cordons to secure foreign infrastructure and locate extraction cells within 24 hours.",
+      "metric": "Inter-Services Public Relations (ISPR) or major international news outlets (Reuters, BBC, Dawn) will report that Pakistani security forces initiated an intelligence-based clearance or search operation in Balochistan in response to the mining camp bombing by 23:59 UTC on 2026-12-08.",
+      "confidence_score": 0.72,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -250,9 +250,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 37.7,
-    "mean_brier_score": 0.3124,
-    "total_evaluated": 69,
+    "rolling_accuracy_pct": 40.3,
+    "mean_brier_score": 0.3,
+    "total_evaluated": 72,
     "evaluation_window": "90 days"
   }
 }

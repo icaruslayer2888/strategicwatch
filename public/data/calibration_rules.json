@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T18:37:23.727359+00:00",
-  "rolling_brier_score": 0.3124,
-  "accuracy_percentage": 37.7,
-  "total_evaluated": 69,
+  "last_updated": "2026-12-07T00:45:47.281649+00:00",
+  "rolling_brier_score": 0.3,
+  "accuracy_percentage": 40.3,
+  "total_evaluated": 72,
   "rules": [
     {
       "rule_id": "R-001",
@@ -13,9 +13,9 @@
     },
     {
       "rule_id": "R-002",
-      "category": "Diplomatic Reaction & Punitive Expulsion Latency",
-      "rule": "Formal state demarches, ministerial condemnations, and retaliatory diplomatic expulsions require 48-72 hours to clear institutional channels. Do not forecast emergency expulsions or implementation briefings within <=24 hours; cap occurrence confidence at <=0.10.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, and FC-20261204-069.",
+      "category": "Diplomatic Reaction & Formal Ministerial Protest Latency",
+      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests over airspace/maritime incidents, and retaliatory expulsions require 48-72 hours to clear institutional interagency channels and reach major outlet dissemination. Cap occurrence confidence at <=0.08 on <=24h horizons.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, and FC-20261206-076.",
       "active": true
     },
     {
@@ -28,8 +28,8 @@
     {
       "rule_id": "R-004",
       "category": "Military Command Directives & Tactical Declassification Latency",
-      "rule": "Defense ministries and combatant commands rarely issue formal operational deployment orders, sub-unit command assignments, or frontline declassifications within 24-48 hours of strategic intent announcements. Cap occurrence confidence at <=0.10 for 1-day horizons and <=0.50 for 1-week horizons.",
-      "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, and FC-20261204-068.",
+      "rule": "Defense ministries, combatant commands, and maritime administrations (e.g., MARAD, CENTCOM, MoD) rarely publish operational transit-monitoring logs, formal maritime safety advisories, or deployment orders within 24-48 hours of regional friction absent immediate kinetic disruption. Cap occurrence confidence at <=0.08 for 1-day horizons and <=0.40 for 1-week horizons.",
+      "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, FC-20261204-068, FC-20261206-077, and FC-20261206-078.",
       "active": true
     },
     {
@@ -55,9 +55,9 @@
     },
     {
       "rule_id": "R-008",
-      "category": "Official Public Affairs & Executive Rhetoric Publication Latency",
-      "rule": "Do not assume confirmed theater presence or ongoing operations will yield specific public affairs multimedia releases (e.g., DVIDS imagery) or that head-of-state addresses will feature specific thematic criteria within 24-48 hours. Operational security holds, editorial review cycles, and discretionary political agendas suppress publication velocity; cap occurrence confidence at <=0.25 on <=48h horizons.",
-      "learned_from": "FC-20261205-074 and FC-20261205-075.",
+      "category": "Tier-1 Media Filtering & Official Public Affairs Publication Latency",
+      "rule": "Do not conflate documented theater activity or background tensions with guaranteed tier-1 defense outlet reporting (e.g., USNI News, Reuters, Japan Times) on specific public affairs releases, advisories, or transit monitoring within 24-48 hours. Competing newsroom editorial agendas and public affairs vetting cycles suppress same-day publication; cap occurrence confidence at <=0.10 on <=48h horizons.",
+      "learned_from": "FC-20261205-074, FC-20261205-075, FC-20261206-077, and FC-20261206-078.",
       "active": true
     }
   ]
