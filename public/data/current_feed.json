@@ -1,128 +1,124 @@
 {
-  "last_updated": "2026-12-07T06:38:36.399942+00:00",
+  "last_updated": "2026-12-07T12:59:19.333793+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Confirms F-16 Downed by Friendly Fire Amid Strait of Hormuz Clashes",
+      "title": "CENTCOM Confirms F-16 Downed by Friendly Fire Near Strait of Hormuz",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "U.S. Central Command confirmed that an American F-16 fighter jet operating near the Strait of Hormuz was shot down in a friendly fire incident caused by an incorrect targeting error by another U.S. aircraft. The incident took place amid severe naval friction, including IRGC anti-ship cruise missile launches against commercial shipping, U.S. strikes on Iranian coastal missile batteries, and the disabling of an Angolan-flagged tanker attempting to breach naval quarantine measures. The downed pilot successfully ejected and was recovered in a search-and-rescue operation. The Department of Defense confirmed the loss and formally revised its public incident reporting nomenclature regarding allied air engagements.",
+      "synthesis": "U.S. Central Command confirmed that an Air Force F-16 fighter jet operating near the Strait of Hormuz was mistakenly engaged and downed by another U.S. military aircraft during heightened regional tensions with Iran. The pilot successfully ejected and was rescued, though the incident prompted the Pentagon to update internal reporting terminology. Simultaneously, Iranian forces claimed the capture of an unmanned U.S. Corsair surface vessel in the vicinity.",
       "source_urls": [
         "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-        "https://t.me/BellumActaNews/179087",
-        "https://t.me/AMK_Mapping/41679",
-        "https://bsky.app/profile/apnews.com/post/3n3zpsdfz4y26",
-        "https://t.me/osint613/18365"
+        "https://t.me/osint613/18365",
+        "https://t.me/OSINTdefender/20913"
       ]
     },
     {
       "rank": 2,
-      "title": "Houthi Forces Strike Al Faisaliah Tower in Riyadh and Saudi Military Sites",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Yemen's Houthi movement carried out a significant cross-border escalation by striking the Al Faisaliah Tower, an iconic commercial skyscraper situated in Riyadh's central business district. Concurrently, ballistic missile volleys hit a Saudi military encampment near Najran, resulting in substantial reported casualties among Saudi-aligned forces. The direct targeting of Riyadh's commercial skyline marks a severe departure from localized cross-border harassment. The strikes triggered immediate regional security alarms across the Gulf Cooperation Council.",
-      "source_urls": [
-        "https://t.me/militarysummary/33474",
-        "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3z3v67l2p2w",
-        "https://t.me/AMK_Mapping/41683"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Massive Russian Ballistic and Drone Barrages Heavily Damage Ukrainian Power Grid",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces executed complex, multi-wave missile and drone strikes utilizing Iskander-M ballistic systems, KN-23 missiles, and Geran-2 loitering munitions across Ukraine. Critical energy installations were damaged, including a DTEK thermal power plant, the Kaniv Hydroelectric Power Plant, and key substations in Poltava, Khmelnytskyi, and Kryvyi Rih. The widespread infrastructural destruction coincides with winter weather intensification and follows IMF downgrades of Ukraine's 2026 economic trajectory due to acute grid degradation. Ukrainian emergency response units were deployed across multiple regions to contain severe substation blazes and mitigate blackouts.",
-      "source_urls": [
-        "https://t.me/militarysummary/33455",
-        "https://t.me/AMK_Mapping/41698",
-        "https://bsky.app/profile/noelreports.com/post/3n3zb4qpvdk2q",
-        "https://t.me/war_monitor/48208"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Gadi Eisenkot Declares Alternative Government Coalition in Israel to Oust Netanyahu",
+      "title": "Gadi Eisenkot Forms New Alternative Israeli Government",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Former military chief and opposition leader Gadi Eisenkot formally notified Israeli President Isaac Herzog that he has finalized an alternative governing coalition to challenge Prime Minister Benjamin Netanyahu. The parliamentary bloc was formed following protracted political maneuvering and must now proceed to a decisive vote of confidence in the Knesset. Eisenkot accused the incumbent administration of subordinating core national defense requirements to coalition preservation. If ratified, the new government would bring an end to Netanyahu's long-running tenure amid active multi-front conflicts.",
+      "synthesis": "Israeli opposition leader and former military chief Gadi Eisenkot formally notified President Isaac Herzog that he has successfully formed a new governing coalition to challenge Prime Minister Benjamin Netanyahu. The newly formed government awaits parliamentary submission and a confidence vote in the Knesset. Meanwhile, Defense Minister Katz accused Eisenkot of rushing the formation to block potential joint military operations against Iran.",
       "source_urls": [
         "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l",
-        "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?",
-        "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i",
         "https://t.me/geoprime/78823"
       ]
     },
     {
-      "rank": 5,
-      "title": "LG Energy Solution Halts Global Battery Manufacturing After Severe Cyberattack",
+      "rank": 3,
+      "title": "LG Energy Solution Halts Global Production Following Major Cyberattack",
       "region": "Global",
       "threat_level": "HIGH",
-      "synthesis": "South Korean battery manufacturing giant LG Energy Solution shut down global factory production lines following the detection of an external cyber intrusion into its enterprise IT systems. Industrial control and network assets were disconnected to isolate the incident and prevent operational payload dissemination. The shutdown impacts key supply chains feeding major electric vehicle manufacturers across Asia, Europe, and North America. Corporate security personnel and cybersecurity specialists are assessing the breadth of data compromise and evaluating conditions for a phased restart.",
+      "synthesis": "Major global battery and EV component manufacturer LG Energy Solution suspended production lines across its international manufacturing plants following an external cyberattack detected early Sunday. The company took its core administrative and operational systems offline as a precautionary measure to contain the digital breach. Operations at select plants have gradually begun resuming as security checks proceed.",
       "source_urls": [
-        "https://t.me/osint613/18371",
-        "https://bsky.app/profile/apnews.com/post/3n42miljhvq26"
+        "https://bsky.app/profile/reuters.com/post/3n42zjvuona27",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42vqk6dkb23",
+        "https://t.me/osint613/18371"
       ]
     },
     {
-      "rank": 6,
-      "title": "Coordinated Village Massacres in Central Nigeria Leave Nearly 100 Dead",
-      "region": "Sub-Saharan Africa",
+      "rank": 4,
+      "title": "Militant Attack on Balochistan Mine Kills Eight and Prompts Barrick Suspension",
+      "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "Coordinated armed assaults targeting at least eleven farming communities in Nigeria's Plateau State resulted in at least 98 confirmed deaths as recovery operations progressed. Heavily armed assailants overran rural settlements, razing civilian homes and displacing thousands of residents across north-central agricultural districts. The attacks represent an acute resurgence of communal and inter-ethnic resource conflict in the Middle Belt region. Nigerian regional security units were deployed to restore order and establish defensive checkpoints across vulnerable corridors.",
+      "synthesis": "Armed militants assaulted the Reko Diq copper-gold mining project in Pakistan's Balochistan province, killing eight people, including three foreign nationals from Australia and South Africa, and taking hostages. Pakistani interior officials accused Indian intelligence of masterminding the deadly attack, an allegation strongly rejected by New Delhi. In response to the security breach and hostage executions, Barrick suspended operations at the site.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n435gxsnza22",
+        "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Coordinated Village Attacks in Central Nigeria Result in Heavy Casualties",
+      "region": "Sub-Saharan Africa",
+      "threat_level": "CRITICAL",
+      "synthesis": "Simultaneous armed assaults targeting at least eleven villages across Nigeria's Plateau State left nearly 100 people dead as recovery operations uncovered additional bodies. The coordinated raids caused widespread displacement, property destruction, and profound security concerns across north-central agricultural communities.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
         "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
         "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r"
       ]
     },
     {
-      "rank": 7,
-      "title": "Militant Car Bombing at Reko Diq Mine in Pakistan Kills Eight, Halts Operations",
-      "region": "South Asia",
+      "rank": 6,
+      "title": "German Intelligence Expanded Powers and BND Targeting Support for Ukraine",
+      "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "Militants conducted a lethal assault involving a large car bomb against the Reko Diq copper-gold mining complex in Pakistan's Balochistan province, killing eight people, including nationals from Australia and South Africa, and seizing dozens of workers as hostages. Following the execution of several abductees, international mining operator Barrick Gold indefinitely suspended site operations. Pakistan's Ministry of Interior publicly attributed operational orchestration of the strike to external intelligence elements, escalating regional friction. The assault severely compromises strategic foreign direct investment initiatives in Pakistan's extractives corridor.",
+      "synthesis": "The German Bundestag approved sweeping legislative reforms granting the Federal Intelligence Service (BND) expanded legal authority to conduct covert operations abroad, including offensive cyber operations and sabotage. Media reports indicated that starting January 1, 2027, the BND will station intelligence officers in Ukraine and provide Kyiv with precise coordinates for military targets inside Russia.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g",
-        "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        "https://bsky.app/profile/noelreports.com/post/3n4325gabos2b",
+        "https://t.me/osint613/18381",
+        "https://t.me/militarysummary/33475"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Massive Russian Drone Barrage and Ukrainian Infrastructure Strikes",
+      "region": "Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "Russian forces launched a massive overnight aerial barrage consisting of 114 drones—including 78 jet-powered Shahed variants—targeting energy sub-stations, industrial facilities, and logistics nodes across multiple Ukrainian regions including Kyiv, Kryvyi Rih, and Kharkiv. Ukrainian air defenses intercepted or suppressed 88 incoming systems, while persistent strikes caused localized power disruptions and fires.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n42zohkzds2b",
+        "https://t.me/AMK_Mapping/41698",
+        "https://t.me/militarysummary/33476"
       ]
     },
     {
       "rank": 8,
-      "title": "Violent Civil Unrest and Road Blockades Paralyze Beirut Over Hezbollah Disarmament",
-      "region": "Middle East",
+      "title": "UK Implements Private Anti-Submarine Contracting and Zelenskyy Warnings",
+      "region": "Europe/North Atlantic",
       "threat_level": "HIGH",
-      "synthesis": "Armed demonstrations and transit blockades mounted by Hezbollah supporters locked down central Beirut and severed access routes to the international airport over multiple nights. The unrest was prompted by domestic government moves to confiscate illicit munitions transfers and investigate Hezbollah logistics through the Judicial Council. Clashes between armed partisans and internal security personnel injured at least eleven Lebanese soldiers, triggering counter-mobilization rhetoric from rival political factions including the Lebanese Forces. Although demonstrators began an orderly withdrawal from the airport highway following leadership directives, domestic tensions regarding paramilitary disarmament remain volatile.",
+      "synthesis": "The UK Ministry of Defence contracted private firms such as Ocean Infinity under a £90 million initiative to outsource Russian submarine detection and critical infrastructure protection in the North Atlantic. During a visit to London, Ukrainian President Volodymyr Zelenskyy warned of escalating Russian hybrid attacks on financial markets and declared that Russian warships attacking Ukrainian vessels in neutral waters would face destruction, while also requesting the extension of the British nuclear umbrella.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-        "https://t.me/geoprime/78825",
-        "https://t.me/BellumActaNews/179070",
-        "https://t.me/OSINTdefender/20911"
+        "https://t.me/militarysummary/33483",
+        "https://bsky.app/profile/noelreports.com/post/3n432yn4fxk2b",
+        "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 9,
-      "title": "Israeli Targeted Strike Kills Hamas Military Chief Nafez Subaih in Gaza",
+      "title": "Hezbollah-Supporter Protests and Roadblocks Paralyses Beirut Transit",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The Israel Defense Forces conducted an overnight precision airstrike in the Gaza Strip that killed Nafez Subaih, the serving chief of Hamas's military wing. The group subsequently issued official communiques confirming his death, noting he was the fifth commander to lead the military wing since October 2023. The targeted elimination disrupts operational leadership succession within the militant organization amid ongoing attrition. Israeli defense officials signaled that operations targeting remaining battalion-level commanders will persist without operational pauses.",
+      "synthesis": "Protests and roadblocks organized by Hezbollah supporters seeking to pressure the Lebanese government and oppose weapons disarmament measures caused severe travel disruptions around Beirut's main airport road and major bridges. Following days of civil unrest and clashes that injured military personnel, Hezbollah leadership called for routes to be reopened, leading to a partial withdrawal by demonstrators.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n3yusku76c2q",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3ygwrub752y"
+        "https://t.me/osint613/18372",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests",
+        "https://t.me/BellumActaNews/179070"
       ]
     },
     {
       "rank": 10,
-      "title": "Leading AI Developers Halt Cryptographic Research Under NSA Directives",
-      "region": "North America",
-      "threat_level": "ELEVATED",
-      "synthesis": "Major artificial intelligence laboratories including Google, OpenAI, and Anthropic suspended advanced research into AI-driven cryptographic systems following interventions by the U.S. National Security Agency. The NSA issued formal guidance seeking pre-publication review channels, prioritized security clearances for key research personnel, and direct federal visibility into frontier mathematical decryption capabilities. The policy intervention follows mounting institutional apprehension regarding generative AI acceleration undermining foundational public-key cryptography. The research freeze signals an unprecedented level of intelligence oversight across private commercial frontier AI modeling.",
+      "title": "IRGC Missile Strikes in Strait of Hormuz and CENTCOM Retaliation",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The Iranian Islamic Revolutionary Guard Corps launched at least 13 anti-ship cruise missiles targeting commercial shipping vessels in the Strait of Hormuz, prompting U.S. retaliatory airstrikes against missile launcher sites in Jask. Concurrently, U.S. Central Command disabled an Angolan-flagged commercial tanker attempting to breach the naval oil blockade against Iran.",
       "source_urls": [
-        "https://t.me/geoprime/78839",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3zooj2svp2r"
+        "https://t.me/AMK_Mapping/41679",
+        "https://t.me/BellumActaNews/179087",
+        "https://t.me/militarysummary/33474"
       ]
     }
   ],
