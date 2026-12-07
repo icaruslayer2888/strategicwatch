@@ -639,7 +639,10 @@
       graticules.push(`<line class="map-graticule" x1="0" y1="${y}" x2="1000" y2="${y}" />`);
     }
 
-    const countryPaths = worldMapData.countries.map(c => {
+    const indiaCountry = worldMapData.countries.find(c => c.id === "IND");
+    const otherCountries = worldMapData.countries.filter(c => c.id !== "IND");
+
+    const toCountryPath = (c) => {
       const meta = mapState.countryMeta.get(c.id);
       let cls = "map-country";
       let style = "";
@@ -649,7 +652,18 @@
         style = `fill:${meta.isDirect ? palette.direct : palette.regional};stroke:${palette.stroke};`;
       }
       return `<path class="${cls}" data-id="${c.id}" data-region="${escAttr(c.region)}" d="${c.d}" style="${style}" />`;
-    }).join("");
+    };
+
+    const defsHtml = indiaCountry ? `
+      <defs>
+        <mask id="non-india-mask" maskUnits="userSpaceOnUse">
+          <rect x="0" y="0" width="1000" height="500" fill="white" />
+          <path d="${indiaCountry.d}" fill="black" stroke="black" stroke-width="0.6" />
+        </mask>
+      </defs>` : "";
+
+    const otherPaths = otherCountries.map(toCountryPath).join("");
+    const indiaPath = indiaCountry ? toCountryPath(indiaCountry) : "";
 
     const hotspotDots = mapState.hotspots.map(h => {
       const palette = THREAT_COLORS[h.maxThreat] || THREAT_COLORS.MODERATE;
@@ -662,7 +676,7 @@
         </g>`;
     }).join("");
 
-    svg.innerHTML = `<g>${graticules.join("")}</g><g>${countryPaths}</g><g>${hotspotDots}</g>`;
+    svg.innerHTML = `${defsHtml}<g>${graticules.join("")}</g><g${indiaCountry ? ' mask="url(#non-india-mask)"' : ""}>${otherPaths}</g><g>${indiaPath}</g><g>${hotspotDots}</g>`;
     bindMapInteractions();
     updateMapHighlightClasses();
     updateMapIntelPanel();
