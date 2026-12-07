@@ -1,114 +1,128 @@
 {
-  "last_updated": "2026-12-07T00:45:47.281649+00:00",
+  "last_updated": "2026-12-07T06:38:36.399942+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Downed Own F-16 Over Strait of Hormuz in Friendly Fire Incident",
+      "title": "US Military Confirms F-16 Downed by Friendly Fire Amid Strait of Hormuz Clashes",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "The US military confirmed that a US Air Force F-16 fighter jet operating near the Strait of Hormuz was downed due to 'incorrect targeting' by another US aircraft. The pilot ejected successfully and was rescued by an uncrewed surface vessel (drone boat) amidst heightened US-Iran maritime friction. The Pentagon and regional commands are conducting inquiries into the friendly fire engagement as skirmishes in the strategic waterway continue.",
+      "synthesis": "U.S. Central Command confirmed that an American F-16 fighter jet operating near the Strait of Hormuz was shot down in a friendly fire incident caused by an incorrect targeting error by another U.S. aircraft. The incident took place amid severe naval friction, including IRGC anti-ship cruise missile launches against commercial shipping, U.S. strikes on Iranian coastal missile batteries, and the disabling of an Angolan-flagged tanker attempting to breach naval quarantine measures. The downed pilot successfully ejected and was recovered in a search-and-rescue operation. The Department of Defense confirmed the loss and formally revised its public incident reporting nomenclature regarding allied air engagements.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
         "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-        "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
+        "https://t.me/BellumActaNews/179087",
+        "https://t.me/AMK_Mapping/41679",
+        "https://bsky.app/profile/apnews.com/post/3n3zpsdfz4y26",
+        "https://t.me/osint613/18365"
       ]
     },
     {
       "rank": 2,
-      "title": "Gadi Eisenkot Announces Coalition Agreement to Form New Israeli Government, Unseating Netanyahu",
+      "title": "Houthi Forces Strike Al Faisaliah Tower in Riyadh and Saudi Military Sites",
       "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Israeli centrist Yashar party leader Gadi Eisenkot announced the formation of a new emergency government coalition, aiming to replace longtime Prime Minister Benjamin Netanyahu. Eisenkot presented the framework to the public and invited Likud to participate ahead of a formal confidence vote in the Knesset. If ratified, the coalition marks a historic transition in Israeli wartime leadership.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Yemen's Houthi movement carried out a significant cross-border escalation by striking the Al Faisaliah Tower, an iconic commercial skyscraper situated in Riyadh's central business district. Concurrently, ballistic missile volleys hit a Saudi military encampment near Najran, resulting in substantial reported casualties among Saudi-aligned forces. The direct targeting of Riyadh's commercial skyline marks a severe departure from localized cross-border harassment. The strikes triggered immediate regional security alarms across the Gulf Cooperation Council.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
+        "https://t.me/militarysummary/33474",
+        "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3z3v67l2p2w",
+        "https://t.me/AMK_Mapping/41683"
       ]
     },
     {
       "rank": 3,
-      "title": "Houthi Drone Strikes High-Rise Tower in Central Riyadh",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Yemen's Houthi movement launched an uncrewed aerial vehicle attack targeting a prominent tower in Riyadh, Saudi Arabia. The strike came directly following coalition airstrikes against Houthi targets in Sanaa, signaling rapid reciprocal escalation. The breach of Saudi capital air defense highlights expanding retaliatory strike reach across the Arabian Peninsula.",
+      "title": "Massive Russian Ballistic and Drone Barrages Heavily Damage Ukrainian Power Grid",
+      "region": "Eastern Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "Russian forces executed complex, multi-wave missile and drone strikes utilizing Iskander-M ballistic systems, KN-23 missiles, and Geran-2 loitering munitions across Ukraine. Critical energy installations were damaged, including a DTEK thermal power plant, the Kaniv Hydroelectric Power Plant, and key substations in Poltava, Khmelnytskyi, and Kryvyi Rih. The widespread infrastructural destruction coincides with winter weather intensification and follows IMF downgrades of Ukraine's 2026 economic trajectory due to acute grid degradation. Ukrainian emergency response units were deployed across multiple regions to contain severe substation blazes and mitigate blackouts.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+        "https://t.me/militarysummary/33455",
+        "https://t.me/AMK_Mapping/41698",
+        "https://bsky.app/profile/noelreports.com/post/3n3zb4qpvdk2q",
+        "https://t.me/war_monitor/48208"
       ]
     },
     {
       "rank": 4,
-      "title": "Militant Car Bombing Hits Pakistan's Reko Diq Mining Camp, Killing Eight",
-      "region": "South Asia",
+      "title": "Gadi Eisenkot Declares Alternative Government Coalition in Israel to Oust Netanyahu",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Militants conducted a massive vehicle-borne improvised explosive device (VBIED) assault against the Reko Diq copper-gold mining compound in Balochistan, Pakistan, detonating an explosive-packed car. The attack killed at least eight people, including three foreign nationals, while dozens of personnel were briefly held hostage. The strike severely threatens critical infrastructure and foreign resource extraction projects in western Pakistan.",
+      "synthesis": "Former military chief and opposition leader Gadi Eisenkot formally notified Israeli President Isaac Herzog that he has finalized an alternative governing coalition to challenge Prime Minister Benjamin Netanyahu. The parliamentary bloc was formed following protracted political maneuvering and must now proceed to a decisive vote of confidence in the Knesset. Eisenkot accused the incumbent administration of subordinating core national defense requirements to coalition preservation. If ratified, the new government would bring an end to Netanyahu's long-running tenure amid active multi-front conflicts.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l",
+        "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?",
+        "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+        "https://t.me/geoprime/78823"
       ]
     },
     {
       "rank": 5,
-      "title": "US Pacific Commander Details Chinese Orbital Space Weapon Interceptor Test",
-      "region": "Indo-Pacific",
+      "title": "LG Energy Solution Halts Global Battery Manufacturing After Severe Cyberattack",
+      "region": "Global",
       "threat_level": "HIGH",
-      "synthesis": "US Indo-Pacific Command chief Adm. Sam Paparo disclosed operational details regarding a recent Chinese orbital missile interceptor test, expressing serious concern over Beijing's employment of space-based kinetic capabilities. Concurrently, naval analysts documented a new Chinese trimaran uncrewed surface combatant fitted for containerized offensive missile systems in Shanghai shipyards. The revelations demonstrate accelerated PLA efforts in counter-space doctrine and modular naval autonomy.",
+      "synthesis": "South Korean battery manufacturing giant LG Energy Solution shut down global factory production lines following the detection of an external cyber intrusion into its enterprise IT systems. Industrial control and network assets were disconnected to isolate the incident and prevent operational payload dissemination. The shutdown impacts key supply chains feeding major electric vehicle manufacturers across Asia, Europe, and North America. Corporate security personnel and cybersecurity specialists are assessing the breadth of data compromise and evaluating conditions for a phased restart.",
       "source_urls": [
-        "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-        "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
+        "https://t.me/osint613/18371",
+        "https://bsky.app/profile/apnews.com/post/3n42miljhvq26"
       ]
     },
     {
       "rank": 6,
-      "title": "Israeli Airstrike Kills Hamas Military Chief Nafez Sabih in Gaza",
-      "region": "Middle East",
+      "title": "Coordinated Village Massacres in Central Nigeria Leave Nearly 100 Dead",
+      "region": "Sub-Saharan Africa",
       "threat_level": "HIGH",
-      "synthesis": "The Israel Defense Forces confirmed the targeted killing of Nafez Sabih, identified as a senior leader in Hamas's military wing, in an overnight precision strike in Gaza. The IDF stated the operation neutralized an imminent operational threat directing militia operations. The strike eliminates a key tactical commander amid ongoing urban combat operations across the enclave.",
+      "synthesis": "Coordinated armed assaults targeting at least eleven farming communities in Nigeria's Plateau State resulted in at least 98 confirmed deaths as recovery operations progressed. Heavily armed assailants overran rural settlements, razing civilian homes and displacing thousands of residents across north-central agricultural districts. The attacks represent an acute resurgence of communal and inter-ethnic resource conflict in the Middle Belt region. Nigerian regional security units were deployed to restore order and establish defensive checkpoints across vulnerable corridors.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r"
       ]
     },
     {
       "rank": 7,
-      "title": "UN Report Reveals Taliban Integrating Al-Qaeda Affiliates into Afghan Security Forces",
+      "title": "Militant Car Bombing at Reko Diq Mine in Pakistan Kills Eight, Halts Operations",
       "region": "South Asia",
-      "threat_level": "ELEVATED",
-      "synthesis": "A United Nations Monitoring Team assessment confirmed that the Afghan Taliban continues to harbor, finance, and support transnational terrorist organizations, including Tehrik-i-Taliban Pakistan (TTP) and the Turkistan Islamic Party. The report details that the Taliban has issued national identity documents and absorbed foreign fighters into its formal security and administrative apparatus. The findings confirm systematic non-compliance with international counterterrorism commitments.",
+      "threat_level": "HIGH",
+      "synthesis": "Militants conducted a lethal assault involving a large car bomb against the Reko Diq copper-gold mining complex in Pakistan's Balochistan province, killing eight people, including nationals from Australia and South Africa, and seizing dozens of workers as hostages. Following the execution of several abductees, international mining operator Barrick Gold indefinitely suspended site operations. Pakistan's Ministry of Interior publicly attributed operational orchestration of the strike to external intelligence elements, escalating regional friction. The assault severely compromises strategic foreign direct investment initiatives in Pakistan's extractives corridor.",
       "source_urls": [
-        "https://www.longwarjournal.org/archives/2026/12/taliban-continues-to-shelter-and-support-foreign-terrorist-groups-in-afghanistan.php"
+        "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g",
+        "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 8,
-      "title": "Trump Administration Officials Push Unprecedented $1.5 Trillion Defense Budget",
-      "region": "North America",
-      "threat_level": "MODERATE",
-      "synthesis": "At the Reagan National Defense Forum, top national security officials including Pete Hegseth and OMB Director Russell Vought framed an unprecedented $1.5 trillion defense spending request as an absolute necessity for industrial reconstitution. Key congressional leaders, including House Defense Appropriations Chairman Ken Calvert, responded that funding scaling must proceed piecemeal amid steep fiscal pushback from Democrats. The public debate outlines a looming Capitol Hill budget standoff over shipbuilding and munitions procurement.",
+      "title": "Violent Civil Unrest and Road Blockades Paralyze Beirut Over Hezbollah Disarmament",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Armed demonstrations and transit blockades mounted by Hezbollah supporters locked down central Beirut and severed access routes to the international airport over multiple nights. The unrest was prompted by domestic government moves to confiscate illicit munitions transfers and investigate Hezbollah logistics through the Judicial Council. Clashes between armed partisans and internal security personnel injured at least eleven Lebanese soldiers, triggering counter-mobilization rhetoric from rival political factions including the Lebanese Forces. Although demonstrators began an orderly withdrawal from the airport highway following leadership directives, domestic tensions regarding paramilitary disarmament remain volatile.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-        "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
-        "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+        "https://t.me/geoprime/78825",
+        "https://t.me/BellumActaNews/179070",
+        "https://t.me/OSINTdefender/20911"
       ]
     },
     {
       "rank": 9,
-      "title": "Adama Barrow Wins Third Presidential Term in The Gambia",
-      "region": "Africa",
-      "threat_level": "MODERATE",
-      "synthesis": "Official election tallies in The Gambia confirmed incumbent President Adama Barrow won re-election to a third term with roughly 39 percent of the vote. Barrow narrowly defeated veteran opposition leader Ousainou Darboe in a competitive ballot. International observers monitored the process closely as the West African state maintains post-Jammeh democratic stability.",
+      "title": "Israeli Targeted Strike Kills Hamas Military Chief Nafez Subaih in Gaza",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "The Israel Defense Forces conducted an overnight precision airstrike in the Gaza Strip that killed Nafez Subaih, the serving chief of Hamas's military wing. The group subsequently issued official communiques confirming his death, noting he was the fifth commander to lead the military wing since October 2023. The targeted elimination disrupts operational leadership succession within the militant organization amid ongoing attrition. Israeli defense officials signaled that operations targeting remaining battalion-level commanders will persist without operational pauses.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
+        "https://bsky.app/profile/apnews.com/post/3n3yusku76c2q",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3ygwrub752y"
       ]
     },
     {
       "rank": 10,
-      "title": "Armed Conflict Derails WHO Ebola Containment in Eastern DR Congo",
-      "region": "Africa",
+      "title": "Leading AI Developers Halt Cryptographic Research Under NSA Directives",
+      "region": "North America",
       "threat_level": "ELEVATED",
-      "synthesis": "World Health Organization leadership warned that intensifying violence and militia activity in the eastern Democratic Republic of the Congo are actively crippling Ebola containment efforts. Simultaneously, Australian health authorities placed a traveler returning from the DRC into isolation for Ebola diagnostic evaluation after non-specific symptoms emerged. The dual developments highlight serious biosecurity containment vulnerabilities amid regional conflict.",
+      "synthesis": "Major artificial intelligence laboratories including Google, OpenAI, and Anthropic suspended advanced research into AI-driven cryptographic systems following interventions by the U.S. National Security Agency. The NSA issued formal guidance seeking pre-publication review channels, prioritized security clearances for key research personnel, and direct federal visibility into frontier mathematical decryption capabilities. The policy intervention follows mounting institutional apprehension regarding generative AI acceleration undermining foundational public-key cryptography. The research freeze signals an unprecedented level of intelligence oversight across private commercial frontier AI modeling.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
+        "https://t.me/geoprime/78839",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3zooj2svp2r"
       ]
     }
   ],
