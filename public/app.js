@@ -11,9 +11,14 @@
   let sourcesData   = null;
   let forecastsData = null;
   let calibData     = null;
+  let worldMapData  = null;
   let activeFilter  = null;      // source id filter
   let activeForecastTab = "all"; // "all" | "1-day" | "1-week" | "1-month"
   let activeOutcomeTab = "all";  // "all" | "1-day" | "1-week" | "1-month"
+  let mapHoverArea  = null;      // { countryId, countryName, region }
+  let mapPinnedArea = null;      // { countryId, countryName, region }
+  let mapHoverEventRank = null;  // rank of hovered card in right panel
+  let mapState      = null;      // precomputed geo matches
 
   // Horizon config
   const HORIZONS = ["1-day", "1-week", "1-month"];
@@ -56,8 +61,20 @@
   }
 
   function extractDomain(url) {
-    try { return new URL(url).hostname.replace("www.", ""); }
-    catch { return url; }
+    try {
+      const u = new URL(url);
+      const host = u.hostname.replace(/^www\./, "");
+      if (host === "bsky.app") {
+        const m = u.pathname.match(/^\/profile\/([^/]+)/i);
+        if (m) return `bsky:${m[1]}`;
+      }
+      if (host === "t.me" || host === "telegram.me") {
+        const parts = u.pathname.split("/").filter(Boolean);
+        const chan = parts[0] === "s" ? parts[1] : parts[0];
+        if (chan) return `tg:${chan.toLowerCase()}`;
+      }
+      return host;
+    } catch { return url; }
   }
 
   function horizonBadgeHtml(horizon) {
@@ -92,16 +109,18 @@
   async function loadAll() {
     try {
       const ts = Date.now();
-      const [feed, sources, forecasts, calib] = await Promise.all([
+      const [feed, sources, forecasts, calib, worldMap] = await Promise.all([
         fetch(`./data/current_feed.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/sources.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/forecasts.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/calibration_rules.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
+        fetch(`./data/world_map.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()).catch(() => null),
       ]);
       feedData      = feed;
       sourcesData   = sources;
       forecastsData = forecasts;
       calibData     = calib;
+      worldMapData  = worldMap;
       render();
     } catch (err) {
       console.error("Failed to load dashboard data:", err);
@@ -117,6 +136,7 @@
     renderSources();
     renderForecasts();
     renderEvents();
+    renderWorldMap();
   }
 
   // ── Header ──
@@ -154,7 +174,7 @@
         <span class="source-dot ${src.status === 'OK' ? 'ok' : 'error'}"></span>
         <span class="source-name" title="${src.name}">${src.name}</span>
         <span class="source-meta">
-          <span class="source-count">${src.article_count} articles</span>
+          <span class="source-count">${src.article_count} items</span>
           <span class="source-time">${shortTs(src.last_polled)}</span>
         </span>
       </li>
@@ -361,11 +381,11 @@
     if (activeFilter) {
       const src = sourcesData.find(s => s.id === activeFilter);
       if (src) {
-        const srcDomains = extractKnownDomains(src);
+        const srcKeys = extractKnownDomains(src);
         filtered = events.filter(evt =>
           (evt.source_urls || []).some(url => {
-            const domain = extractDomain(url);
-            return srcDomains.some(d => domain.includes(d));
+            const key = extractDomain(url).toLowerCase();
+            return srcKeys.some(k => key === k || key.includes(k));
           })
         );
       }
@@ -382,7 +402,7 @@
     }
 
     container.innerHTML = filtered.map(evt => `
-      <article class="event-card">
+      <article class="event-card ${threatClass(evt.threat_level)}">
         <div class="event-rank">${String(evt.rank).padStart(2, '0')}</div>
         <div class="event-body">
           <h3 class="event-title">${escHtml(evt.title)}</h3>
@@ -403,9 +423,461 @@
     `).join("");
   }
 
+  // ── World Map ──
+  const THREAT_RANK = { CRITICAL: 5, HIGH: 4, ELEVATED: 3, MODERATE: 2, LOW: 1 };
+  const THREAT_COLORS = {
+    CRITICAL: { direct: "rgba(239,68,68,0.52)", regional: "rgba(239,68,68,0.18)", stroke: "#ef4444" },
+    HIGH:     { direct: "rgba(249,115,22,0.48)", regional: "rgba(249,115,22,0.17)", stroke: "#f97316" },
+    ELEVATED: { direct: "rgba(245,158,11,0.45)", regional: "rgba(245,158,11,0.16)", stroke: "#f59e0b" },
+    MODERATE: { direct: "rgba(56,189,248,0.42)", regional: "rgba(56,189,248,0.15)", stroke: "#38bdf8" },
+    LOW:      { direct: "rgba(16,185,129,0.42)", regional: "rgba(16,185,129,0.15)", stroke: "#10b981" },
+  };
+
+  const COUNTRY_KEYWORDS = [
+    ["UKR", /\b(ukraine|ukrainian|kyiv|kiev|odesa|kharkiv|dnipro|crimea|crimean)\b/i],
+    ["RUS", /\b(russia|russian|moscow|kremlin|belgorod)\b/i],
+    ["BLR", /\b(belarus|belarusian|minsk)\b/i],
+    ["POL", /\b(poland|polish|warsaw)\b/i],
+    ["NLD", /\b(netherlands?|dutch|amsterdam|hague)\b/i],
+    ["ESP", /\b(spain|spanish|madrid)\b/i],
+    ["ITA", /\b(italy|italian|rome|meloni)\b/i],
+    ["FRA", /\b(france|french|paris)\b/i],
+    ["DEU", /\b(germany|german|berlin)\b/i],
+    ["GBR", /\b(united kingdom|britain|british|london|ukmto)\b/i],
+    ["GRC", /\b(greece|greek|crete|athens)\b/i],
+    ["NOR", /\b(norway|norwegian|oslo)\b/i],
+    ["TUR", /\b(turkey|turkish|türkiye|ankara)\b/i],
+    ["IRN", /\b(iran|iranian|tehran|fordow|hormuz)\b/i],
+    ["ISR", /\b(israel|israeli|idf|tel aviv|jerusalem|gaza)\b/i],
+    ["SYR", /\b(syria|syrian|damascus)\b/i],
+    ["LBN", /\b(lebanon|lebanese|beirut|hezbollah)\b/i],
+    ["SAU", /\b(saudi arabia|saudi|riyadh|jeddah)\b/i],
+    ["YEM", /\b(yemen|yemeni|houthi|houthis|ras isa|red sea)\b/i],
+    ["IRQ", /\b(iraq|iraqi|baghdad)\b/i],
+    ["OMN", /\b(oman|omani|muscat)\b/i],
+    ["PAK", /\b(pakistan|pakistani|islamabad)\b/i],
+    ["IND", /\b(india|indian|new delhi|modi|kashmir)\b/i],
+    ["AFG", /\b(afghanistan|afghan|kabul)\b/i],
+    ["BGD", /\b(bangladesh|bangladeshi|dhaka)\b/i],
+    ["MMR", /\b(myanmar|burma|burmese)\b/i],
+    ["PHL", /\b(philippines?|philippine|manila|duterte)\b/i],
+    ["CHN", /\b(china|chinese|beijing|xi jinping|south china sea)\b/i],
+    ["TWN", /\b(taiwan|taiwanese|taipei)\b/i],
+    ["PRK", /\b(north korea|north korean|pyongyang|kim jong un)\b/i],
+    ["KOR", /\b(south korea|south korean|seoul)\b/i],
+    ["JPN", /\b(japan|japanese|tokyo)\b/i],
+    ["GHA", /\b(ghana|ghanaian|accra)\b/i],
+    ["LBY", /\b(libya|libyan|benghazi|tripoli)\b/i],
+    ["EGY", /\b(egypt|egyptian|cairo|suez)\b/i],
+    ["SDN", /\b(sudan|sudanese|khartoum)\b/i],
+    ["NER", /\b(niger|nigerien|niamey)\b/i],
+    ["MLI", /\b(mali|malian|bamako)\b/i],
+    ["BFA", /\b(burkina faso)\b/i],
+    ["USA", /\b(united states|u\.s\.|american|washington|los angeles|lax|pentagon|trump|centcom)\b/i],
+    ["CAN", /\b(canada|canadian|ottawa)\b/i],
+    ["MEX", /\b(mexico|mexican)\b/i],
+    ["PER", /\b(peru|peruvian|lima)\b/i],
+    ["ECU", /\b(ecuador|ecuadorian|quito)\b/i],
+    ["VEN", /\b(venezuela|venezuelan|caracas)\b/i],
+    ["BRA", /\b(brazil|brazilian)\b/i],
+    ["AUS", /\b(australia|australian|canberra)\b/i],
+  ];
+
+  const KNOWN_REGIONS = [
+    "North America", "Latin America", "Western Europe", "Northern Europe",
+    "Southern Europe", "Eastern Europe", "Middle East", "North Africa",
+    "West Africa", "Sahel", "East Africa", "Central Africa",
+    "Southern Africa", "Central Asia", "South Asia", "Southeast Asia",
+    "East Asia", "Oceania", "Arctic",
+  ];
+
+  function parseGeoRegions(text) {
+    if (!text) return [];
+    const lower = text.toLowerCase();
+    const out = new Set();
+    KNOWN_REGIONS.forEach(r => {
+      if (lower.includes(r.toLowerCase())) out.add(r);
+    });
+    if (/\beurope\b|\beuropean union\b/.test(lower) && !Array.from(out).some(r => r.includes("Europe"))) {
+      out.add("Western Europe");
+      out.add("Eastern Europe");
+      out.add("Southern Europe");
+      out.add("Northern Europe");
+    }
+    if (lower.includes("mediterranean")) {
+      out.add("Southern Europe");
+      out.add("North Africa");
+    }
+    if (lower.includes("red sea") || lower.includes("horn of africa")) {
+      out.add("Middle East");
+      out.add("East Africa");
+    }
+    if (lower.includes("persian gulf") || lower.includes("gulf of oman")) out.add("Middle East");
+    if (lower.includes("taiwan") || lower.includes("korean")) out.add("East Asia");
+    if (lower.includes("libya")) out.add("North Africa");
+    return Array.from(out);
+  }
+
+  function extractMentionedCountries(text) {
+    if (!text) return [];
+    const hits = [];
+    for (const [iso, re] of COUNTRY_KEYWORDS) {
+      if (re.test(text)) hits.push(iso);
+    }
+    return hits;
+  }
+
+  function buildMapState() {
+    if (!worldMapData || !feedData) return null;
+
+    const events = feedData.top_events || [];
+    const pendingForecasts = (forecastsData || []).filter(f => f.status === "PENDING");
+    const byId = new Map(worldMapData.countries.map(c => [c.id, c]));
+
+    const enrichedEvents = events.map(evt => {
+      const regions = parseGeoRegions(evt.region);
+      const countries = extractMentionedCountries(`${evt.region} ${evt.title} ${evt.synthesis}`);
+      return { evt, regions, countries };
+    });
+
+    const enrichedForecasts = pendingForecasts.map(fc => {
+      const regions = parseGeoRegions(fc.target_region);
+      const countries = extractMentionedCountries(`${fc.target_region} ${fc.prediction}`);
+      return { fc, regions, countries };
+    });
+
+    // Build per-country lookup for fast hover + coloring
+    const countryMeta = new Map();
+    const activeRegionSet = new Set();
+
+    worldMapData.countries.forEach(c => {
+      const directEvents = [];
+      const regionalEvents = [];
+      enrichedEvents.forEach(item => {
+        if (item.countries.includes(c.id)) directEvents.push(item.evt);
+        else if (item.regions.includes(c.region)) regionalEvents.push(item.evt);
+      });
+
+      const allEvents = [...directEvents, ...regionalEvents];
+      allEvents.forEach(e => { activeRegionSet.add(c.region); });
+
+      let maxThreat = null;
+      allEvents.forEach(e => {
+        const lvl = (e.threat_level || "MODERATE").toUpperCase();
+        if (!maxThreat || (THREAT_RANK[lvl] || 0) > (THREAT_RANK[maxThreat] || 0)) {
+          maxThreat = lvl;
+        }
+      });
+
+      const forecasts = enrichedForecasts
+        .filter(item => item.countries.includes(c.id) || item.regions.includes(c.region))
+        .map(item => item.fc);
+
+      countryMeta.set(c.id, {
+        country: c,
+        directEvents,
+        regionalEvents,
+        allEvents,
+        forecasts,
+        maxThreat,
+        isDirect: directEvents.length > 0,
+        isAffected: allEvents.length > 0,
+      });
+    });
+
+    // Build hotspot markers at directly mentioned countries (or primary country of an event's region)
+    const hotspotMap = new Map();
+    enrichedEvents.forEach(item => {
+      const targets = item.countries.length > 0
+        ? item.countries
+        : worldMapData.countries.filter(c => item.regions.includes(c.region)).slice(0, 1).map(c => c.id);
+
+      targets.forEach(iso => {
+        const c = byId.get(iso);
+        if (!c) return;
+        const entry = hotspotMap.get(iso) || { country: c, events: [], maxThreat: "LOW" };
+        if (!entry.events.includes(item.evt)) entry.events.push(item.evt);
+        const lvl = (item.evt.threat_level || "MODERATE").toUpperCase();
+        if ((THREAT_RANK[lvl] || 0) > (THREAT_RANK[entry.maxThreat] || 0)) {
+          entry.maxThreat = lvl;
+        }
+        hotspotMap.set(iso, entry);
+      });
+    });
+
+    return {
+      enrichedEvents,
+      enrichedForecasts,
+      countryMeta,
+      hotspots: Array.from(hotspotMap.values()),
+      affectedRegionsCount: new Set(enrichedEvents.flatMap(e => e.regions)).size,
+    };
+  }
+
+  function renderWorldMap() {
+    const svg = $("#world-map-svg");
+    if (!svg) return;
+
+    mapState = buildMapState();
+    const badge = $("#map-regions-count");
+    if (badge && mapState) {
+      badge.textContent = mapState.affectedRegionsCount || (feedData.top_events || []).length;
+    }
+
+    if (!worldMapData || !mapState) {
+      svg.innerHTML = "";
+      $("#map-intel-list").innerHTML = '<div class="empty-state">World map geometry unavailable.</div>';
+      return;
+    }
+
+    // Graticule lines
+    const graticules = [];
+    for (let x = 100; x < 1000; x += 100) {
+      graticules.push(`<line class="map-graticule" x1="${x}" y1="0" x2="${x}" y2="500" />`);
+    }
+    for (let y = 80; y < 500; y += 80) {
+      graticules.push(`<line class="map-graticule" x1="0" y1="${y}" x2="1000" y2="${y}" />`);
+    }
+
+    const countryPaths = worldMapData.countries.map(c => {
+      const meta = mapState.countryMeta.get(c.id);
+      let cls = "map-country";
+      let style = "";
+      if (meta && meta.isAffected && meta.maxThreat) {
+        const palette = THREAT_COLORS[meta.maxThreat] || THREAT_COLORS.MODERATE;
+        cls += meta.isDirect ? " affected-direct" : " affected-regional";
+        style = `fill:${meta.isDirect ? palette.direct : palette.regional};stroke:${palette.stroke};`;
+      }
+      return `<path class="${cls}" data-id="${c.id}" data-region="${escAttr(c.region)}" d="${c.d}" style="${style}" />`;
+    }).join("");
+
+    const hotspotDots = mapState.hotspots.map(h => {
+      const palette = THREAT_COLORS[h.maxThreat] || THREAT_COLORS.MODERATE;
+      const r = h.events.length > 1 ? 6.5 : 5;
+      return `
+        <g class="map-hotspot" data-id="${h.country.id}" data-region="${escAttr(h.country.region)}">
+          <circle class="map-hotspot-pulse" cx="${h.country.cx}" cy="${h.country.cy}" r="${r + 2}" stroke="${palette.stroke}" />
+          <circle class="map-hotspot-core" cx="${h.country.cx}" cy="${h.country.cy}" r="${r}" fill="${palette.stroke}" />
+          <text class="map-hotspot-label" x="${h.country.cx}" y="${h.country.cy}">${h.events.length}</text>
+        </g>`;
+    }).join("");
+
+    svg.innerHTML = `<g>${graticules.join("")}</g><g>${countryPaths}</g><g>${hotspotDots}</g>`;
+    bindMapInteractions();
+    updateMapHighlightClasses();
+    updateMapIntelPanel();
+  }
+
+  function getActiveMapArea() {
+    return mapPinnedArea || mapHoverArea;
+  }
+
+  function updateMapHighlightClasses() {
+    const svg = $("#world-map-svg");
+    if (!svg || !mapState) return;
+
+    const area = getActiveMapArea();
+    const hoveredEvtItem = (!area && mapHoverEventRank != null)
+      ? mapState.enrichedEvents.find(e => e.evt.rank === mapHoverEventRank)
+      : null;
+
+    svg.querySelectorAll(".map-country").forEach(el => {
+      const id = el.dataset.id;
+      const region = el.dataset.region;
+      const meta = mapState.countryMeta.get(id);
+
+      let isMatch = false;
+      if (area) {
+        isMatch = (id === area.countryId) || (meta && meta.isAffected && region === area.region);
+      } else if (hoveredEvtItem) {
+        isMatch = hoveredEvtItem.countries.includes(id) || hoveredEvtItem.regions.includes(region);
+      }
+
+      el.classList.toggle("hovered", Boolean(area && !mapPinnedArea && isMatch));
+      el.classList.toggle("pinned", Boolean(mapPinnedArea && isMatch));
+      if (hoveredEvtItem) el.classList.toggle("hovered", isMatch);
+      el.classList.toggle("dimmed", Boolean((area || hoveredEvtItem) && !isMatch));
+    });
+  }
+
+  function updateMapIntelPanel() {
+    if (!mapState) return;
+    const area = getActiveMapArea();
+    const labelEl = $("#map-area-label");
+    const metaEl  = $("#map-area-meta");
+    const unpinBtn = $("#map-unpin-btn");
+    const listEl  = $("#map-intel-list");
+
+    unpinBtn.style.display = mapPinnedArea ? "inline-flex" : "none";
+
+    let eventsToShow = [];
+    let forecastsToShow = [];
+
+    if (area) {
+      const meta = mapState.countryMeta.get(area.countryId);
+      eventsToShow = meta ? meta.allEvents : [];
+      forecastsToShow = meta ? meta.forecasts : [];
+      labelEl.textContent = `${area.countryName} · ${area.region}`;
+      metaEl.textContent = `${eventsToShow.length} occurrence${eventsToShow.length === 1 ? "" : "s"} · ${forecastsToShow.length} active prediction${forecastsToShow.length === 1 ? "" : "s"}${mapPinnedArea ? " (pinned)" : ""}`;
+    } else {
+      eventsToShow = feedData.top_events || [];
+      forecastsToShow = [];
+      labelEl.textContent = "All Affected Regions";
+      metaEl.textContent = `${eventsToShow.length} strategic occurrences · Move cursor over map to filter`;
+    }
+
+    if (eventsToShow.length === 0 && forecastsToShow.length === 0) {
+      listEl.innerHTML = `<div class="empty-state">No tracked occurrences or active predictions directly mapped to ${escHtml(area ? area.countryName : "this area")}.</div>`;
+      return;
+    }
+
+    let html = "";
+    if (eventsToShow.length > 0) {
+      if (area) html += `<div class="map-subhead">Relevant Strategic Occurrences (${eventsToShow.length})</div>`;
+      html += eventsToShow.map(evt => `
+        <article class="map-news-card${area ? " highlighted" : ""}" data-rank="${evt.rank}">
+          <div class="map-news-top">
+            <span class="map-news-rank">#${String(evt.rank).padStart(2, "0")}</span>
+            <span class="threat-badge ${threatClass(evt.threat_level)}">${escHtml(evt.threat_level)}</span>
+            <span class="region-tag">${escHtml(evt.region)}</span>
+          </div>
+          <div class="map-news-title">${escHtml(evt.title)}</div>
+          <p class="map-news-summary">${escHtml(evt.synthesis)}</p>
+          <div class="source-pills">
+            ${(evt.source_urls || []).map(url =>
+              `<a class="source-pill" href="${escAttr(url)}" target="_blank" rel="noopener">${escHtml(extractDomain(url))}</a>`
+            ).join("")}
+          </div>
+        </article>
+      `).join("");
+    }
+
+    if (forecastsToShow.length > 0) {
+      html += `<div class="map-subhead">Active Predictions for Region (${forecastsToShow.length})</div>`;
+      html += forecastsToShow.map(fc => `
+        <div class="map-pred-card">
+          <div class="map-pred-meta">
+            <span>${horizonBadgeHtml(fc.horizon || "1-week")} · ${escHtml(fc.target_region)}</span>
+            <span>${(fc.confidence_score * 100).toFixed(0)}% conf</span>
+          </div>
+          <div>${escHtml(fc.prediction)}</div>
+        </div>
+      `).join("");
+    }
+
+    listEl.innerHTML = html;
+
+    // Cross-highlight map when hovering cards in unpinned mode
+    listEl.querySelectorAll(".map-news-card").forEach(card => {
+      card.addEventListener("mouseenter", () => {
+        if (mapPinnedArea || mapHoverArea) return;
+        mapHoverEventRank = Number(card.dataset.rank);
+        updateMapHighlightClasses();
+      });
+      card.addEventListener("mouseleave", () => {
+        if (mapHoverEventRank !== null) {
+          mapHoverEventRank = null;
+          updateMapHighlightClasses();
+        }
+      });
+    });
+  }
+
+  function positionMapTooltip(evt, area) {
+    const stage = $("#world-map-stage");
+    const tooltip = $("#map-tooltip");
+    if (!stage || !tooltip || !mapState) return;
+
+    const meta = mapState.countryMeta.get(area.countryId);
+    const occCount = meta ? meta.allEvents.length : 0;
+    const fcCount = meta ? meta.forecasts.length : 0;
+    const threatHtml = meta && meta.maxThreat
+      ? `<span class="threat-badge ${threatClass(meta.maxThreat)}" style="margin-right:6px;">${meta.maxThreat}</span>`
+      : "";
+
+    tooltip.innerHTML = `
+      <div class="map-tooltip-title">${escHtml(area.countryName)}</div>
+      <div class="map-tooltip-region">${escHtml(area.region)}</div>
+      <div class="map-tooltip-stats">
+        ${threatHtml}${occCount} occurrence${occCount === 1 ? "" : "s"} · ${fcCount} prediction${fcCount === 1 ? "" : "s"}
+      </div>
+    `;
+
+    const rect = stage.getBoundingClientRect();
+    let left = evt.clientX - rect.left + 14;
+    let top  = evt.clientY - rect.top - 14;
+    if (left + 230 > rect.width)  left = Math.max(8, evt.clientX - rect.left - 220);
+    if (top + 85 > rect.height)   top  = Math.max(8, rect.height - 90);
+    if (top < 8) top = 8;
+
+    tooltip.style.left = `${left}px`;
+    tooltip.style.top  = `${top}px`;
+    tooltip.classList.add("visible");
+  }
+
+  function bindMapInteractions() {
+    const svg = $("#world-map-svg");
+    const tooltip = $("#map-tooltip");
+    if (!svg || !mapState) return;
+
+    const getAreaFromEl = (el) => {
+      const id = el.dataset.id;
+      const meta = mapState.countryMeta.get(id);
+      if (!meta) return null;
+      return { countryId: id, countryName: meta.country.name, region: meta.country.region };
+    };
+
+    svg.querySelectorAll(".map-country, .map-hotspot").forEach(el => {
+      el.addEventListener("mousemove", (e) => {
+        const area = getAreaFromEl(el);
+        if (!area) return;
+        const changed = !mapHoverArea || mapHoverArea.countryId !== area.countryId;
+        mapHoverArea = area;
+        positionMapTooltip(e, area);
+        if (changed) {
+          updateMapHighlightClasses();
+          if (!mapPinnedArea) updateMapIntelPanel();
+        }
+      });
+
+      el.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const area = getAreaFromEl(el);
+        if (!area) return;
+        const meta = mapState.countryMeta.get(area.countryId);
+        if (mapPinnedArea && mapPinnedArea.countryId === area.countryId) {
+          mapPinnedArea = null;
+        } else if (meta && (meta.isAffected || meta.forecasts.length > 0)) {
+          mapPinnedArea = area;
+        } else {
+          mapPinnedArea = null;
+        }
+        updateMapHighlightClasses();
+        updateMapIntelPanel();
+      });
+    });
+
+    svg.addEventListener("mouseleave", () => {
+      mapHoverArea = null;
+      if (tooltip) tooltip.classList.remove("visible");
+      updateMapHighlightClasses();
+      if (!mapPinnedArea) updateMapIntelPanel();
+    });
+  }
+
   function extractKnownDomains(src) {
     try {
-      const urlDomain = new URL(src.url).hostname.replace("www.", "");
+      const u = new URL(src.url);
+      const urlDomain = u.hostname.replace(/^www\./, "");
+      if (urlDomain === "bsky.app") {
+        const m = u.pathname.match(/^\/profile\/([^/]+)/i);
+        if (m) return [`bsky:${m[1].toLowerCase()}`];
+      }
+      if (urlDomain === "t.me" || urlDomain === "telegram.me") {
+        const parts = u.pathname.split("/").filter(Boolean);
+        const chan = parts[0] === "s" ? parts[1] : parts[0];
+        if (chan) return [`tg:${chan.toLowerCase()}`];
+      }
       const parts = urlDomain.split(".");
       return parts.length >= 2 ? [parts.slice(-2).join(".")] : [urlDomain];
     } catch { return [src.id]; }
@@ -462,7 +934,12 @@
     $$(".main-panel").forEach(panel => {
       panel.classList.toggle("active", panel.id === viewId);
     });
-    const hash = viewId === "predictions-view" ? "#predictions" : "#occurrences";
+    const hashMap = {
+      "occurrences-view": "#occurrences",
+      "predictions-view": "#predictions",
+      "map-view": "#map",
+    };
+    const hash = hashMap[viewId] || "#occurrences";
     if (window.location.hash !== hash) {
       history.replaceState(null, "", hash);
     }
@@ -478,7 +955,7 @@
       $("#sidebar").classList.remove("open");
     });
 
-    // Top-level tabs (Top 10 Strategic Occurrences / Predictions)
+    // Top-level tabs (Occurrences / Predictions / World Map)
     $$("#main-tab-bar .main-tab").forEach(tab => {
       tab.addEventListener("click", () => {
         setActiveView(tab.dataset.view);
@@ -487,7 +964,23 @@
 
     if (window.location.hash === "#predictions") {
       setActiveView("predictions-view");
+    } else if (window.location.hash === "#map") {
+      setActiveView("map-view");
     }
+
+    $("#map-unpin-btn").addEventListener("click", () => {
+      mapPinnedArea = null;
+      updateMapHighlightClasses();
+      updateMapIntelPanel();
+    });
+
+    $("#world-map-svg").addEventListener("click", (e) => {
+      if (e.target === $("#world-map-svg") && mapPinnedArea) {
+        mapPinnedArea = null;
+        updateMapHighlightClasses();
+        updateMapIntelPanel();
+      }
+    });
 
     // Prediction sub-tabs (Active / Past)
     $$("#prediction-tab-bar .tab").forEach(tab => {

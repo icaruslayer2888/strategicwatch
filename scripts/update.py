@@ -3,34 +3,39 @@
 Geopolitics & Military Intelligence Dashboard — Update Pipeline
 ===============================================================
 Multi-model fallback chain:
-  1. Google: gemma-4-31b-it → gemma-4-4b-it → gemini-3.8-flash → gemini-3.5-flash-lite
+  1. Google: gemini-3.8-flash → gemini-3.5-flash-lite → gemma-4-31b-it
   2. Groq:   llama-3.3-70b-versatile → llama-3.1-8b-instant
 
-4-stage pipeline:
-  1. Ingest      → Fetch RSS feeds, deduplicate, update source health
-  2. Audit       → Evaluate expired PENDING forecasts
-  3. Recalibrate → Refine analytical rules from post-mortems
-  4. Synthesize  → Generate Top-10 events + new forecasts per horizon
-
-Forecast horizons:  1-day (+1d) | 1-week (+7d) | 1-month (+30d)
-
-IMMUTABILITY RULE:
-  Once written as PENDING, a forecast is NEVER modified or replaced.
-  Stage 2 (Audit) is the ONLY place that sets status → EVALUATED.
-  Stage 4 only APPENDS new forecasts for horizons that need them.
+TDMA + Uncapped Map-Reduce Pipeline:
+  - Sources include standard RSS/Atom feeds, Bluesky RSS feeds, and public
+    Telegram web channels (t.me/s/<channel>).
+  - In TDMA mode (--mode auto):
+      * 6 hourly slots (slot = UTC hour % 6).
+      * Slots 1..5 ingest their assigned source slice (plus overdue catch-ups),
+        distill new articles in chunks, and store compact digests in a buffer.
+      * Slot 0 ingests the final slice, merges all 48h distilled intelligence
+        with NO 45/55 article cap, runs Audit → Recalibrate → Synthesize, and
+        writes public/data/*.json.
+  - In full mode (--mode full):
+      * Polls all sources, distills all new articles in paced chunks (no cap),
+        and runs Audit → Recalibrate → Synthesize immediately.
 
 Usage:
-  python scripts/update.py              # Full run
-  python scripts/update.py --dry-run    # RSS only, no AI calls
+  python scripts/update.py                     # Full run (all sources)
+  python scripts/update.py --mode auto         # TDMA hourly slot / 6h synthesis
+  python scripts/update.py --dry-run           # Ingest only, no AI calls
 """
 
 import argparse
+import html
 import json
 import os
 import re
 import socket
 import sys
+import time
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 
 import feedparser
@@ -39,7 +44,7 @@ import requests
 socket.setdefaulttimeout(10)
 
 # ---------------------------------------------------------------------------
-# Paths
+# Paths & Constants
 # ---------------------------------------------------------------------------
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "public" / "data"
@@ -48,8 +53,15 @@ SOURCES_PATH     = DATA_DIR / "sources.json"
 FEED_PATH        = DATA_DIR / "current_feed.json"
 FORECASTS_PATH   = DATA_DIR / "forecasts.json"
 CALIBRATION_PATH = DATA_DIR / "calibration_rules.json"
+DEFAULT_BUFFER   = BASE_DIR / ".cache" / "tdma_buffer.json"
 
 NOW = datetime.now(timezone.utc)
+
+TOTAL_SLOTS         = 6
+CATCHUP_HOURS       = 7
+ARTICLE_WINDOW_HRS  = 48
+CHUNK_SIZE          = 25
+CHUNK_SLEEP_SECONDS = 12
 
 # ---------------------------------------------------------------------------
 # Model configuration — tried in order, first success wins
@@ -65,7 +77,6 @@ GROQ_MODELS = [
     "llama-3.1-8b-instant",
 ]
 
-# How many PENDING forecasts per horizon to maintain (at least 3 per category)
 TARGET_PER_HORIZON = 3
 
 HORIZONS = {
@@ -101,6 +112,43 @@ def extract_json(text: str) -> dict:
     if start != -1 and end != -1:
         cleaned = cleaned[start:end + 1]
     return json.loads(cleaned)
+
+
+def clean_html(raw: str) -> str:
+    """Convert HTML snippets (RSS descriptions / Telegram posts) to clean text."""
+    if not raw:
+        return ""
+    text = re.sub(r"<br\s*/?>|</p>|</div>", "\n", raw, flags=re.IGNORECASE)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text)
+    lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in text.splitlines()]
+    return "\n".join(ln for ln in lines if ln).strip()
+
+
+def derive_title(title: str, summary: str) -> str:
+    """Ensure social posts without RSS <title> (e.g. Bluesky, Telegram) get a headline."""
+    clean_title = clean_html(title)
+    if clean_title:
+        return clean_title[:180]
+    if not summary:
+        return ""
+    first_line = summary.splitlines()[0].strip()
+    if len(first_line) <= 140:
+        return first_line
+    cut = first_line[:140].rsplit(" ", 1)[0]
+    return (cut or first_line[:140]).rstrip(",;:") + "…"
+
+
+def parse_iso_dt(value: str):
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt
+    except ValueError:
+        return None
 
 
 # ---------------------------------------------------------------------------
@@ -162,79 +210,324 @@ def call_ai(prompt: str, google_client, groq_key: str) -> dict:
 
 
 # ===========================================================================
-# Stage 1 — Ingest RSS Feeds
+# Stage 1 — Ingest (RSS/Atom, Bluesky RSS, Public Telegram t.me/s/)
 # ===========================================================================
 
-def stage_ingest(sources: list) -> list:
-    print("\n╔══ Stage 1: Ingest RSS Feeds ══╗")
-    cutoff  = NOW - timedelta(hours=48)
-    articles = []
-    seen_urls: set = set()
+class _TelegramMessageParser(HTMLParser):
+    """Extract text, permalink, and ISO timestamp from a single Telegram message wrap."""
 
-    for src in sources:
+    def __init__(self):
+        super().__init__()
+        self._text_depth = 0
+        self.text_parts = []
+        self.post_url = ""
+        self.published = ""
+
+    def handle_starttag(self, tag, attrs):
+        attr_map = dict(attrs)
+        cls = attr_map.get("class", "")
+        if self._text_depth > 0:
+            if tag == "br":
+                self.text_parts.append("\n")
+            self._text_depth += 1
+        elif tag == "div" and "tgme_widget_message_text" in cls:
+            self._text_depth = 1
+        elif tag == "a" and "tgme_widget_message_date" in cls and not self.post_url:
+            self.post_url = (attr_map.get("href") or "").strip()
+        elif tag == "time" and not self.published:
+            self.published = (attr_map.get("datetime") or "").strip()
+
+    def handle_endtag(self, tag):
+        if self._text_depth > 0:
+            self._text_depth -= 1
+
+    def handle_data(self, data):
+        if self._text_depth > 0:
+            self.text_parts.append(data)
+
+
+def parse_telegram_source(src: dict, html_text: str, cutoff: datetime, seen_urls: set) -> tuple[list, int]:
+    """Parse static public Telegram channel preview HTML (https://t.me/s/<channel>)."""
+    items = []
+    matched_count = 0
+    blocks = html_text.split('class="tgme_widget_message_wrap')
+    for block in blocks[1:]:
+        parser = _TelegramMessageParser()
+        parser.feed(block)
+        parser.close()
+
+        link = parser.post_url
+        dt = parse_iso_dt(parser.published) or NOW
+        if dt < cutoff:
+            continue
+
+        raw_text = re.sub(r"[ \t]+", " ", "".join(parser.text_parts)).strip()
+        raw_text = "\n".join(ln.strip() for ln in raw_text.splitlines() if ln.strip())
+        if not link or len(raw_text) < 20:
+            continue
+
+        matched_count += 1
+        if link in seen_urls:
+            continue
+
+        seen_urls.add(link)
+        title = derive_title("", raw_text)
+        summary = raw_text[:450].strip()
+        items.append({
+            "source_id":   src.get("id", src.get("name")),
+            "source_name": src.get("name"),
+            "title":       title,
+            "summary":     summary,
+            "url":         link,
+            "published":   dt.isoformat(),
+        })
+    return items, matched_count
+
+
+def parse_rss_source(src: dict, content: bytes, cutoff: datetime, seen_urls: set) -> tuple[list, int]:
+    """Parse standard RSS/Atom or Bluesky RSS feeds."""
+    feed = feedparser.parse(content)
+    if not feed.entries and getattr(feed, "bozo", False):
+        raise ValueError(f"Feed parse error: {feed.bozo_exception}")
+
+    items = []
+    matched_count = 0
+    for entry in feed.entries:
+        pub_parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+        if pub_parsed:
+            try:
+                dt = datetime(*pub_parsed[:6], tzinfo=timezone.utc)
+            except (ValueError, TypeError):
+                dt = NOW
+            if dt < cutoff:
+                continue
+        else:
+            dt = NOW
+
+        link = (entry.get("link") or "").strip()
+        summary = clean_html(entry.get("summary") or entry.get("description") or "")[:450].strip()
+        title = derive_title(entry.get("title") or "", summary)
+
+        if not link or not title:
+            continue
+
+        matched_count += 1
+        if link in seen_urls:
+            continue
+
+        seen_urls.add(link)
+        items.append({
+            "source_id":   src.get("id", src.get("name")),
+            "source_name": src.get("name"),
+            "title":       title,
+            "summary":     summary,
+            "url":         link,
+            "published":   dt.isoformat(),
+        })
+    return items, matched_count
+
+
+def select_sources_for_slot(sources: list, buffer: dict, slot: int, total_slots: int) -> list:
+    """Pick sources assigned to this TDMA slot plus any overdue catch-up sources."""
+    source_updates = buffer.get("source_updates", {})
+    catchup_cutoff = NOW - timedelta(hours=CATCHUP_HOURS)
+    selected = []
+
+    for idx, src in enumerate(sources):
+        src_id = src.get("id", src.get("name"))
+        is_slot_owner = (idx % total_slots) == slot
+        cached_meta = source_updates.get(src_id, {})
+        last_polled = parse_iso_dt(cached_meta.get("last_polled") or src.get("last_polled") or "")
+        is_overdue = (last_polled is None) or (last_polled < catchup_cutoff)
+
+        if is_slot_owner or is_overdue:
+            selected.append(src)
+
+    return selected
+
+
+def stage_ingest(sources_to_poll: list, buffer_seen_urls: dict | None = None) -> tuple[list, dict]:
+    print("\n╔══ Stage 1: Ingest Sources ══╗")
+    cutoff = NOW - timedelta(hours=ARTICLE_WINDOW_HRS)
+    seen_urls = set(buffer_seen_urls.keys()) if buffer_seen_urls else set()
+    articles = []
+    source_updates = {}
+
+    for src in sources_to_poll:
         url = src.get("url", "")
+        src_id = src.get("id", src.get("name"))
         if not url:
             continue
         try:
+            is_telegram = "t.me/s/" in url or "telegram.me/s/" in url
             resp = requests.get(url, timeout=15, headers={
-                "User-Agent": "GeopoliticsDashboard/2.0 (RSS Aggregator)"
+                "User-Agent": "Mozilla/5.0 (compatible; StrategicWatch/2.1; +https://github.com)"
             })
-            feed = feedparser.parse(resp.content)
+            resp.raise_for_status()
 
-            if not feed.entries and getattr(feed, "bozo", False):
-                raise ValueError(f"Feed parse error: {feed.bozo_exception}")
+            if is_telegram:
+                new_items, active_count = parse_telegram_source(src, resp.text, cutoff, seen_urls)
+            else:
+                new_items, active_count = parse_rss_source(src, resp.content, cutoff, seen_urls)
 
-            count = 0
-            for entry in feed.entries:
-                pub_parsed = entry.get("published_parsed") or entry.get("updated_parsed")
-                if pub_parsed:
-                    try:
-                        dt = datetime(*pub_parsed[:6], tzinfo=timezone.utc)
-                    except (ValueError, TypeError):
-                        dt = NOW
-                    if dt < cutoff:
-                        continue
-                else:
-                    dt = NOW
-
-                link    = (entry.get("link") or "").strip()
-                title   = (entry.get("title") or "").strip()
-                summary = (entry.get("summary") or entry.get("description") or "")[:400].strip()
-
-                if not link or not title or link in seen_urls:
-                    continue
-
-                seen_urls.add(link)
-                count += 1
-                articles.append({
-                    "source_id":   src.get("id", src.get("name")),
-                    "source_name": src.get("name"),
-                    "title":       title,
-                    "summary":     summary,
-                    "url":         link,
-                    "published":   dt.isoformat(),
-                })
-
-            src["status"]        = "OK"
-            src["article_count"] = count
-            src["last_polled"]   = NOW.isoformat()
-            print(f"  ✓ {src['name']}: {count} articles")
+            articles.extend(new_items)
+            update_rec = {
+                "status":        "OK",
+                "article_count": active_count,
+                "last_polled":   NOW.isoformat(),
+            }
+            src.update(update_rec)
+            source_updates[src_id] = update_rec
+            print(f"  ✓ {src['name']}: {len(new_items)} new ({active_count} in 48h)")
 
         except Exception as exc:
-            src["status"]        = "ERROR"
-            src["article_count"] = 0
-            src["last_polled"]   = NOW.isoformat()
+            update_rec = {
+                "status":        "ERROR",
+                "article_count": 0,
+                "last_polled":   NOW.isoformat(),
+            }
+            src.update(update_rec)
+            source_updates[src_id] = update_rec
             print(f"  ✗ {src['name']}: {str(exc)[:100]}")
 
-    print(f"  ─ {len(articles)} unique articles from {len(sources)} feeds")
-    return articles
+    print(f"  ─ {len(articles)} new unique articles from {len(sources_to_poll)} sources")
+    return articles, source_updates
+
+
+# ===========================================================================
+# Map-Reduce Distillation (removes the 45/55 article cap cleanly)
+# ===========================================================================
+
+def _raw_to_digest(art: dict) -> dict:
+    return {
+        "title":       art.get("title", ""),
+        "region":      "Global",
+        "threat_level": "MODERATE",
+        "summary":     art.get("summary", "")[:260] or art.get("title", ""),
+        "url":         art.get("url", ""),
+        "source_name": art.get("source_name", ""),
+        "published":   art.get("published", NOW.isoformat()),
+    }
+
+
+def distill_articles(articles: list, google_client, groq_key: str, dry_run: bool) -> list:
+    """
+    Distill ALL ingested articles in paced chunks so zero articles are dropped
+    regardless of source count, while keeping downstream prompts compact.
+    """
+    if not articles:
+        return []
+
+    if dry_run:
+        return [_raw_to_digest(a) for a in articles]
+
+    print(f"\n╔══ TDMA Map-Distill ({len(articles)} articles in chunks of {CHUNK_SIZE}) ══╗")
+    distilled = []
+    chunks = [articles[i:i + CHUNK_SIZE] for i in range(0, len(articles), CHUNK_SIZE)]
+
+    for idx, chunk in enumerate(chunks):
+        if idx > 0:
+            print(f"  ⏳ Pacing {CHUNK_SLEEP_SECONDS}s before chunk {idx + 1}/{len(chunks)}…")
+            time.sleep(CHUNK_SLEEP_SECONDS)
+
+        prompt = (
+            "You are a geopolitical intelligence triage analyst. Distill ALL significant "
+            "news items and verified OSINT updates from this batch into compact structured briefs. "
+            "Merge duplicates inside the batch, ignore pure fluff/ads, and preserve exact source URLs.\n\n"
+            'Return JSON: {"items": [{"title": "...", "region": "...", '
+            '"threat_level": "CRITICAL|HIGH|ELEVATED|MODERATE|LOW", '
+            '"summary": "1-2 concise factual sentences", "url": "https://...", '
+            '"source_name": "...", "published": "ISO timestamp"}]}\n\n'
+            f"ARTICLES BATCH ({idx + 1}/{len(chunks)}):\n"
+            f"{json.dumps(chunk, separators=(',', ':'), ensure_ascii=False)}"
+        )
+
+        try:
+            result = call_ai(prompt, google_client, groq_key)
+            batch_items = result.get("items") or []
+            if not batch_items:
+                raise ValueError("Empty distillation response")
+
+            for item in batch_items:
+                url = (item.get("url") or "").strip()
+                if not url:
+                    continue
+                distilled.append({
+                    "title":        item.get("title", "Untitled"),
+                    "region":       item.get("region", "Global"),
+                    "threat_level": item.get("threat_level", "MODERATE"),
+                    "summary":      item.get("summary", ""),
+                    "url":          url,
+                    "source_name":  item.get("source_name", ""),
+                    "published":    item.get("published") or NOW.isoformat(),
+                })
+            print(f"  ✓ Chunk {idx + 1}/{len(chunks)}: {len(chunk)} raw → {len(batch_items)} distilled")
+        except Exception as exc:
+            print(f"  ⚠ Chunk {idx + 1} distill failed ({str(exc)[:80]}); keeping compact raw items")
+            distilled.extend(_raw_to_digest(a) for a in chunk)
+
+    return distilled
+
+
+# ===========================================================================
+# TDMA Buffer Management
+# ===========================================================================
+
+def load_buffer(path: Path) -> dict:
+    buf = load_json(path, {})
+    if not isinstance(buf, dict):
+        buf = {}
+    return {
+        "cycle_started_at": buf.get("cycle_started_at") or NOW.isoformat(),
+        "seen_urls":        buf.get("seen_urls") or {},
+        "digests":          buf.get("digests") or [],
+        "source_updates":   buf.get("source_updates") or {},
+    }
+
+
+def prune_buffer(buf: dict) -> dict:
+    cutoff = NOW - timedelta(hours=ARTICLE_WINDOW_HRS)
+
+    seen_pruned = {}
+    for url, ts in (buf.get("seen_urls") or {}).items():
+        dt = parse_iso_dt(ts)
+        if dt is None or dt >= cutoff:
+            seen_pruned[url] = ts
+
+    digests_by_url = {}
+    for item in (buf.get("digests") or []):
+        url = (item.get("url") or "").strip()
+        if not url:
+            continue
+        dt = parse_iso_dt(item.get("published") or "")
+        if dt is not None and dt < cutoff:
+            continue
+        digests_by_url[url] = item
+
+    # Sort newest-first so synthesis & audit always see freshest intelligence first
+    ordered_digests = sorted(
+        digests_by_url.values(),
+        key=lambda d: parse_iso_dt(d.get("published") or "") or NOW,
+        reverse=True,
+    )
+
+    buf["seen_urls"] = seen_pruned
+    buf["digests"]   = ordered_digests
+    return buf
+
+
+def apply_source_updates(sources: list, source_updates: dict):
+    for src in sources:
+        src_id = src.get("id", src.get("name"))
+        if src_id in source_updates:
+            src.update(source_updates[src_id])
 
 
 # ===========================================================================
 # Stage 2 — Audit Expired Forecasts
 # ===========================================================================
 
-def stage_audit(forecasts: list, articles: list, google_client, groq_key: str, dry_run: bool) -> list:
+def stage_audit(forecasts: list, intel_items: list, google_client, groq_key: str, dry_run: bool) -> list:
     """
     Evaluate PENDING forecasts whose evaluation_date <= today.
     Mutates forecasts in-place. This is the ONLY place status changes.
@@ -262,15 +555,15 @@ def stage_audit(forecasts: list, articles: list, google_client, groq_key: str, d
             fc["post_mortem"]    = "[DRY RUN] Evaluation skipped — no AI keys."
         return pending_expired
 
-    article_digest = json.dumps(articles[:45], indent=2)
+    article_digest = json.dumps(intel_items, separators=(",", ":"), ensure_ascii=False)
 
     prompt = (
         "You are a strict geopolitical intelligence auditor. Compare each expired forecast "
-        "against the ingested news articles. Set actual_outcome=1 if the prediction occurred, "
+        "against ALL distilled news and OSINT items below. Set actual_outcome=1 if the prediction occurred, "
         "0 if it did not. Provide a concise 2-3 sentence post_mortem citing evidence.\n\n"
         'Return JSON: {"evaluations": [{"forecast_id": "...", "actual_outcome": 0, "post_mortem": "..."}]}\n\n'
         f"EXPIRED FORECASTS:\n{json.dumps(pending_expired, indent=2)}\n\n"
-        f"RECENT NEWS ARTICLES:\n{article_digest}"
+        f"RECENT DISTILLED INTELLIGENCE ({len(intel_items)} items, last 48h):\n{article_digest}"
     )
 
     try:
@@ -280,7 +573,7 @@ def stage_audit(forecasts: list, articles: list, google_client, groq_key: str, d
         for fc in forecasts:
             fid = fc.get("forecast_id")
             if fid in eval_map:
-                outcome          = int(eval_map[fid].get("actual_outcome", 0))
+                outcome              = int(eval_map[fid].get("actual_outcome", 0))
                 fc["actual_outcome"] = outcome
                 fc["brier_score"]    = round((fc["confidence_score"] - outcome) ** 2, 4)
                 fc["post_mortem"]    = eval_map[fid].get("post_mortem", "No analysis.")
@@ -319,7 +612,6 @@ def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
                       google_client, groq_key: str, dry_run: bool) -> dict:
     print("\n╔══ Stage 3: Recalibrate ══╗")
 
-    # Always recompute metrics from live ledger
     all_eval = [f for f in forecasts
                 if f.get("status") == "EVALUATED" and f.get("brier_score") is not None]
     if all_eval:
@@ -395,13 +687,11 @@ def _rebuild_metrics(feed: dict, calibration: dict, forecasts: list):
     }
 
 
-def stage_synthesize(articles: list, calibration: dict, forecasts: list,
+def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
                      google_client, groq_key: str, dry_run: bool) -> tuple:
     print("\n╔══ Stage 4: Synthesize & Forecast ══╗")
 
     feed = load_json(FEED_PATH, {})
-
-    # Always rebuild active_forecasts from live ledger (immutability guarantee)
     feed["active_forecasts"] = [f for f in forecasts if f.get("status") == "PENDING"]
     feed["last_updated"]     = NOW.isoformat()
     _rebuild_metrics(feed, calibration, forecasts)
@@ -410,11 +700,10 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
         print("  [DRY RUN] Skipping synthesis — preserving existing top_events.")
         return feed, forecasts
 
-    if not articles:
-        print("  ⚠ No articles — skipping synthesis.")
+    if not intel_items:
+        print("  ⚠ No intelligence items — skipping synthesis.")
         return feed, forecasts
 
-    # Determine which horizons need new forecasts to maintain TARGET_PER_HORIZON
     pending_counts     = _pending_by_horizon(forecasts)
     needed_per_horizon = {h: max(0, TARGET_PER_HORIZON - pending_counts[h]) for h in HORIZONS}
     total_needed       = sum(needed_per_horizon.values())
@@ -451,14 +740,15 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
         "PART A — TOP EVENTS  (confirmed events from the last 48 hours)\n"
         "====================================================================\n"
         "Summarise the 10 most strategically significant events that have ALREADY OCCURRED "
-        "in the past 48 hours according to the ingested articles. "
+        "in the past 48 hours according to the distilled intelligence items below. "
         "These are FACTS, not predictions.\n"
         "Schema per entry:\n"
         '  {"rank": 1, "title": "...", "region": "...", '
         '"threat_level": "CRITICAL|HIGH|ELEVATED|MODERATE|LOW", '
         '"synthesis": "3-5 sentence factual brief of confirmed events", '
         '"source_urls": ["https://..."]}\n'
-        "Rules: cluster duplicate stories covering the same event into one entry. Include exactly 10.\n\n"
+        "Rules: cluster duplicate stories covering the same event into one entry. Include exactly 10. "
+        "Always copy exact source URLs from the provided items.\n\n"
         "====================================================================\n"
         "PART B — FORECASTS  (events that have NOT YET occurred)\n"
         "====================================================================\n"
@@ -471,10 +761,10 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
         f"  1. TODAY is {today_str}. The 'prediction' field MUST describe an event that "
         f"has NOT yet occurred as of {today_str}. Use future tense only.\n"
         "  2. Do NOT restate, paraphrase, or reframe any headline already reported "
-        "in the articles below. If an article confirms it happened, it is NOT a forecast.\n"
+        "in the items below. If an item confirms it happened, it is NOT a forecast.\n"
         "  3. Do NOT use past tense ('has', 'occurred', 'happened', 'confirmed', 'was') "
         "in the 'prediction' field.\n"
-        "  4. Ground each forecast in TRENDS and MOMENTUM visible in the articles — "
+        "  4. Ground each forecast in TRENDS and MOMENTUM visible in the items — "
         "reason about what comes NEXT, not what just happened.\n"
         "  5. 'rationale' (2–3 sentences): state 'Given [observed trend X], [Y outcome] "
         "is expected because [causal mechanism Z].'\n"
@@ -483,14 +773,13 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
         "  7. Confidence: 0.50–0.75 for most predictions; >0.80 only if near-certain.\n\n"
         "Return JSON with exactly two top-level keys: top_events (array of 10) "
         "and new_forecasts (array).\n\n"
-        f"INGESTED ARTICLES — confirmed past events, last 48 h as of {today_str}:\n"
-        f"{json.dumps(articles[:55], indent=2)}"
+        f"DISTILLED INTELLIGENCE ({len(intel_items)} items across all sources, last 48h as of {today_str}):\n"
+        f"{json.dumps(intel_items, separators=(',', ':'), ensure_ascii=False)}"
     )
 
     try:
         result = call_ai(prompt, google_client, groq_key)
 
-        # Top events
         raw_events = result.get("top_events") or result.get("top_occurrences") or []
         top_10 = []
         for idx, evt in enumerate(raw_events[:10], 1):
@@ -500,17 +789,16 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
                 for u in raw_urls if u
             ]
             top_10.append({
-                "rank":        evt.get("rank", idx),
-                "title":       evt.get("title", "Untitled Event"),
-                "region":      evt.get("region", "Global"),
+                "rank":         evt.get("rank", idx),
+                "title":        evt.get("title", "Untitled Event"),
+                "region":       evt.get("region", "Global"),
                 "threat_level": evt.get("threat_level", "MODERATE"),
-                "synthesis":   evt.get("synthesis") or evt.get("summary") or "",
-                "source_urls": clean_urls,
+                "synthesis":    evt.get("synthesis") or evt.get("summary") or "",
+                "source_urls":  clean_urls,
             })
 
         feed["top_events"] = top_10
 
-        # New forecasts — appended up to needed count per horizon
         fc_counter = len(forecasts)
         new_count  = 0
         added_by_horizon = {h: 0 for h in HORIZONS}
@@ -542,7 +830,6 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
             added_by_horizon[h] += 1
             new_count += 1
 
-        # Rebuild active_forecasts from full ledger after appending
         feed["active_forecasts"] = [f for f in forecasts if f.get("status") == "PENDING"]
         _rebuild_metrics(feed, calibration, forecasts)
 
@@ -561,16 +848,31 @@ def stage_synthesize(articles: list, calibration: dict, forecasts: list,
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true",
-                        help="RSS ingestion only; skip all AI calls")
+                        help="Ingestion only; skip all AI calls")
+    parser.add_argument("--mode", choices=["auto", "slice", "full"], default="full",
+                        help="auto = TDMA hourly slot / 6h synthesize; slice = ingest+distill only; full = all sources + synthesize")
+    parser.add_argument("--slot", type=int, default=None,
+                        help=f"Override TDMA slot index (0..{TOTAL_SLOTS - 1})")
+    parser.add_argument("--buffer", type=Path, default=DEFAULT_BUFFER,
+                        help="Path to TDMA rolling buffer JSON")
     args = parser.parse_args()
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     groq_key   = os.environ.get("GROQ_API_KEY",   "").strip()
     dry_run    = args.dry_run or (not gemini_key and not groq_key)
 
+    slot = args.slot if args.slot is not None else (NOW.hour % TOTAL_SLOTS)
+    if args.mode == "auto":
+        effective_action = "synthesize" if slot == 0 else "slice"
+    elif args.mode == "slice":
+        effective_action = "slice"
+    else:
+        effective_action = "full"
+
     print("═" * 60)
+    print(f"  ⏱  Mode: {args.mode} → {effective_action.upper()} (TDMA slot {slot}/{TOTAL_SLOTS - 1})")
     if dry_run:
-        print("  ⚠  DRY RUN — no AI keys set; RSS ingestion only")
+        print("  ⚠  DRY RUN — no AI keys set; ingestion only")
     else:
         active = []
         if gemini_key: active.append(f"Google ({', '.join(GOOGLE_MODELS[:2])}…)")
@@ -578,7 +880,6 @@ def main():
         print(f"  🔑 AI chain: {' → '.join(active)}")
     print("═" * 60)
 
-    # Init Google client
     google_client = None
     if gemini_key and not dry_run:
         try:
@@ -591,7 +892,6 @@ def main():
         except ImportError:
             print("  ✗ google-genai not installed — falling back to Groq only")
 
-    # Load data
     sources     = load_json(SOURCES_PATH, [])
     forecasts   = load_json(FORECASTS_PATH, [])
     calibration = load_json(CALIBRATION_PATH, {
@@ -600,28 +900,65 @@ def main():
     })
     calibration["rules"] = _normalize_rules(calibration.get("rules", []))
 
-    # Pipeline
-    articles = stage_ingest(sources)
+    buffer = prune_buffer(load_buffer(args.buffer))
+
+    if effective_action == "full":
+        sources_to_poll = sources
+        # In full mode, still deduplicate against buffer URLs if any exist,
+        # or ingest fresh when buffer is empty.
+        new_articles, source_updates = stage_ingest(sources_to_poll, buffer.get("seen_urls"))
+    else:
+        sources_to_poll = select_sources_for_slot(sources, buffer, slot, TOTAL_SLOTS)
+        print(f"  📡 TDMA slot {slot}: polling {len(sources_to_poll)}/{len(sources)} sources")
+        new_articles, source_updates = stage_ingest(sources_to_poll, buffer.get("seen_urls"))
+
+    for art in new_articles:
+        buffer["seen_urls"][art["url"]] = art.get("published") or NOW.isoformat()
+    buffer["source_updates"].update(source_updates)
+
+    new_digests = distill_articles(new_articles, google_client, groq_key, dry_run)
+    buffer["digests"].extend(new_digests)
+    buffer = prune_buffer(buffer)
+
+    if effective_action == "slice":
+        save_json(args.buffer, buffer)
+        print("\n" + "═" * 60)
+        print(f"  ✅ TDMA Slice {slot} complete — {NOW.isoformat()}")
+        print(f"     New articles ingested : {len(new_articles)}")
+        print(f"     New distilled items   : {len(new_digests)}")
+        print(f"     Rolling 48h buffer    : {len(buffer['digests'])} digests")
+        print("═" * 60)
+        return
+
+    # Finalize cycle (slot 0 or full): merge buffered source statuses and synthesize
+    apply_source_updates(sources, buffer["source_updates"])
     save_json(SOURCES_PATH, sources)
 
-    evaluated = stage_audit(forecasts, articles, google_client, groq_key, dry_run)
+    intel_items = buffer["digests"]
+    evaluated = stage_audit(forecasts, intel_items, google_client, groq_key, dry_run)
 
     calibration = stage_recalibrate(evaluated, calibration, forecasts, google_client, groq_key, dry_run)
     save_json(CALIBRATION_PATH, calibration)
 
-    feed, forecasts = stage_synthesize(articles, calibration, forecasts, google_client, groq_key, dry_run)
+    feed, forecasts = stage_synthesize(intel_items, calibration, forecasts, google_client, groq_key, dry_run)
     save_json(FEED_PATH, feed)
     save_json(FORECASTS_PATH, forecasts)
 
-    pending_all  = [f for f in forecasts if f.get("status") == "PENDING"]
-    eval_all     = [f for f in forecasts if f.get("status") == "EVALUATED"]
+    # Keep seen_urls & 48h rolling digests pruned; reset source_updates for next 6h cycle
+    buffer["source_updates"] = {}
+    buffer["cycle_started_at"] = NOW.isoformat()
+    save_json(args.buffer, prune_buffer(buffer))
+
+    pending_all = [f for f in forecasts if f.get("status") == "PENDING"]
+    eval_all    = [f for f in forecasts if f.get("status") == "EVALUATED"]
 
     print("\n" + "═" * 60)
-    print(f"  ✅ Done — {NOW.isoformat()}")
-    print(f"     Articles ingested : {len(articles)}")
-    print(f"     Forecasts audited : {len(evaluated)}")
-    print(f"     Total PENDING     : {len(pending_all)}")
-    print(f"     Total EVALUATED   : {len(eval_all)}")
+    print(f"  ✅ Done ({effective_action}) — {NOW.isoformat()}")
+    print(f"     New articles this run : {len(new_articles)}")
+    print(f"     Total 48h intel items : {len(intel_items)}")
+    print(f"     Forecasts audited     : {len(evaluated)}")
+    print(f"     Total PENDING         : {len(pending_all)}")
+    print(f"     Total EVALUATED       : {len(eval_all)}")
     print("═" * 60)
 
 

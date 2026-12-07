@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OSINT / Strategic Watch — Intelligence Dashboard</title>
+  <title>Strategic Watch — OSINT Intelligence Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
@@ -14,11 +17,23 @@
       <span></span><span></span><span></span>
     </button>
     <div class="brand">
-      <span class="brand-icon">◆</span>
-      <h1>OSINT / Strategic Watch</h1>
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>
+          <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>
+        </svg>
+      </span>
+      <div class="brand-text">
+        <h1>Strategic Watch</h1>
+        <span class="brand-tag">OSINT Desk</span>
+      </div>
     </div>
     <div class="header-meta">
-      <span class="status-dot pulse"></span>
+      <span class="live-pill">
+        <span class="status-dot pulse"></span>
+        <span class="live-label">Synced</span>
+      </span>
       <span id="last-updated" class="update-ts">Loading…</span>
     </div>
   </header>
@@ -32,7 +47,12 @@
       <!-- Calibration Card -->
       <section class="card calibration-card">
         <h2 class="card-title">
-          <span class="card-icon">◎</span> Forecast Calibration
+          <span class="card-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/><path d="M7 15l4-4 4 3 5-6"/>
+            </svg>
+          </span>
+          Forecast Calibration
         </h2>
         <div class="metrics-row">
           <div class="metric">
@@ -49,18 +69,28 @@
           </div>
         </div>
         <button id="view-rules-btn" class="btn btn-secondary">
-          View Learned Calibration Rules
+          <span>Learned Calibration Rules</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
         </button>
       </section>
 
       <!-- Sources Monitor -->
       <section class="card sources-card">
-        <h2 class="card-title">
-          <span class="card-icon">⊕</span> Trusted Sources
-        </h2>
-        <button id="clear-filter-btn" class="btn btn-ghost" style="display:none;">
-          ✕ Clear filter
-        </button>
+        <div class="card-title-row">
+          <h2 class="card-title" style="margin-bottom:0;">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/>
+              </svg>
+            </span>
+            Trusted Sources
+          </h2>
+          <button id="clear-filter-btn" class="btn btn-ghost" style="display:none;margin-bottom:0;">
+            Clear
+          </button>
+        </div>
         <ul id="sources-list" class="sources-list"></ul>
       </section>
     </aside>
@@ -71,23 +101,41 @@
       <!-- Top-Level View Tabs -->
       <nav id="main-tab-bar" class="main-tab-bar" aria-label="Dashboard sections">
         <button class="main-tab active" data-view="occurrences-view" aria-selected="true">
-          <span class="card-icon">▣</span>
-          Top 10 Strategic Occurrences
+          <svg class="tab-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/>
+          </svg>
+          <span>Top 10 Strategic Occurrences</span>
           <span class="badge" id="events-count">0</span>
         </button>
         <button class="main-tab" data-view="predictions-view" aria-selected="false">
-          <span class="card-icon">◈</span>
-          Predictions
-          <span class="badge" id="predictions-count">0</span>
+          <svg class="tab-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span>Predictions</span>
+          <span class="badge badge-muted" id="predictions-count">0</span>
+        </button>
+        <button class="main-tab" data-view="map-view" aria-selected="false">
+          <svg class="tab-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <span>World Map</span>
+          <span class="badge badge-muted" id="map-regions-count">0</span>
         </button>
       </nav>
 
       <!-- Top 10 Events View -->
       <section id="occurrences-view" class="card events-section main-panel active">
-        <h2 class="card-title">
-          <span class="card-icon">▣</span> Top 10 Strategic Occurrences
+        <div class="section-header">
+          <h2 class="card-title" style="margin-bottom:0;">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </span>
+            Top 10 Strategic Occurrences
+          </h2>
           <span id="filter-label" class="filter-label" style="display:none;"></span>
-        </h2>
+        </div>
         <div id="events-feed"></div>
       </section>
 
@@ -108,6 +156,50 @@
         <div id="past-forecasts" class="tab-panel">
           <div id="outcome-tab-bar" class="outcome-tab-bar"></div>
           <div id="past-forecasts-list"></div>
+        </div>
+      </section>
+
+      <!-- World Map View -->
+      <section id="map-view" class="card map-section main-panel">
+        <div class="map-toolbar">
+          <div>
+            <h2 class="card-title" style="margin-bottom:4px;">
+              <span class="card-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+              </span>
+              Global Strategic Occurrences Map
+            </h2>
+            <p class="map-subtitle">Move cursor over any highlighted region to inspect relevant news · Click to pin</p>
+          </div>
+          <div class="map-legend">
+            <span class="legend-item"><span class="legend-dot critical"></span>Critical</span>
+            <span class="legend-item"><span class="legend-dot high"></span>High</span>
+            <span class="legend-item"><span class="legend-dot elevated"></span>Elevated</span>
+            <span class="legend-item"><span class="legend-dot moderate"></span>Moderate</span>
+            <span class="legend-item"><span class="legend-dot low"></span>Low</span>
+          </div>
+        </div>
+
+        <div class="map-layout">
+          <div id="world-map-stage" class="world-map-stage">
+            <svg id="world-map-svg" class="world-map-svg" viewBox="0 0 1000 500" role="img" aria-label="Interactive world map of strategic occurrences"></svg>
+            <div id="map-tooltip" class="map-tooltip" aria-hidden="true"></div>
+          </div>
+
+          <aside id="map-intel-panel" class="map-intel-panel">
+            <div class="map-intel-header">
+              <div>
+                <div id="map-area-label" class="map-area-label">All Affected Regions</div>
+                <div id="map-area-meta" class="map-area-meta">Hover a country or region on the map</div>
+              </div>
+              <button id="map-unpin-btn" class="btn btn-ghost" style="display:none;margin-bottom:0;">
+                Unpin
+              </button>
+            </div>
+            <div id="map-intel-list" class="map-intel-list"></div>
+          </aside>
         </div>
       </section>
     </main>
