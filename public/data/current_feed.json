@@ -1,124 +1,114 @@
 {
-  "last_updated": "2026-12-07T18:00:13.099741+00:00",
+  "last_updated": "2026-12-08T00:55:35.811813+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "CENTCOM Confirms F-16 Downed by Friendly Fire Near Strait of Hormuz",
+      "title": "Four Tankers Hit Mines and Catch Fire in Strait of Hormuz Amid Escalating Maritime Skirmishes",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "U.S. Central Command confirmed that an Air Force F-16 fighter jet operating near the Strait of Hormuz was mistakenly engaged and downed by another U.S. military aircraft during heightened regional tensions with Iran. The pilot successfully ejected and was rescued, though the incident prompted the Pentagon to update internal reporting terminology. Simultaneously, Iranian forces claimed the capture of an unmanned U.S. Corsair surface vessel in the vicinity.",
+      "synthesis": "Four commercial oil and LNG tankers caught fire after striking sea mines and sustaining projectile impacts in the strategic Strait of Hormuz and off the coast of Oman. The incidents triggered heightened naval alert postures, with the IRGC launching anti-ship cruise missiles and U.S. forces conducting retaliatory strikes against coastal launcher positions. Concurrently, U.S. Central Command confirmed that an American F-16 lost near the strait was downed due to friendly fire incorrect targeting by another U.S. aircraft, though the pilot was safely rescued. Washington stated it is not engaged in full-scale combat operations with Tehran despite escalating clashes along critical shipping arteries.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-        "https://t.me/osint613/18365",
-        "https://t.me/OSINTdefender/20913"
+        "https://bsky.app/profile/reuters.com/post/3n44cm6g6bw2k",
+        "https://t.me/osint613/18447"
       ]
     },
     {
       "rank": 2,
-      "title": "Gadi Eisenkot Forms New Alternative Israeli Government",
+      "title": "Gadi Eisenkot Informs Israeli President of Emergency Government Formation to Challenge Netanyahu",
       "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "Israeli opposition leader and former military chief Gadi Eisenkot formally notified President Isaac Herzog that he has successfully formed a new governing coalition to challenge Prime Minister Benjamin Netanyahu. The newly formed government awaits parliamentary submission and a confidence vote in the Knesset. Meanwhile, Defense Minister Katz accused Eisenkot of rushing the formation to block potential joint military operations against Iran.",
+      "synthesis": "Israeli opposition figure and former IDF Chief of Staff Gadi Eisenkot formally notified President Isaac Herzog that he has assembled a governing coalition aimed at unseating Prime Minister Benjamin Netanyahu. The announcement triggered intense political pushback from Netanyahu and Defense Minister Israel Katz, who accused Eisenkot of maneuvering to forestall potential military operations against Iran. Eisenkot confirmed he has initiated steps to replace political appointees heading Mossad and Shin Bet upon taking office. The fragile coalition faces a one-week statutory window to submit its ministerial roster for a decisive Knesset confidence vote.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i",
-        "https://t.me/geoprime/78823"
+        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l"
       ]
     },
     {
       "rank": 3,
-      "title": "LG Energy Solution Halts Global Production Following Major Cyberattack",
-      "region": "Global",
-      "threat_level": "HIGH",
-      "synthesis": "Major global battery and EV component manufacturer LG Energy Solution suspended production lines across its international manufacturing plants following an external cyberattack detected early Sunday. The company took its core administrative and operational systems offline as a precautionary measure to contain the digital breach. Operations at select plants have gradually begun resuming as security checks proceed.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n42zjvuona27",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42vqk6dkb23",
-        "https://t.me/osint613/18371"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Militant Attack on Balochistan Mine Kills Eight and Prompts Barrick Suspension",
+      "title": "Deadly Militant Assault on Balochistan Copper-Gold Mine Kills Eight and Halts Operations",
       "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "Armed militants assaulted the Reko Diq copper-gold mining project in Pakistan's Balochistan province, killing eight people, including three foreign nationals from Australia and South Africa, and taking hostages. Pakistani interior officials accused Indian intelligence of masterminding the deadly attack, an allegation strongly rejected by New Delhi. In response to the security breach and hostage executions, Barrick suspended operations at the site.",
+      "synthesis": "Militants conducted a massive vehicle-borne bombing and assault against the Reko Diq copper-gold project in Pakistan's Balochistan province, killing eight personnel including three foreign contractors from Australia and South Africa. Operator Barrick Gold announced an immediate suspension of site operations as Pakistani security forces launched emergency response operations. Pakistan's Interior Ministry publicly accused Indian intelligence of sponsoring the assault, a charge New Delhi categorically rejected as baseless. The disruption threatens foreign direct investment in Pakistan's extractive sector while intensifying regional diplomatic friction.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n435gxsnza22",
-        "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g"
       ]
     },
     {
-      "rank": 5,
-      "title": "Coordinated Village Attacks in Central Nigeria Result in Heavy Casualties",
-      "region": "Sub-Saharan Africa",
+      "rank": 4,
+      "title": "Houthi Drone and Missile Barrages Target Central Riyadh and Southern Saudi Outposts",
+      "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "Simultaneous armed assaults targeting at least eleven villages across Nigeria's Plateau State left nearly 100 people dead as recovery operations uncovered additional bodies. The coordinated raids caused widespread displacement, property destruction, and profound security concerns across north-central agricultural communities.",
+      "synthesis": "Yemen's Houthi forces launched cross-border drone and ballistic missile strikes targeting central Riyadh, with impacts reported near the prominent Al Faisaliah Tower in the capital's commercial district. Satellite imagery and local reporting also confirmed up to five ballistic missile impacts at a Saudi military encampment near Najran, causing significant casualties among coalition-aligned forces. Concurrently, Yemeni air defense units claimed the downing of 11 Saudi reconnaissance drones over Sanaa and neighboring northern provinces within 48 hours. The coordinated strikes mark a dramatic escalation in Houthi operational reach into sovereign Saudi territory.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-        "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r"
+        "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
+        "https://t.me/militarysummary/33474"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Global Cyberattack Campaign Disrupts Major Industrial and Technology Enterprises",
+      "region": "Global",
+      "threat_level": "HIGH",
+      "synthesis": "South Korean battery manufacturer LG Energy Solution suspended operations across all global production lines following an external cyberattack before gradually restoring seven facilities. Parallel cyber incidents forced Japanese firm WHI Holdings to postpone Tokyo's largest planned IPO of 2026, while European multinationals Nestle and Munich Re launched investigations into network breaches. South African state logistics operator Transnet also experienced severe operational backlogs at critical commercial ports due to cyber disruptions. The coordinated nature of the intrusions prompted the European Central Bank and regional regulators to review critical sector defenses against AI-augmented cyber warfare.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n44gafzne226"
       ]
     },
     {
       "rank": 6,
-      "title": "German Intelligence Expanded Powers and BND Targeting Support for Ukraine",
-      "region": "Europe",
+      "title": "U.S. Budget Standoff Triggers Warnings of Global Force Drawdowns and Ukraine Aid Cutoff",
+      "region": "North America",
       "threat_level": "HIGH",
-      "synthesis": "The German Bundestag approved sweeping legislative reforms granting the Federal Intelligence Service (BND) expanded legal authority to conduct covert operations abroad, including offensive cyber operations and sabotage. Media reports indicated that starting January 1, 2027, the BND will station intelligence officers in Ukraine and provide Kyiv with precise coordinates for military targets inside Russia.",
+      "synthesis": "Senior Pentagon officials and President Donald Trump issued public warnings that an unresolved federal budget standoff could trigger an immediate cessation of U.S. military assistance to Ukraine and force global troop repositioning across Europe, Asia, and Africa. Ukrainian President Volodymyr Zelenskyy revealed that Kyiv has received zero U.S. anti-ballistic missile interceptors since September, exacerbating vulnerability to Russian strikes. In response, congressional Democrats initiated negotiations on a $15 billion legislative safeguard package designed to mandate arms deliveries and establish new sanctions mechanisms. The fiscal brinkmanship heightens allied anxiety over the reliability of U.S. security architecture.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4325gabos2b",
-        "https://t.me/osint613/18381",
-        "https://t.me/militarysummary/33475"
+        "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b",
+        "https://t.me/ClashReport/109277"
       ]
     },
     {
       "rank": 7,
-      "title": "Massive Russian Drone Barrage and Ukrainian Infrastructure Strikes",
-      "region": "Eastern Europe",
+      "title": "United Kingdom Pledges New Storm Shadow Cruise Missile Package and $1B Reconstruction Charter for Ukraine",
+      "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "Russian forces launched a massive overnight aerial barrage consisting of 114 drones—including 78 jet-powered Shahed variants—targeting energy sub-stations, industrial facilities, and logistics nodes across multiple Ukrainian regions including Kyiv, Kryvyi Rih, and Kharkiv. Ukrainian air defenses intercepted or suppressed 88 incoming systems, while persistent strikes caused localized power disruptions and fires.",
+      "synthesis": "UK Prime Minister Andy Burnham and Chancellor John Healey hosted Ukrainian President Volodymyr Zelenskyy in London, formalizing a $1 billion War-Risk Insurance Charter to underwrite private investment and economic reconstruction. The British government also announced a major new transfer of Storm Shadow long-range cruise missiles scheduled for operational delivery in January 2027. Bilateral discussions advanced joint drone production initiatives and pilot training frameworks, while Zelenskyy publicly pressed Western allies to end diplomatic balancing and extend formal security umbrellas over Kyiv. The agreements reaffirm the UK's commitment to sustaining Ukrainian deep-strike capabilities.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n42zohkzds2b",
-        "https://t.me/AMK_Mapping/41698",
-        "https://t.me/militarysummary/33476"
+        "https://bsky.app/profile/noelreports.com/post/3n43e6kmu2k2b",
+        "https://bsky.app/profile/noelreports.com/post/3n43qz3h2k2b"
       ]
     },
     {
       "rank": 8,
-      "title": "UK Implements Private Anti-Submarine Contracting and Zelenskyy Warnings",
-      "region": "Europe/North Atlantic",
-      "threat_level": "HIGH",
-      "synthesis": "The UK Ministry of Defence contracted private firms such as Ocean Infinity under a £90 million initiative to outsource Russian submarine detection and critical infrastructure protection in the North Atlantic. During a visit to London, Ukrainian President Volodymyr Zelenskyy warned of escalating Russian hybrid attacks on financial markets and declared that Russian warships attacking Ukrainian vessels in neutral waters would face destruction, while also requesting the extension of the British nuclear umbrella.",
+      "title": "Russian Jet-Powered Drone and Missile Barrage Inflicts Severe Damage on Ukrainian Energy Infrastructure",
+      "region": "Eastern Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "Russian forces launched intensive salvos of over 100 strike drones, including advanced jet-powered Geran-4 and Geran-5 variants, alongside cruise and hypersonic missiles targeting Ukrainian energy installations. Impacts severely damaged the road overpass at the Dnipro Hydroelectric Station in Zaporizhzhia and the Kamianske Combined Heat and Power Plant, severing district heating for 25,000 residents in Dnipropetrovsk Oblast. DTEK thermal generating facilities and telecommunication data centers in Kharkiv were also struck. The sustained strikes coincide with assessments by Western intelligence indicating Moscow is executing a deliberate winter campaign to exhaust Ukrainian municipal utility resilience.",
       "source_urls": [
-        "https://t.me/militarysummary/33483",
-        "https://bsky.app/profile/noelreports.com/post/3n432yn4fxk2b",
-        "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        "https://t.me/militarysummary/33487",
+        "https://t.me/militarysummary/33490"
       ]
     },
     {
       "rank": 9,
-      "title": "Hezbollah-Supporter Protests and Roadblocks Paralyses Beirut Transit",
-      "region": "Middle East",
+      "title": "Coordinated Armed Raids on Central Nigerian Communities Kill Nearly 100 Residents",
+      "region": "Africa",
       "threat_level": "HIGH",
-      "synthesis": "Protests and roadblocks organized by Hezbollah supporters seeking to pressure the Lebanese government and oppose weapons disarmament measures caused severe travel disruptions around Beirut's main airport road and major bridges. Following days of civil unrest and clashes that injured military personnel, Hezbollah leadership called for routes to be reopened, leading to a partial withdrawal by demonstrators.",
+      "synthesis": "Armed assailants conducted coordinated raids across at least 11 rural villages in Nigeria's north-central Plateau State, killing at least 98 villagers and displacing hundreds of families. Local authorities and community leaders reported extensive destruction of residential property and agricultural infrastructure during the multi-hour assaults. Security forces deployed reinforcements to contain the violence, which reflects deepening intercommunal resource competition and security vulnerabilities across the Middle Belt region. The elevated death toll underscores acute challenges confronting federal policing operations in rural territories.",
       "source_urls": [
-        "https://t.me/osint613/18372",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests",
-        "https://t.me/BellumActaNews/179070"
+        "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r",
+        "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "IRGC Missile Strikes in Strait of Hormuz and CENTCOM Retaliation",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "The Iranian Islamic Revolutionary Guard Corps launched at least 13 anti-ship cruise missiles targeting commercial shipping vessels in the Strait of Hormuz, prompting U.S. retaliatory airstrikes against missile launcher sites in Jask. Concurrently, U.S. Central Command disabled an Angolan-flagged commercial tanker attempting to breach the naval oil blockade against Iran.",
+      "title": "Nigeria Officially Declared Ebola-Free Following 42-Day Monitoring Window",
+      "region": "Africa",
+      "threat_level": "MODERATE",
+      "synthesis": "The Nigerian Ministry of Health and the World Health Organization officially declared Nigeria free of Ebola virus transmission following the completion of a mandatory 42-day surveillance window with zero secondary infections. The containment success follows rapid contact tracing implemented after an isolated case was identified in October. However, broader African health security remains strained as concurrent outbreaks in the Democratic Republic of Congo face violent disruptions from regional militia groups, resulting in casualties among aid convoys. The UN raised its humanitarian appeal to $37 billion to counter escalating epidemiological and climatic emergencies across the continent.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/41679",
-        "https://t.me/BellumActaNews/179087",
-        "https://t.me/militarysummary/33474"
+        "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/reuters.com/post/3n43sppmdo52u"
       ]
     }
   ],
@@ -214,45 +204,45 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261207-079",
-      "created_at": "2026-12-07T00:45:47.281649+00:00",
+      "forecast_id": "FC-20261208-082",
+      "created_at": "2026-12-08T00:55:35.811813+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-08",
+      "evaluation_date": "2026-12-09",
       "target_region": "Middle East",
-      "prediction": "The Israeli Knesset will not hold a formal floor confidence vote to swear in a Gadi Eisenkot-led government before the end of December 8, 2026.",
-      "rationale": "Given procedural scheduling requirements and coalition treaty drafting latency, legislative ratification cannot occur overnight because the Knesset speaker's docket requires formal statutory notice and text presentation before floor voting. Under Rule R-003 and R-005, inaction resolves positively, reflecting standard legislative delays.",
-      "metric": "The official Knesset record or major wire services (Reuters, AP) will confirm that no final floor swearing-in vote for a new governing coalition concluded by 23:59 UTC on 2026-12-08.",
-      "confidence_score": 0.93,
+      "prediction": "Iranian Foreign Minister Abbas Araghchi will arrive in Baghdad, Iraq, to conduct scheduled high-level bilateral consultations with Iraqi government officials on December 9, 2026.",
+      "rationale": "Given observed momentum toward third-party mediation following Tehran's formal suspension of direct U.S. contacts, an official bilateral engagement in Baghdad is expected because Iraq serves as Iran's primary regional diplomatic interlocutor to manage border security and regional de-escalation. Iranian state scheduling confirmed the Wednesday travel timeline to coordinate regional posture amid Strait of Hormuz maritime clashes.",
+      "metric": "Reuters, Agence France-Presse (AFP), or the Iraqi News Agency (INA) will verify Abbas Araghchi's arrival and formal meetings with Iraqi officials in Baghdad on or by 2026-12-09.",
+      "confidence_score": 0.7,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261207-080",
-      "created_at": "2026-12-07T00:45:47.281649+00:00",
+      "forecast_id": "FC-20261208-083",
+      "created_at": "2026-12-08T00:55:35.811813+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-08",
-      "target_region": "Middle East",
-      "prediction": "United States Central Command (CENTCOM) will not announce or carry out kinetic retaliatory strikes against Iranian territory before 23:59 UTC on 2026-12-08.",
-      "rationale": "Given the official finding that the F-16 downing was caused by a US friendly fire incident rather than Iranian defensive fires, kinetic retaliatory justification against Iran is legally and doctrinally paused. Under Rule R-001 and R-005, post-incident operational pauses prevent near-term cross-border theater strikes.",
-      "metric": "Official DoD/CENTCOM press releases or major news wire feeds (Reuters, AP) will confirm no US kinetic airstrikes took place inside Iranian sovereign territory between 2026-12-07 and 2026-12-08.",
-      "confidence_score": 0.94,
+      "evaluation_date": "2026-12-09",
+      "target_region": "North America",
+      "prediction": "U.S. federal regulatory or law enforcement authorities, including the FAA or federal investigative agencies, will publicly confirm an active formal investigation regarding pilot Steven Mylrea's unauthorized flight over Havana and subsequent Everglades crash landing by December 9, 2026.",
+      "rationale": "Given documented statutory procedures regarding unauthorized cross-border flights and airspace intrusions, an official investigation announcement is expected because regulatory agencies must establish legal accountability, assess border security breaches, and inspect the wreckage following international airspace violations. Federal interagency protocols mandate rapid administrative tracking when civilian aircraft violate foreign sovereign airspace and re-enter U.S. airspace without authorized clearance.",
+      "metric": "The Associated Press, Reuters, or an official press statement from the FAA, NTSB, or federal law enforcement will confirm an active federal investigation into Steven Mylrea's flight by 2026-12-09.",
+      "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261207-081",
-      "created_at": "2026-12-07T00:45:47.281649+00:00",
+      "forecast_id": "FC-20261208-084",
+      "created_at": "2026-12-08T00:55:35.811813+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-08",
-      "target_region": "South Asia",
-      "prediction": "Pakistan's federal military leadership will officially announce the initiation of targeted kinetic counterterrorism sweep operations in the Chagai or wider Balochistan district targeting the perpetrators of the Reko Diq mine attack by 2026-12-08.",
-      "rationale": "Given the severity of the VBIED assault on foreign personnel at Reko Diq, immediate military clearing actions are standard operational procedure for Frontier Corps and regular army formations. The security forces will deploy local rapid-response cordons to secure foreign infrastructure and locate extraction cells within 24 hours.",
-      "metric": "Inter-Services Public Relations (ISPR) or major international news outlets (Reuters, BBC, Dawn) will report that Pakistani security forces initiated an intelligence-based clearance or search operation in Balochistan in response to the mining camp bombing by 23:59 UTC on 2026-12-08.",
-      "confidence_score": 0.72,
+      "evaluation_date": "2026-12-09",
+      "target_region": "East Asia",
+      "prediction": "LG Energy Solution will publicly announce that additional battery manufacturing facilities have restored operational status following the initial restart of seven plants impacted by the December cyberattack.",
+      "rationale": "Given observed progress in containing the digital intrusion and successfully restoring seven manufacturing plants within 24 hours, further operational resumption across remaining affected facilities is expected because industrial manufacturing protocols prioritize progressive system reboots to clear supply chain bottlenecks. Corporate contingency teams systematically bring segmented operational technology online once baseline security verification is completed.",
+      "metric": "Yonhap News Agency or Reuters will report an official company statement or disclosure from LG Energy Solution confirming the restoration or phased restart of additional production lines by 2026-12-09.",
+      "confidence_score": 0.62,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -260,9 +250,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 40.3,
-    "mean_brier_score": 0.3,
-    "total_evaluated": 72,
+    "rolling_accuracy_pct": 41.3,
+    "mean_brier_score": 0.2951,
+    "total_evaluated": 75,
     "evaluation_window": "90 days"
   }
 }

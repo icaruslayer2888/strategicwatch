@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-07T18:00:13.099741+00:00",
-  "rolling_brier_score": 0.3,
-  "accuracy_percentage": 40.3,
-  "total_evaluated": 72,
+  "last_updated": "2026-12-08T00:55:35.811813+00:00",
+  "rolling_brier_score": 0.2951,
+  "accuracy_percentage": 41.3,
+  "total_evaluated": 75,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation & Theater Escalation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement; battle damage assessments and operational clearance enforce mandatory pauses. Cap confidence at <=0.15.",
-      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, and FC-20261124-036.",
+      "rule": "Do not forecast follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement; battle damage assessments, friendly-fire investigations, and political clearance enforce mandatory pauses. Cap occurrence confidence at <=0.15 on <=48h horizons.",
+      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, FC-20261124-036, and FC-20261207-080.",
       "active": true
     },
     {
@@ -21,15 +21,15 @@
     {
       "rule_id": "R-003",
       "category": "Legislative Scheduling, Statutory, and Regulatory Docket Latency",
-      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or uncalendared legislative floor votes (including defense nominee confirmations), particularly across weekend recesses, within 24-48 hours. Procedural calendars make short-term realization near zero; cap occurrence confidence at <=0.05.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, and FC-20261205-073.",
+      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or uncalendared legislative floor votes (including coalition confidence votes and defense nominee confirmations) within 24-48 hours. Procedural statutory timelines, coalition negotiations, and weekend recesses cap short-term occurrence confidence at <=0.05.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, and FC-20261207-079.",
       "active": true
     },
     {
       "rule_id": "R-004",
-      "category": "Military Command Directives & Tactical Declassification Latency",
-      "rule": "Defense ministries, combatant commands, and maritime administrations (e.g., MARAD, CENTCOM, MoD) rarely publish operational transit-monitoring logs, formal maritime safety advisories, or deployment orders within 24-48 hours of regional friction absent immediate kinetic disruption. Cap occurrence confidence at <=0.08 for 1-day horizons and <=0.40 for 1-week horizons.",
-      "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, FC-20261204-068, FC-20261206-077, and FC-20261206-078.",
+      "category": "Military Command Directives & Tactical Sweep Announcements",
+      "rule": "Do not forecast official military announcements of targeted sweep/clearance operations, transit-monitoring logs, or formal tactical orders within 24-48 hours of an insurgent or cross-border attack. Security apparatuses (e.g., ISPR, CENTCOM, MoDs) prioritize casualty management, logistics, and attribution over immediate operational announcements. Cap occurrence confidence at <=0.15 on <=48h horizons.",
+      "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, FC-20261204-068, FC-20261206-077, FC-20261206-078, and FC-20261207-081.",
       "active": true
     },
     {
