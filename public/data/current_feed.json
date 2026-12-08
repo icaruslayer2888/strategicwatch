@@ -1,114 +1,123 @@
 {
-  "last_updated": "2026-12-08T00:55:35.811813+00:00",
+  "last_updated": "2026-12-08T18:52:29.420072+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Four Tankers Hit Mines and Catch Fire in Strait of Hormuz Amid Escalating Maritime Skirmishes",
+      "title": "Israeli Coalition Forms Under Eisenkot to Unseat Netanyahu Amid Iran War Strains",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "Four commercial oil and LNG tankers caught fire after striking sea mines and sustaining projectile impacts in the strategic Strait of Hormuz and off the coast of Oman. The incidents triggered heightened naval alert postures, with the IRGC launching anti-ship cruise missiles and U.S. forces conducting retaliatory strikes against coastal launcher positions. Concurrently, U.S. Central Command confirmed that an American F-16 lost near the strait was downed due to friendly fire incorrect targeting by another U.S. aircraft, though the pilot was safely rescued. Washington stated it is not engaged in full-scale combat operations with Tehran despite escalating clashes along critical shipping arteries.",
+      "synthesis": "Israeli opposition leader and former IDF Chief of Staff Gadi Eisenkot formally notified President Isaac Herzog that he has secured a governing coalition to unseat Prime Minister Benjamin Netanyahu. The announcement triggered sharp backlash from Netanyahu and coalition allies, who condemned the emerging bloc as a national catastrophe relying on Arab Joint List support. The domestic transition comes amid heightened friction between political factions over whether to pursue renewed joint military operations with the United States against Iran.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n44cm6g6bw2k",
-        "https://t.me/osint613/18447"
+        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/ClashReport/109407",
+        "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/"
       ]
     },
     {
       "rank": 2,
-      "title": "Gadi Eisenkot Informs Israeli President of Emergency Government Formation to Challenge Netanyahu",
+      "title": "Strait of Hormuz Escalation Drives Maritime Strikes on Tankers and US Interdiction",
       "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Israeli opposition figure and former IDF Chief of Staff Gadi Eisenkot formally notified President Isaac Herzog that he has assembled a governing coalition aimed at unseating Prime Minister Benjamin Netanyahu. The announcement triggered intense political pushback from Netanyahu and Defense Minister Israel Katz, who accused Eisenkot of maneuvering to forestall potential military operations against Iran. Eisenkot confirmed he has initiated steps to replace political appointees heading Mossad and Shin Bet upon taking office. The fragile coalition faces a one-week statutory window to submit its ministerial roster for a decisive Knesset confidence vote.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Iranian forces launched dozens of anti-ship cruise missiles and deployed naval mines across the Strait of Hormuz, striking multiple commercial vessels including the Qatari-operated LNG tanker Umm Salal. Qatar's Foreign Ministry strongly condemned the strike on its energy transport, asserting Doha reserves the right to respond. In response to the persistent maritime interdictions, U.S. forces conducted retaliatory airstrikes targeting missile launch platforms in Jask, even as CENTCOM confirmed enforcing an active maritime blockade.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l"
+        "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
+        "https://t.me/AMK_Mapping/41713",
+        "https://bsky.app/profile/reuters.com/post/3n44cm6g6bw2k"
       ]
     },
     {
       "rank": 3,
-      "title": "Deadly Militant Assault on Balochistan Copper-Gold Mine Kills Eight and Halts Operations",
-      "region": "South Asia",
-      "threat_level": "HIGH",
-      "synthesis": "Militants conducted a massive vehicle-borne bombing and assault against the Reko Diq copper-gold project in Pakistan's Balochistan province, killing eight personnel including three foreign contractors from Australia and South Africa. Operator Barrick Gold announced an immediate suspension of site operations as Pakistani security forces launched emergency response operations. Pakistan's Interior Ministry publicly accused Indian intelligence of sponsoring the assault, a charge New Delhi categorically rejected as baseless. The disruption threatens foreign direct investment in Pakistan's extractive sector while intensifying regional diplomatic friction.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Houthi Drone and Missile Barrages Target Central Riyadh and Southern Saudi Outposts",
-      "region": "Middle East",
+      "title": "Pentagon Prepares Complete Ukraine Aid Halt and European Troop Drawdown Over Budget Deadlock",
+      "region": "North America / Europe",
       "threat_level": "CRITICAL",
-      "synthesis": "Yemen's Houthi forces launched cross-border drone and ballistic missile strikes targeting central Riyadh, with impacts reported near the prominent Al Faisaliah Tower in the capital's commercial district. Satellite imagery and local reporting also confirmed up to five ballistic missile impacts at a Saudi military encampment near Najran, causing significant casualties among coalition-aligned forces. Concurrently, Yemeni air defense units claimed the downing of 11 Saudi reconnaissance drones over Sanaa and neighboring northern provinces within 48 hours. The coordinated strikes mark a dramatic escalation in Houthi operational reach into sovereign Saudi territory.",
+      "synthesis": "U.S. Defense Secretary Pete Hegseth and leaked internal Pentagon directives revealed plans to halt all military aid, logistics, and intelligence sharing to Ukraine if Congress fails to pass a budget deal by the upcoming Friday deadline. The administration further warned that a lapse in appropriations would trigger the withdrawal of U.S. troops deployed across Europe and other global commands. Congressional negotiators remain sharply divided over continuing military assistance amid parallel demands regarding expenditures in the Middle East.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
-        "https://t.me/militarysummary/33474"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Global Cyberattack Campaign Disrupts Major Industrial and Technology Enterprises",
-      "region": "Global",
-      "threat_level": "HIGH",
-      "synthesis": "South Korean battery manufacturer LG Energy Solution suspended operations across all global production lines following an external cyberattack before gradually restoring seven facilities. Parallel cyber incidents forced Japanese firm WHI Holdings to postpone Tokyo's largest planned IPO of 2026, while European multinationals Nestle and Munich Re launched investigations into network breaches. South African state logistics operator Transnet also experienced severe operational backlogs at critical commercial ports due to cyber disruptions. The coordinated nature of the intrusions prompted the European Central Bank and regional regulators to review critical sector defenses against AI-augmented cyber warfare.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n44gafzne226"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "U.S. Budget Standoff Triggers Warnings of Global Force Drawdowns and Ukraine Aid Cutoff",
-      "region": "North America",
-      "threat_level": "HIGH",
-      "synthesis": "Senior Pentagon officials and President Donald Trump issued public warnings that an unresolved federal budget standoff could trigger an immediate cessation of U.S. military assistance to Ukraine and force global troop repositioning across Europe, Asia, and Africa. Ukrainian President Volodymyr Zelenskyy revealed that Kyiv has received zero U.S. anti-ballistic missile interceptors since September, exacerbating vulnerability to Russian strikes. In response, congressional Democrats initiated negotiations on a $15 billion legislative safeguard package designed to mandate arms deliveries and establish new sanctions mechanisms. The fiscal brinkmanship heightens allied anxiety over the reliability of U.S. security architecture.",
-      "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b",
+        "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
+        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
         "https://t.me/ClashReport/109277"
       ]
     },
     {
-      "rank": 7,
-      "title": "United Kingdom Pledges New Storm Shadow Cruise Missile Package and $1B Reconstruction Charter for Ukraine",
+      "rank": 4,
+      "title": "Far-Right AfD Wins First German State Governorship in Saxony-Anhalt",
       "region": "Europe",
       "threat_level": "HIGH",
-      "synthesis": "UK Prime Minister Andy Burnham and Chancellor John Healey hosted Ukrainian President Volodymyr Zelenskyy in London, formalizing a $1 billion War-Risk Insurance Charter to underwrite private investment and economic reconstruction. The British government also announced a major new transfer of Storm Shadow long-range cruise missiles scheduled for operational delivery in January 2027. Bilateral discussions advanced joint drone production initiatives and pilot training frameworks, while Zelenskyy publicly pressed Western allies to end diplomatic balancing and extend formal security umbrellas over Kyiv. The agreements reaffirm the UK's commitment to sustaining Ukrainian deep-strike capabilities.",
+      "synthesis": "Regional lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany (AfD) as minister-president, marking the first time a far-right politician leads a German state government since World War II. The vote prompted immediate candlelight demonstrations and street protests outside the regional parliament in Magdeburg. Concurrently, Germany's domestic intelligence agency (BfV) submitted formal filings to the Cologne Administrative Court to classify the AfD nationally as a confirmed right-wing extremist organization.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n43e6kmu2k2b",
-        "https://bsky.app/profile/noelreports.com/post/3n43qz3h2k2b"
+        "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
+        "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ccu7ldl2i"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "US Military Confirms USAF F-16 Downed by Friendly Fire Near Persian Gulf",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "U.S. Central Command confirmed that an Air Force F-16 fighter jet operating near the Strait of Hormuz was mistakenly engaged and shot down by another U.S. military aircraft due to a targeting error. The pilot ejected safely and was retrieved via an autonomous uncrewed surface vessel in the Gulf of Oman. In parallel with ongoing investigations into tactical airspace deconfliction failures, the Department of Defense announced an update to its operational lexicon, officially replacing 'friendly fire' with 'incorrect targeting.'",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+        "https://t.me/ClashReport/109098",
+        "https://bsky.app/profile/apnews.com/post/3n3zpsdfz4y26"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Pakistan Conducts Cross-Border Airstrikes in Afghanistan Following Reko Diq Assault",
+      "region": "South Asia",
+      "threat_level": "HIGH",
+      "synthesis": "Pakistani combat aircraft executed overnight airstrikes inside Afghanistan's Nimroz province, targeting militant networks linked to the deadly attack on the Reko Diq mining project in Balochistan. The strikes killed over three dozen militants according to Pakistani officials, while Afghan authorities confirmed that at least three Afghan soldiers were killed and four wounded at a border post. The cross-border kinetic action has sharply escalated diplomatic tensions between Islamabad and Kabul amid mutual accusations over border security.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+        "https://bsky.app/profile/reuters.com/post/3n45lcv7om223",
+        "https://bit.ly/4tOvFXU"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Houthi Drone and Missile Strikes Target Critical Saudi Energy Sites and Urban Centers",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Yemen's Houthi forces launched a wave of cross-border attacks into Saudi Arabia, striking a gas distribution facility in Khamis Mushait that injured four workers and ignited an operational fire. Parallel drone and ballistic missile salvos targeted the Al Faisaliah Tower in Riyadh and a Saudi-backed military installation near Najran. The strikes mark a renewed escalation in the Houthis' campaign against critical regional infrastructure, complicating Gulf security and regional energy transit.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n46bzjefnv22",
+        "https://t.me/osint613/18469",
+        "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x"
       ]
     },
     {
       "rank": 8,
-      "title": "Russian Jet-Powered Drone and Missile Barrage Inflicts Severe Damage on Ukrainian Energy Infrastructure",
+      "title": "Ukrainian AI-Guided Interceptor Drone Achieves First Head-On Kinetic Kill on Geran-5",
       "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched intensive salvos of over 100 strike drones, including advanced jet-powered Geran-4 and Geran-5 variants, alongside cruise and hypersonic missiles targeting Ukrainian energy installations. Impacts severely damaged the road overpass at the Dnipro Hydroelectric Station in Zaporizhzhia and the Kamianske Combined Heat and Power Plant, severing district heating for 25,000 residents in Dnipropetrovsk Oblast. DTEK thermal generating facilities and telecommunication data centers in Kharkiv were also struck. The sustained strikes coincide with assessments by Western intelligence indicating Moscow is executing a deliberate winter campaign to exhaust Ukrainian municipal utility resilience.",
+      "threat_level": "HIGH",
+      "synthesis": "The Ukrainian Ministry of Defense confirmed that a newly deployed AI-enabled interceptor drone developed by Perennial Autonomy executed the first successful kinetic interception of a Russian jet-powered Geran-5 loitering munition. The engagement occurred on a head-on trajectory where onboard autonomous targeting algorithms eliminated human latency. This operational milestone occurs as Russian forces increasingly deploy turbojet-powered strike drones against Ukrainian thermal power and electrical infrastructure.",
       "source_urls": [
-        "https://t.me/militarysummary/33487",
-        "https://t.me/militarysummary/33490"
+        "https://t.me/DeepStateUA/24161",
+        "https://bsky.app/profile/noelreports.com/post/3n465p4ocdc2b"
       ]
     },
     {
       "rank": 9,
-      "title": "Coordinated Armed Raids on Central Nigerian Communities Kill Nearly 100 Residents",
-      "region": "Africa",
+      "title": "Massive Cyberattack Halts Global Production at Battery Maker LG Energy Solution",
+      "region": "East Asia / Global",
       "threat_level": "HIGH",
-      "synthesis": "Armed assailants conducted coordinated raids across at least 11 rural villages in Nigeria's north-central Plateau State, killing at least 98 villagers and displacing hundreds of families. Local authorities and community leaders reported extensive destruction of residential property and agricultural infrastructure during the multi-hour assaults. Security forces deployed reinforcements to contain the violence, which reflects deepening intercommunal resource competition and security vulnerabilities across the Middle Belt region. The elevated death toll underscores acute challenges confronting federal policing operations in rural territories.",
+      "synthesis": "Global battery manufacturer LG Energy Solution suspended production lines across its international manufacturing plants following an intrusion detected across its IT and OT networks. The company initiated precautionary shutdowns that disrupted operations at seven major production facilities before partial recovery was established. The incident took place alongside an expanding wave of severe cyberattacks across the Indo-Pacific and Europe targeting major corporate infrastructure, including WHI Holdings and South Africa's Transnet.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r",
-        "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+        "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n42zjvuona27",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42vqk6dkb23"
       ]
     },
     {
       "rank": 10,
-      "title": "Nigeria Officially Declared Ebola-Free Following 42-Day Monitoring Window",
-      "region": "Africa",
-      "threat_level": "MODERATE",
-      "synthesis": "The Nigerian Ministry of Health and the World Health Organization officially declared Nigeria free of Ebola virus transmission following the completion of a mandatory 42-day surveillance window with zero secondary infections. The containment success follows rapid contact tracing implemented after an isolated case was identified in October. However, broader African health security remains strained as concurrent outbreaks in the Democratic Republic of Congo face violent disruptions from regional militia groups, resulting in casualties among aid convoys. The UN raised its humanitarian appeal to $37 billion to counter escalating epidemiological and climatic emergencies across the continent.",
+      "title": "Beirut Paralyzed by Violent Clashes Over Hezbollah Weapons Smuggling Case",
+      "region": "Middle East",
+      "threat_level": "HIGH",
+      "synthesis": "Lebanese President Joseph Aoun signed an executive decree transferring a major Hezbollah explosives-smuggling case to the Judicial Council, asserting state monopoly over weapons. The move sparked violent riots across Beirut as armed Hezbollah demonstrators clashed with internal security forces, erected burning roadblocks on the airport highway, and attacked government buildings with Molotov cocktails. Lebanese authorities reported over 115 security personnel injured as the military deployed tear gas and armored units to restore order.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/reuters.com/post/3n43sppmdo52u"
+        "https://t.me/osint613/18474",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45xb775al24"
       ]
     }
   ],
