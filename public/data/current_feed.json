@@ -1,123 +1,121 @@
 {
-  "last_updated": "2026-12-08T18:52:29.420072+00:00",
+  "last_updated": "2026-12-09T06:32:56.493020+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Israeli Coalition Forms Under Eisenkot to Unseat Netanyahu Amid Iran War Strains",
+      "title": "Houthi Missile Attack Damages Kingdom Tower and Olaya District in Riyadh",
       "region": "Middle East",
       "threat_level": "CRITICAL",
-      "synthesis": "Israeli opposition leader and former IDF Chief of Staff Gadi Eisenkot formally notified President Isaac Herzog that he has secured a governing coalition to unseat Prime Minister Benjamin Netanyahu. The announcement triggered sharp backlash from Netanyahu and coalition allies, who condemned the emerging bloc as a national catastrophe relying on Arab Joint List support. The domestic transition comes amid heightened friction between political factions over whether to pursue renewed joint military operations with the United States against Iran.",
+      "synthesis": "Houthi forces launched ballistic missiles targeting Riyadh following evacuation warnings, striking the base and structure of the landmark Kingdom Centre Tower in the Olaya financial district. The unprecedented strike inflicted significant structural damage, injured at least 13 civilians of various nationalities, and triggered air raid alerts across Saudi Arabia's Eastern Province.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/ClashReport/109407",
-        "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/"
+        "https://t.me/ClashReport/109434",
+        "https://t.me/osint613/18523",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n47akee6sw2w"
       ]
     },
     {
       "rank": 2,
-      "title": "Strait of Hormuz Escalation Drives Maritime Strikes on Tankers and US Interdiction",
-      "region": "Middle East",
-      "threat_level": "CRITICAL",
-      "synthesis": "Iranian forces launched dozens of anti-ship cruise missiles and deployed naval mines across the Strait of Hormuz, striking multiple commercial vessels including the Qatari-operated LNG tanker Umm Salal. Qatar's Foreign Ministry strongly condemned the strike on its energy transport, asserting Doha reserves the right to respond. In response to the persistent maritime interdictions, U.S. forces conducted retaliatory airstrikes targeting missile launch platforms in Jask, even as CENTCOM confirmed enforcing an active maritime blockade.",
+      "title": "Far-Right AfD Wins Historic State Government Power in Saxony-Anhalt",
+      "region": "Europe",
+      "threat_level": "HIGH",
+      "synthesis": "The Alternative for Germany (AfD) party shattered the country's longstanding political cordon sanitaire as regional lawmakers elected Ulrich Siegmund as minister-president in Saxony-Anhalt. This marks the first time a far-right nationalist party has formed a German state government since World War II, sparking immediate candlelight protests and intensifying national debate over domestic political polarization.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
-        "https://t.me/AMK_Mapping/41713",
-        "https://bsky.app/profile/reuters.com/post/3n44cm6g6bw2k"
+        "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
+        "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
+        "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
       ]
     },
     {
       "rank": 3,
-      "title": "Pentagon Prepares Complete Ukraine Aid Halt and European Troop Drawdown Over Budget Deadlock",
+      "title": "US Defense Secretary Threatens Ukraine Aid Halt and European Troop Withdrawal",
       "region": "North America / Europe",
       "threat_level": "CRITICAL",
-      "synthesis": "U.S. Defense Secretary Pete Hegseth and leaked internal Pentagon directives revealed plans to halt all military aid, logistics, and intelligence sharing to Ukraine if Congress fails to pass a budget deal by the upcoming Friday deadline. The administration further warned that a lapse in appropriations would trigger the withdrawal of U.S. troops deployed across Europe and other global commands. Congressional negotiators remain sharply divided over continuing military assistance amid parallel demands regarding expenditures in the Middle East.",
+      "synthesis": "U.S. Defense Secretary Pete Hegseth warned that Washington will completely cease military aid, intelligence sharing, and withdraw U.S. forces from Europe if Congress fails to pass a federal funding bill before the December 11 deadline. President Trump echoed these warnings, linking the potential government shutdown to a mandatory global repositioning of U.S. troops.",
       "source_urls": [
         "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
-        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "https://t.me/ClashReport/109277"
+        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+        "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b"
       ]
     },
     {
       "rank": 4,
-      "title": "Far-Right AfD Wins First German State Governorship in Saxony-Anhalt",
-      "region": "Europe",
-      "threat_level": "HIGH",
-      "synthesis": "Regional lawmakers in Saxony-Anhalt elected Ulrich Siegmund of the Alternative for Germany (AfD) as minister-president, marking the first time a far-right politician leads a German state government since World War II. The vote prompted immediate candlelight demonstrations and street protests outside the regional parliament in Magdeburg. Concurrently, Germany's domestic intelligence agency (BfV) submitted formal filings to the Cologne Administrative Court to classify the AfD nationally as a confirmed right-wing extremist organization.",
-      "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
-        "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ccu7ldl2i"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "US Military Confirms USAF F-16 Downed by Friendly Fire Near Persian Gulf",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. Central Command confirmed that an Air Force F-16 fighter jet operating near the Strait of Hormuz was mistakenly engaged and shot down by another U.S. military aircraft due to a targeting error. The pilot ejected safely and was retrieved via an autonomous uncrewed surface vessel in the Gulf of Oman. In parallel with ongoing investigations into tactical airspace deconfliction failures, the Department of Defense announced an update to its operational lexicon, officially replacing 'friendly fire' with 'incorrect targeting.'",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-        "https://t.me/ClashReport/109098",
-        "https://bsky.app/profile/apnews.com/post/3n3zpsdfz4y26"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Pakistan Conducts Cross-Border Airstrikes in Afghanistan Following Reko Diq Assault",
+      "title": "Cross-Border Retaliatory Airstrikes Erupt Between Afghanistan and Pakistan",
       "region": "South Asia",
       "threat_level": "HIGH",
-      "synthesis": "Pakistani combat aircraft executed overnight airstrikes inside Afghanistan's Nimroz province, targeting militant networks linked to the deadly attack on the Reko Diq mining project in Balochistan. The strikes killed over three dozen militants according to Pakistani officials, while Afghan authorities confirmed that at least three Afghan soldiers were killed and four wounded at a border post. The cross-border kinetic action has sharply escalated diplomatic tensions between Islamabad and Kabul amid mutual accusations over border security.",
+      "synthesis": "Afghanistan conducted retaliatory airstrikes targeting Pakistani military and intelligence assets in Balochistan and Nimroz province, reportedly resulting in 24 casualties. The strikes followed prior Pakistani air raids in Afghanistan that killed over three dozen militants linked to an assault on the Reko Diq mining project, sharply escalating bilateral border tensions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
-        "https://bsky.app/profile/reuters.com/post/3n45lcv7om223",
+        "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
         "https://bit.ly/4tOvFXU"
       ]
     },
     {
-      "rank": 7,
-      "title": "Houthi Drone and Missile Strikes Target Critical Saudi Energy Sites and Urban Centers",
-      "region": "Middle East",
+      "rank": 5,
+      "title": "US Department of Justice Indicts Executives Over Illicit Nvidia Chip Diversion",
+      "region": "North America / East Asia",
       "threat_level": "HIGH",
-      "synthesis": "Yemen's Houthi forces launched a wave of cross-border attacks into Saudi Arabia, striking a gas distribution facility in Khamis Mushait that injured four workers and ignited an operational fire. Parallel drone and ballistic missile salvos targeted the Al Faisaliah Tower in Riyadh and a Saudi-backed military installation near Najran. The strikes mark a renewed escalation in the Houthis' campaign against critical regional infrastructure, complicating Gulf security and regional energy transit.",
+      "synthesis": "U.S. federal prosecutors charged a Chinese CEO and international executives with orchestrating illicit procurement schemes to smuggle restricted Nvidia advanced AI servers and semiconductors to China. The high-profile indictment highlights persistent clandestine networks attempting to bypass strategic U.S. technology export controls.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n46bzjefnv22",
-        "https://t.me/osint613/18469",
-        "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x"
+        "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
+        "https://bsky.app/profile/apnews.com/post/3n46aasur5n25",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Coordinated Gunmen Attacks Leave At Least 80 Dead in Nigeria's Plateau State",
+      "region": "Africa",
+      "threat_level": "CRITICAL",
+      "synthesis": "Armed assailants swept through multiple rural communities in Nigeria's Plateau State, killing at least 80 people in coordinated massacres. The brutal assaults underscore worsening communal violence and severe security instability across the country's Middle Belt region.",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Ukrainian AI-Enabled Interceptor Successfully Downs Jet-Powered Geran-5 Drone",
+      "region": "Eastern Europe",
+      "threat_level": "HIGH",
+      "synthesis": "The Ukrainian Ministry of Defense confirmed its first successful kinetic interception of a Russian jet-powered Geran-5 loitering munition using an AI-guided interceptor drone developed by Perennial Autonomy. The automated targeting system eliminates human reaction latency, enabling high-speed head-on destruction of advanced aerial targets.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n465p4ocdc2b",
+        "https://t.me/DeepStateUA/24161"
       ]
     },
     {
       "rank": 8,
-      "title": "Ukrainian AI-Guided Interceptor Drone Achieves First Head-On Kinetic Kill on Geran-5",
-      "region": "Eastern Europe",
+      "title": "Gadi Eisenkot Announces Proposed Israeli Government, Sparking Fierce Political Standoff",
+      "region": "Middle East",
       "threat_level": "HIGH",
-      "synthesis": "The Ukrainian Ministry of Defense confirmed that a newly deployed AI-enabled interceptor drone developed by Perennial Autonomy executed the first successful kinetic interception of a Russian jet-powered Geran-5 loitering munition. The engagement occurred on a head-on trajectory where onboard autonomous targeting algorithms eliminated human latency. This operational milestone occurs as Russian forces increasingly deploy turbojet-powered strike drones against Ukrainian thermal power and electrical infrastructure.",
+      "synthesis": "Israeli opposition leader Gadi Eisenkot announced the formation of a prospective coalition government to unseat Prime Minister Benjamin Netanyahu. Incumbent leaders condemned the move as a 'government of national disaster,' while defense officials accused Eisenkot of rushing the agreement to preempt potential joint U.S.-Israeli military strikes against Iran.",
       "source_urls": [
-        "https://t.me/DeepStateUA/24161",
-        "https://bsky.app/profile/noelreports.com/post/3n465p4ocdc2b"
+        "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i"
       ]
     },
     {
       "rank": 9,
-      "title": "Massive Cyberattack Halts Global Production at Battery Maker LG Energy Solution",
-      "region": "East Asia / Global",
-      "threat_level": "HIGH",
-      "synthesis": "Global battery manufacturer LG Energy Solution suspended production lines across its international manufacturing plants following an intrusion detected across its IT and OT networks. The company initiated precautionary shutdowns that disrupted operations at seven major production facilities before partial recovery was established. The incident took place alongside an expanding wave of severe cyberattacks across the Indo-Pacific and Europe targeting major corporate infrastructure, including WHI Holdings and South Africa's Transnet.",
+      "title": "Coordinated Houthi Anti-Ship Missile Strikes and Maritime Mine Incidents in Strait of Hormuz",
+      "region": "Middle East",
+      "threat_level": "CRITICAL",
+      "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) and Houthi forces escalated maritime disruptions in the Strait of Hormuz by launching multiple anti-ship cruise missiles and claiming that commercial oil and gas tankers—including a Qatari LNG carrier—struck sea mines and caught fire. Qatar strongly condemned the attacks as regional shipping security deteriorated.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n42zjvuona27",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42vqk6dkb23"
+        "https://t.me/AMK_Mapping/41713",
+        "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45idchv5z23"
       ]
     },
     {
       "rank": 10,
-      "title": "Beirut Paralyzed by Violent Clashes Over Hezbollah Weapons Smuggling Case",
-      "region": "Middle East",
-      "threat_level": "HIGH",
-      "synthesis": "Lebanese President Joseph Aoun signed an executive decree transferring a major Hezbollah explosives-smuggling case to the Judicial Council, asserting state monopoly over weapons. The move sparked violent riots across Beirut as armed Hezbollah demonstrators clashed with internal security forces, erected burning roadblocks on the airport highway, and attacked government buildings with Molotov cocktails. Lebanese authorities reported over 115 security personnel injured as the military deployed tear gas and armored units to restore order.",
+      "title": "Massive Russian Ballistic Missile and Drone Barrages Target Ukrainian Infrastructure",
+      "region": "Eastern Europe",
+      "threat_level": "CRITICAL",
+      "synthesis": "Russian forces launched heavy overnight barrages utilizing Iskander-M and modified S-400 ballistic missiles alongside over one hundred strike drones, targeting thermal power plants, gas facilities, and industrial infrastructure in Kyiv, Zaporizhzhia, and Brovary. The widespread strikes caused severe power disruptions and forced emergency utility measures across several Ukrainian regions.",
       "source_urls": [
-        "https://t.me/osint613/18474",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45xb775al24"
+        "https://t.me/AMK_Mapping/41736",
+        "https://bsky.app/profile/noelreports.com/post/3n46qj2f3ik2b",
+        "https://bsky.app/profile/noelreports.com/post/3n45amrntrk2b"
       ]
     }
   ],
@@ -213,29 +211,14 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261208-082",
-      "created_at": "2026-12-08T00:55:35.811813+00:00",
+      "forecast_id": "FC-20261209-085",
+      "created_at": "2026-12-09T06:32:56.493020+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-09",
-      "target_region": "Middle East",
-      "prediction": "Iranian Foreign Minister Abbas Araghchi will arrive in Baghdad, Iraq, to conduct scheduled high-level bilateral consultations with Iraqi government officials on December 9, 2026.",
-      "rationale": "Given observed momentum toward third-party mediation following Tehran's formal suspension of direct U.S. contacts, an official bilateral engagement in Baghdad is expected because Iraq serves as Iran's primary regional diplomatic interlocutor to manage border security and regional de-escalation. Iranian state scheduling confirmed the Wednesday travel timeline to coordinate regional posture amid Strait of Hormuz maritime clashes.",
-      "metric": "Reuters, Agence France-Presse (AFP), or the Iraqi News Agency (INA) will verify Abbas Araghchi's arrival and formal meetings with Iraqi officials in Baghdad on or by 2026-12-09.",
-      "confidence_score": 0.7,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261208-083",
-      "created_at": "2026-12-08T00:55:35.811813+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-09",
+      "evaluation_date": "2026-12-10",
       "target_region": "North America",
-      "prediction": "U.S. federal regulatory or law enforcement authorities, including the FAA or federal investigative agencies, will publicly confirm an active formal investigation regarding pilot Steven Mylrea's unauthorized flight over Havana and subsequent Everglades crash landing by December 9, 2026.",
-      "rationale": "Given documented statutory procedures regarding unauthorized cross-border flights and airspace intrusions, an official investigation announcement is expected because regulatory agencies must establish legal accountability, assess border security breaches, and inspect the wreckage following international airspace violations. Federal interagency protocols mandate rapid administrative tracking when civilian aircraft violate foreign sovereign airspace and re-enter U.S. airspace without authorized clearance.",
-      "metric": "The Associated Press, Reuters, or an official press statement from the FAA, NTSB, or federal law enforcement will confirm an active federal investigation into Steven Mylrea's flight by 2026-12-09.",
+      "prediction": "The United States House of Representatives will pass a temporary stopgap funding extension bill on or before December 11, 2026, successfully averting a federal government shutdown.",
+      "rationale": "Given that House leadership has officially introduced the stopgap funding extension bill to prevent a government shutdown ahead of the December 11 deadline, floor passage is expected because both parties face intense institutional and economic pressure to avoid a funding lapse.",
+      "metric": "Reuters or AP will confirm House passage of the stopgap funding bill by December 11, 2026.",
       "confidence_score": 0.65,
       "status": "PENDING",
       "actual_outcome": null,
@@ -243,15 +226,30 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261208-084",
-      "created_at": "2026-12-08T00:55:35.811813+00:00",
+      "forecast_id": "FC-20261209-086",
+      "created_at": "2026-12-09T06:32:56.493020+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-09",
-      "target_region": "East Asia",
-      "prediction": "LG Energy Solution will publicly announce that additional battery manufacturing facilities have restored operational status following the initial restart of seven plants impacted by the December cyberattack.",
-      "rationale": "Given observed progress in containing the digital intrusion and successfully restoring seven manufacturing plants within 24 hours, further operational resumption across remaining affected facilities is expected because industrial manufacturing protocols prioritize progressive system reboots to clear supply chain bottlenecks. Corporate contingency teams systematically bring segmented operational technology online once baseline security verification is completed.",
-      "metric": "Yonhap News Agency or Reuters will report an official company statement or disclosure from LG Energy Solution confirming the restoration or phased restart of additional production lines by 2026-12-09.",
-      "confidence_score": 0.62,
+      "evaluation_date": "2026-12-10",
+      "target_region": "Middle East",
+      "prediction": "The Israeli Knesset will hold its scheduled parliamentary vote on the proposed coalition government led by Gadi Eisenkot on December 10, 2026.",
+      "rationale": "Given that political parties in Gadi Eisenkot's bloc have been formally notified of a Knesset vote scheduled for Thursday regarding his proposed government, the vote will occur because institutional parliamentary dockets and coalition maneuvering have reached their decisive procedural stage.",
+      "metric": "A tier-1 news outlet (Reuters, AP, or Al Jazeera) will report the outcome of the Knesset confidence vote on the Eisenkot government on December 10, 2026.",
+      "confidence_score": 0.6,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261209-087",
+      "created_at": "2026-12-09T06:32:56.493020+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-10",
+      "target_region": "Middle East",
+      "prediction": "Saudi Arabian state authorities or official press agencies will release a formal operational security update detailing the repair status and structural assessment of the Kingdom Centre Tower in Riyadh by December 10, 2026.",
+      "rationale": "Given that a Houthi ballistic missile strike severely damaged the landmark Kingdom Centre Tower in Riyadh and prompted immediate holding company repair orders, an official institutional update is expected because high-profile civilian infrastructure attacks in the capital necessitate public reassurance and damage transparency.",
+      "metric": "Reuters, AP, or a verified Saudi state news source will publish an official update on the Kingdom Centre Tower repairs by December 10, 2026.",
+      "confidence_score": 0.6,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -259,9 +257,9 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 41.3,
-    "mean_brier_score": 0.2951,
-    "total_evaluated": 75,
+    "rolling_accuracy_pct": 41.0,
+    "mean_brier_score": 0.2952,
+    "total_evaluated": 78,
     "evaluation_window": "90 days"
   }
 }

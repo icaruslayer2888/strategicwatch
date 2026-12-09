@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08T18:52:29.420072+00:00",
-  "rolling_brier_score": 0.2951,
-  "accuracy_percentage": 41.3,
-  "total_evaluated": 75,
+  "last_updated": "2026-12-09T06:32:56.493020+00:00",
+  "rolling_brier_score": 0.2952,
+  "accuracy_percentage": 41.0,
+  "total_evaluated": 78,
   "rules": [
     {
       "rule_id": "R-001",
@@ -14,8 +14,8 @@
     {
       "rule_id": "R-002",
       "category": "Diplomatic Reaction & Formal Ministerial Protest Latency",
-      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests over airspace/maritime incidents, and retaliatory expulsions require 48-72 hours to clear institutional interagency channels and reach major outlet dissemination. Cap occurrence confidence at <=0.08 on <=24h horizons.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, and FC-20261206-076.",
+      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests over airspace/maritime incidents, and retaliatory expulsions require 48-72 hours to clear institutional interagency channels and reach major outlet dissemination. Cap occurrence confidence at <=0.08 on <=24h horizons. Note: Pre-scheduled bilateral state visits and diplomatic travel announced in advance are exempt from this latency delay.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, and FC-20261208-082.",
       "active": true
     },
     {
@@ -41,9 +41,9 @@
     },
     {
       "rule_id": "R-006",
-      "category": "Narrative-to-Volatility Conflation Bias",
-      "rule": "Intense qualitative media coverage or political scrutiny surrounding corporate leadership, energy security, and critical sectors does not imply sharp short-term quantitative price movement or same-day formal technical reporting. Cap confidence at <=0.15 on 1-day forecasts requiring specific market volatility milestones based purely on narrative volume.",
-      "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035, and FC-20261201-058.",
+      "category": "Narrative-to-Volatility and Recovery Conflation Bias",
+      "rule": "Intense qualitative media coverage, initial incident reports, or partial operational restorations (such as initial facility restarts) do not imply same-day formal regulatory investigative disclosures, secondary enforcement filings, or cascading multi-facility recoveries. Cap confidence at <=0.15 on 1-day forecasts predicting formal institutional announcements or sweeping structural recoveries based on early media narratives.",
+      "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035, FC-20261201-058, FC-20261208-083, and FC-20261208-084.",
       "active": true
     },
     {
