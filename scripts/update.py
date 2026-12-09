@@ -9,21 +9,18 @@ Multi-model fallback chain:
 TDMA + Uncapped Map-Reduce Pipeline:
   - Sources include standard RSS/Atom feeds, Bluesky RSS feeds, and public
     Telegram web channels (t.me/s/<channel>).
-  - In TDMA mode (--mode auto):
+  - Pre-AI near-duplicate filtering merges cross-posted alerts before LLM calls.
+  - TDMA mode (--mode auto):
       * 6 hourly slots (slot = UTC hour % 6).
       * Slots 1..5 ingest their assigned source slice (plus overdue catch-ups),
-        distill new articles in chunks, and store compact digests in a buffer.
+        distill new articles in paced chunks, and save compact digests in buffer.
       * Slot 0 ingests the final slice, merges all 48h distilled intelligence
-        with NO 45/55 article cap, runs Audit → Recalibrate → Synthesize, and
-        writes public/data/*.json.
-  - In full mode (--mode full):
-      * Polls all sources, distills all new articles in paced chunks (no cap),
+        + rolling 35-day event archive for multi-day forecast auditing, runs
+        Audit → Recalibrate → Synthesize (with structured ISO country tags),
+        and writes public/data/*.json.
+  - Full mode (--mode full):
+      * Polls all sources, deduplicates, distills in paced chunks (no cap),
         and runs Audit → Recalibrate → Synthesize immediately.
-
-Usage:
-  python scripts/update.py                     # Full run (all sources)
-  python scripts/update.py --mode auto         # TDMA hourly slot / 6h synthesis
-  python scripts/update.py --dry-run           # Ingest only, no AI calls
 """
 
 import argparse
@@ -53,15 +50,24 @@ SOURCES_PATH     = DATA_DIR / "sources.json"
 FEED_PATH        = DATA_DIR / "current_feed.json"
 FORECASTS_PATH   = DATA_DIR / "forecasts.json"
 CALIBRATION_PATH = DATA_DIR / "calibration_rules.json"
+HISTORY_PATH     = DATA_DIR / "history.json"
 DEFAULT_BUFFER   = BASE_DIR / ".cache" / "tdma_buffer.json"
 
 NOW = datetime.now(timezone.utc)
 
-TOTAL_SLOTS         = 6
-CATCHUP_HOURS       = 7
-ARTICLE_WINDOW_HRS  = 48
-CHUNK_SIZE          = 25
-CHUNK_SLEEP_SECONDS = 12
+TOTAL_SLOTS           = 6
+CATCHUP_HOURS         = 7
+ARTICLE_WINDOW_HRS    = 48
+ARCHIVE_WINDOW_DAYS   = 35
+MAX_HISTORY_SNAPSHOTS = 28
+CHUNK_SIZE            = 25
+CHUNK_SLEEP_SECONDS   = 12
+
+STOPWORDS = {
+    "the", "and", "for", "with", "that", "this", "from", "have", "has", "are",
+    "was", "were", "will", "over", "amid", "after", "into", "says", "said",
+    "new", "near", "their", "about", "more", "than", "been", "being", "also",
+}
 
 # ---------------------------------------------------------------------------
 # Model configuration — tried in order, first success wins
@@ -149,6 +155,53 @@ def parse_iso_dt(value: str):
         return dt
     except ValueError:
         return None
+
+
+def _text_tokens(text: str) -> set:
+    return {t for t in re.findall(r"[a-z0-9]{3,}", (text or "").lower()) if t not in STOPWORDS}
+
+
+def _is_near_duplicate(tok_a: set, tok_b: set) -> bool:
+    if len(tok_a) < 5 or len(tok_b) < 5:
+        return False
+    inter = len(tok_a & tok_b)
+    if inter < 5:
+        return False
+    union = len(tok_a | tok_b)
+    jaccard = inter / union if union else 0.0
+    overlap = inter / min(len(tok_a), len(tok_b))
+    return jaccard >= 0.64 or overlap >= 0.78
+
+
+def deduplicate_near_duplicates(articles: list, existing_digests: list) -> tuple[list, int]:
+    """Filter near-identical cross-posted alerts (e.g. Telegram reposts) before AI distillation."""
+    reference_tokens = [
+        _text_tokens(f"{d.get('title', '')} {d.get('summary', '')}")
+        for d in existing_digests
+    ]
+    kept = []
+    dropped = 0
+    for art in articles:
+        toks = _text_tokens(f"{art.get('title', '')} {art.get('summary', '')[:220]}")
+        if any(_is_near_duplicate(toks, ref) for ref in reference_tokens):
+            dropped += 1
+            continue
+        reference_tokens.append(toks)
+        kept.append(art)
+    return kept, dropped
+
+
+def _clean_iso_codes(raw_codes) -> list:
+    if not isinstance(raw_codes, list):
+        return []
+    out = []
+    seen = set()
+    for code in raw_codes:
+        c = re.sub(r"[^A-Z]", "", str(code).upper())
+        if len(c) == 3 and c not in seen:
+            seen.add(c)
+            out.append(c)
+    return out[:10]
 
 
 # ---------------------------------------------------------------------------
@@ -361,7 +414,7 @@ def stage_ingest(sources_to_poll: list, buffer_seen_urls: dict | None = None) ->
         try:
             is_telegram = "t.me/s/" in url or "telegram.me/s/" in url
             resp = requests.get(url, timeout=15, headers={
-                "User-Agent": "Mozilla/5.0 (compatible; StrategicWatch/2.1; +https://github.com)"
+                "User-Agent": "Mozilla/5.0 (compatible; StrategicWatch/2.2; +https://github.com)"
             })
             resp.raise_for_status()
 
@@ -400,20 +453,20 @@ def stage_ingest(sources_to_poll: list, buffer_seen_urls: dict | None = None) ->
 
 def _raw_to_digest(art: dict) -> dict:
     return {
-        "title":       art.get("title", ""),
-        "region":      "Global",
+        "title":        art.get("title", ""),
+        "region":       "Global",
         "threat_level": "MODERATE",
-        "summary":     art.get("summary", "")[:260] or art.get("title", ""),
-        "url":         art.get("url", ""),
-        "source_name": art.get("source_name", ""),
-        "published":   art.get("published", NOW.isoformat()),
+        "summary":      art.get("summary", "")[:260] or art.get("title", ""),
+        "url":          art.get("url", ""),
+        "source_name":  art.get("source_name", ""),
+        "published":    art.get("published", NOW.isoformat()),
     }
 
 
 def distill_articles(articles: list, google_client, groq_key: str, dry_run: bool) -> list:
     """
-    Distill ALL ingested articles in paced chunks so zero articles are dropped
-    regardless of source count, while keeping downstream prompts compact.
+    Distill ALL deduplicated articles in paced chunks so zero sources are dropped
+    while keeping downstream audit and synthesis prompts compact.
     """
     if not articles:
         return []
@@ -470,7 +523,7 @@ def distill_articles(articles: list, google_client, groq_key: str, dry_run: bool
 
 
 # ===========================================================================
-# TDMA Buffer Management
+# TDMA Buffer & Multi-Day Archive Management
 # ===========================================================================
 
 def load_buffer(path: Path) -> dict:
@@ -481,17 +534,19 @@ def load_buffer(path: Path) -> dict:
         "cycle_started_at": buf.get("cycle_started_at") or NOW.isoformat(),
         "seen_urls":        buf.get("seen_urls") or {},
         "digests":          buf.get("digests") or [],
+        "event_archive":    buf.get("event_archive") or [],
         "source_updates":   buf.get("source_updates") or {},
     }
 
 
 def prune_buffer(buf: dict) -> dict:
-    cutoff = NOW - timedelta(hours=ARTICLE_WINDOW_HRS)
+    digest_cutoff = NOW - timedelta(hours=ARTICLE_WINDOW_HRS)
+    archive_cutoff = NOW - timedelta(days=ARCHIVE_WINDOW_DAYS)
 
     seen_pruned = {}
     for url, ts in (buf.get("seen_urls") or {}).items():
         dt = parse_iso_dt(ts)
-        if dt is None or dt >= cutoff:
+        if dt is None or dt >= digest_cutoff:
             seen_pruned[url] = ts
 
     digests_by_url = {}
@@ -500,20 +555,52 @@ def prune_buffer(buf: dict) -> dict:
         if not url:
             continue
         dt = parse_iso_dt(item.get("published") or "")
-        if dt is not None and dt < cutoff:
+        if dt is not None and dt < digest_cutoff:
             continue
         digests_by_url[url] = item
 
-    # Sort newest-first so synthesis & audit always see freshest intelligence first
     ordered_digests = sorted(
         digests_by_url.values(),
         key=lambda d: parse_iso_dt(d.get("published") or "") or NOW,
         reverse=True,
     )
 
-    buf["seen_urls"] = seen_pruned
-    buf["digests"]   = ordered_digests
+    archive_by_key = {}
+    for item in (buf.get("event_archive") or []):
+        dt = parse_iso_dt(item.get("date") or "")
+        if dt is not None and dt < archive_cutoff:
+            continue
+        key = f"{(item.get('date') or '')[:10]}::{item.get('title', '')[:80]}"
+        archive_by_key[key] = item
+
+    ordered_archive = sorted(
+        archive_by_key.values(),
+        key=lambda e: e.get("date") or "",
+        reverse=True,
+    )
+
+    buf["seen_urls"]     = seen_pruned
+    buf["digests"]       = ordered_digests
+    buf["event_archive"] = ordered_archive
     return buf
+
+
+def seed_archive_from_history(buf: dict, history: list) -> dict:
+    """Merge persisted history.json snapshots into the multi-day audit archive."""
+    existing = buf.get("event_archive") or []
+    for snap in history or []:
+        ts = snap.get("timestamp") or ""
+        date_str = ts[:10]
+        for evt in snap.get("top_events") or []:
+            existing.append({
+                "date":    date_str,
+                "title":   evt.get("title", ""),
+                "region":  evt.get("region", "Global"),
+                "summary": (evt.get("synthesis") or "")[:240],
+                "urls":    (evt.get("source_urls") or [])[:2],
+            })
+    buf["event_archive"] = existing
+    return prune_buffer(buf)
 
 
 def apply_source_updates(sources: list, source_updates: dict):
@@ -524,10 +611,35 @@ def apply_source_updates(sources: list, source_updates: dict):
 
 
 # ===========================================================================
-# Stage 2 — Audit Expired Forecasts
+# Stage 2 — Audit Expired Forecasts (Multi-Day Evidence Window)
 # ===========================================================================
 
-def stage_audit(forecasts: list, intel_items: list, google_client, groq_key: str, dry_run: bool) -> list:
+def _build_audit_evidence(pending_expired: list, intel_items: list, event_archive: list) -> list:
+    """
+    Combine 48h intel items with relevant multi-day archive entries covering
+    [min(created_at), max(evaluation_date)] so 1-week and 1-month forecasts
+    are not falsely failed when confirming events age out of the 48h feed.
+    """
+    if not event_archive:
+        return []
+
+    created_dates = [parse_iso_dt(f.get("created_at") or "") for f in pending_expired]
+    created_dates = [d for d in created_dates if d is not None]
+    min_date = (min(created_dates) - timedelta(days=1)).date() if created_dates else (NOW - timedelta(days=30)).date()
+    max_date = NOW.date()
+
+    relevant = []
+    for item in event_archive:
+        dt = parse_iso_dt(item.get("date") or "")
+        if dt is None:
+            continue
+        if min_date <= dt.date() <= max_date:
+            relevant.append(item)
+    return relevant[:120]
+
+
+def stage_audit(forecasts: list, intel_items: list, event_archive: list,
+                google_client, groq_key: str, dry_run: bool) -> list:
     """
     Evaluate PENDING forecasts whose evaluation_date <= today.
     Mutates forecasts in-place. This is the ONLY place status changes.
@@ -556,14 +668,19 @@ def stage_audit(forecasts: list, intel_items: list, google_client, groq_key: str
         return pending_expired
 
     article_digest = json.dumps(intel_items, separators=(",", ":"), ensure_ascii=False)
+    archive_evidence = _build_audit_evidence(pending_expired, intel_items, event_archive)
+    archive_json = json.dumps(archive_evidence, separators=(",", ":"), ensure_ascii=False)
 
     prompt = (
         "You are a strict geopolitical intelligence auditor. Compare each expired forecast "
-        "against ALL distilled news and OSINT items below. Set actual_outcome=1 if the prediction occurred, "
+        "against BOTH the recent 48h intelligence items AND the multi-day historical archive below "
+        "(so multi-day 1-week/1-month events that occurred earlier in the forecast window are properly credited). "
+        "Set actual_outcome=1 if the prediction occurred within its [created_at, evaluation_date] window, "
         "0 if it did not. Provide a concise 2-3 sentence post_mortem citing evidence.\n\n"
         'Return JSON: {"evaluations": [{"forecast_id": "...", "actual_outcome": 0, "post_mortem": "..."}]}\n\n'
         f"EXPIRED FORECASTS:\n{json.dumps(pending_expired, indent=2)}\n\n"
-        f"RECENT DISTILLED INTELLIGENCE ({len(intel_items)} items, last 48h):\n{article_digest}"
+        f"RECENT 48H DISTILLED INTELLIGENCE ({len(intel_items)} items):\n{article_digest}\n\n"
+        f"MULTI-DAY HISTORICAL EVENT ARCHIVE ({len(archive_evidence)} items):\n{archive_json}"
     )
 
     try:
@@ -588,7 +705,7 @@ def stage_audit(forecasts: list, intel_items: list, google_client, groq_key: str
 
 
 # ===========================================================================
-# Stage 3 — Recalibrate Rules
+# Stage 3 — Recalibrate Rules (Unrestricted count + Qualitative Rules)
 # ===========================================================================
 
 def _normalize_rules(rules: list) -> list:
@@ -608,12 +725,40 @@ def _normalize_rules(rules: list) -> list:
     return out
 
 
+def compute_horizon_metrics(forecasts: list) -> dict:
+    by_horizon = {}
+    for h in HORIZONS:
+        ev = [
+            f for f in forecasts
+            if f.get("status") == "EVALUATED"
+            and f.get("brier_score") is not None
+            and (f.get("horizon") or "1-week") == h
+        ]
+        if not ev:
+            by_horizon[h] = {"evaluated": 0, "accuracy_pct": None, "mean_brier": None}
+            continue
+        correct = sum(
+            1 for f in ev
+            if (f["confidence_score"] >= 0.5 and f["actual_outcome"] == 1)
+            or (f["confidence_score"] <  0.5 and f["actual_outcome"] == 0)
+        )
+        by_horizon[h] = {
+            "evaluated":    len(ev),
+            "accuracy_pct": round(100 * correct / len(ev), 1),
+            "mean_brier":   round(sum(f["brier_score"] for f in ev) / len(ev), 4),
+        }
+    return by_horizon
+
+
 def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
                       google_client, groq_key: str, dry_run: bool) -> dict:
     print("\n╔══ Stage 3: Recalibrate ══╗")
 
     all_eval = [f for f in forecasts
                 if f.get("status") == "EVALUATED" and f.get("brier_score") is not None]
+    horizon_metrics = compute_horizon_metrics(forecasts)
+    calibration["horizon_metrics"] = horizon_metrics
+
     if all_eval:
         brier_scores = [f["brier_score"] for f in all_eval]
         correct = sum(
@@ -625,7 +770,7 @@ def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
         calibration["accuracy_percentage"] = round(100 * correct / len(all_eval), 1)
         calibration["total_evaluated"]     = len(all_eval)
         print(f"  Metrics → accuracy={calibration['accuracy_percentage']}%, "
-              f"brier={calibration['rolling_brier_score']}")
+              f"brier={calibration['rolling_brier_score']}, by_horizon={horizon_metrics}")
 
     if not evaluated:
         print("  (no new evaluations — skipping rule update)")
@@ -644,9 +789,16 @@ def stage_recalibrate(evaluated: list, calibration: dict, forecasts: list,
     ]
 
     prompt = (
-        "Update these geopolitical forecasting calibration rules based on new post-mortem lessons. "
-        "Return 5-8 concise, specific rules that correct past analytical biases.\n\n"
+        "Update this living set of geopolitical forecasting calibration rules based on new post-mortem lessons.\n"
+        "RULE AUTHORING GUIDELINES:\n"
+        "  1. There is NO fixed 5-8 count cap — add new distinct lessons, refine existing rules, "
+        "merge true duplicates, and mark obsolete rules with \"active\": false rather than deleting history.\n"
+        "  2. Do NOT write rigid numeric confidence caps (such as '<=0.05', '<=0.15', or '>=0.92'). "
+        "Hard caps force trivial inaction bets or artificial under-confidence.\n"
+        "  3. Instead, write crisp qualitative & evidence-selection rules (e.g., require an explicit calendar/operational trigger "
+        "for 24h forecasts, align time horizons to real institutional cadence, and account for public affairs lag).\n\n"
         'Return JSON: {"rules": [{"rule_id": "R-001", "category": "...", "rule": "...", "learned_from": "...", "active": true}]}\n\n'
+        f"HORIZON PERFORMANCE:\n{json.dumps(horizon_metrics, indent=2)}\n\n"
         f"CURRENT RULES:\n{json.dumps(calibration.get('rules', []), indent=2)}\n\n"
         f"NEW POST-MORTEMS:\n{json.dumps(post_mortems, indent=2)}"
     )
@@ -684,6 +836,7 @@ def _rebuild_metrics(feed: dict, calibration: dict, forecasts: list):
         "mean_brier_score":     calibration.get("rolling_brier_score", 0),
         "total_evaluated":      len(all_eval),
         "evaluation_window":    "90 days",
+        "by_horizon":           calibration.get("horizon_metrics") or compute_horizon_metrics(forecasts),
     }
 
 
@@ -719,8 +872,9 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
             f"Generate exactly {total_needed} new forecast(s) distributed across these categories:\n"
             + "\n".join(req_lines) + "\n"
             'Each forecast must specify distinct target regions and events. Do not duplicate predictions across forecasts.\n'
-            'Each forecast must include a "horizon" field ("1-day", "1-week", or "1-month").\n'
-            "1-day: tactical/imminent military or diplomatic events (+24h).\n"
+            'Each forecast must include a "horizon" field ("1-day", "1-week", or "1-month") and '
+            '"target_countries" (array of ISO-3166 alpha-3 codes, e.g. ["UKR","RUS"]).\n'
+            "1-day: tactical/imminent military, diplomatic, or scheduled events (+24h).\n"
             "1-week: operational moves, parliamentary votes, planned summits, or supply shifts (+7d).\n"
             "1-month: strategic posture changes, treaties, election outcomes, or major doctrine shifts (+30d)."
         )
@@ -731,11 +885,12 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
         )
 
     today_str = NOW.strftime("%Y-%m-%d")
+    active_rules = [r for r in calibration.get("rules", []) if r.get("active", True)]
 
     prompt = (
         f"You are a senior defense and geopolitical intelligence analyst. Today is {today_str}.\n\n"
-        "CALIBRATION RULES (apply to avoid past biases):\n"
-        f"{json.dumps(calibration.get('rules', []), indent=2)}\n\n"
+        "ACTIVE CALIBRATION RULES (apply to avoid past analytical biases):\n"
+        f"{json.dumps(active_rules, indent=2)}\n\n"
         "====================================================================\n"
         "PART A — TOP EVENTS  (confirmed events from the last 48 hours)\n"
         "====================================================================\n"
@@ -744,19 +899,24 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
         "These are FACTS, not predictions.\n"
         "Schema per entry:\n"
         '  {"rank": 1, "title": "...", "region": "...", '
+        '"countries": ["ISO_A3"], '
         '"threat_level": "CRITICAL|HIGH|ELEVATED|MODERATE|LOW", '
         '"synthesis": "3-5 sentence factual brief of confirmed events", '
         '"source_urls": ["https://..."]}\n'
-        "Rules: cluster duplicate stories covering the same event into one entry. Include exactly 10. "
-        "Always copy exact source URLs from the provided items.\n\n"
+        "Rules:\n"
+        "  - Cluster duplicate stories covering the same event into one entry. Include exactly 10.\n"
+        "  - Use specific regional labels (e.g. 'West Africa', 'Middle East / South Asia') and populate "
+        "'countries' with 1-5 ISO-3166 alpha-3 codes (e.g. ['PAK','SAU','YEM']) for accurate world-map plotting.\n"
+        "  - Always copy exact source URLs from the provided items.\n\n"
         "====================================================================\n"
         "PART B — FORECASTS  (events that have NOT YET occurred)\n"
         "====================================================================\n"
         f"{forecast_instruction}\n\n"
         "Schema per forecast entry:\n"
         '  {"horizon": "1-day|1-week|1-month", "target_region": "...", '
+        '"target_countries": ["ISO_A3"], '
         '"prediction": "...", "rationale": "...", '
-        '"metric": "...", "confidence_score": 0.60}\n\n'
+        '"metric": "...", "confidence_score": 0.62}\n\n'
         "FORECAST HARD RULES — violating any rule makes the forecast INVALID:\n"
         f"  1. TODAY is {today_str}. The 'prediction' field MUST describe an event that "
         f"has NOT yet occurred as of {today_str}. Use future tense only.\n"
@@ -770,7 +930,9 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
         "is expected because [causal mechanism Z].'\n"
         "  6. 'metric': a binary, independently verifiable pass/fail criterion "
         "checkable on the evaluation_date (e.g. 'Reuters or AP will confirm X by YYYY-MM-DD').\n"
-        "  7. Confidence: 0.50–0.75 for most predictions; >0.80 only if near-certain.\n\n"
+        "  7. Confidence: calibrate honestly in [0.50, 0.85] based on real trigger strength (>0.80 only if scheduled/near-certain).\n"
+        "  8. Every 'prediction' MUST be an affirmative forecast of an event occurring — "
+        "NEVER write negative/inaction forecasts ('will not happen', 'will fail to', 'no strikes will occur').\n\n"
         "Return JSON with exactly two top-level keys: top_events (array of 10) "
         "and new_forecasts (array).\n\n"
         f"DISTILLED INTELLIGENCE ({len(intel_items)} items across all sources, last 48h as of {today_str}):\n"
@@ -792,6 +954,7 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
                 "rank":         evt.get("rank", idx),
                 "title":        evt.get("title", "Untitled Event"),
                 "region":       evt.get("region", "Global"),
+                "countries":    _clean_iso_codes(evt.get("countries")),
                 "threat_level": evt.get("threat_level", "MODERATE"),
                 "synthesis":    evt.get("synthesis") or evt.get("summary") or "",
                 "source_urls":  clean_urls,
@@ -817,6 +980,7 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
                 "horizon":          h,
                 "evaluation_date":  (NOW + timedelta(days=HORIZONS[h])).strftime("%Y-%m-%d"),
                 "target_region":    nf.get("target_region", "Global"),
+                "target_countries": _clean_iso_codes(nf.get("target_countries")),
                 "prediction":       nf.get("prediction", ""),
                 "rationale":        nf.get("rationale", ""),
                 "metric":           nf.get("metric", ""),
@@ -839,6 +1003,22 @@ def stage_synthesize(intel_items: list, calibration: dict, forecasts: list,
         print(f"  ✗ Synthesis AI error: {exc}")
 
     return feed, forecasts
+
+
+def update_history(history: list, feed: dict) -> list:
+    """Prepend current top_events snapshot to rolling 7-day history.json."""
+    top_events = feed.get("top_events") or []
+    ts = feed.get("last_updated") or NOW.isoformat()
+    if not top_events:
+        return history
+
+    # Avoid duplicate snapshot for exact same timestamp
+    cleaned = [h for h in (history or []) if h.get("timestamp") != ts]
+    cleaned.insert(0, {
+        "timestamp":  ts,
+        "top_events": top_events,
+    })
+    return cleaned[:MAX_HISTORY_SNAPSHOTS]
 
 
 # ===========================================================================
@@ -894,18 +1074,17 @@ def main():
 
     sources     = load_json(SOURCES_PATH, [])
     forecasts   = load_json(FORECASTS_PATH, [])
+    history     = load_json(HISTORY_PATH, [])
     calibration = load_json(CALIBRATION_PATH, {
         "rules": [], "rolling_brier_score": 0.25,
         "accuracy_percentage": 75.0, "total_evaluated": 0
     })
     calibration["rules"] = _normalize_rules(calibration.get("rules", []))
 
-    buffer = prune_buffer(load_buffer(args.buffer))
+    buffer = seed_archive_from_history(load_buffer(args.buffer), history)
 
     if effective_action == "full":
         sources_to_poll = sources
-        # In full mode, still deduplicate against buffer URLs if any exist,
-        # or ingest fresh when buffer is empty.
         new_articles, source_updates = stage_ingest(sources_to_poll, buffer.get("seen_urls"))
     else:
         sources_to_poll = select_sources_for_slot(sources, buffer, slot, TOTAL_SLOTS)
@@ -916,7 +1095,11 @@ def main():
         buffer["seen_urls"][art["url"]] = art.get("published") or NOW.isoformat()
     buffer["source_updates"].update(source_updates)
 
-    new_digests = distill_articles(new_articles, google_client, groq_key, dry_run)
+    deduped_articles, dedup_dropped = deduplicate_near_duplicates(new_articles, buffer.get("digests", []))
+    if dedup_dropped:
+        print(f"  ♻ Filtered {dedup_dropped} near-duplicate cross-posts before AI distillation")
+
+    new_digests = distill_articles(deduped_articles, google_client, groq_key, dry_run)
     buffer["digests"].extend(new_digests)
     buffer = prune_buffer(buffer)
 
@@ -924,18 +1107,18 @@ def main():
         save_json(args.buffer, buffer)
         print("\n" + "═" * 60)
         print(f"  ✅ TDMA Slice {slot} complete — {NOW.isoformat()}")
-        print(f"     New articles ingested : {len(new_articles)}")
+        print(f"     New articles ingested : {len(new_articles)} ({dedup_dropped} near-dupes skipped)")
         print(f"     New distilled items   : {len(new_digests)}")
         print(f"     Rolling 48h buffer    : {len(buffer['digests'])} digests")
         print("═" * 60)
         return
 
-    # Finalize cycle (slot 0 or full): merge buffered source statuses and synthesize
     apply_source_updates(sources, buffer["source_updates"])
     save_json(SOURCES_PATH, sources)
 
     intel_items = buffer["digests"]
-    evaluated = stage_audit(forecasts, intel_items, google_client, groq_key, dry_run)
+    evaluated = stage_audit(forecasts, intel_items, buffer.get("event_archive", []),
+                            google_client, groq_key, dry_run)
 
     calibration = stage_recalibrate(evaluated, calibration, forecasts, google_client, groq_key, dry_run)
     save_json(CALIBRATION_PATH, calibration)
@@ -944,7 +1127,11 @@ def main():
     save_json(FEED_PATH, feed)
     save_json(FORECASTS_PATH, forecasts)
 
-    # Keep seen_urls & 48h rolling digests pruned; reset source_updates for next 6h cycle
+    if not dry_run:
+        history = update_history(history, feed)
+        save_json(HISTORY_PATH, history)
+        buffer = seed_archive_from_history(buffer, history)
+
     buffer["source_updates"] = {}
     buffer["cycle_started_at"] = NOW.isoformat()
     save_json(args.buffer, prune_buffer(buffer))
@@ -954,8 +1141,9 @@ def main():
 
     print("\n" + "═" * 60)
     print(f"  ✅ Done ({effective_action}) — {NOW.isoformat()}")
-    print(f"     New articles this run : {len(new_articles)}")
+    print(f"     New articles this run : {len(new_articles)} ({dedup_dropped} near-dupes skipped)")
     print(f"     Total 48h intel items : {len(intel_items)}")
+    print(f"     Multi-day archive     : {len(buffer['event_archive'])} entries")
     print(f"     Forecasts audited     : {len(evaluated)}")
     print(f"     Total PENDING         : {len(pending_all)}")
     print(f"     Total EVALUATED       : {len(eval_all)}")

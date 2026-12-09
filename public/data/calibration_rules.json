@@ -7,58 +7,75 @@
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation & Theater Escalation Lag",
-      "rule": "Do not forecast follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement; battle damage assessments, friendly-fire investigations, and political clearance enforce mandatory pauses. Cap occurrence confidence at <=0.15 on <=48h horizons.",
+      "rule": "Avoid forecasting follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement unless explicit operational mobilization or official warnings are already underway; battle damage assessments and political clearance enforce pauses.",
       "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, FC-20261124-036, and FC-20261207-080.",
       "active": true
     },
     {
       "rule_id": "R-002",
       "category": "Diplomatic Reaction & Formal Ministerial Protest Latency",
-      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests over airspace/maritime incidents, and retaliatory expulsions require 48-72 hours to clear institutional interagency channels and reach major outlet dissemination. Cap occurrence confidence at <=0.08 on <=24h horizons. Note: Pre-scheduled bilateral state visits and diplomatic travel announced in advance are exempt from this latency delay.",
+      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, and retaliatory expulsions typically require 48-72 hours to clear interagency channels and reach public reporting; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks.",
       "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, and FC-20261208-082.",
       "active": true
     },
     {
       "rule_id": "R-003",
       "category": "Legislative Scheduling, Statutory, and Regulatory Docket Latency",
-      "rule": "Do not forecast same-day statutory filings, legal gazette notices, or uncalendared legislative floor votes (including coalition confidence votes and defense nominee confirmations) within 24-48 hours. Procedural statutory timelines, coalition negotiations, and weekend recesses cap short-term occurrence confidence at <=0.05.",
+      "rule": "Only forecast legislative floor votes, statutory filings, or defense nominee confirmations on 24-48h horizons when a scheduled parliamentary calendar item or official docket date is already confirmed; account for weekend recesses and coalition negotiations.",
       "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, and FC-20261207-079.",
       "active": true
     },
     {
       "rule_id": "R-004",
       "category": "Military Command Directives & Tactical Sweep Announcements",
-      "rule": "Do not forecast official military announcements of targeted sweep/clearance operations, transit-monitoring logs, or formal tactical orders within 24-48 hours of an insurgent or cross-border attack. Security apparatuses (e.g., ISPR, CENTCOM, MoDs) prioritize casualty management, logistics, and attribution over immediate operational announcements. Cap occurrence confidence at <=0.15 on <=48h horizons.",
+      "rule": "Do not forecast official defense-ministry announcements of targeted sweep operations, transit-monitoring logs, or tactical orders within 24-48 hours of an incident absent explicit pre-announced briefings; security forces prioritize casualty management and logistics over immediate public disclosures.",
       "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, FC-20261204-068, FC-20261206-077, FC-20261206-078, and FC-20261207-081.",
       "active": true
     },
     {
       "rule_id": "R-005",
-      "category": "Resolution Polarity and Directional Alignment",
-      "rule": "Verify question resolution polarity before assigning probabilities. When forecasting that an action will NOT occur on a contract where inaction resolves to 1 (YES), assign confidence >=0.92; do not assign low confidence (<=0.08) representing the probability of the underlying event.",
-      "learned_from": "FC-20261204-067, FC-20261204-068, and FC-20261204-069.",
-      "active": true
+      "category": "Resolution Polarity and Directional Alignment (Deprecated)",
+      "rule": "Deprecated hard-cap inaction rule (>=0.92 for negative predictions) that encouraged trivial will-not-occur bets.",
+      "learned_from": "FC-20261204-067, FC-20261204-068, FC-20261204-069, FC-20261207-079, and FC-20261207-080.",
+      "active": false
     },
     {
       "rule_id": "R-006",
       "category": "Narrative-to-Volatility and Recovery Conflation Bias",
-      "rule": "Intense qualitative media coverage, initial incident reports, or partial operational restorations (such as initial facility restarts) do not imply same-day formal regulatory investigative disclosures, secondary enforcement filings, or cascading multi-facility recoveries. Cap confidence at <=0.15 on 1-day forecasts predicting formal institutional announcements or sweeping structural recoveries based on early media narratives.",
+      "rule": "High media volume or partial operational restarts do not justify 24h forecasts of formal regulatory investigative filings, secondary enforcement actions, or sweeping multi-facility recoveries without concrete procedural milestones.",
       "learned_from": "FC-20261123-031, FC-20261123-032, FC-20261124-035, FC-20261201-058, FC-20261208-083, and FC-20261208-084.",
       "active": true
     },
     {
       "rule_id": "R-007",
       "category": "Multilateral & Administrative Convening Latency",
-      "rule": "Do not forecast emergency multilateral sessions, specialized committee panels, or unscheduled utility curtailment notices within 1-week or 24-hour windows without explicit preliminary dockets. Intergovernmental quorum and procedural notice standards prevent rapid convening; cap confidence at <=0.50 for 1-week horizons and <=0.10 for 1-day horizons.",
+      "rule": "Align forecasts of emergency multilateral sessions, specialized committee panels, or utility curtailment orders with real quorum and notice timelines; avoid predicting unscheduled committee meetings within 24h-7d without preliminary agenda notices.",
       "learned_from": "FC-20261127-047, FC-20261129-053, FC-20261129-054, and FC-20261201-059.",
       "active": true
     },
     {
       "rule_id": "R-008",
-      "category": "Tier-1 Media Filtering & Official Public Affairs Publication Latency",
-      "rule": "Do not conflate documented theater activity or background tensions with guaranteed tier-1 defense outlet reporting (e.g., USNI News, Reuters, Japan Times) on specific public affairs releases, advisories, or transit monitoring within 24-48 hours. Competing newsroom editorial agendas and public affairs vetting cycles suppress same-day publication; cap occurrence confidence at <=0.10 on <=48h horizons.",
+      "category": "Tier-1 Media Filtering & Official Public Affairs Lag",
+      "rule": "Distinguish background theater friction from events likely to generate tier-1 outlet or official public-affairs coverage within the forecast window; base metrics on verifiable developments across tracked wires and OSINT channels rather than single-agency press releases.",
       "learned_from": "FC-20261205-074, FC-20261205-075, FC-20261206-077, and FC-20261206-078.",
       "active": true
     }
-  ]
+  ],
+  "horizon_metrics": {
+    "1-day": {
+      "evaluated": 59,
+      "accuracy_pct": 42.4,
+      "mean_brier": 0.2983
+    },
+    "1-week": {
+      "evaluated": 17,
+      "accuracy_pct": 35.3,
+      "mean_brier": 0.2941
+    },
+    "1-month": {
+      "evaluated": 2,
+      "accuracy_pct": 50.0,
+      "mean_brier": 0.2125
+    }
+  }
 }

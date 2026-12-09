@@ -12,12 +12,18 @@
   let forecastsData = null;
   let calibData     = null;
   let worldMapData  = null;
+  let historyData   = [];
   let activeFilter  = null;      // source id filter
+  let activeThreatFilter = "ALL";
+  let eventsSearchQuery = "";
+  let selectedSnapshot = "latest";
   let activeForecastTab = "all"; // "all" | "1-day" | "1-week" | "1-month"
   let activeOutcomeTab = "all";  // "all" | "1-day" | "1-week" | "1-month"
   let mapHoverArea  = null;      // { countryId, countryName, region }
   let mapPinnedArea = null;      // { countryId, countryName, region }
   let mapHoverEventRank = null;  // rank of hovered card in right panel
+  let mapLayer      = "occurrences"; // "occurrences" | "predictions" | "both"
+  let mapViewBox    = { x: 0, y: 0, w: 1000, h: 500 };
   let mapState      = null;      // precomputed geo matches
 
   // Horizon config
@@ -109,18 +115,20 @@
   async function loadAll() {
     try {
       const ts = Date.now();
-      const [feed, sources, forecasts, calib, worldMap] = await Promise.all([
+      const [feed, sources, forecasts, calib, worldMap, history] = await Promise.all([
         fetch(`./data/current_feed.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/sources.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/forecasts.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/calibration_rules.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()),
         fetch(`./data/world_map.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()).catch(() => null),
+        fetch(`./data/history.json?t=${ts}`, { cache: "no-store" }).then(r => r.json()).catch(() => []),
       ]);
       feedData      = feed;
       sourcesData   = sources;
       forecastsData = forecasts;
       calibData     = calib;
       worldMapData  = worldMap;
+      historyData   = Array.isArray(history) ? history : [];
       render();
     } catch (err) {
       console.error("Failed to load dashboard data:", err);
@@ -135,6 +143,7 @@
     renderCalibration();
     renderSources();
     renderForecasts();
+    renderHistorySelect();
     renderEvents();
     renderWorldMap();
   }
@@ -372,9 +381,29 @@
       }).join("");
   }
 
+  function getSnapshotEvents() {
+    if (selectedSnapshot !== "latest") {
+      const snap = historyData[Number(selectedSnapshot)];
+      if (snap && Array.isArray(snap.top_events)) return snap.top_events;
+    }
+    return feedData.top_events || [];
+  }
+
+  function renderHistorySelect() {
+    const sel = $("#history-select");
+    if (!sel) return;
+    const opts = [`<option value="latest">Latest (${shortTs(feedData.last_updated)})</option>`];
+    historyData.forEach((snap, idx) => {
+      if (idx === 0 && snap.timestamp === feedData.last_updated) return;
+      opts.push(`<option value="${idx}">${shortTs(snap.timestamp)}</option>`);
+    });
+    sel.innerHTML = opts.join("");
+    sel.value = selectedSnapshot;
+  }
+
   // ── Top 10 Events ──
   function renderEvents() {
-    const events = feedData.top_events || [];
+    const events = getSnapshotEvents();
     const container = $("#events-feed");
 
     let filtered = events;
@@ -382,7 +411,7 @@
       const src = sourcesData.find(s => s.id === activeFilter);
       if (src) {
         const srcKeys = extractKnownDomains(src);
-        filtered = events.filter(evt =>
+        filtered = filtered.filter(evt =>
           (evt.source_urls || []).some(url => {
             const key = extractDomain(url).toLowerCase();
             return srcKeys.some(k => key === k || key.includes(k));
@@ -391,12 +420,24 @@
       }
     }
 
+    if (activeThreatFilter !== "ALL") {
+      filtered = filtered.filter(evt => (evt.threat_level || "MODERATE").toUpperCase() === activeThreatFilter);
+    }
+
+    if (eventsSearchQuery) {
+      const q = eventsSearchQuery.toLowerCase();
+      filtered = filtered.filter(evt =>
+        `${evt.title || ""} ${evt.region || ""} ${evt.synthesis || ""}`.toLowerCase().includes(q)
+      );
+    }
+
     const eventsBadge = $("#events-count");
     if (eventsBadge) eventsBadge.textContent = filtered.length;
 
     if (filtered.length === 0) {
-      container.innerHTML = activeFilter
-        ? '<div class="empty-state">No events matching this source filter</div>'
+      const hasFilters = activeFilter || activeThreatFilter !== "ALL" || eventsSearchQuery;
+      container.innerHTML = hasFilters
+        ? '<div class="empty-state">No events matching current filters</div>'
         : '<div class="empty-state">No events loaded</div>';
       return;
     }
@@ -504,6 +545,24 @@
       out.add("Southern Europe");
       out.add("Northern Europe");
     }
+    if (/\bafrica\b/.test(lower) && !Array.from(out).some(r => r.includes("Africa") || r === "Sahel")) {
+      out.add("North Africa");
+      out.add("West Africa");
+      out.add("Sahel");
+      out.add("East Africa");
+      out.add("Central Africa");
+      out.add("Southern Africa");
+    }
+    if (/\basia\b/.test(lower) && !Array.from(out).some(r => r.includes("Asia"))) {
+      out.add("South Asia");
+      out.add("Southeast Asia");
+      out.add("East Asia");
+      out.add("Central Asia");
+    }
+    if (/\bamericas\b/.test(lower) && !Array.from(out).some(r => r.includes("America"))) {
+      out.add("North America");
+      out.add("Latin America");
+    }
     if (lower.includes("mediterranean")) {
       out.add("Southern Europe");
       out.add("North Africa");
@@ -527,28 +586,40 @@
     return hits;
   }
 
+  function _predictionThreatLevel(fc) {
+    const score = Number(fc.confidence_score || 0.5);
+    if (score >= 0.72) return "HIGH";
+    if (score >= 0.6) return "ELEVATED";
+    return "MODERATE";
+  }
+
   function buildMapState() {
     if (!worldMapData || !feedData) return null;
 
-    const events = feedData.top_events || [];
+    const events = getSnapshotEvents();
     const pendingForecasts = (forecastsData || []).filter(f => f.status === "PENDING");
     const byId = new Map(worldMapData.countries.map(c => [c.id, c]));
 
     const enrichedEvents = events.map(evt => {
       const regions = parseGeoRegions(evt.region);
-      const countries = extractMentionedCountries(`${evt.region} ${evt.title} ${evt.synthesis}`);
+      const explicit = Array.isArray(evt.countries) ? evt.countries : [];
+      const fallback = extractMentionedCountries(`${evt.region} ${evt.title} ${evt.synthesis}`);
+      const countries = explicit.length > 0 ? explicit : fallback;
       return { evt, regions, countries };
     });
 
     const enrichedForecasts = pendingForecasts.map(fc => {
       const regions = parseGeoRegions(fc.target_region);
-      const countries = extractMentionedCountries(`${fc.target_region} ${fc.prediction}`);
+      const explicit = Array.isArray(fc.target_countries) ? fc.target_countries : [];
+      const fallback = extractMentionedCountries(`${fc.target_region} ${fc.prediction}`);
+      const countries = explicit.length > 0 ? explicit : fallback;
       return { fc, regions, countries };
     });
 
-    // Build per-country lookup for fast hover + coloring
+    const showOcc = mapLayer === "occurrences" || mapLayer === "both";
+    const showPred = mapLayer === "predictions" || mapLayer === "both";
+
     const countryMeta = new Map();
-    const activeRegionSet = new Set();
 
     worldMapData.countries.forEach(c => {
       const directEvents = [];
@@ -557,21 +628,36 @@
         if (item.countries.includes(c.id)) directEvents.push(item.evt);
         else if (item.regions.includes(c.region)) regionalEvents.push(item.evt);
       });
-
       const allEvents = [...directEvents, ...regionalEvents];
-      allEvents.forEach(e => { activeRegionSet.add(c.region); });
+
+      const directForecasts = [];
+      const regionalForecasts = [];
+      enrichedForecasts.forEach(item => {
+        if (item.countries.includes(c.id)) directForecasts.push(item.fc);
+        else if (item.regions.includes(c.region)) regionalForecasts.push(item.fc);
+      });
+      const forecasts = [...directForecasts, ...regionalForecasts];
 
       let maxThreat = null;
-      allEvents.forEach(e => {
-        const lvl = (e.threat_level || "MODERATE").toUpperCase();
-        if (!maxThreat || (THREAT_RANK[lvl] || 0) > (THREAT_RANK[maxThreat] || 0)) {
-          maxThreat = lvl;
-        }
-      });
+      if (showOcc) {
+        allEvents.forEach(e => {
+          const lvl = (e.threat_level || "MODERATE").toUpperCase();
+          if (!maxThreat || (THREAT_RANK[lvl] || 0) > (THREAT_RANK[maxThreat] || 0)) {
+            maxThreat = lvl;
+          }
+        });
+      }
+      if (showPred) {
+        forecasts.forEach(fc => {
+          const lvl = _predictionThreatLevel(fc);
+          if (!maxThreat || (THREAT_RANK[lvl] || 0) > (THREAT_RANK[maxThreat] || 0)) {
+            maxThreat = lvl;
+          }
+        });
+      }
 
-      const forecasts = enrichedForecasts
-        .filter(item => item.countries.includes(c.id) || item.regions.includes(c.region))
-        .map(item => item.fc);
+      const isDirect = (showOcc && directEvents.length > 0) || (showPred && directForecasts.length > 0);
+      const isAffected = (showOcc && allEvents.length > 0) || (showPred && forecasts.length > 0);
 
       countryMeta.set(c.id, {
         country: c,
@@ -580,37 +666,63 @@
         allEvents,
         forecasts,
         maxThreat,
-        isDirect: directEvents.length > 0,
-        isAffected: allEvents.length > 0,
+        isDirect,
+        isAffected,
       });
     });
 
-    // Build hotspot markers at directly mentioned countries (or primary country of an event's region)
     const hotspotMap = new Map();
-    enrichedEvents.forEach(item => {
-      const targets = item.countries.length > 0
-        ? item.countries
-        : worldMapData.countries.filter(c => item.regions.includes(c.region)).slice(0, 1).map(c => c.id);
-
-      targets.forEach(iso => {
-        const c = byId.get(iso);
-        if (!c) return;
-        const entry = hotspotMap.get(iso) || { country: c, events: [], maxThreat: "LOW" };
-        if (!entry.events.includes(item.evt)) entry.events.push(item.evt);
-        const lvl = (item.evt.threat_level || "MODERATE").toUpperCase();
-        if ((THREAT_RANK[lvl] || 0) > (THREAT_RANK[entry.maxThreat] || 0)) {
-          entry.maxThreat = lvl;
-        }
-        hotspotMap.set(iso, entry);
+    if (showOcc) {
+      enrichedEvents.forEach(item => {
+        const targets = item.countries.length > 0
+          ? item.countries
+          : worldMapData.countries.filter(c => item.regions.includes(c.region)).slice(0, 1).map(c => c.id);
+        targets.forEach(iso => {
+          const c = byId.get(iso);
+          if (!c) return;
+          const entry = hotspotMap.get(iso) || { country: c, count: 0, maxThreat: "LOW", seen: new Set() };
+          const key = `e:${item.evt.rank}`;
+          if (!entry.seen.has(key)) {
+            entry.seen.add(key);
+            entry.count += 1;
+          }
+          const lvl = (item.evt.threat_level || "MODERATE").toUpperCase();
+          if ((THREAT_RANK[lvl] || 0) > (THREAT_RANK[entry.maxThreat] || 0)) entry.maxThreat = lvl;
+          hotspotMap.set(iso, entry);
+        });
       });
-    });
+    }
+    if (showPred) {
+      enrichedForecasts.forEach(item => {
+        const targets = item.countries.length > 0
+          ? item.countries
+          : worldMapData.countries.filter(c => item.regions.includes(c.region)).slice(0, 1).map(c => c.id);
+        targets.forEach(iso => {
+          const c = byId.get(iso);
+          if (!c) return;
+          const entry = hotspotMap.get(iso) || { country: c, count: 0, maxThreat: "LOW", seen: new Set() };
+          const key = `f:${item.fc.forecast_id}`;
+          if (!entry.seen.has(key)) {
+            entry.seen.add(key);
+            entry.count += 1;
+          }
+          const lvl = _predictionThreatLevel(item.fc);
+          if ((THREAT_RANK[lvl] || 0) > (THREAT_RANK[entry.maxThreat] || 0)) entry.maxThreat = lvl;
+          hotspotMap.set(iso, entry);
+        });
+      });
+    }
+
+    const activeRegions = new Set();
+    if (showOcc) enrichedEvents.flatMap(e => e.regions).forEach(r => activeRegions.add(r));
+    if (showPred) enrichedForecasts.flatMap(f => f.regions).forEach(r => activeRegions.add(r));
 
     return {
       enrichedEvents,
       enrichedForecasts,
       countryMeta,
       hotspots: Array.from(hotspotMap.values()),
-      affectedRegionsCount: new Set(enrichedEvents.flatMap(e => e.regions)).size,
+      affectedRegionsCount: activeRegions.size,
     };
   }
 
@@ -667,19 +779,47 @@
 
     const hotspotDots = mapState.hotspots.map(h => {
       const palette = THREAT_COLORS[h.maxThreat] || THREAT_COLORS.MODERATE;
-      const r = h.events.length > 1 ? 6.5 : 5;
+      const r = h.count > 1 ? 6.5 : 5;
       return `
         <g class="map-hotspot" data-id="${h.country.id}" data-region="${escAttr(h.country.region)}">
           <circle class="map-hotspot-pulse" cx="${h.country.cx}" cy="${h.country.cy}" r="${r + 2}" stroke="${palette.stroke}" />
           <circle class="map-hotspot-core" cx="${h.country.cx}" cy="${h.country.cy}" r="${r}" fill="${palette.stroke}" />
-          <text class="map-hotspot-label" x="${h.country.cx}" y="${h.country.cy}">${h.events.length}</text>
+          <text class="map-hotspot-label" x="${h.country.cx}" y="${h.country.cy}">${h.count}</text>
         </g>`;
     }).join("");
 
     svg.innerHTML = `${defsHtml}<g>${graticules.join("")}</g><g${indiaCountry ? ' mask="url(#non-india-mask)"' : ""}>${otherPaths}</g><g>${indiaPath}</g><g>${hotspotDots}</g>`;
+    applyMapViewBox();
     bindMapInteractions();
     updateMapHighlightClasses();
     updateMapIntelPanel();
+  }
+
+  function applyMapViewBox() {
+    const svg = $("#world-map-svg");
+    if (!svg) return;
+    svg.setAttribute("viewBox", `${mapViewBox.x.toFixed(1)} ${mapViewBox.y.toFixed(1)} ${mapViewBox.w.toFixed(1)} ${mapViewBox.h.toFixed(1)}`);
+  }
+
+  function zoomMap(factor) {
+    const minW = 220;
+    const maxW = 1000;
+    const nextW = Math.max(minW, Math.min(maxW, mapViewBox.w * factor));
+    const nextH = nextW * 0.5;
+    const cx = mapViewBox.x + mapViewBox.w / 2;
+    const cy = mapViewBox.y + mapViewBox.h / 2;
+    mapViewBox = {
+      x: Math.max(0, Math.min(1000 - nextW, cx - nextW / 2)),
+      y: Math.max(0, Math.min(500 - nextH, cy - nextH / 2)),
+      w: nextW,
+      h: nextH,
+    };
+    applyMapViewBox();
+  }
+
+  function resetMapZoom() {
+    mapViewBox = { x: 0, y: 0, w: 1000, h: 500 };
+    applyMapViewBox();
   }
 
   function getActiveMapArea() {
@@ -733,9 +873,16 @@
       forecastsToShow = meta ? meta.forecasts : [];
       labelEl.textContent = `${area.countryName} · ${area.region}`;
       metaEl.textContent = `${eventsToShow.length} occurrence${eventsToShow.length === 1 ? "" : "s"} · ${forecastsToShow.length} active prediction${forecastsToShow.length === 1 ? "" : "s"}${mapPinnedArea ? " (pinned)" : ""}`;
+    } else if (mapLayer === "predictions") {
+      eventsToShow = [];
+      forecastsToShow = (forecastsData || []).filter(f => f.status === "PENDING").sort(compareMostRecentFirst);
+      labelEl.textContent = "All Active Prediction Regions";
+      metaEl.textContent = `${forecastsToShow.length} pending predictions · Move cursor over map to filter`;
     } else {
-      eventsToShow = feedData.top_events || [];
-      forecastsToShow = [];
+      eventsToShow = getSnapshotEvents();
+      forecastsToShow = mapLayer === "both"
+        ? (forecastsData || []).filter(f => f.status === "PENDING").sort(compareMostRecentFirst)
+        : [];
       labelEl.textContent = "All Affected Regions";
       metaEl.textContent = `${eventsToShow.length} strategic occurrences · Move cursor over map to filter`;
     }
@@ -827,12 +974,16 @@
     tooltip.style.left = `${left}px`;
     tooltip.style.top  = `${top}px`;
     tooltip.classList.add("visible");
+    tooltip.setAttribute("aria-hidden", "false");
   }
 
   function bindMapInteractions() {
     const svg = $("#world-map-svg");
     const tooltip = $("#map-tooltip");
     if (!svg || !mapState) return;
+
+    let dragStart = null;
+    let didDrag = false;
 
     const getAreaFromEl = (el) => {
       const id = el.dataset.id;
@@ -843,6 +994,7 @@
 
     svg.querySelectorAll(".map-country, .map-hotspot").forEach(el => {
       el.addEventListener("mousemove", (e) => {
+        if (dragStart) return;
         const area = getAreaFromEl(el);
         if (!area) return;
         const changed = !mapHoverArea || mapHoverArea.countryId !== area.countryId;
@@ -855,6 +1007,7 @@
       });
 
       el.addEventListener("click", (e) => {
+        if (didDrag) return;
         e.stopPropagation();
         const area = getAreaFromEl(el);
         if (!area) return;
@@ -871,9 +1024,37 @@
       });
     });
 
+    svg.addEventListener("mousedown", (e) => {
+      if (mapViewBox.w >= 999) return;
+      dragStart = { x: e.clientX, y: e.clientY, vx: mapViewBox.x, vy: mapViewBox.y };
+      didDrag = false;
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!dragStart) return;
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const dx = e.clientX - dragStart.x;
+      const dy = e.clientY - dragStart.y;
+      if (Math.hypot(dx, dy) > 4) didDrag = true;
+      const scaleX = mapViewBox.w / rect.width;
+      const scaleY = mapViewBox.h / rect.height;
+      mapViewBox.x = Math.max(0, Math.min(1000 - mapViewBox.w, dragStart.vx - dx * scaleX));
+      mapViewBox.y = Math.max(0, Math.min(500 - mapViewBox.h, dragStart.vy - dy * scaleY));
+      applyMapViewBox();
+    });
+
+    window.addEventListener("mouseup", () => {
+      dragStart = null;
+      setTimeout(() => { didDrag = false; }, 0);
+    });
+
     svg.addEventListener("mouseleave", () => {
       mapHoverArea = null;
-      if (tooltip) tooltip.classList.remove("visible");
+      if (tooltip) {
+        tooltip.classList.remove("visible");
+        tooltip.setAttribute("aria-hidden", "true");
+      }
       updateMapHighlightClasses();
       if (!mapPinnedArea) updateMapIntelPanel();
     });
@@ -898,9 +1079,29 @@
   }
 
   // ── Calibration Rules Modal ──
+  function computeClientHorizonMetrics() {
+    if (calibData && calibData.horizon_metrics) return calibData.horizon_metrics;
+    const out = {};
+    HORIZONS.forEach(h => {
+      const ev = (forecastsData || []).filter(f => f.status === "EVALUATED" && f.brier_score != null && (f.horizon || "1-week") === h);
+      if (!ev.length) {
+        out[h] = { evaluated: 0, accuracy_pct: null, mean_brier: null };
+      } else {
+        const corr = ev.filter(f => (f.confidence_score >= 0.5 && f.actual_outcome === 1) || (f.confidence_score < 0.5 && f.actual_outcome === 0)).length;
+        out[h] = {
+          evaluated: ev.length,
+          accuracy_pct: Math.round(1000 * corr / ev.length) / 10,
+          mean_brier: Math.round(10000 * ev.reduce((s, f) => s + f.brier_score, 0) / ev.length) / 10000,
+        };
+      }
+    });
+    return out;
+  }
+
   function renderRulesModal() {
     const body = $("#rules-body");
     const rules = calibData.rules || [];
+    const byHorizon = computeClientHorizonMetrics();
 
     if (rules.length === 0) {
       body.innerHTML = '<div class="empty-state">No calibration rules loaded</div>';
@@ -908,11 +1109,27 @@
     }
 
     body.innerHTML = `
-      <div style="margin-bottom:16px; font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">
+      <div style="margin-bottom:12px; font-size:0.78rem; color:var(--text-muted); font-family:var(--font-mono);">
         Last updated: ${formatTs(calibData.last_updated)} ·
         Rolling Brier: ${calibData.rolling_brier_score} ·
         Accuracy: ${calibData.accuracy_percentage}% ·
         Evaluated: ${calibData.total_evaluated}
+      </div>
+      <div class="horizon-breakdown">
+        ${HORIZONS.map(h => {
+          const hm = byHorizon[h] || {};
+          return `
+            <div class="horizon-stat-card">
+              <div class="horizon-stat-head">
+                ${horizonBadgeHtml(h)}
+                <span>${hm.evaluated || 0} eval</span>
+              </div>
+              <div class="horizon-stat-nums">
+                ${hm.accuracy_pct != null ? hm.accuracy_pct + "%" : "—"} ·
+                <span style="color:var(--text-secondary);font-weight:500;">${hm.mean_brier != null ? hm.mean_brier.toFixed(3) : "—"} Brier</span>
+              </div>
+            </div>`;
+        }).join("")}
       </div>
       ${rules.map(r => `
         <div class="rule-item">
@@ -995,6 +1212,39 @@
         updateMapIntelPanel();
       }
     });
+
+    $("#events-search").addEventListener("input", (e) => {
+      eventsSearchQuery = e.target.value.trim();
+      renderEvents();
+    });
+
+    $$("#threat-filter-bar .threat-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        $$("#threat-filter-bar .threat-chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeThreatFilter = btn.dataset.threat;
+        renderEvents();
+      });
+    });
+
+    $("#history-select").addEventListener("change", (e) => {
+      selectedSnapshot = e.target.value;
+      renderEvents();
+      renderWorldMap();
+    });
+
+    $$("#map-layer-bar .map-layer-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        $$("#map-layer-bar .map-layer-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        mapLayer = btn.dataset.layer;
+        renderWorldMap();
+      });
+    });
+
+    $("#map-zoom-in").addEventListener("click", () => zoomMap(0.68));
+    $("#map-zoom-out").addEventListener("click", () => zoomMap(1.45));
+    $("#map-zoom-reset").addEventListener("click", resetMapZoom);
 
     // Prediction sub-tabs (Active / Past)
     $$("#prediction-tab-bar .tab").forEach(tab => {

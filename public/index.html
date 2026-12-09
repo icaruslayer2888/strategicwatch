@@ -134,7 +134,27 @@
             </span>
             Top 10 Strategic Occurrences
           </h2>
-          <span id="filter-label" class="filter-label" style="display:none;"></span>
+          <div class="section-actions">
+            <span id="filter-label" class="filter-label" style="display:none;"></span>
+            <select id="history-select" class="history-select" aria-label="Select briefing snapshot">
+              <option value="latest">Latest Snapshot</option>
+            </select>
+          </div>
+        </div>
+        <div class="events-controls">
+          <div class="search-wrap">
+            <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input id="events-search" class="events-search" type="search" placeholder="Search occurrences, regions, keywords…" aria-label="Search occurrences">
+          </div>
+          <div id="threat-filter-bar" class="threat-filter-bar" role="group" aria-label="Filter by threat level">
+            <button class="threat-chip active" data-threat="ALL">All</button>
+            <button class="threat-chip" data-threat="CRITICAL">Critical</button>
+            <button class="threat-chip" data-threat="HIGH">High</button>
+            <button class="threat-chip" data-threat="ELEVATED">Elevated</button>
+            <button class="threat-chip" data-threat="MODERATE">Moderate</button>
+          </div>
         </div>
         <div id="events-feed"></div>
       </section>
@@ -173,17 +193,29 @@
             </h2>
             <p class="map-subtitle">Move cursor over any highlighted region to inspect relevant news · Click to pin</p>
           </div>
-          <div class="map-legend">
-            <span class="legend-item"><span class="legend-dot critical"></span>Critical</span>
-            <span class="legend-item"><span class="legend-dot high"></span>High</span>
-            <span class="legend-item"><span class="legend-dot elevated"></span>Elevated</span>
-            <span class="legend-item"><span class="legend-dot moderate"></span>Moderate</span>
-            <span class="legend-item"><span class="legend-dot low"></span>Low</span>
+          <div class="map-controls-right">
+            <div id="map-layer-bar" class="map-layer-bar" role="group" aria-label="Map data layer">
+              <button class="map-layer-btn active" data-layer="occurrences">Occurrences</button>
+              <button class="map-layer-btn" data-layer="predictions">Predictions</button>
+              <button class="map-layer-btn" data-layer="both">Both</button>
+            </div>
+            <div class="map-legend">
+              <span class="legend-item"><span class="legend-dot critical"></span>Critical</span>
+              <span class="legend-item"><span class="legend-dot high"></span>High</span>
+              <span class="legend-item"><span class="legend-dot elevated"></span>Elevated</span>
+              <span class="legend-item"><span class="legend-dot moderate"></span>Moderate</span>
+              <span class="legend-item"><span class="legend-dot low"></span>Low</span>
+            </div>
           </div>
         </div>
 
         <div class="map-layout">
           <div id="world-map-stage" class="world-map-stage">
+            <div class="map-zoom-controls" aria-label="Map zoom controls">
+              <button id="map-zoom-in" class="map-zoom-btn" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+              <button id="map-zoom-out" class="map-zoom-btn" type="button" title="Zoom out" aria-label="Zoom out">−</button>
+              <button id="map-zoom-reset" class="map-zoom-btn" type="button" title="Reset view" aria-label="Reset map view">1:1</button>
+            </div>
             <svg id="world-map-svg" class="world-map-svg" viewBox="0 0 1000 500" role="img" aria-label="Interactive world map of strategic occurrences"></svg>
             <div id="map-tooltip" class="map-tooltip" aria-hidden="true"></div>
           </div>

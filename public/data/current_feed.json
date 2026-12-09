@@ -260,6 +260,23 @@
     "rolling_accuracy_pct": 41.0,
     "mean_brier_score": 0.2952,
     "total_evaluated": 78,
-    "evaluation_window": "90 days"
+    "evaluation_window": "90 days",
+    "by_horizon": {
+      "1-day": {
+        "evaluated": 59,
+        "accuracy_pct": 42.4,
+        "mean_brier": 0.2983
+      },
+      "1-week": {
+        "evaluated": 17,
+        "accuracy_pct": 35.3,
+        "mean_brier": 0.2941
+      },
+      "1-month": {
+        "evaluated": 2,
+        "accuracy_pct": 50.0,
+        "mean_brier": 0.2125
+      }
+    }
   }
 }

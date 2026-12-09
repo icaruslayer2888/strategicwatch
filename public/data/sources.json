@@ -10,11 +10,11 @@
   },
   {
     "id": "defone",
-    "name": "Defense One",
-    "url": "https://www.defenseone.com/rss/",
+    "name": "Defense One (Bluesky)",
+    "url": "https://bsky.app/profile/defenseone.bsky.social/rss",
     "category": "Defense Policy",
-    "last_polled": "2026-12-09T01:01:50.885088+00:00",
-    "status": "ERROR",
+    "last_polled": null,
+    "status": "OK",
     "article_count": 0
   },
   {
@@ -91,11 +91,11 @@
   },
   {
     "id": "csis",
-    "name": "CSIS",
-    "url": "https://www.csis.org/analysis/feed",
+    "name": "CSIS (Bluesky)",
+    "url": "https://bsky.app/profile/csis.org/rss",
     "category": "Strategic Studies",
-    "last_polled": "2026-12-09T04:27:51.641284+00:00",
-    "status": "ERROR",
+    "last_polled": null,
+    "status": "OK",
     "article_count": 0
   },
   {
@@ -268,5 +268,50 @@
     "last_polled": "2026-12-08T23:51:33.433749+00:00",
     "status": "OK",
     "article_count": 20
+  },
+  {
+    "id": "bbc_africa",
+    "name": "BBC World — Africa",
+    "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+    "category": "Africa",
+    "last_polled": null,
+    "status": "OK",
+    "article_count": 0
+  },
+  {
+    "id": "bbc_latam",
+    "name": "BBC World — Latin America",
+    "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+    "category": "Latin America",
+    "last_polled": null,
+    "status": "OK",
+    "article_count": 0
+  },
+  {
+    "id": "bbc_asia",
+    "name": "BBC World — Asia",
+    "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+    "category": "Asia-Pacific",
+    "last_polled": null,
+    "status": "OK",
+    "article_count": 0
+  },
+  {
+    "id": "cna_taiwan",
+    "name": "Focus Taiwan (CNA)",
+    "url": "https://feeds.feedburner.com/rsscna/intworld",
+    "category": "Taiwan / Indo-Pacific",
+    "last_polled": null,
+    "status": "OK",
+    "article_count": 0
+  },
+  {
+    "id": "japantimes",
+    "name": "The Japan Times",
+    "url": "https://www.japantimes.co.jp/feed/",
+    "category": "East Asia",
+    "last_polled": null,
+    "status": "OK",
+    "article_count": 0
   }
 ]
