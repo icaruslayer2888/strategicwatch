@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-09T07:35:58.497721+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Houthi Ballistic Missile Strike Hits Riyadh's Kingdom Centre Tower",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Yemen's Houthi forces launched a ballistic missile attack targeting Riyadh's iconic Kingdom Centre skyscraper after issuing an evacuation warning. The strike penetrated Saudi air defenses, causing direct structural damage and injuring at least 13 people. The attack marks a major escalation in regional kinetic exchanges and threats against Gulf energy and commercial infrastructure.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
+          "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+          "https://t.me/osint613/18523"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Far-Right AfD Breaches German Political Firewall in Saxony-Anhalt",
+        "region": "Europe",
+        "countries": [
+          "DEU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The far-right Alternative for Germany (AfD) party secured a historic political breakthrough as regional lawmakers in Saxony-Anhalt elected Ulrich Siegmund as minister-president. This marks the first time a far-right party has formed and led a German state government since World War II. The development underscores deep political polarization and signals mounting institutional headwinds for federal governing parties.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
+          "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "US Executive Indicted Over Illicit NVIDIA AI Chip Diversion Network to China",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "SGP",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Department of Justice indicted a Chinese CEO and associated corporate figures for orchestrating an illicit smuggling scheme to divert servers containing restricted, advanced NVIDIA AI semiconductors to China. The case highlights ongoing covert procurement networks targeting U.S. export controls on dual-use critical technologies. Concurrently, NVIDIA executives faced intense congressional scrutiny regarding supply chain exposure.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24",
+          "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Massive Russian Missile and Jet-Drone Strike Campaign Across Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russian military forces launched a widespread barrage comprising approximately 90 to 114 munitions, including Iskander-M and S-400 ballistic missiles alongside dozens of jet-powered Shahed/Geran drones. The strikes targeted critical industrial enterprises, transport hubs, and energy infrastructure across Kyiv, Zaporizhzhia, Vinnytsia, and Chernivtsi. Ukrainian air defenses intercepted a portion of the incoming barrage, but impacts caused extensive enterprise fires and regional power disruptions.",
+        "source_urls": [
+          "https://t.me/militarysummary/33525",
+          "https://bsky.app/profile/noelreports.com/post/3n47qod3oyk24",
+          "https://bsky.app/profile/noelreports.com/post/3n42zohkzds2b"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Pentagon Draft Memo Warns of Ukraine Aid Halt and European Troop Withdrawal",
+        "region": "North America / Europe",
+        "countries": [
+          "USA",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Defense Secretary Pete Hegseth and administration officials signaled that failure by the U.S. Congress to pass an impending federal funding deal before the December deadline will trigger severe retrenchment. Draft directives outline plans to completely halt intelligence sharing, logistics, and munitions support to Ukraine while withdrawing U.S. military forces from European allies. The ultimatum intensifies intense budget friction on Capitol Hill.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
+          "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n45avndbcs2b"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Deadly Communal Riots and Mass Evacuations in Indonesian Papua",
+        "region": "Southeast Asia",
+        "countries": [
+          "IDN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Severe communal violence following an initial attack on students in Wamena escalated into the deadliest riots in Indonesian Papua in over a decade, leaving at least 60 to 64 people dead and over 11,000 displaced. Indonesian military and security forces deployed emergency evacuations for thousands of civilians amid persistent separatist tensions and security friction across the region.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Israeli Opposition Figure Gadi Eisenkot Nears Coalition Government Formation",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Israeli opposition leader and former IDF Chief of Staff Gadi Eisenkot formulated draft coalition agreements—including pacts with ultra-Orthodox United Torah Judaism—nearing parliamentary majority support to unseat Prime Minister Benjamin Netanyahu. Incumbent Prime Minister Netanyahu and allied ministers strongly condemned the prospective administration as a 'government of disaster' and vowed combative parliamentary and public resistance.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power",
+          "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+          "https://t.me/osint613/18511"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Cross-Border Airstrikes and Casualties Erupt Between Afghanistan and Pakistan",
+        "region": "South Asia",
+        "countries": [
+          "AFG",
+          "PAK"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Cross-border hostilities escalated sharply after Pakistan conducted overnight airstrikes in Afghanistan's Nimroz province and Balochistan, targeting militant positions linked to an attack on the Reko Diq mining project and resulting in over 30 fatalities. In retaliation, the Afghan Defense Ministry launched airstrikes against Pakistani intelligence and military outposts in Balochistan, reportedly inflicting dozens of casualties.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
+          "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Coordinated Gunmen Massacres Leave At Least 80 Dead in Nigeria's Plateau State",
+        "region": "Africa",
+        "countries": [
+          "NGA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Armed assailants executed coordinated sweep attacks across multiple villages in Nigeria's Plateau state, leaving at least 80 people dead. The mass casualty event highlights severe, worsening communal violence and security vulnerabilities across the country's turbulent Middle Belt, despite recent legislative adjustments to state policing frameworks.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "US Treasury Imposes Expansive Sanctions Targeting Iranian Oil Shadow Fleet",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. Treasury Secretary Scott Bessent announced expansive new sanctions under 'Operation Economic Outcast,' targeting international shipping intermediaries, specific elite individuals, and shadow tanker networks facilitating Iranian oil transport and financial streams. Treasury officials asserted that ongoing economic coercion is driving a severe collapse in Iranian oil revenues and currency value.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n466amo2he2v",
+          "https://t.me/geopolitics_prime/78893"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T06:32:56.493020+00:00",
     "top_events": [
       {
@@ -3023,112 +3183,6 @@
         "synthesis": "The nuclear-powered fast attack submarine USS Colorado (SSN-788) departed HMAS Stirling in Western Australia after successfully completing a 37-day repair and maintenance cycle. Colorado is the fourth submarine to undergo scheduled upkeep at the Australian naval facility under the AUKUS Optimal Pathway framework, demonstrating growing allied maintenance interoperability.",
         "source_urls": [
           "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T19:46:23.642667+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "U.S. Forces Conduct First Caribbean Counter-Narcotics Strike in Over a Month",
-        "region": "Caribbean / Latin America",
-        "threat_level": "HIGH",
-        "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug-smuggling go-fast vessel in the Caribbean, killing six individuals. This operation breaks a more than one-month operational lull in strikes and elevates total recorded fatalities from U.S. counter-narcotics maritime strikes to at least 244 under the current administration.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Australia and Solomon Islands Sign New Security Pact as China Security Ties Lapse",
-        "region": "Oceania",
-        "threat_level": "HIGH",
-        "synthesis": "Solomon Islands Prime Minister Matthew Wale has indicated that Honiara will let its controversial 2022 security pact with China lapse. Concurrently, Australia and the Solomon Islands formally signed a new security treaty, restoring Australia as the nation's primary security partner.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "USS George Washington Carrier Strike Group Relocates to the South China Sea",
-        "region": "South China Sea",
-        "threat_level": "HIGH",
-        "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following previous operations in the Middle East. The strike group, comprising the flagship CVN-73 alongside guided-missile destroyers USS John Finn, USS Milius, and USS Higgins, transited eastward through the Singapore Strait.",
-        "source_urls": [
-          "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial Opening",
-        "region": "Southeast Asia",
-        "threat_level": "MODERATE",
-        "synthesis": "Former Philippine President Rodrigo Duterte entered a plea of not guilty as his trial officially opened before the International Criminal Court. Prosecutors formally charged Duterte with criminal responsibility for thousands of extrajudicial killings committed during his tenure's flagship anti-drug campaign.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Spanish Snap Elections Propel Far-Right Vox Toward Potential Government Role",
-        "region": "Western Europe",
-        "threat_level": "HIGH",
-        "synthesis": "Spain's snap general elections concluded with a sharp conservative and rightward lurch, placing the far-right Vox party in a position to potentially co-hold national power for the first time since the Franco dictatorship. The political shift signals a profound realignment in Spanish domestic governance and foreign policy orientation.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-          "https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "India's BJP Government Advances Controversial Delimitation Bill Through Parliament",
-        "region": "South Asia",
-        "threat_level": "MODERATE",
-        "synthesis": "More than six months after initial legislative setbacks, the Indian government successfully secured a comfortable majority to pass the controversial Delimitation Bill in parliament. The legislative milestone clears a major hurdle toward its enactment into federal law.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Baghdad Convenes National Dialogue Amid Escalating Tensions with Kurdistan Region",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting addressing friction over federal Prime Minister Ali al-Zaidi's efforts to assert central control over border crossings and suppress oil smuggling in the Kurdistan Region. The talks occurred alongside renewed coalition-building among major Kurdish factions and diplomatic outreach by U.S. envoys.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "USS Colorado Completes 37-Day Maintenance Period at HMAS Stirling in Australia",
-        "region": "Oceania / Indo-Pacific",
-        "threat_level": "MODERATE",
-        "synthesis": "The U.S. Navy Virginia-class fast attack submarine USS Colorado (SSN-788) departed HMAS Stirling in Western Australia following the successful completion of a 37-day maintenance and repair period. Colorado marks the fourth rotational U.S. submarine to undergo scheduled upkeep at the Australian naval facility under the AUKUS Optimal Pathway framework.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Uzbekistan Enacts First Standalone National Mobilization Legislation",
-        "region": "Central Asia",
-        "threat_level": "MODERATE",
-        "synthesis": "Uzbekistan formally passed its first standalone mobilization law, granting the presidency expanded statutory authority to decree full or partial military mobilization for national defense or international treaty obligations. The move underscores heightened strategic preparedness across Central Asian states amid regional power rivalries.",
-        "source_urls": [
-          "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Chinese Air Assets Continue Aggressive Patrols and Intercepts at Scarborough Shoal",
-        "region": "South China Sea",
-        "threat_level": "HIGH",
-        "synthesis": "The People's Liberation Army Air Force sustained regular fighter and bomber patrols over Scarborough Shoal, continuing active intercepts of Philippine aircraft and patrol vessels. Monthly review data released by Beijing highlights persistent enforcement of territorial claims 120 nautical miles off the Philippine coast.",
-        "source_urls": [
-          "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces"
         ]
       }
     ]

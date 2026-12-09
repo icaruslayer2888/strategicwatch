@@ -1,121 +1,159 @@
 {
-  "last_updated": "2026-12-09T06:32:56.493020+00:00",
+  "last_updated": "2026-12-09T07:35:58.497721+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Houthi Missile Attack Damages Kingdom Tower and Olaya District in Riyadh",
+      "title": "Houthi Ballistic Missile Strike Hits Riyadh's Kingdom Centre Tower",
       "region": "Middle East",
+      "countries": [
+        "SAU",
+        "YEM"
+      ],
       "threat_level": "CRITICAL",
-      "synthesis": "Houthi forces launched ballistic missiles targeting Riyadh following evacuation warnings, striking the base and structure of the landmark Kingdom Centre Tower in the Olaya financial district. The unprecedented strike inflicted significant structural damage, injured at least 13 civilians of various nationalities, and triggered air raid alerts across Saudi Arabia's Eastern Province.",
+      "synthesis": "Yemen's Houthi forces launched a ballistic missile attack targeting Riyadh's iconic Kingdom Centre skyscraper after issuing an evacuation warning. The strike penetrated Saudi air defenses, causing direct structural damage and injuring at least 13 people. The attack marks a major escalation in regional kinetic exchanges and threats against Gulf energy and commercial infrastructure.",
       "source_urls": [
-        "https://t.me/ClashReport/109434",
-        "https://t.me/osint613/18523",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n47akee6sw2w"
+        "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
+        "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+        "https://t.me/osint613/18523"
       ]
     },
     {
       "rank": 2,
-      "title": "Far-Right AfD Wins Historic State Government Power in Saxony-Anhalt",
+      "title": "Far-Right AfD Breaches German Political Firewall in Saxony-Anhalt",
       "region": "Europe",
+      "countries": [
+        "DEU"
+      ],
       "threat_level": "HIGH",
-      "synthesis": "The Alternative for Germany (AfD) party shattered the country's longstanding political cordon sanitaire as regional lawmakers elected Ulrich Siegmund as minister-president in Saxony-Anhalt. This marks the first time a far-right nationalist party has formed a German state government since World War II, sparking immediate candlelight protests and intensifying national debate over domestic political polarization.",
+      "synthesis": "The far-right Alternative for Germany (AfD) party secured a historic political breakthrough as regional lawmakers in Saxony-Anhalt elected Ulrich Siegmund as minister-president. This marks the first time a far-right party has formed and led a German state government since World War II. The development underscores deep political polarization and signals mounting institutional headwinds for federal governing parties.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
+        "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
         "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
-        "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+        "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/"
       ]
     },
     {
       "rank": 3,
-      "title": "US Defense Secretary Threatens Ukraine Aid Halt and European Troop Withdrawal",
-      "region": "North America / Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "U.S. Defense Secretary Pete Hegseth warned that Washington will completely cease military aid, intelligence sharing, and withdraw U.S. forces from Europe if Congress fails to pass a federal funding bill before the December 11 deadline. President Trump echoed these warnings, linking the potential government shutdown to a mandatory global repositioning of U.S. troops.",
+      "title": "US Executive Indicted Over Illicit NVIDIA AI Chip Diversion Network to China",
+      "region": "North America / East Asia",
+      "countries": [
+        "USA",
+        "SGP",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. Department of Justice indicted a Chinese CEO and associated corporate figures for orchestrating an illicit smuggling scheme to divert servers containing restricted, advanced NVIDIA AI semiconductors to China. The case highlights ongoing covert procurement networks targeting U.S. export controls on dual-use critical technologies. Concurrently, NVIDIA executives faced intense congressional scrutiny regarding supply chain exposure.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
-        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-        "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b"
+        "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24",
+        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Cross-Border Retaliatory Airstrikes Erupt Between Afghanistan and Pakistan",
-      "region": "South Asia",
+      "title": "Massive Russian Missile and Jet-Drone Strike Campaign Across Ukraine",
+      "region": "Eastern Europe",
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
       "threat_level": "HIGH",
-      "synthesis": "Afghanistan conducted retaliatory airstrikes targeting Pakistani military and intelligence assets in Balochistan and Nimroz province, reportedly resulting in 24 casualties. The strikes followed prior Pakistani air raids in Afghanistan that killed over three dozen militants linked to an assault on the Reko Diq mining project, sharply escalating bilateral border tensions.",
+      "synthesis": "Russian military forces launched a widespread barrage comprising approximately 90 to 114 munitions, including Iskander-M and S-400 ballistic missiles alongside dozens of jet-powered Shahed/Geran drones. The strikes targeted critical industrial enterprises, transport hubs, and energy infrastructure across Kyiv, Zaporizhzhia, Vinnytsia, and Chernivtsi. Ukrainian air defenses intercepted a portion of the incoming barrage, but impacts caused extensive enterprise fires and regional power disruptions.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
-        "https://bit.ly/4tOvFXU"
+        "https://t.me/militarysummary/33525",
+        "https://bsky.app/profile/noelreports.com/post/3n47qod3oyk24",
+        "https://bsky.app/profile/noelreports.com/post/3n42zohkzds2b"
       ]
     },
     {
       "rank": 5,
-      "title": "US Department of Justice Indicts Executives Over Illicit Nvidia Chip Diversion",
-      "region": "North America / East Asia",
-      "threat_level": "HIGH",
-      "synthesis": "U.S. federal prosecutors charged a Chinese CEO and international executives with orchestrating illicit procurement schemes to smuggle restricted Nvidia advanced AI servers and semiconductors to China. The high-profile indictment highlights persistent clandestine networks attempting to bypass strategic U.S. technology export controls.",
+      "title": "Pentagon Draft Memo Warns of Ukraine Aid Halt and European Troop Withdrawal",
+      "region": "North America / Europe",
+      "countries": [
+        "USA",
+        "UKR"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Defense Secretary Pete Hegseth and administration officials signaled that failure by the U.S. Congress to pass an impending federal funding deal before the December deadline will trigger severe retrenchment. Draft directives outline plans to completely halt intelligence sharing, logistics, and munitions support to Ukraine while withdrawing U.S. military forces from European allies. The ultimatum intensifies intense budget friction on Capitol Hill.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
-        "https://bsky.app/profile/apnews.com/post/3n46aasur5n25",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24"
+        "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
+        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/noelreports.com/post/3n45avndbcs2b"
       ]
     },
     {
       "rank": 6,
-      "title": "Coordinated Gunmen Attacks Leave At Least 80 Dead in Nigeria's Plateau State",
-      "region": "Africa",
-      "threat_level": "CRITICAL",
-      "synthesis": "Armed assailants swept through multiple rural communities in Nigeria's Plateau State, killing at least 80 people in coordinated massacres. The brutal assaults underscore worsening communal violence and severe security instability across the country's Middle Belt region.",
+      "title": "Deadly Communal Riots and Mass Evacuations in Indonesian Papua",
+      "region": "Southeast Asia",
+      "countries": [
+        "IDN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Severe communal violence following an initial attack on students in Wamena escalated into the deadliest riots in Indonesian Papua in over a decade, leaving at least 60 to 64 people dead and over 11,000 displaced. Indonesian military and security forces deployed emergency evacuations for thousands of civilians amid persistent separatist tensions and security friction across the region.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
+        "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
       ]
     },
     {
       "rank": 7,
-      "title": "Ukrainian AI-Enabled Interceptor Successfully Downs Jet-Powered Geran-5 Drone",
-      "region": "Eastern Europe",
+      "title": "Israeli Opposition Figure Gadi Eisenkot Nears Coalition Government Formation",
+      "region": "Middle East",
+      "countries": [
+        "ISR"
+      ],
       "threat_level": "HIGH",
-      "synthesis": "The Ukrainian Ministry of Defense confirmed its first successful kinetic interception of a Russian jet-powered Geran-5 loitering munition using an AI-guided interceptor drone developed by Perennial Autonomy. The automated targeting system eliminates human reaction latency, enabling high-speed head-on destruction of advanced aerial targets.",
+      "synthesis": "Israeli opposition leader and former IDF Chief of Staff Gadi Eisenkot formulated draft coalition agreements—including pacts with ultra-Orthodox United Torah Judaism—nearing parliamentary majority support to unseat Prime Minister Benjamin Netanyahu. Incumbent Prime Minister Netanyahu and allied ministers strongly condemned the prospective administration as a 'government of disaster' and vowed combative parliamentary and public resistance.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n465p4ocdc2b",
-        "https://t.me/DeepStateUA/24161"
+        "https://www.aljazeera.com/news/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power",
+        "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+        "https://t.me/osint613/18511"
       ]
     },
     {
       "rank": 8,
-      "title": "Gadi Eisenkot Announces Proposed Israeli Government, Sparking Fierce Political Standoff",
-      "region": "Middle East",
+      "title": "Cross-Border Airstrikes and Casualties Erupt Between Afghanistan and Pakistan",
+      "region": "South Asia",
+      "countries": [
+        "AFG",
+        "PAK"
+      ],
       "threat_level": "HIGH",
-      "synthesis": "Israeli opposition leader Gadi Eisenkot announced the formation of a prospective coalition government to unseat Prime Minister Benjamin Netanyahu. Incumbent leaders condemned the move as a 'government of national disaster,' while defense officials accused Eisenkot of rushing the agreement to preempt potential joint U.S.-Israeli military strikes against Iran.",
+      "synthesis": "Cross-border hostilities escalated sharply after Pakistan conducted overnight airstrikes in Afghanistan's Nimroz province and Balochistan, targeting militant positions linked to an attack on the Reko Diq mining project and resulting in over 30 fatalities. In retaliation, the Afghan Defense Ministry launched airstrikes against Pakistani intelligence and military outposts in Balochistan, reportedly inflicting dozens of casualties.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i"
+        "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
+        "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
       ]
     },
     {
       "rank": 9,
-      "title": "Coordinated Houthi Anti-Ship Missile Strikes and Maritime Mine Incidents in Strait of Hormuz",
-      "region": "Middle East",
+      "title": "Coordinated Gunmen Massacres Leave At Least 80 Dead in Nigeria's Plateau State",
+      "region": "Africa",
+      "countries": [
+        "NGA"
+      ],
       "threat_level": "CRITICAL",
-      "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) and Houthi forces escalated maritime disruptions in the Strait of Hormuz by launching multiple anti-ship cruise missiles and claiming that commercial oil and gas tankers—including a Qatari LNG carrier—struck sea mines and caught fire. Qatar strongly condemned the attacks as regional shipping security deteriorated.",
+      "synthesis": "Armed assailants executed coordinated sweep attacks across multiple villages in Nigeria's Plateau state, leaving at least 80 people dead. The mass casualty event highlights severe, worsening communal violence and security vulnerabilities across the country's turbulent Middle Belt, despite recent legislative adjustments to state policing frameworks.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/41713",
-        "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45idchv5z23"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "Massive Russian Ballistic Missile and Drone Barrages Target Ukrainian Infrastructure",
-      "region": "Eastern Europe",
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched heavy overnight barrages utilizing Iskander-M and modified S-400 ballistic missiles alongside over one hundred strike drones, targeting thermal power plants, gas facilities, and industrial infrastructure in Kyiv, Zaporizhzhia, and Brovary. The widespread strikes caused severe power disruptions and forced emergency utility measures across several Ukrainian regions.",
+      "title": "US Treasury Imposes Expansive Sanctions Targeting Iranian Oil Shadow Fleet",
+      "region": "Middle East",
+      "countries": [
+        "USA",
+        "IRN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. Treasury Secretary Scott Bessent announced expansive new sanctions under 'Operation Economic Outcast,' targeting international shipping intermediaries, specific elite individuals, and shadow tanker networks facilitating Iranian oil transport and financial streams. Treasury officials asserted that ongoing economic coercion is driving a severe collapse in Iranian oil revenues and currency value.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/41736",
-        "https://bsky.app/profile/noelreports.com/post/3n46qj2f3ik2b",
-        "https://bsky.app/profile/noelreports.com/post/3n45amrntrk2b"
+        "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n466amo2he2v",
+        "https://t.me/geopolitics_prime/78893"
       ]
     }
   ],
