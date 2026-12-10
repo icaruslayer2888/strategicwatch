@@ -1254,10 +1254,10 @@
     "rationale": "Given that House leadership has officially introduced the stopgap funding extension bill to prevent a government shutdown ahead of the December 11 deadline, floor passage is expected because both parties face intense institutional and economic pressure to avoid a funding lapse.",
     "metric": "Reuters or AP will confirm House passage of the stopgap funding bill by December 11, 2026.",
     "confidence_score": 0.65,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.1225,
+    "post_mortem": "Reuters and AP confirmed that the U.S. House of Representatives passed a temporary stopgap funding bill on December 9, 2026, to avert a government shutdown ahead of the December 11 deadline."
   },
   {
     "forecast_id": "FC-20261209-086",
@@ -1269,10 +1269,10 @@
     "rationale": "Given that political parties in Gadi Eisenkot's bloc have been formally notified of a Knesset vote scheduled for Thursday regarding his proposed government, the vote will occur because institutional parliamentary dockets and coalition maneuvering have reached their decisive procedural stage.",
     "metric": "A tier-1 news outlet (Reuters, AP, or Al Jazeera) will report the outcome of the Knesset confidence vote on the Eisenkot government on December 10, 2026.",
     "confidence_score": 0.6,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.36,
+    "post_mortem": "Although the Knesset vote and swearing-in of Gadi Eisenkot's government were scheduled, reporting from December 9-10 indicates the confidence vote was postponed, and the government was sworn in on December 10."
   },
   {
     "forecast_id": "FC-20261209-087",
@@ -1284,6 +1284,60 @@
     "rationale": "Given that a Houthi ballistic missile strike severely damaged the landmark Kingdom Centre Tower in Riyadh and prompted immediate holding company repair orders, an official institutional update is expected because high-profile civilian infrastructure attacks in the capital necessitate public reassurance and damage transparency.",
     "metric": "Reuters, AP, or a verified Saudi state news source will publish an official update on the Kingdom Centre Tower repairs by December 10, 2026.",
     "confidence_score": 0.6,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.36,
+    "post_mortem": "While the Kingdom Centre Tower in Riyadh was struck by a Houthi missile and repair orders were issued, Saudi state authorities or official press agencies did not release a formal structural assessment or repair update by December 10."
+  },
+  {
+    "forecast_id": "FC-20261210-088",
+    "created_at": "2026-12-10T10:25:09.551232+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-11",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR"
+    ],
+    "prediction": "The Israeli Knesset will successfully convene to hold a vote of confidence on Gadi Eisenkot's prospective minority government, officially ending Benjamin Netanyahu's tenure as prime minister.",
+    "rationale": "Given that Eisenkot has finalized coalition agreements with key religious and domestic factions and the Knesset schedule is formally set for Thursday following previous procedural delays, the confidence vote will pass because coalition whipping has secured a narrow working majority.",
+    "metric": "Reuters or AP will confirm the Knesset passing the confidence vote and swearing in Gadi Eisenkot by 2026-12-11.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261210-089",
+    "created_at": "2026-12-10T10:25:09.551232+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-11",
+    "target_region": "North America",
+    "target_countries": [
+      "USA"
+    ],
+    "prediction": "The United States Senate will pass the stopgap continuing resolution to fund the federal government and avert a government shutdown prior to the December 11 deadline.",
+    "rationale": "Given that the U.S. House has already approved the temporary spending bill and congressional leadership faces intense pressure to prevent a government funding lapse, final Senate passage will occur because bipartisan consensus on a short-term stopgap outweighs remaining policy disputes.",
+    "metric": "Reuters or AP will confirm Senate passage of the stopgap funding bill by 2026-12-11.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261210-090",
+    "created_at": "2026-12-10T10:25:09.551232+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-11",
+    "target_region": "East Asia",
+    "target_countries": [
+      "KOR"
+    ],
+    "prediction": "The South Korean parliament will execute a plenary floor vote on the impeachment motion targeting Supreme Court Chief Justice Cho Hee-dae.",
+    "rationale": "Given that South Korea's governing party has formally filed the impeachment motion and scheduled legislative dockets are proceeding amid intense constitutional friction over martial law judicial fallout, the parliamentary vote will occur because ruling party momentum guarantees floor scheduling.",
+    "metric": "Reuters or CNA will confirm the conclusion of the South Korean parliamentary impeachment vote on the Chief Justice by 2026-12-11.",
+    "confidence_score": 0.8,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

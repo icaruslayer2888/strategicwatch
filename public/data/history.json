@@ -1,5 +1,154 @@
 [
   {
+    "timestamp": "2026-12-10T10:25:09.551232+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Houthi Missile Strike Damages Kingdom Tower in Riyadh",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the landmark Kingdom Centre skyscraper in central Riyadh, causing structural damage and injuring at least 13 people. The strike followed prior evacuation warnings issued by the rebel group against Saudi infrastructure. In response, the Saudi-led coalition launched retaliatory airstrikes targeting missile launch platforms and Houthi-held positions in Sanaa, Saada, and Taiz.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+          "https://t.me/osint613/18523"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Far-Right AfD Assumes Power in German State of Saxony-Anhalt",
+        "region": "Europe",
+        "countries": [
+          "DEU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Regional lawmakers in Saxony-Anhalt elected far-right Alternative for Germany (AfD) politician Ulrich Siegmund as minister-president, marking the first time a nationalist far-right party has assumed state government control in Germany since World War II. The historic breakthrough shattered Germany's traditional political cordon sanitaire and triggered sharp political backlash, candlelight protests, and urgent federal debates among centrist parties.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+          "https://bsky.app/profile/apnews.com/post/3n45tja52h62r"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "US Department of Justice Indicts Executive Over Illicit Nvidia Chip Diversion to China",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "SGP",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. federal prosecutors indicted a chief executive and charged multiple individuals with conspiring to circumvent export controls and illegally smuggle advanced Nvidia AI semiconductors and server hardware to China. The high-profile case highlights intensifying enforcement actions against clandestine transshipment networks operating through intermediaries in Singapore.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "U.S. Federal Reserve Hikes Interest Rates by 25 Basis Points",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The U.S. Federal Reserve voted unanimously to raise benchmark interest rates by 25 basis points in its final meeting of the year, signaling continued monetary tightening into 2027 to combat persistent inflation pressures. The decision directly defied aggressive public pushback and direct communications from White House officials demanding immediate rate reductions.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612100030.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Ukrainian Missile Strike Targets Taganrog Defense Plant",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A Ukrainian cross-border missile strike struck the Atlant-Aero defense manufacturing facility in Taganrog, Russia, which produces components for Molniya and Orion unmanned aerial vehicles. The strike resulted in at least eight fatalities and dozens of injuries, prompting regional authorities to declare a local state of emergency.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/41749",
+          "https://bsky.app/profile/reuters.com/post/3n4bdsstti42y"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Coordinated AI Cyberattacks Disrupt Unemployment Systems Across 17 U.S. States",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "At least 17 U.S. state unemployment benefit systems were targeted in a coordinated wave of artificial intelligence-driven cyberattacks over a six-day period. The automated intrusions involved fraudulent claims and altered banking data, forcing at least seven state agencies to temporarily take their online portals offline.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612100086.aspx",
+          "https://t.me/osint613/18600"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
+        "region": "North America / Eurasia",
+        "countries": [
+          "USA",
+          "RUS"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "FBI Director Kash Patel traveled to Moscow for unannounced high-level security talks, marking the first visit by an active U.S. FBI director to Russia since 2013. Patel met with senior Russian counterparts, including FSB Director Alexander Bortnikov, amid ongoing international diplomatic maneuvers.",
+        "source_urls": [
+          "https://t.me/militarysummary/33541",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Coordinated Gunmen Massacres Kill At Least 80 in Plateau State, Nigeria",
+        "region": "West Africa",
+        "countries": [
+          "NGA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Armed assailants launched coordinated raids across multiple villages in Nigeria's Plateau State, killing at least 80 people. The brutal massacre highlights escalating communal violence and deteriorating security conditions across the country's turbulent Middle Belt region.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Iranian Government Declares Nationwide Shutdown Amid Fuel Shortages and Flu Outbreak",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iranian authorities implemented a nationwide public shutdown of government offices and transitioned schools online, driven by acute domestic gas deficits, severe winter energy constraints, and an influenza outbreak. The energy crisis has been heavily exacerbated by ongoing military strikes and international economic sanctions targeting Iranian petroleum infrastructure.",
+        "source_urls": [
+          "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
+          "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Colombian President Gustavo Petro Survives Weaponized Drone Assassination Attempt",
+        "region": "Latin America",
+        "countries": [
+          "COL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Colombian President Gustavo Petro's helicopter was targeted by a hostile explosive drone attack while visiting the southwest region of the country. Although the strike missed the aircraft, the explosion killed a civilian woman on the ground, prompting President Petro to designate the incident a terrorist assassination attempt and deploy additional military forces.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612100105.aspx",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/09/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-09T18:13:17.474056+00:00",
     "top_events": [
       {
@@ -3182,117 +3331,6 @@
         "region": "North America / United States",
         "threat_level": "LOW",
         "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. Two months into its pierside residency, the carrier began supplying shore power to the naval base, relieving local utility provider Dominion Energy. The milestone highlights auxiliary nuclear utility integration for capital warships during extended maintenance and pier periods.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T13:48:54.316934+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Trial Opening",
-        "region": "Southeast Asia / International",
-        "threat_level": "HIGH",
-        "synthesis": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial formally opened before the International Criminal Court in The Hague. Prosecutors stated that Duterte bears criminal responsibility for thousands of deaths during his flagship anti-drug campaign. Meanwhile, the trial continues to generate domestic political resonance and polarization within the Philippines.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
-          "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Solomon Islands Signs New Security Treaty with Australia, Let Lapses Pact with China",
-        "region": "Oceania",
-        "threat_level": "ELEVATED",
-        "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the nation will allow its controversial 2022 security pact with China to lapse, signing a new security treaty with Australia instead. This strategic pivot restores Australia as the primary security partner for Honiara, marking a significant geopolitical shift in the South Pacific.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Nvidia CEO Jensen Huang Testifies Before U.S. Congress Amid Smuggling and Intelligence Scrutiny",
-        "region": "North America / East Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Nvidia co-founder and CEO Jensen Huang faced intense questioning from U.S. lawmakers in Washington amidst a sprawling political and industrial controversy involving export controls and alleged intelligence entanglements. The high-profile hearings coincide with escalating bipartisan tension over supply chain dependencies and advanced artificial intelligence restrictions.",
-        "source_urls": [
-          "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/",
-          "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-          "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/",
-          "https://foreignpolicy.com/2026/12/01/rubio-trump-putin-nvidia-resign/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "USS George Washington Carrier Strike Group Enters the South China Sea",
-        "region": "East Asia / South China Sea",
-        "threat_level": "HIGH",
-        "synthesis": "The USS George Washington Carrier Strike Group transitioned into the South China Sea following operational rotations in the Middle East. Concurrently, the People's Liberation Army Air Force maintained active fighter and bomber patrols near Scarborough Shoal, underscoring ongoing friction in contested maritime domains.",
-        "source_urls": [
-          "https://usni.com/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
-          "https://usni.com/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "India's BJP Government Passes Controversial Delimitation Bill",
-        "region": "South Asia",
-        "threat_level": "MODERATE",
-        "synthesis": "The Indian government successfully secured passage of its controversial Delimitation Bill in Parliament with a comfortable majority, overcoming a legislative hurdle that had stalled the measure for over six months. The legislation marks a major domestic milestone for Prime Minister Narendra Modi's administration.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "U.S. Forces Conduct First Caribbean Anti-Drug Strike in Over a Month, Killing Six",
-        "region": "Caribbean / Latin America",
-        "threat_level": "ELEVATED",
-        "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug smuggling vessel in the Caribbean, killing six individuals. The engagement represents the first reported strike in over a month and raises total fatalities under the ongoing counter-narcotics campaign.",
-        "source_urls": [
-          "https://usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Baghdad Hosts National Dialogue Amid Centralization Disputes with Kurdistan Region",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting addressing heightened friction between the central government and the Kurdistan Regional Government. The talks center on Prime Minister Ali al-Zaidi's efforts to enforce federal control over border checkpoints and curb unauthorized oil smuggling.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Spanish Far-Right Vox Gains Ground in Snap General Elections",
-        "region": "Western Europe",
-        "threat_level": "MODERATE",
-        "synthesis": "Spain's snap general elections resulted in significant gains for the right and far-right Vox party, placing the political grouping in a position to potentially co-hold national power for the first time since the Franco era. The electoral shift signals a major realignment in Spanish foreign and domestic policy trajectories.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/",
-          "https://foreignpolicy.com/2026/11/30/spain-s-rightward-turn-will-mean-a-very-different-foreign-policy"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "USS Colorado Completes Maintenance Period at HMAS Stirling in Western Australia",
-        "region": "Oceania / Indo-Pacific",
-        "threat_level": "MODERATE",
-        "synthesis": "The U.S. Navy Virginia-class fast-attack submarine USS Colorado departed HMAS Stirling in Western Australia following a 37-day repair and maintenance period. The deployment underlines the practical implementation of the AUKUS Optimal Pathway framework for allied submarine rotational presence.",
-        "source_urls": [
-          "https://usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Future USS John F. Kennedy Supplies Nuclear-Generated Electricity to Naval Station Norfolk",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The aircraft carrier future USS John F. Kennedy successfully integrated its onboard nuclear reactors into the electrical grid of Naval Station Norfolk, supplying auxiliary power and offsetting local commercial energy demand from Dominion Energy two months into its pier-side operations.",
         "source_urls": [
           "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
         ]

@@ -1,88 +1,38 @@
 {
-  "last_updated": "2026-12-09T18:13:17.474056+00:00",
+  "last_updated": "2026-12-10T10:25:09.551232+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Houthi Projectile Strike on Riyadh Skyscraper Results in Casualties and Structural Damage",
+      "title": "Houthi Missile Strike Damages Kingdom Tower in Riyadh",
       "region": "Middle East",
       "countries": [
         "SAU",
         "YEM"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Following prior evacuation warnings issued by Houthi military spokesmen, a ballistic missile and drone attack struck the landmark Kingdom Centre skyscraper in Riyadh, Saudi Arabia, injuring 13 people and causing direct upper-structure damage. Saudi air defenses intercepted several incoming assets over the capital, while coalition forces responded by striking launch platforms in Saada, Yemen. The unprecedented strike intensifies regional escalation and highlights ongoing vulnerabilities in critical Saudi infrastructure.",
+      "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the landmark Kingdom Centre skyscraper in central Riyadh, causing structural damage and injuring at least 13 people. The strike followed prior evacuation warnings issued by the rebel group against Saudi infrastructure. In response, the Saudi-led coalition launched retaliatory airstrikes targeting missile launch platforms and Houthi-held positions in Sanaa, Saada, and Taiz.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
-        "https://t.me/ClashReport/109434"
+        "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+        "https://t.me/osint613/18523"
       ]
     },
     {
       "rank": 2,
-      "title": "Far-Right AfD Candidate Ulrich Siegmund Elected Minister-President in Saxony-Anhalt",
+      "title": "Far-Right AfD Assumes Power in German State of Saxony-Anhalt",
       "region": "Europe",
       "countries": [
         "DEU"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Regional lawmakers in Saxony-Anhalt elected far-right Alternative for Germany (AfD) politician Ulrich Siegmund as minister-president after he secured the necessary absolute majority following an initial ballot shortfall. This marks the first time a far-right political party has formed a state government in Germany since World War II. The historic breakthrough has triggered widespread political fallout, candlelight protests, and urgent discussions among federal parties regarding potential constitutional countermeasures.",
+      "synthesis": "Regional lawmakers in Saxony-Anhalt elected far-right Alternative for Germany (AfD) politician Ulrich Siegmund as minister-president, marking the first time a nationalist far-right party has assumed state government control in Germany since World War II. The historic breakthrough shattered Germany's traditional political cordon sanitaire and triggered sharp political backlash, candlelight protests, and urgent federal debates among centrist parties.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ulrich-siegmund-afd-germany/",
-        "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45qyexw6h2d"
+        "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+        "https://bsky.app/profile/apnews.com/post/3n45tja52h62r"
       ]
     },
     {
       "rank": 3,
-      "title": "Massive Russian Combined Missile and Drone Barrage Strikes Ukrainian Energy and Transport Infrastructure",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Russian forces launched a massive combined strike campaign comprising approximately 90 to 129 aerial assets, including Iskander-M and S-400 ballistic missiles, cruise missiles, and jet-powered Shahed/Geran-5 drones. The attacks targeted critical energy infrastructure, industrial enterprises in Brovary and Zaporizhzhia, and transport overpasses, resulting in widespread power outages and civilian casualties. In response, Ukrainian air defenses and newly deployed AI-enabled interceptor drones successfully downed multiple incoming platforms.",
-      "source_urls": [
-        "https://t.me/militarysummary/33525",
-        "https://bsky.app/profile/noelreports.com/post/3n47qod3oyk24",
-        "https://t.me/DeepStateUA/24161"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "US Officials and Pentagon Warn of Global Troop Withdrawals and Ukraine Aid Freeze Over Budget Standoff",
-      "region": "North America / Europe",
-      "countries": [
-        "USA",
-        "UKR",
-        "DEU"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "President Donald Trump and Defense Secretary Pete Hegseth warned that if Congress fails to pass a federal spending stopgap or budget deal before the December 11 shutdown deadline, the administration will immediately freeze all foreign assistance including military aid to Ukraine. Furthermore, the standoff forces plans to withdraw U.S. troops from Europe and halt intelligence sharing and logistics support. Congressional leaders are scrambling to advance temporary spending bills to avert the shutdown.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
-        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Israeli Opposition Figure Gadi Eisenkot Forms Coalition Government to Challenge Netanyahu",
-      "region": "Middle East",
-      "countries": [
-        "ISR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Israeli opposition leader and former IDF Chief of Staff Gadi Eisenkot announced the formation of an alternative government and secured draft coalition agreements, including arrangements with the ultra-Orthodox United Torah Judaism party. The impending Knesset vote threatens to unseat long-serving Prime Minister Benjamin Netanyahu. In response, Netanyahu and hardline ministers condemned the coalition as a 'government of disaster' and called for mass public protests.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4a2etlb2k2w",
-        "https://www.aljazeera.com/news/2026/12/9/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "US Department of Justice Indicts Executives and Disrupts Illicit Nvidia AI Chip Smuggling Network to China",
+      "title": "US Department of Justice Indicts Executive Over Illicit Nvidia Chip Diversion to China",
       "region": "North America / East Asia",
       "countries": [
         "USA",
@@ -90,73 +40,109 @@
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The U.S. Department of Justice indicted multiple executives linked to cloud firm Megaspeed for orchestrating an illicit procurement scheme to smuggle billions of dollars worth of restricted Nvidia AI semiconductors to China in violation of export controls. The arrests underscore ongoing clandestine networks seeking to bypass U.S. technology bans, coinciding with increased congressional scrutiny on tech executives regarding supply chain vulnerabilities.",
+      "synthesis": "U.S. federal prosecutors indicted a chief executive and charged multiple individuals with conspiring to circumvent export controls and illegally smuggle advanced Nvidia AI semiconductors and server hardware to China. The high-profile case highlights intensifying enforcement actions against clandestine transshipment networks operating through intermediaries in Singapore.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24",
-        "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "U.S. Federal Reserve Hikes Interest Rates by 25 Basis Points",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "The U.S. Federal Reserve voted unanimously to raise benchmark interest rates by 25 basis points in its final meeting of the year, signaling continued monetary tightening into 2027 to combat persistent inflation pressures. The decision directly defied aggressive public pushback and direct communications from White House officials demanding immediate rate reductions.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612100030.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Ukrainian Missile Strike Targets Taganrog Defense Plant",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "A Ukrainian cross-border missile strike struck the Atlant-Aero defense manufacturing facility in Taganrog, Russia, which produces components for Molniya and Orion unmanned aerial vehicles. The strike resulted in at least eight fatalities and dozens of injuries, prompting regional authorities to declare a local state of emergency.",
+      "source_urls": [
+        "https://t.me/AMK_Mapping/41749",
+        "https://bsky.app/profile/reuters.com/post/3n4bdsstti42y"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Coordinated AI Cyberattacks Disrupt Unemployment Systems Across 17 U.S. States",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "At least 17 U.S. state unemployment benefit systems were targeted in a coordinated wave of artificial intelligence-driven cyberattacks over a six-day period. The automated intrusions involved fraudulent claims and altered banking data, forcing at least seven state agencies to temporarily take their online portals offline.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612100086.aspx",
+        "https://t.me/osint613/18600"
       ]
     },
     {
       "rank": 7,
-      "title": "Communal Violence and Separation Unrest Leave Over 60 Dead in Indonesian Papua",
-      "region": "Southeast Asia",
+      "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
+      "region": "North America / Eurasia",
       "countries": [
-        "IDN"
+        "USA",
+        "RUS"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Severe communal violence and separatist unrest following student protests in Wamena, Papua, resulted in at least 64 deaths and displaced more than 11,000 people, marking the region's deadliest riots in over a decade. Indonesian military and security forces initiated large-scale evacuations, moving thousands of civilians out of the riot-hit city as authorities investigate deep-seated communal and political grievances.",
+      "threat_level": "ELEVATED",
+      "synthesis": "FBI Director Kash Patel traveled to Moscow for unannounced high-level security talks, marking the first visit by an active U.S. FBI director to Russia since 2013. Patel met with senior Russian counterparts, including FSB Director Alexander Bortnikov, amid ongoing international diplomatic maneuvers.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+        "https://t.me/militarysummary/33541",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
       ]
     },
     {
       "rank": 8,
-      "title": "Cross-Border Airstrikes Erupt Between Pakistan and Afghanistan Following Reko Diq Mining Attack",
-      "region": "South Asia",
+      "title": "Coordinated Gunmen Massacres Kill At Least 80 in Plateau State, Nigeria",
+      "region": "West Africa",
       "countries": [
-        "PAK",
-        "AFG"
+        "NGA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Following a lethal militant assault on the strategic Reko Diq mining project in Balochistan, Pakistani military forces conducted retaliatory airstrikes inside Afghanistan's Nimroz and Balochistan border regions, reportedly killing over 30 militants and three Afghan soldiers. In response, the Afghan Defense Ministry reported launching counter-strikes on Pakistani intelligence and military assets, causing multiple casualties and escalating regional friction.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Armed assailants launched coordinated raids across multiple villages in Nigeria's Plateau State, killing at least 80 people. The brutal massacre highlights escalating communal violence and deteriorating security conditions across the country's turbulent Middle Belt region.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
-        "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
       ]
     },
     {
       "rank": 9,
-      "title": "Hezbollah Supporters Launch Nationwide Protests and Blockades Over State Explosives Legal Case",
+      "title": "Iranian Government Declares Nationwide Shutdown Amid Fuel Shortages and Flu Outbreak",
       "region": "Middle East",
       "countries": [
-        "LBN"
+        "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Hezbollah organized a general shutdown and nationwide demonstrations, with supporters blocking critical transit arteries including the Beirut airport highway and routes in the Beqaa Valley. The unrest escalated after Lebanese President Joseph Aoun signed a decree transferring an explosives smuggling and storage legal case involving the group to the Supreme Judicial Council. Clashes between protesters and security forces resulted in numerous injuries on both sides.",
+      "synthesis": "Iranian authorities implemented a nationwide public shutdown of government offices and transitioned schools online, driven by acute domestic gas deficits, severe winter energy constraints, and an influenza outbreak. The energy crisis has been heavily exacerbated by ongoing military strikes and international economic sanctions targeting Iranian petroleum infrastructure.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
-        "https://t.me/tg_geoprime/78915",
-        "https://bsky.app/profile/reuters.com/post/3n47l75eaup2m"
+        "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
+        "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
       ]
     },
     {
       "rank": 10,
-      "title": "US Treasury Imposes Sweeping Sanctions Under 'Operation Economic Outcast' Targeting Iran Oil Networks",
-      "region": "Middle East",
+      "title": "Colombian President Gustavo Petro Survives Weaponized Drone Assassination Attempt",
+      "region": "Latin America",
       "countries": [
-        "USA",
-        "IRN"
+        "COL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "U.S. Treasury Secretary Scott Bessent announced a major sanctions package under 'Operation Economic Outcast,' targeting Iranian shipping networks, maritime intermediaries, specific elites, and an international shadow tanker fleet facilitating Iranian oil exports. The measures coincide with severe domestic gas shortages and public shutdowns inside Iran, as Washington moves to completely neutralize Tehran's remaining oil revenues by the end of the month.",
+      "synthesis": "Colombian President Gustavo Petro's helicopter was targeted by a hostile explosive drone attack while visiting the southwest region of the country. Although the strike missed the aircraft, the explosion killed a civilian woman on the ground, prompting President Petro to designate the incident a terrorist assassination attempt and deploy additional military forces.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-        "https://t.me/geopolitics_prime/78893",
-        "https://t.me/osint613/18461"
+        "https://www.cna.com.tw/news/aopl/202612100105.aspx",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/09/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
       ]
     }
   ],
@@ -252,45 +238,54 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261209-085",
-      "created_at": "2026-12-09T06:32:56.493020+00:00",
+      "forecast_id": "FC-20261210-088",
+      "created_at": "2026-12-10T10:25:09.551232+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-10",
+      "evaluation_date": "2026-12-11",
+      "target_region": "Middle East",
+      "target_countries": [
+        "ISR"
+      ],
+      "prediction": "The Israeli Knesset will successfully convene to hold a vote of confidence on Gadi Eisenkot's prospective minority government, officially ending Benjamin Netanyahu's tenure as prime minister.",
+      "rationale": "Given that Eisenkot has finalized coalition agreements with key religious and domestic factions and the Knesset schedule is formally set for Thursday following previous procedural delays, the confidence vote will pass because coalition whipping has secured a narrow working majority.",
+      "metric": "Reuters or AP will confirm the Knesset passing the confidence vote and swearing in Gadi Eisenkot by 2026-12-11.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261210-089",
+      "created_at": "2026-12-10T10:25:09.551232+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-11",
       "target_region": "North America",
-      "prediction": "The United States House of Representatives will pass a temporary stopgap funding extension bill on or before December 11, 2026, successfully averting a federal government shutdown.",
-      "rationale": "Given that House leadership has officially introduced the stopgap funding extension bill to prevent a government shutdown ahead of the December 11 deadline, floor passage is expected because both parties face intense institutional and economic pressure to avoid a funding lapse.",
-      "metric": "Reuters or AP will confirm House passage of the stopgap funding bill by December 11, 2026.",
-      "confidence_score": 0.65,
+      "target_countries": [
+        "USA"
+      ],
+      "prediction": "The United States Senate will pass the stopgap continuing resolution to fund the federal government and avert a government shutdown prior to the December 11 deadline.",
+      "rationale": "Given that the U.S. House has already approved the temporary spending bill and congressional leadership faces intense pressure to prevent a government funding lapse, final Senate passage will occur because bipartisan consensus on a short-term stopgap outweighs remaining policy disputes.",
+      "metric": "Reuters or AP will confirm Senate passage of the stopgap funding bill by 2026-12-11.",
+      "confidence_score": 0.84,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261209-086",
-      "created_at": "2026-12-09T06:32:56.493020+00:00",
+      "forecast_id": "FC-20261210-090",
+      "created_at": "2026-12-10T10:25:09.551232+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-10",
-      "target_region": "Middle East",
-      "prediction": "The Israeli Knesset will hold its scheduled parliamentary vote on the proposed coalition government led by Gadi Eisenkot on December 10, 2026.",
-      "rationale": "Given that political parties in Gadi Eisenkot's bloc have been formally notified of a Knesset vote scheduled for Thursday regarding his proposed government, the vote will occur because institutional parliamentary dockets and coalition maneuvering have reached their decisive procedural stage.",
-      "metric": "A tier-1 news outlet (Reuters, AP, or Al Jazeera) will report the outcome of the Knesset confidence vote on the Eisenkot government on December 10, 2026.",
-      "confidence_score": 0.6,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261209-087",
-      "created_at": "2026-12-09T06:32:56.493020+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-10",
-      "target_region": "Middle East",
-      "prediction": "Saudi Arabian state authorities or official press agencies will release a formal operational security update detailing the repair status and structural assessment of the Kingdom Centre Tower in Riyadh by December 10, 2026.",
-      "rationale": "Given that a Houthi ballistic missile strike severely damaged the landmark Kingdom Centre Tower in Riyadh and prompted immediate holding company repair orders, an official institutional update is expected because high-profile civilian infrastructure attacks in the capital necessitate public reassurance and damage transparency.",
-      "metric": "Reuters, AP, or a verified Saudi state news source will publish an official update on the Kingdom Centre Tower repairs by December 10, 2026.",
-      "confidence_score": 0.6,
+      "evaluation_date": "2026-12-11",
+      "target_region": "East Asia",
+      "target_countries": [
+        "KOR"
+      ],
+      "prediction": "The South Korean parliament will execute a plenary floor vote on the impeachment motion targeting Supreme Court Chief Justice Cho Hee-dae.",
+      "rationale": "Given that South Korea's governing party has formally filed the impeachment motion and scheduled legislative dockets are proceeding amid intense constitutional friction over martial law judicial fallout, the parliamentary vote will occur because ruling party momentum guarantees floor scheduling.",
+      "metric": "Reuters or CNA will confirm the conclusion of the South Korean parliamentary impeachment vote on the Chief Justice by 2026-12-11.",
+      "confidence_score": 0.8,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -298,15 +293,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 41.0,
-    "mean_brier_score": 0.2952,
-    "total_evaluated": 78,
+    "rolling_accuracy_pct": 40.7,
+    "mean_brier_score": 0.2947,
+    "total_evaluated": 81,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 59,
-        "accuracy_pct": 42.4,
-        "mean_brier": 0.2983
+        "evaluated": 62,
+        "accuracy_pct": 41.9,
+        "mean_brier": 0.2975
       },
       "1-week": {
         "evaluated": 17,

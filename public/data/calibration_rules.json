@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09T18:13:17.474056+00:00",
-  "rolling_brier_score": 0.2952,
-  "accuracy_percentage": 41.0,
-  "total_evaluated": 78,
+  "last_updated": "2026-12-10T10:25:09.551232+00:00",
+  "rolling_brier_score": 0.2947,
+  "accuracy_percentage": 40.7,
+  "total_evaluated": 81,
   "rules": [
     {
       "rule_id": "R-001",
@@ -22,7 +22,7 @@
       "rule_id": "R-003",
       "category": "Legislative Scheduling, Statutory, and Regulatory Docket Latency",
       "rule": "Only forecast legislative floor votes, statutory filings, or defense nominee confirmations on 24-48h horizons when a scheduled parliamentary calendar item or official docket date is already confirmed; account for weekend recesses and coalition negotiations.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, and FC-20261207-079.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, FC-20261207-079, and FC-20261209-085/086.",
       "active": true
     },
     {
@@ -59,13 +59,27 @@
       "rule": "Distinguish background theater friction from events likely to generate tier-1 outlet or official public-affairs coverage within the forecast window; base metrics on verifiable developments across tracked wires and OSINT channels rather than single-agency press releases.",
       "learned_from": "FC-20261205-074, FC-20261205-075, FC-20261206-077, and FC-20261206-078.",
       "active": true
+    },
+    {
+      "rule_id": "R-009",
+      "category": "Critical Infrastructure Damage Assessment & Official Reporting Lag",
+      "rule": "Do not forecast official state or municipal release of structural safety certifications, post-strike repair status reports, or technical damage assessments within 24-48 hours of strategic infrastructure impacts; agencies prioritize remediation and security clearances over public transparency.",
+      "learned_from": "FC-20261209-087.",
+      "active": true
+    },
+    {
+      "rule_id": "R-010",
+      "category": "Procedural Delay & Parliamentary Schedule Volatility",
+      "rule": "When evaluating scheduled 24h political or legislative actions (such as confidence votes, confirmations, or floor votes), account for last-minute procedural adjournments and coalition brinkmanship by discounting confidence even when a calendar item is formally set.",
+      "learned_from": "FC-20261209-086.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 59,
-      "accuracy_pct": 42.4,
-      "mean_brier": 0.2983
+      "evaluated": 62,
+      "accuracy_pct": 41.9,
+      "mean_brier": 0.2975
     },
     "1-week": {
       "evaluated": 17,
