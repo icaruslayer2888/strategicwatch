@@ -1,5 +1,158 @@
 [
   {
+    "timestamp": "2026-12-10T17:22:36.611163+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Ukrainian Missile Strike Destroys Production Workshops at Taganrog Drone Plant",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Ukrainian forces executed a precision missile strike on the Atlant-Aero drone manufacturing facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. The attack resulted in 14 reported fatalities, dozens of injuries, and significant disruption to a key supplier of Russian military drones. Regional authorities declared a state of emergency following the high-casualty cross-border strike.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
+          "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24",
+          "https://bsky.app/profile/noelreports.com/post/3n4cis6gbj224"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Houthi Missile Attack Strikes Riyadh's Kingdom Tower, Injuring 13",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the landmark Kingdom Centre skyscraper in Riyadh, Saudi Arabia, following an earlier evacuation warning. The impact caused structural damage and injured at least 13 people, prompting heavy retaliatory airstrikes by the Saudi-led coalition against Houthi-held targets in Sanaa, Taiz, and Saada.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+          "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
+          "https://t.me/osint613/18547"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "South Korean National Assembly Impeaches Chief Justice in Constitutional First",
+        "region": "East Asia",
+        "countries": [
+          "KOR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "In an unprecedented constitutional development, South Korea's parliament voted to impeach Supreme Court Chief Justice Cho Hee-dae amid intense political fallout over martial law cases. The motion passed with 169 votes, immediately suspending him from office pending a final determination by the Constitutional Court.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+          "https://cna.com.tw/news/aopl/202612100245.aspx"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Coordinated AI-Driven Cyberattacks Disrupt State Unemployment Systems Across 17 US States",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "At least 17 U.S. state unemployment benefit systems were targeted in a coordinated wave of artificial intelligence-driven cyberattacks involving fraudulent claims and altered banking data. The scale of the digital assault forced at least seven state agencies to temporarily take their online portals offline to safeguard user data.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/78975",
+          "https://cna.com.tw/news/aopl/202612100086.aspx",
+          "https://t.me/osint613/18600"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Vladimir Putin Outlines War Objectives and Kaliningrad Buildup During Press Conference",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "During a high-profile press conference and public Q&A session, Russian President Vladimir Putin stated that full capture of Donetsk Oblast is expected by spring 2027 and declined to set a timeline for ending the war. Putin also announced plans to establish a new combined arms army of over 40,000 personnel in the Kaliningrad region and warned of potential Russian vessel seizures if Baltic Sea friction persists.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/78973",
+          "https://bsky.app/profile/apnews.com/post/3n4cscau2es2f",
+          "https://t.me/geopolitics_prime/78963"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "FBI Director Kash Patel Conducts Unannounced Moscow Visit for Security Talks",
+        "region": "Eurasia / North America",
+        "countries": [
+          "USA",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The United States confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with FSB Director Alexander Bortnikov. This engagement marks the first official visit to Russia by an active FBI director since 2013, generating significant diplomatic and security scrutiny.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Far-Right AfD Secures Historic State Government Power in Germany",
+        "region": "Europe",
+        "countries": [
+          "DEU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The far-right Alternative for Germany (AfD) party breached traditional political firewalls by assuming state government power in Saxony-Anhalt under Ulrich Siegmund. The breakthrough has triggered sharp political controversy and internal debate across German mainstream parties regarding coalition stability and the rise of right-wing extremism.",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cw5y177rm3rlo",
+          "https://aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Colombia President Survives Drone Assassination Attempt That Kills Civilian",
+        "region": "Latin America",
+        "countries": [
+          "COL"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Colombian President Gustavo Petro's helicopter was targeted in a hostile drone strike carrying explosives while visiting the southwest region. Although the device missed the aircraft, the subsequent explosion killed a nearby civilian bystander. President Petro formally designated the incident a terrorist assassination attempt.",
+        "source_urls": [
+          "https://bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+          "https://aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Iran Declares Nationwide Public Shutdown Amid Fuel Shortages and Flu Surge",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iranian authorities implemented an unexpected nationwide public holiday and office shutdown driven by acute winter fuel deficits, surging influenza infections, and mounting economic strain. The domestic crisis coincides with intensified U.S. sanctions and maritime security friction in the Strait of Hormuz.",
+        "source_urls": [
+          "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
+          "https://bbc.co.uk/news/articles/cm04w2vdw7d0o"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "US Federal Reserve Raises Interest Rates in Final Meeting of the Year",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The U.S. Federal Reserve voted unanimously to raise benchmark interest rates by 25 basis points in its final policy meeting of the year. The decision was enacted despite direct executive pushback and correspondence from White House aides demanding rate cuts, signaling continued monetary tightening to combat persistent inflation.",
+        "source_urls": [
+          "https://aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+          "https://cna.com.tw/news/aopl/202612100030.aspx"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-10T10:25:09.551232+00:00",
     "top_events": [
       {
@@ -3226,113 +3379,6 @@
         "synthesis": "The BJP government secured a comfortable majority in the Lok Sabha to pass a controversial delimitation bill after it previously stalled months prior. The legislative milestone marks a major step forward for the ruling party's domestic restructuring agenda.",
         "source_urls": [
           "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T19:45:56.142756+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-        "region": "Middle East / Arabian Sea",
-        "threat_level": "HIGH",
-        "synthesis": "Spanish Navy frigate ESPS Santa María, operating under European Union Naval Force Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU forces have intercepted a suspected Russian shadow fleet tanker in these waters over suspicions of lacking nationality. The action highlights escalating maritime enforcement efforts against sanctions evasion networks operating oil transport routes.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Nvidia CEO Jensen Huang Testifies Before Congress Amid Smuggling and Intelligence Scrutiny",
-        "region": "North America / United States",
-        "threat_level": "HIGH",
-        "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before congressional lawmakers in Washington regarding a growing technology smuggling and intelligence controversy. The hearings follow recent disclosures regarding alleged security and intelligence entanglements involving corporate figures and foreign networks. Lawmakers are intensifying scrutiny over technology export controls and supply chain security as the U.S. weighs sweeping restrictions on Chinese infrastructure.",
-        "source_urls": [
-          "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-          "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Former Philippine President Rodrigo Duterte Pleads Not Guilty at ICC Opening Trial",
-        "region": "Southeast Asia / Philippines",
-        "threat_level": "ELEVATED",
-        "synthesis": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial officially opened before the International Criminal Court. Prosecutors argue Duterte bears criminal responsibility for thousands of killings carried out during his administration's flagship anti-drug campaign. While facing international prosecution, Duterte continues to maintain a significant and resilient base of political popularity at home.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/",
-          "https://thediplomat.com/2026/12/former-philippine-president-duterte-pleads-not-guilty-as-icc-trial-opens/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Australia and Solomon Islands Sign New Security Treaty as Beijing Pact Lapses",
-        "region": "Oceania / Solomon Islands",
-        "threat_level": "MODERATE",
-        "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the country's 2022 security pact with China will lapse, paving the way for a new security treaty with Australia. The agreement solidifies Australia's return as Honiara's primary security partner. This diplomatic shift represents a significant recalibration of geopolitical alignment in the South Pacific.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Baghdad Hosts National Dialogue Meeting Amid Tensions with Kurdistan Region",
-        "region": "Middle East / Iraq",
-        "threat_level": "HIGH",
-        "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue meeting to address mounting disputes over federal control of border crossings and oil smuggling in the Kurdistan Region. The high-level talks occurred against a backdrop of renewed cooperation between Iraq's main Kurdish factions and active diplomatic engagement by U.S. envoys. Prime Minister Ali al-Zaidi's administration is pushing to consolidate federal authority amid complex regional pressures.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "U.S. Forces Conduct First Caribbean Strike on Alleged Drug Boat in Over a Month",
-        "region": "Caribbean / Latin America",
-        "threat_level": "ELEVATED",
-        "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere struck an alleged drug boat in the Caribbean, resulting in six fatalities. The engagement broke a month-long operational pause in kinetic counter-narcotics strikes. The total death toll from U.S. strikes has reached at least 244 since the administration's campaign announcement.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Israeli Defense Giants Announce Industrial Partnerships with Morocco's Al Nasr Industries",
-        "region": "Middle East / North Africa",
-        "threat_level": "MODERATE",
-        "synthesis": "Major Israeli defense manufacturers announced formal industrial partnerships and cooperative agreements with Morocco's Al Nasr Industries. The joint ventures expand defense-industrial collaboration between the two nations following the normalization of bilateral ties. The agreements focus on advanced defense technology production and regional security manufacturing capabilities.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Turkey's Aselsan and Chilean Shipbuilder Unveil First Jointly Developed USV",
-        "region": "South America / Turkey",
-        "threat_level": "MODERATE",
-        "synthesis": "Turkish defense firm Aselsan and a Chilean shipbuilder officially unveiled the first jointly developed unmanned surface vessel (USV) at a regional naval exhibition. The collaborative platform demonstrates growing cross-hemispheric defense technology transfers and maritime autonomous systems development. The vessel is designed to enhance littoral surveillance and modular naval warfare capabilities.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Indian Parliament Clears Controversial Delimitation Bill",
-        "region": "South Asia / India",
-        "threat_level": "MODERATE",
-        "synthesis": "The BJP government secured parliamentary approval for its controversial delimitation bill, passing the major legislative hurdle with a comfortable majority in the Lok Sabha. The legislation, which stalled months prior, alters electoral constituencies and shifts political weight across federal administrative zones. The bill's passage has sparked intense debate over federalism and regional political representation.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "USCIS Carrier John F. Kennedy Hooks Nuclear Reactors into Naval Station Norfolk Grid",
-        "region": "North America / United States",
-        "threat_level": "LOW",
-        "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. Two months into its pierside residency, the carrier began supplying shore power to the naval base, relieving local utility provider Dominion Energy. The milestone highlights auxiliary nuclear utility integration for capital warships during extended maintenance and pier periods.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
         ]
       }
     ]
