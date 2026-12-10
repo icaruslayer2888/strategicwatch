@@ -1025,12 +1025,32 @@ def update_history(history: list, feed: dict) -> list:
 # Main
 # ===========================================================================
 
+def should_synthesize_auto(feed: dict, slot: int, explicit_slot: bool) -> tuple[bool, str]:
+    """
+    Determine whether an --mode auto TDMA run should synthesize & publish.
+    Uses elapsed time since feed['last_updated'] so GitHub Actions cron jitter
+    (skipping an exact 00/06/12/18 UTC hour) never stalls updates past ~6 hours.
+    """
+    if explicit_slot:
+        return (slot == 0), f"explicit --slot {slot}"
+    last_dt = parse_iso_dt((feed or {}).get("last_updated") or "")
+    if last_dt is None:
+        return True, "no previous synthesis timestamp"
+    elapsed = NOW - last_dt
+    hours = elapsed.total_seconds() / 3600.0
+    if elapsed >= timedelta(hours=5, minutes=45):
+        return True, f"{hours:.1f}h elapsed since last synthesis"
+    if slot == 0 and elapsed >= timedelta(hours=4):
+        return True, f"slot 0 boundary ({hours:.1f}h elapsed)"
+    return False, f"slice only ({hours:.1f}h elapsed since last synthesis)"
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true",
                         help="Ingestion only; skip all AI calls")
     parser.add_argument("--mode", choices=["auto", "slice", "full"], default="full",
-                        help="auto = TDMA hourly slot / 6h synthesize; slice = ingest+distill only; full = all sources + synthesize")
+                        help="auto = TDMA hourly slot / >=6h synthesize; slice = ingest+distill only; full = all sources + synthesize")
     parser.add_argument("--slot", type=int, default=None,
                         help=f"Override TDMA slot index (0..{TOTAL_SLOTS - 1})")
     parser.add_argument("--buffer", type=Path, default=DEFAULT_BUFFER,
@@ -1041,16 +1061,28 @@ def main():
     groq_key   = os.environ.get("GROQ_API_KEY",   "").strip()
     dry_run    = args.dry_run or (not gemini_key and not groq_key)
 
+    sources     = load_json(SOURCES_PATH, [])
+    forecasts   = load_json(FORECASTS_PATH, [])
+    history     = load_json(HISTORY_PATH, [])
+    current_feed = load_json(FEED_PATH, {})
+    calibration = load_json(CALIBRATION_PATH, {
+        "rules": [], "rolling_brier_score": 0.25,
+        "accuracy_percentage": 75.0, "total_evaluated": 0
+    })
+    calibration["rules"] = _normalize_rules(calibration.get("rules", []))
+
     slot = args.slot if args.slot is not None else (NOW.hour % TOTAL_SLOTS)
+    reason = ""
     if args.mode == "auto":
-        effective_action = "synthesize" if slot == 0 else "slice"
+        do_synth, reason = should_synthesize_auto(current_feed, slot, args.slot is not None)
+        effective_action = "synthesize" if do_synth else "slice"
     elif args.mode == "slice":
         effective_action = "slice"
     else:
         effective_action = "full"
 
     print("═" * 60)
-    print(f"  ⏱  Mode: {args.mode} → {effective_action.upper()} (TDMA slot {slot}/{TOTAL_SLOTS - 1})")
+    print(f"  ⏱  Mode: {args.mode} → {effective_action.upper()} (TDMA slot {slot}/{TOTAL_SLOTS - 1}{', ' + reason if reason else ''})")
     if dry_run:
         print("  ⚠  DRY RUN — no AI keys set; ingestion only")
     else:
@@ -1071,15 +1103,6 @@ def main():
             )
         except ImportError:
             print("  ✗ google-genai not installed — falling back to Groq only")
-
-    sources     = load_json(SOURCES_PATH, [])
-    forecasts   = load_json(FORECASTS_PATH, [])
-    history     = load_json(HISTORY_PATH, [])
-    calibration = load_json(CALIBRATION_PATH, {
-        "rules": [], "rolling_brier_score": 0.25,
-        "accuracy_percentage": 75.0, "total_evaluated": 0
-    })
-    calibration["rules"] = _normalize_rules(calibration.get("rules", []))
 
     buffer = seed_archive_from_history(load_buffer(args.buffer), history)
 
