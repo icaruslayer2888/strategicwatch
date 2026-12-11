@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-11T15:26:31.667104+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former military chief Gadi Eisenkot has officially assumed office as Israel's 15th prime minister following a 58-50 Knesset confidence vote that unseated longtime leader Benjamin Netanyahu. The political transition marks the end of Netanyahu's continuous wartime governance and introduces a new cabinet with Avigdor Liberman as Defense Minister. In response to the shift, U.S. President Donald Trump congratulated Eisenkot and extended an invitation to the White House.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "https://t.me/BellumActaNews/179158",
+          "https://www.cna.com.tw/news/aopl/202612110048.aspx"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Russian Missile and Drone Strikes Hit Critical Infrastructure Across Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russia launched a massive combined aerial assault involving hundreds of drones, ballistic missiles, and cruise missiles targeting critical energy infrastructure, bridges, and administrative centers across Ukraine. Strikes caused widespread power outages in Kyiv, Dnipro, and Zaporizhzhia, while President Putin asserted in year-end remarks that Russian forces are steadily advancing toward full control of the Donbas region.",
+        "source_urls": [
+          "https://t.me/militarysummary/33609",
+          "https://bsky.app/profile/noelreports.com/post/3n4f64odzns2h",
+          "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Ukrainian Strike Heavily Damages Russian Drone Plant in Taganrog",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian precision missile strikes severely damaged the Atlant-Aero drone manufacturing facility and semiconductor components plant in Taganrog, Russia, destroying multiple production workshops. Regional Russian authorities confirmed at least 14 fatalities and dozens of injuries resulting from the cross-border attack.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4fbh6s3ts2h",
+          "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4dq3ghek32b"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Houthi Forces Launch Attacks on Saudi Arabia and Threaten Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemen's Houthi movement and aligned regional forces executed projectile attacks targeting Saudi infrastructure, including a strike that hit the Kingdom Tower in Riyadh and warnings against commercial shipping in Jeddah and the Strait of Hormuz. Concurrently, Iran declared a 24-month ban barring vessels calling at Israeli ports from transiting the Strait of Hormuz.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79021",
+          "https://t.me/geopolitics_prime/78981",
+          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US Federal Reserve Raises Benchmark Interest Rate by 25 Basis Points",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The U.S. Federal Reserve unanimously raised benchmark interest rates by a quarter point during its final meeting of the year, pointing to persistent inflation pressures and projecting two additional rate hikes for 2027. The move defied sharp public criticism from President Trump, who accused the central bank of hindering economic growth.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612100012.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d",
+          "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "South Korean Parliament Impeaches Supreme Court Chief Justice",
+        "region": "East Asia",
+        "countries": [
+          "KOR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "In an unprecedented constitutional move, South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of judicial misconduct and political interference regarding martial law cases. The action immediately suspends his duties pending a final determination by the Constitutional Court.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+          "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "US Air Force Restricts Software Platform Following Chinese Code Discovery",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Air Force restricted access to its flagship software delivery environment, Platform One, after security audits discovered embedded Chinese-origin code within vetted packages. The discovery prompted heightened supply-chain security investigations across military software infrastructure.",
+        "source_urls": [
+          "https://t.me/osint613/18676",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dgyowenb2x",
+          "https://www.cna.com.tw/news/aopl/202612110076.aspx"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
+        "region": "Eurasia",
+        "countries": [
+          "USA",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. officials confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with FSB Director Alexander Bortnikov, marking the first active visit by an FBI director to Russia since 2013 amid high-level bilateral diplomatic and security discussions.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Japan Announces 5-Year Defense Roadmap Targeting 3% of GDP by 2032",
+        "region": "East Asia",
+        "countries": [
+          "JPN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Japanese Prime Minister Sanae Takaichi unveiled a comprehensive five-year defense roadmap aimed at escalating national security expenditures to 3% of GDP by March 2032. The plan underscores Tokyo's ongoing military buildup and strategic posture adjustments in response to regional security threats.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612110283.aspx"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "EU Lawmakers Reach Provisional Agreement on 'Military Schengen' Zone",
+        "region": "Europe",
+        "countries": [
+          "DEU",
+          "FRA",
+          "POL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a 'Military Schengen' zone, obligating participating nations to approve cross-border military transport permits within five calendar days to expedite continental defense readiness against external threats.",
+        "source_urls": [
+          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T07:32:51.608090+00:00",
     "top_events": [
       {
@@ -3386,112 +3546,6 @@
         "synthesis": "Chief of Naval Operations Adm. Daryl Caudle released C-Note #15 to the fleet, outlining the new 'Navy Deterrence Concept'. The directive serves as the 15th installment in a series of guidance messages intended to direct service strategy amid great power competition.",
         "source_urls": [
           "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-03T13:52:30.111111+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-        "region": "Middle East / Arabian Sea",
-        "threat_level": "HIGH",
-        "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EU Naval Force Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea on suspicions of lacking nationality. This marks the first time EU forces have intercepted a suspected Russian shadow fleet tanker in the region. The boarding underscores escalating multilateral enforcement efforts against vessels suspected of evading maritime sanctions.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
-        "region": "Middle East / Syria",
-        "threat_level": "HIGH",
-        "synthesis": "President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The decision coincides with ongoing diplomatic and political shifts in Damascus, including efforts to integrate Kurdish political figures into national institutions, strengthen bilateral ties with Jordan, and secure international backing for Syria's position on regional territorial disputes.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "USSOUTHCOM Strike in the Caribbean Kills Six on Alleged Drug Boat",
-        "region": "Latin America / Caribbean",
-        "threat_level": "MODERATE",
-        "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere conducted a strike on an alleged drug boat in the Caribbean, resulting in six fatalities. The action breaks a month-long lull in strike activity and brings total reported deaths from U.S. counternarcotics strikes to at least 244 since the initiative was announced.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Solomon Islands Signs New Security Treaty with Australia, Ending 2022 China Pact",
-        "region": "Oceania / Solomon Islands",
-        "threat_level": "MODERATE",
-        "synthesis": "Solomon Islands Prime Minister Matthew Wale announced that the country will allow its 2022 security pact with China to lapse, establishing a new security treaty with Australia. The agreement reinstates Australia as the primary security partner for Honiara, marking a significant geopolitical realignment in the South Pacific.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Jensen Huang Testifies Before Congress Amid Geopolitical and Tech Scrutiny",
-        "region": "North America / United States",
-        "threat_level": "ELEVATED",
-        "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before U.S. lawmakers for hours regarding export controls, supply chain security, and intelligence controversies. The high-profile congressional grilling occurred concurrently with industry conferences in Washington, highlighting deepening tensions between American tech leadership and federal regulatory oversight.",
-        "source_urls": [
-          "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-          "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
-        "region": "North America / Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Senate Democrats formally proposed attaching legislative restrictions on Iran War funding to the upcoming Continuing Resolution. The push reflects mounting partisan friction in Washington over ongoing military commitments and executive war powers in the Middle East.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "NSA Urges Immediate Transition to Post-Quantum Encryption for National Security Systems",
-        "region": "North America / United States",
-        "threat_level": "HIGH",
-        "synthesis": "The National Security Agency issued urgent guidance directing federal agencies and defense contractors responsible for National Security Systems to immediately accelerate their transition to post-quantum cryptography. The directive highlights growing apprehension regarding near-term decryption threats posed by advancing quantum computing capabilities.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Israeli Defense Firms Announce Strategic Industrial Partnerships with Morocco",
-        "region": "Middle East / North Africa",
-        "threat_level": "MODERATE",
-        "synthesis": "Major Israeli defense manufacturers announced formal industrial partnerships with Morocco's Al Nasr Industries. The agreements expand defense-industrial cooperation between Jerusalem and Rabat, reinforcing bilateral strategic ties established under regional normalization frameworks.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Baghdad Convenes National Dialogue Amid Federal-Kurdistan Border and Oil Disputes",
-        "region": "Middle East / Iraq",
-        "threat_level": "ELEVATED",
-        "synthesis": "Iraqi political leaders convened in Baghdad for a national dialogue session aimed at defusing friction between federal authorities and the Kurdistan Regional Government. The talks address disputes over Prime Minister Ali al-Zaidi's efforts to exert federal control over border crossings and curtail illicit oil smuggling.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
-        "region": "North America / United States",
-        "threat_level": "LOW",
-        "synthesis": "The aircraft carrier future USS John F. Kennedy (CVN-79) successfully integrated its four atomic-powered steam turbines with the shore electrical grid at Naval Station Norfolk. The carrier temporarily assumed power-provision duties for the naval base, marking a milestone in operational nuclear propulsion testing while pierside.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
         ]
       }
     ]

@@ -1,119 +1,148 @@
 {
-  "last_updated": "2026-12-11T07:32:51.608090+00:00",
+  "last_updated": "2026-12-11T15:26:31.667104+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Gadi Eisenkot Unseats Benjamin Netanyahu as Israeli Prime Minister",
+      "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Former military chief Gadi Eisenkot secured a 58-50 majority in the Knesset to become Israel's 15th prime minister, officially ending Benjamin Netanyahu's long tenure. Eisenkot assembled a broad coalition and held his government's first cabinet meeting, pledging governance for all citizens and closer strategic alignment with Washington. Netanyahu transitioned to opposition leader, condemning the political shift, while key ministers such as Ben-Gvir announced plans for street mobilization.",
+      "synthesis": "Former military chief Gadi Eisenkot has officially assumed office as Israel's 15th prime minister following a 58-50 Knesset confidence vote that unseated longtime leader Benjamin Netanyahu. The political transition marks the end of Netanyahu's continuous wartime governance and introduces a new cabinet with Avigdor Liberman as Defense Minister. In response to the shift, U.S. President Donald Trump congratulated Eisenkot and extended an invitation to the White House.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612110048.aspx",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/10/israels-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+        "https://t.me/BellumActaNews/179158",
+        "https://www.cna.com.tw/news/aopl/202612110048.aspx"
       ]
     },
     {
       "rank": 2,
-      "title": "Massive Combined Russian Missile and Drone Strikes Hit Ukrainian Energy Infrastructure",
+      "title": "Massive Russian Missile and Drone Strikes Hit Critical Infrastructure Across Ukraine",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a large-scale combined missile and drone strike utilizing roughly 29-31 missiles—including Iskander-M, Kh-32, and Zircon hypersonic variants—alongside dozens of loitering munitions. The strikes targeted critical power substations and heating plants in Kyiv, Kharkiv, Dnipro, and Zaporizhzhia, causing widespread fires and localized power outages.",
+      "synthesis": "Russia launched a massive combined aerial assault involving hundreds of drones, ballistic missiles, and cruise missiles targeting critical energy infrastructure, bridges, and administrative centers across Ukraine. Strikes caused widespread power outages in Kyiv, Dnipro, and Zaporizhzhia, while President Putin asserted in year-end remarks that Russian forces are steadily advancing toward full control of the Donbas region.",
       "source_urls": [
-        "https://t.me/militarysummary/33591",
-        "https://t.me/AMK_Mapping/41782",
-        "https://t.me/war_monitor/48291"
+        "https://t.me/militarysummary/33609",
+        "https://bsky.app/profile/noelreports.com/post/3n4f64odzns2h",
+        "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "IRGC Navy Captures Intact US REMUS 600 Submersible Drone",
-      "region": "Middle East",
+      "title": "Ukrainian Strike Heavily Damages Russian Drone Plant in Taganrog",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "USA"
+        "UKR",
+        "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The Iranian Revolutionary Guard Corps Navy successfully captured an intact American REMUS 600 autonomous underwater vehicle (UUV) in the Strait of Hormuz. Iranian military officials claimed the captured asset contained sensitive operational navigational and communications data, marking the third such seizure during ongoing regional maritime confrontations.",
+      "synthesis": "Ukrainian precision missile strikes severely damaged the Atlant-Aero drone manufacturing facility and semiconductor components plant in Taganrog, Russia, destroying multiple production workshops. Regional Russian authorities confirmed at least 14 fatalities and dozens of injuries resulting from the cross-border attack.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/41796",
-        "https://t.me/geopolitics_prime/78991",
-        "https://t.me/ClashReport/109865"
+        "https://bsky.app/profile/noelreports.com/post/3n4fbh6s3ts2h",
+        "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/reuters.com/post/3n4dq3ghek32b"
       ]
     },
     {
       "rank": 4,
-      "title": "US House Votes Again to End War on Iran and Restrict Military Actions",
-      "region": "North America / Middle East",
+      "title": "Houthi Forces Launch Attacks on Saudi Arabia and Threaten Strait of Hormuz",
+      "region": "Middle East",
       "countries": [
-        "USA",
+        "YEM",
+        "SAU",
         "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The U.S. House of Representatives passed a bipartisan resolution ordering President Trump to halt military actions against Iran and cut conflict funding, delivering a political rebuke following regional escalations. Concurrently, the House rejected a $1.15 trillion defense authorization bill as lawmakers clashed over war powers and executive oversight.",
+      "synthesis": "Yemen's Houthi movement and aligned regional forces executed projectile attacks targeting Saudi infrastructure, including a strike that hit the Kingdom Tower in Riyadh and warnings against commercial shipping in Jeddah and the Strait of Hormuz. Concurrently, Iran declared a 24-month ban barring vessels calling at Israeli ports from transiting the Strait of Hormuz.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612110029.aspx",
-        "https://www.cna.com.tw/news/aopl/202612110018.aspx"
+        "https://t.me/geopolitics_prime/79021",
+        "https://t.me/geopolitics_prime/78981",
+        "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
       ]
     },
     {
       "rank": 5,
-      "title": "Iran Closes Schools and Universities Across 25 Provinces Due to Energy Deficits",
-      "region": "Middle East",
+      "title": "US Federal Reserve Raises Benchmark Interest Rate by 25 Basis Points",
+      "region": "North America",
       "countries": [
-        "IRN"
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Iranian authorities ordered the closure of in-person classes at schools and universities across at least 25 of 31 provinces to conserve power amid severe grid deficiencies. The widespread energy crisis has been sharply exacerbated by wartime infrastructure damage and an effective U.S. naval blockade restricting hydrocarbon movements.",
+      "threat_level": "MODERATE",
+      "synthesis": "The U.S. Federal Reserve unanimously raised benchmark interest rates by a quarter point during its final meeting of the year, pointing to persistent inflation pressures and projecting two additional rate hikes for 2027. The move defied sharp public criticism from President Trump, who accused the central bank of hindering economic growth.",
       "source_urls": [
-        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25",
-        "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-iran-closes-some-schools-to-save-energy-as-shortages-hit",
-        "https://www.cna.com.tw/news/aopl/202612110009.aspx"
+        "https://www.cna.com.tw/news/aopl/202612100012.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d",
+        "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
       ]
     },
     {
       "rank": 6,
-      "title": "Houthi Strike Hits Riyadh Skyscraper and Triggers Saudi Retaliation",
-      "region": "Middle East",
+      "title": "South Korean Parliament Impeaches Supreme Court Chief Justice",
+      "region": "East Asia",
       "countries": [
-        "SAU",
-        "YEM"
+        "KOR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Yemeni Houthi forces launched a projectile strike that penetrated air defenses and hit the 99-story Kingdom Tower in Riyadh, injuring at least 13 people and prompting Saudi Crown Prince Mohammed bin Salman to skip the upcoming G20 summit. In response, Saudi-led coalition and Yemeni government forces escalated retaliatory airstrikes against Houthi positions in Sanaa, Taiz, and Saada.",
+      "synthesis": "In an unprecedented constitutional move, South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of judicial misconduct and political interference regarding martial law cases. The action immediately suspends his duties pending a final determination by the Constitutional Court.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4dzlfhdsn2q",
-        "https://t.me/geopolitics_prime/78981",
-        "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+        "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+        "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
       ]
     },
     {
       "rank": 7,
-      "title": "FBI Director Kash Patel Confirms Unannounced Moscow Visit to Meet FSB Chief",
-      "region": "North America / Russia",
+      "title": "US Air Force Restricts Software Platform Following Chinese Code Discovery",
+      "region": "North America",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. Air Force restricted access to its flagship software delivery environment, Platform One, after security audits discovered embedded Chinese-origin code within vetted packages. The discovery prompted heightened supply-chain security investigations across military software infrastructure.",
+      "source_urls": [
+        "https://t.me/osint613/18676",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dgyowenb2x",
+        "https://www.cna.com.tw/news/aopl/202612110076.aspx"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
+      "region": "Eurasia",
       "countries": [
         "USA",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "U.S. and Russian officials confirmed that FBI Director Kash Patel conducted an unannounced diplomatic and security visit to Moscow to meet with FSB Director Alexander Bortnikov. The high-level engagement marks the first visit to Moscow by an active FBI director since 2013 amid sensitive bilateral talks.",
+      "synthesis": "U.S. officials confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with FSB Director Alexander Bortnikov, marking the first active visit by an FBI director to Russia since 2013 amid high-level bilateral diplomatic and security discussions.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-        "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
+        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
       ]
     },
     {
-      "rank": 8,
-      "title": "EU Lawmakers Reach Agreement on 'Military Schengen' Zone",
+      "rank": 9,
+      "title": "Japan Announces 5-Year Defense Roadmap Targeting 3% of GDP by 2032",
+      "region": "East Asia",
+      "countries": [
+        "JPN"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "Japanese Prime Minister Sanae Takaichi unveiled a comprehensive five-year defense roadmap aimed at escalating national security expenditures to 3% of GDP by March 2032. The plan underscores Tokyo's ongoing military buildup and strategic posture adjustments in response to regional security threats.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612110283.aspx"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "EU Lawmakers Reach Provisional Agreement on 'Military Schengen' Zone",
       "region": "Europe",
       "countries": [
         "DEU",
@@ -121,42 +150,10 @@
         "POL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a 'Military Schengen' zone designed to streamline cross-border military transport permissions. The initiative requires member states to authorize movements of defense equipment within five calendar days to enhance continental deterrence and rapid response readiness.",
+      "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a 'Military Schengen' zone, obligating participating nations to approve cross-border military transport permits within five calendar days to expedite continental defense readiness against external threats.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnxtmfn22y",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Ukrainian Missile Strike Heavily Damages Taganrog Drone Manufacturing Plant",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian precision cruise missiles struck the Atlant-Aero drone manufacturing and defense facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. Regional authorities reported at least 14 fatalities and dozens of injuries, marking one of the deadliest cross-border strikes inside Russian territory.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-        "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-        "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice",
-      "region": "East Asia",
-      "countries": [
-        "KOR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law rulings. The historic constitutional measure immediately suspends the Chief Justice pending a final removal determination by the Constitutional Court.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
-        "https://www.cna.com.tw/news/aopl/202612100245.aspx"
       ]
     }
   ],
