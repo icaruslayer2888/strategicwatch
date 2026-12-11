@@ -1,5 +1,168 @@
 [
   {
+    "timestamp": "2026-12-11T07:32:51.608090+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Gadi Eisenkot Unseats Benjamin Netanyahu as Israeli Prime Minister",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former military chief Gadi Eisenkot secured a 58-50 majority in the Knesset to become Israel's 15th prime minister, officially ending Benjamin Netanyahu's long tenure. Eisenkot assembled a broad coalition and held his government's first cabinet meeting, pledging governance for all citizens and closer strategic alignment with Washington. Netanyahu transitioned to opposition leader, condemning the political shift, while key ministers such as Ben-Gvir announced plans for street mobilization.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612110048.aspx",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/10/israels-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Combined Russian Missile and Drone Strikes Hit Ukrainian Energy Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a large-scale combined missile and drone strike utilizing roughly 29-31 missiles—including Iskander-M, Kh-32, and Zircon hypersonic variants—alongside dozens of loitering munitions. The strikes targeted critical power substations and heating plants in Kyiv, Kharkiv, Dnipro, and Zaporizhzhia, causing widespread fires and localized power outages.",
+        "source_urls": [
+          "https://t.me/militarysummary/33591",
+          "https://t.me/AMK_Mapping/41782",
+          "https://t.me/war_monitor/48291"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "IRGC Navy Captures Intact US REMUS 600 Submersible Drone",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Iranian Revolutionary Guard Corps Navy successfully captured an intact American REMUS 600 autonomous underwater vehicle (UUV) in the Strait of Hormuz. Iranian military officials claimed the captured asset contained sensitive operational navigational and communications data, marking the third such seizure during ongoing regional maritime confrontations.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/41796",
+          "https://t.me/geopolitics_prime/78991",
+          "https://t.me/ClashReport/109865"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US House Votes Again to End War on Iran and Restrict Military Actions",
+        "region": "North America / Middle East",
+        "countries": [
+          "USA",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. House of Representatives passed a bipartisan resolution ordering President Trump to halt military actions against Iran and cut conflict funding, delivering a political rebuke following regional escalations. Concurrently, the House rejected a $1.15 trillion defense authorization bill as lawmakers clashed over war powers and executive oversight.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612110029.aspx",
+          "https://www.cna.com.tw/news/aopl/202612110018.aspx"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Iran Closes Schools and Universities Across 25 Provinces Due to Energy Deficits",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iranian authorities ordered the closure of in-person classes at schools and universities across at least 25 of 31 provinces to conserve power amid severe grid deficiencies. The widespread energy crisis has been sharply exacerbated by wartime infrastructure damage and an effective U.S. naval blockade restricting hydrocarbon movements.",
+        "source_urls": [
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25",
+          "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-iran-closes-some-schools-to-save-energy-as-shortages-hit",
+          "https://www.cna.com.tw/news/aopl/202612110009.aspx"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Houthi Strike Hits Riyadh Skyscraper and Triggers Saudi Retaliation",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemeni Houthi forces launched a projectile strike that penetrated air defenses and hit the 99-story Kingdom Tower in Riyadh, injuring at least 13 people and prompting Saudi Crown Prince Mohammed bin Salman to skip the upcoming G20 summit. In response, Saudi-led coalition and Yemeni government forces escalated retaliatory airstrikes against Houthi positions in Sanaa, Taiz, and Saada.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4dzlfhdsn2q",
+          "https://t.me/geopolitics_prime/78981",
+          "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "FBI Director Kash Patel Confirms Unannounced Moscow Visit to Meet FSB Chief",
+        "region": "North America / Russia",
+        "countries": [
+          "USA",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. and Russian officials confirmed that FBI Director Kash Patel conducted an unannounced diplomatic and security visit to Moscow to meet with FSB Director Alexander Bortnikov. The high-level engagement marks the first visit to Moscow by an active FBI director since 2013 amid sensitive bilateral talks.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+          "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "EU Lawmakers Reach Agreement on 'Military Schengen' Zone",
+        "region": "Europe",
+        "countries": [
+          "DEU",
+          "FRA",
+          "POL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a 'Military Schengen' zone designed to streamline cross-border military transport permissions. The initiative requires member states to authorize movements of defense equipment within five calendar days to enhance continental deterrence and rapid response readiness.",
+        "source_urls": [
+          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnxtmfn22y",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Ukrainian Missile Strike Heavily Damages Taganrog Drone Manufacturing Plant",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Ukrainian precision cruise missiles struck the Atlant-Aero drone manufacturing and defense facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. Regional authorities reported at least 14 fatalities and dozens of injuries, marking one of the deadliest cross-border strikes inside Russian territory.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
+          "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice",
+        "region": "East Asia",
+        "countries": [
+          "KOR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law rulings. The historic constitutional measure immediately suspends the Chief Justice pending a final removal determination by the Constitutional Court.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+          "https://www.cna.com.tw/news/aopl/202612100245.aspx"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T01:11:13.459087+00:00",
     "top_events": [
       {
@@ -3329,111 +3492,6 @@
         "synthesis": "The aircraft carrier future USS John F. Kennedy (CVN-79) successfully integrated its four atomic-powered steam turbines with the shore electrical grid at Naval Station Norfolk. The carrier temporarily assumed power-provision duties for the naval base, marking a milestone in operational nuclear propulsion testing while pierside.",
         "source_urls": [
           "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-03T08:08:24.803538+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-        "region": "Middle East / Indian Ocean",
-        "threat_level": "HIGH",
-        "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EUNAVFOR Atalanta, intercepted and conducted a flag verification boarding of the Mozambique-flagged shadow fleet tanker MT Soufia 1 in the Arabian Sea on December 2. This marks the first time EU forces have targeted a suspected Russian shadow fleet vessel in the region over lack of nationality suspicions. The action underscores escalating maritime enforcement against sanction-evading oil transport networks linked to Russian operations.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "President Trump Signs Determination Declaring Syria Eligible for U.S. Military Assistance",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "U.S. President Donald Trump issued a presidential determination on December 2 declaring Syria eligible for U.S. military assistance. The major policy shift coincides with ongoing political and diplomatic restructuring in Damascus, including efforts to integrate Kurdish political factions into national governance structures and strengthen bilateral security ties with Jordan. This move signals a profound potential realignment in Washington's approach to post-conflict stabilization in the Levant.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "NSA Urges Immediate Migration to Post-Quantum Cryptography for National Security Systems",
-        "region": "North America",
-        "threat_level": "CRITICAL",
-        "synthesis": "The U.S. National Security Agency issued urgent guidance on December 2 calling for an immediate operational shift toward post-quantum encryption standards across all National Security Systems. The directive reflects mounting urgency within the defense intelligence community regarding the impending cryptographic vulnerabilities posed by adversarial quantum computing capabilities. Agencies and defense contractors face compressed timelines to overhaul legacy asymmetric key exchange protocols.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Solomon Islands and Australia Sign New Security Pact, Displacing Chinese Agreement",
-        "region": "Oceania",
-        "threat_level": "MODERATE",
-        "synthesis": "Solomon Islands Prime Minister Matthew Wale announced that the nation will let its controversial 2022 security pact with China lapse, formalizing a new bilateral security treaty with Australia. The diplomatic pivot restores Canberra as the primary security partner for Honiara, marking a significant strategic setback for Beijing's security footprint in the South Pacific. The realignment follows sustained diplomatic engagement by regional allies to curb Chinese naval expansion.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "U.S. Southern Command Resumes Lethal Kinetic Strikes Against Caribbean Narcotics Vessels",
-        "region": "Latin America / Caribbean",
-        "threat_level": "ELEVATED",
-        "synthesis": "Joint Task Force Western Hemisphere executed a kinetic strike against an alleged drug smuggling go-fast vessel in the Caribbean on December 1, resulting in six fatalities. The operation breaks a month-long operational pause in maritime interdiction strikes and brings cumulative deaths from the campaign to at least 244. The strike highlights sustained U.S. militarized counter-narcotics posture across Western Hemisphere approaches.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The Senate Armed Services Committee voted on December 2 to advance the nominations of Acting Navy Secretary Hung Cao, Undersecretary nominee Bill Toti, and Assistant Secretary nominee Richard Breckenridge to the full Senate. The clearance overcomes a key legislative hurdle for the Department of the Navy's senior civilian command structure. A full floor vote is expected to solidify permanent leadership amid ongoing naval modernization demands.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid of Naval Station Norfolk on December 1. Moored pier-side, the carrier's reactors assumed local shore power duties previously supplied by Dominion Energy. This milestone demonstrates the operational utility of nuclear-powered vessels in providing emergency base infrastructure support.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Israeli Defense Firms Forge Industrial Partnership with Morocco’s Al Nasr Industries",
-        "region": "Middle East / North Africa",
-        "threat_level": "ELEVATED",
-        "synthesis": "Major Israeli defense contractors announced formal industrial partnerships with Morocco’s Al Nasr Industries on December 2. The joint ventures expand defense-industrial collaboration between Rabat and Tel Aviv, focusing on advanced military manufacturing and technology transfer. The agreements reinforce Morocco's strategic modernization path amidst broader regional security alignments.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Senate Democrats Propose Iran War Funding Restrictions in Continuing Resolution",
-        "region": "North America",
-        "threat_level": "HIGH",
-        "synthesis": "Senate Democrats introduced legislative amendments on December 2 seeking to attach strict funding restrictions regarding ongoing U.S. military operations against Iran to the impending federal continuing resolution. The legislative maneuver aims to constrain executive military authority and force a congressional debate over war expenditures. The move highlights deepening partisan polarization on Capitol Hill over Middle East military entanglements.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Baghdad Convenes National Dialogue Amid Federal-Kurdistan Border and Oil Tensions",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "Iraqi political leaders convened a national dialogue meeting in Baghdad on December 1 to address mounting friction between the federal government and the Kurdistan Regional Government. The talks center on Prime Minister Ali al-Zaidi's initiatives to assert central administrative control over border crossings and suppress illicit oil smuggling in the northern region. The diplomatic engagement seeks to avert a broader domestic political rupture between Baghdad and Erbil.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
         ]
       }
     ]

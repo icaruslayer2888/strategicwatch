@@ -1,56 +1,119 @@
 {
-  "last_updated": "2026-12-11T01:11:13.459087+00:00",
+  "last_updated": "2026-12-11T07:32:51.608090+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Benjamin Netanyahu",
+      "title": "Gadi Eisenkot Unseats Benjamin Netanyahu as Israeli Prime Minister",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Former IDF chief and Yashar party leader Gadi Eisenkot has been sworn in as Israel's 15th prime minister following a 58-50 Knesset vote. The political transition marks the end of Benjamin Netanyahu's tenure, who transitions to opposition leader and has condemned the incoming coalition. Eisenkot's new minority government has pledged to confront Iranian nuclear ambitions, address IDF recruitment shortages, and eliminate Hamas rule.",
+      "synthesis": "Former military chief Gadi Eisenkot secured a 58-50 majority in the Knesset to become Israel's 15th prime minister, officially ending Benjamin Netanyahu's long tenure. Eisenkot assembled a broad coalition and held his government's first cabinet meeting, pledging governance for all citizens and closer strategic alignment with Washington. Netanyahu transitioned to opposition leader, condemning the political shift, while key ministers such as Ben-Gvir announced plans for street mobilization.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-        "https://t.me/BellumActaNews/179158",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4c7rjk6ag2r"
+        "https://www.cna.com.tw/news/aopl/202612110048.aspx",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/10/israels-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
       ]
     },
     {
       "rank": 2,
-      "title": "Houthi Missile Strike Hits Kingdom Tower in Riyadh",
-      "region": "Middle East",
-      "countries": [
-        "SAU",
-        "YEM"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the 99-story Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people and causing structural damage. The unprecedented cross-border strike penetrated Saudi air defenses following earlier evacuation warnings issued by the rebel group. In response, Saudi-backed forces and regional allies escalated retaliatory airstrikes against Houthi-held targets in Sanaa and Taiz.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/78981",
-        "https://t.me/osint613/18547",
-        "https://www.cna.com.tw/news/aopl/202612090109.aspx"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Russian Missile and Drone Barrages Target Ukraine's Infrastructure and Bolkhov Plant",
+      "title": "Massive Combined Russian Missile and Drone Strikes Hit Ukrainian Energy Infrastructure",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian forces conducted a major combined strike across Ukraine utilizing Iskander-M ballistic missiles, Kh-32 cruise missiles, and hypersonic Zircon missiles against Kyiv, Dnipro, and electrical substations. Simultaneously, Ukrainian forces executed a precision cruise missile strike on the Bolkhov Semiconductor Devices Plant in Russia's Oryol region, destroying production workshops and reportedly causing casualties among personnel supplying Russia's military industry.",
+      "synthesis": "Russian forces launched a large-scale combined missile and drone strike utilizing roughly 29-31 missiles—including Iskander-M, Kh-32, and Zircon hypersonic variants—alongside dozens of loitering munitions. The strikes targeted critical power substations and heating plants in Kyiv, Kharkiv, Dnipro, and Zaporizhzhia, causing widespread fires and localized power outages.",
       "source_urls": [
-        "https://t.me/war_monitor/48291",
-        "https://t.me/militarysummary/33585",
-        "bsky.app/profile/noelreports.com/post/3n4ddutw36224"
+        "https://t.me/militarysummary/33591",
+        "https://t.me/AMK_Mapping/41782",
+        "https://t.me/war_monitor/48291"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "IRGC Navy Captures Intact US REMUS 600 Submersible Drone",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Iranian Revolutionary Guard Corps Navy successfully captured an intact American REMUS 600 autonomous underwater vehicle (UUV) in the Strait of Hormuz. Iranian military officials claimed the captured asset contained sensitive operational navigational and communications data, marking the third such seizure during ongoing regional maritime confrontations.",
+      "source_urls": [
+        "https://t.me/AMK_Mapping/41796",
+        "https://t.me/geopolitics_prime/78991",
+        "https://t.me/ClashReport/109865"
       ]
     },
     {
       "rank": 4,
-      "title": "EU Lawmakers Agree to Create Continental 'Military Schengen' Zone",
+      "title": "US House Votes Again to End War on Iran and Restrict Military Actions",
+      "region": "North America / Middle East",
+      "countries": [
+        "USA",
+        "IRN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. House of Representatives passed a bipartisan resolution ordering President Trump to halt military actions against Iran and cut conflict funding, delivering a political rebuke following regional escalations. Concurrently, the House rejected a $1.15 trillion defense authorization bill as lawmakers clashed over war powers and executive oversight.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612110029.aspx",
+        "https://www.cna.com.tw/news/aopl/202612110018.aspx"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Iran Closes Schools and Universities Across 25 Provinces Due to Energy Deficits",
+      "region": "Middle East",
+      "countries": [
+        "IRN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Iranian authorities ordered the closure of in-person classes at schools and universities across at least 25 of 31 provinces to conserve power amid severe grid deficiencies. The widespread energy crisis has been sharply exacerbated by wartime infrastructure damage and an effective U.S. naval blockade restricting hydrocarbon movements.",
+      "source_urls": [
+        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25",
+        "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-iran-closes-some-schools-to-save-energy-as-shortages-hit",
+        "https://www.cna.com.tw/news/aopl/202612110009.aspx"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Houthi Strike Hits Riyadh Skyscraper and Triggers Saudi Retaliation",
+      "region": "Middle East",
+      "countries": [
+        "SAU",
+        "YEM"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Yemeni Houthi forces launched a projectile strike that penetrated air defenses and hit the 99-story Kingdom Tower in Riyadh, injuring at least 13 people and prompting Saudi Crown Prince Mohammed bin Salman to skip the upcoming G20 summit. In response, Saudi-led coalition and Yemeni government forces escalated retaliatory airstrikes against Houthi positions in Sanaa, Taiz, and Saada.",
+      "source_urls": [
+        "https://bsky.app/profile/apnews.com/post/3n4dzlfhdsn2q",
+        "https://t.me/geopolitics_prime/78981",
+        "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "FBI Director Kash Patel Confirms Unannounced Moscow Visit to Meet FSB Chief",
+      "region": "North America / Russia",
+      "countries": [
+        "USA",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. and Russian officials confirmed that FBI Director Kash Patel conducted an unannounced diplomatic and security visit to Moscow to meet with FSB Director Alexander Bortnikov. The high-level engagement marks the first visit to Moscow by an active FBI director since 2013 amid sensitive bilateral talks.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+        "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "EU Lawmakers Reach Agreement on 'Military Schengen' Zone",
       "region": "Europe",
       "countries": [
         "DEU",
@@ -58,103 +121,42 @@
         "POL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "EU lawmakers and the European Council reached a provisional agreement to establish a military Schengen zone designed to expedite continental defense readiness. The framework requires member states to approve cross-border military transport permits within five calendar days during peacetime. The legislative push reflects growing security concerns regarding potential Russian aggression and the need for rapid force mobility across Europe.",
+      "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a 'Military Schengen' zone designed to streamline cross-border military transport permissions. The initiative requires member states to authorize movements of defense equipment within five calendar days to enhance continental deterrence and rapid response readiness.",
       "source_urls": [
         "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
-        "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnxtmfn22y",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
       ]
     },
     {
-      "rank": 5,
-      "title": "Iran Closes Educational Institutions Amid Severe Energy Shortages and Sanctions",
-      "region": "Middle East",
+      "rank": 9,
+      "title": "Ukrainian Missile Strike Heavily Damages Taganrog Drone Manufacturing Plant",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Tehran and multiple Iranian provinces ordered the closure of schools, universities, and government offices, declaring emergency public shutdowns to conserve energy. The acute power and fuel deficits have been severely exacerbated by ongoing conflict with the United States and a strict naval blockade that has reduced seaborne oil exports to near zero, validating maximum pressure strategies.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
-        "https://www.cna.com.tw/news/aopl/202612110009.aspx",
-        "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
-      "region": "Eurasia",
-      "countries": [
-        "USA",
+        "UKR",
         "RUS"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. government confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with senior Russian security officials, including FSB chief Alexander Bortnikov. This engagement marks the first official visit by an active FBI director to Russia since 2013, signaling direct high-level bilateral communication channels amid broader geopolitical tensions.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Ukrainian precision cruise missiles struck the Atlant-Aero drone manufacturing and defense facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. Regional authorities reported at least 14 fatalities and dozens of injuries, marking one of the deadliest cross-border strikes inside Russian territory.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-        "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
-        "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+        "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+        "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
+        "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24"
       ]
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice",
       "region": "East Asia",
       "countries": [
         "KOR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "In an unprecedented constitutional move, South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law cases. The motion passed with 169 votes, immediately suspending him pending a final determination by the Constitutional Court.",
+      "synthesis": "South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law rulings. The historic constitutional measure immediately suspends the Chief Justice pending a final removal determination by the Constitutional Court.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
-        "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
         "https://www.cna.com.tw/news/aopl/202612100245.aspx"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Nvidia CEO Testifies Before Congress Over Illicit Chip Diversion to China",
-      "region": "North America / East Asia",
-      "countries": [
-        "USA",
-        "CHN",
-        "TWN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. House Intelligence Committee for closed-door hearings, acknowledging unauthorized diversions of restricted AI chips to China. Nvidia disclosed potential material fines and export-control penalties, slashed Huang's base pay to $1, and announced stricter internal verification frameworks to prevent supply chain leaks.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dksrhnjs2h",
-        "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-        "https://www.cna.com.tw/news/aopl/202612100038.aspx"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Colombian President Gustavo Petro Survives Drone Assassination Attempt",
-      "region": "Latin America",
-      "countries": [
-        "COL"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Colombian President Gustavo Petro's helicopter was targeted in an explosive drone attack while visiting the southwest region of the country. While the aircraft evaded direct impact, the drone crashed nearby, killing a female civilian on the ground. President Petro designated the incident a terrorist assassination attempt, prompting the immediate deployment of additional military security forces.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-        "https://www.cna.com.tw/news/aopl/202612100105.aspx",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "AI-Driven Cyberattacks Disrupt Unemployment Systems Across 17 U.S. States",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A coordinated wave of artificial intelligence-driven cyberattacks struck unemployment benefit systems across at least 17 U.S. states over a six-day period. The automated attacks involved fraudulent filings and altered banking credentials, forcing at least seven state agencies to temporarily take their online portals offline to safeguard infrastructure and data.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/78975",
-        "https://www.cna.com.tw/news/aopl/202612100086.aspx",
-        "https://bsky.app/profile/apnews.com/post/3n4bphn23yp2h"
       ]
     }
   ],
