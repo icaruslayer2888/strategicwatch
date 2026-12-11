@@ -1,5 +1,178 @@
 [
   {
+    "timestamp": "2026-12-11T22:06:11.329499+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ending Netanyahu Era",
+        "region": "Middle East",
+        "countries": [
+          "ISR",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former military chief and Yashar party leader Gadi Eisenkot has taken office as Israel's prime minister after winning a 58-50 confidence vote in the Knesset, officially ending Benjamin Netanyahu's prolonged governance. Eisenkot convened his first cabinet meeting, appointing Avigdor Liberman as Defense Minister, Yair Lapid to Foreign Affairs, and Yair Golan to National Security, while pledging to stabilize international standing and reassess military strategy. Netanyahu condemned the incoming minority coalition and called for public protests, though he participated in initial security handoff briefings pressing for strikes against Iran. Following the transfer of power, Israeli Ambassador to the U.S. Yechiel Leiter submitted his resignation, while President Donald Trump extended an official invitation for Eisenkot to visit the White House.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/ClashReport/109883",
+          "https://www.cna.com.tw/news/aopl/202612110055.aspx"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Targeted Kyiv Car Bombing Kills Brigadier General Sirchenko and Senior Officers",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A car bomb exploded near Sophia Square in central Kyiv, killing four people, including Brigadier General Serhii Sirchenko, the deputy commander of Operational Command North, and Lieutenant Colonel Bogdan Kalinyuk, head of the military's unmanned systems directorate. Ukrainian prosecutors and the Security Service of Ukraine (SBU) opened a formal criminal terrorism investigation, with President Volodymyr Zelensky publicly condemning the targeted assassination as Russian state-sponsored terror. The attack represents one of the most severe targeted security breaches against senior Ukrainian military command personnel within the capital since the start of the conflict. In the aftermath of the blast, several foreign diplomatic missions, including the U.S. Embassy, implemented remote-work protocols citing elevated threat levels.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
+          "https://t.me/ClashReport/109981",
+          "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "https://t.me/geopolitics_prime/79023"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russian Combined Missile-Drone Barrage Paralyzes Ukrainian Energy and Transit",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a coordinated strategic aerial offensive employing over 150 strike drones alongside Kh-101 cruise missiles, Iskander-M ballistics, and 3M22 Zircon hypersonic missiles against critical Ukrainian infrastructure. The strikes inflicted severe damage on the DniproHES hydroelectric overpass, the Kaniv Hydroelectric Power Plant, the Cherkasy bridge, and power substations across Kyiv, Dnipropetrovsk, and Ternopil. In Zaporizhzhia, a Russian drone struck a municipal transit bus in the Oleksandrivskyi district, killing at least 20 civilians and wounding 11 others. Concurrently, guided aerial bomb attacks knocked the Kherson thermal power plant offline for the winter season, compounding Ukraine's acute power deficit ahead of sub-zero temperatures.",
+        "source_urls": [
+          "https://t.me/ClashReport/109982",
+          "https://t.me/war_monitor/48291",
+          "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+          "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Iran Imposes Hormuz Transit Ban on Israeli-Linked Ships Amid Crippling Domestic Outages",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA",
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iran's Persian Gulf Strait Authority announced that commercial vessels calling at Israeli ports on or after January 1, 2027, will be barred from navigating the Strait of Hormuz for 24 months, escalating maritime interdiction risks across the Persian Gulf. The naval threat unfolds alongside U.S. Central Command enforcement operations that have intercepted and redirected over 170 commercial vessels in the Arabian Sea, reducing Iranian seaborne oil exports to near zero according to the IMF. Compounding external pressures, severe natural gas deficits and power generation failures forced the Iranian government to mandate nationwide closures across 25 provinces for educational institutions and public offices. Despite severe grid collapse, Tehran deployed anti-ship missile launchers to Bandar-e Jask and reported the seizure of an American REMUS 600 unmanned underwater vehicle.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25",
+          "https://t.me/osint613/18713",
+          "https://www.cna.com.tw/news/aopl/202612110009.aspx"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Colombian President Abelardo de la Espriella Survives Explosive Drone Assassination Attempt",
+        "region": "Latin America",
+        "countries": [
+          "COL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Colombian President Abelardo de la Espriella survived an assassination attempt when an explosive-laden drone targeted his presidential helicopter while operating in the nation's southwest. The drone missed the aircraft and detonated upon impacting a nearby residence, killing one civilian woman and severely injuring another bystander. Colombian security services immediately initiated sweeping counter-terror operations, arresting four suspects linked to the coordinated attack. In subsequent military operations, Colombian forces conducted a punitive kinetic raid against an armed camp, killing 20 FARC dissidents.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4ehtk7djf2t",
+          "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Ukrainian Precision Missile Strikes Shatter Strategic Russian Defense-Industrial Plants",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces conducted long-range missile strikes targeting vital nodes within Russia's defense industrial supply chain, hitting the Bolkhov Semiconductor Devices Plant in Oryol Oblast and the Atlant-Aero drone factory in Taganrog. Cruise missile impacts destroyed reconstructed workshops in Bolkhov that supply microelectronics to at least 19 Russian defense firms producing Iskander-M and Kinzhal missiles, leaving two confirmed dead and 32 workers unaccounted for. In Taganrog, Ukrainian Neptune strikes destroyed three production workshops manufacturing Molniya and Orion attack drones, resulting in 14 confirmed deaths and 78 injuries. Separately, documentation emerged confirming that two leading Russian military scientists working on experimental RS-26 Rubezh and Poseidon torpedo systems were killed during a recent explosion at Russia's Federal Nuclear Center in Sarov.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
+          "https://bsky.app/profile/noelreports.com/post/3n4fb25fthc2h",
+          "https://bsky.app/profile/noelreports.com/post/3n4crmbwqcs24",
+          "https://t.me/DeepStateUA/24191"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Foreign Cyber Intrusions Infiltrate U.S. Cyber Command Networks and Platform One",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An adversary advanced persistent threat penetrated two internal networks belonging to U.S. Cyber Command, forcing defense authorities to isolate select development pipelines while maintaining operational command integrity. Simultaneously, the U.S. Air Force severely restricted access to its flagship Platform One DevSecOps environment after an artificial intelligence-driven audit discovered embedded Chinese source code in vetted software packages supporting F-35 fighter jet development. In parallel, congressional intelligence committees disclosed that hacker syndicate ShinyHunters successfully infiltrated FBI databases, exfiltrating security clearance files and sensitive personal data belonging to over 100,000 personnel across the federal executive, legislative, and judicial branches.",
+        "source_urls": [
+          "https://t.me/ClashReport/109848",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dgyowenb2x",
+          "https://www.cna.com.tw/news/aopl/202612110025.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4dqepghkb2n"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice Cho Hee-dae",
+        "region": "East Asia",
+        "countries": [
+          "KOR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "In an unprecedented constitutional development, South Korea's National Assembly voted 169-strong to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of judicial overreach and political interference. The impeachment proceedings follow Cho's controversial judicial intervention overturning a 15-year prison sentence for former Prime Minister Han Duck-soo related to the late-2024 emergency martial law declaration. The legislative vote immediately suspends Chief Justice Cho from his constitutional duties pending a final verdict by the Constitutional Court. Tensions peaked around the National Assembly complex prior to the vote as law enforcement investigated a vehicle fire staged outside parliament.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612100245.aspx",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+          "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "U.S. Navy Establishes 9th Fleet to Consolidate Strategic Nuclear Deterrence Assets",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Chief of Naval Operations Admiral Daryl Caudle formally announced the establishment of the U.S. 9th Fleet, creating a dedicated operational command focused entirely on strategic nuclear deterrence. The newly activated fleet assumes sole operational authority over all 14 Ohio-class ballistic missile submarines—which carry over 70% of the United States' deployed strategic nuclear arsenal—as well as E-6B Mercury airborne command post aircraft formerly coordinated under Task Force 114. This structural reorganization consolidates and streamlines command-and-control protocols over the maritime leg of the U.S. nuclear triad amid escalating global geopolitical confrontations. The activation reflects a fundamental pivot by the Department of the Navy toward dedicated, survivable strategic force posture in contested environments.",
+        "source_urls": [
+          "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
+          "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
+          "https://www.cna.com.tw/news/aopl/202612110222.aspx"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "European Union Reaches Historic Agreement on 'Military Schengen' Transport Regulations",
+        "region": "Europe",
+        "countries": [
+          "BEL",
+          "DEU",
+          "FRA",
+          "POL"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The European Council and the European Parliament finalized a provisional legislative agreement establishing a 'Military Schengen' framework to streamline continental troop and material mobility. Under the binding regulations, EU member states are required to process and approve cross-border military transit authorizations within a maximum window of five calendar days, establishing a single mechanism for peacetime and crisis transit. The framework also directs prioritized funding toward dual-use transportation infrastructure to remove physical bottlenecks along strategic corridors facing NATO's eastern flank. The defense initiative reflects accelerating European efforts to decouple military logistics from civilian administrative constraints amid intensifying Russian aggression.",
+        "source_urls": [
+          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+          "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnxtmfn22y"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-11T15:26:31.667104+00:00",
     "top_events": [
       {
@@ -3440,112 +3613,6 @@
         "synthesis": "During an official address at Brest Naval Base, French Navy Adm. Christophe Cluzel announced the formal transformation of the service's mine countermeasures unit into the 'Flottille Atlantique de Drones Navals' (FADN). The transition establishes the French Navy's first fully dedicated autonomous naval drone unit for mine clearance operations.",
         "source_urls": [
           "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-03T19:40:59.699892+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-        "region": "Middle East / Indian Ocean",
-        "threat_level": "HIGH",
-        "synthesis": "The Spanish Navy frigate ESPS Santa María, operating under EUNAVFOR Atalanta, conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU naval forces have intercepted a suspected Russian shadow fleet tanker. The boarding stems from suspicions regarding the vessel's nationality amidst broader western enforcement against sanctions evasion.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "U.S. President Trump Declares Syria Eligible for Military Assistance",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "U.S. President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The policy shift coincides with ongoing diplomatic initiatives to integrate Kurdish political figures into national institutions, strengthen ties with Jordan, and garner international backing for Damascus.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Nvidia CEO Jensen Huang Testifies Before Congress Amid Geopolitical Controversy",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "Nvidia CEO Jensen Huang faced hours of intense questioning from U.S. lawmakers on Capitol Hill regarding an unfolding smuggling and intelligence controversy. The hearings run concurrently with industry events and follow reports highlighting complex regulatory and security anxieties surrounding advanced semiconductor supply chains.",
-        "source_urls": [
-          "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-          "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "USS John F. Kennedy Connects Nuclear Reactors to Naval Station Norfolk Grid",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully hooked its four atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The carrier has temporarily taken over providing shore power from Dominion Energy while docked.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Seventeen Killed in Clashes Across Indonesia's Papua Region",
-        "region": "Southeast Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Violence erupted across Indonesia's Papua region, resulting in 17 deaths during clashes following independence protests. The unrest broke out a day after student demonstrators marked the anniversary of Papua's declaration of independence from Dutch colonial rule.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominations",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The Senate Armed Services Committee cleared the nominations for the Navy's top three civilian leadership roles, sending them to the full Senate for a vote. The advancing nominees include Acting Navy Secretary Hung Cao, Navy Undersecretary nominee Bill Toti, and assistant secretary nominee Richard Breckenridge.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Anduril Selects Ursa Major as Second Solid Motor Source for Missile Program",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "Defense technology firm Anduril has chosen Ursa Major as a second-source supplier of solid rocket motors for its mystery missile development program. The multi-source agreement is designed to shore up industrial base capacity and mitigate supply chain bottlenecks.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "U.S. Coast Guard Cutter Polar Star Deploys for Operation Deep Freeze",
-        "region": "Antarctica / North America",
-        "threat_level": "LOW",
-        "synthesis": "The U.S. Coast Guard heavy icebreaker Polar Star departed Seattle for Antarctica to commence the service's annual Operation Deep Freeze. Over a five-month deployment, the vessel will carve channels through ice to deliver vital personnel, cargo, food, and fuel to U.S. research stations.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Cambodian Prime Minister Orders Probe Into Nationals Conscripted in Ukraine",
-        "region": "Southeast Asia",
-        "threat_level": "MODERATE",
-        "synthesis": "The Cambodian Prime Minister ordered an official investigation after a viral video emerged featuring a Cambodian man pleading for assistance and claiming he was forcibly conscripted into the Russian army to fight in Ukraine.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/cambodian-pm-orders-investigation-into-nationals-reportedly-duped-into-fighting-for-russia-in-ukraine/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "CNO Adm. Daryl Caudle Issues 'Navy Deterrence Concept' C-Note",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "Chief of Naval Operations Adm. Daryl Caudle released C-Note #15 to the fleet, outlining the new 'Navy Deterrence Concept'. The directive serves as the 15th installment in a series of guidance messages intended to direct service strategy amid great power competition.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet"
         ]
       }
     ]
