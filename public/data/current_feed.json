@@ -1,152 +1,160 @@
 {
-  "last_updated": "2026-12-10T17:22:36.611163+00:00",
+  "last_updated": "2026-12-11T01:11:13.459087+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Ukrainian Missile Strike Destroys Production Workshops at Taganrog Drone Plant",
+      "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Benjamin Netanyahu",
+      "region": "Middle East",
+      "countries": [
+        "ISR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Former IDF chief and Yashar party leader Gadi Eisenkot has been sworn in as Israel's 15th prime minister following a 58-50 Knesset vote. The political transition marks the end of Benjamin Netanyahu's tenure, who transitions to opposition leader and has condemned the incoming coalition. Eisenkot's new minority government has pledged to confront Iranian nuclear ambitions, address IDF recruitment shortages, and eliminate Hamas rule.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+        "https://t.me/BellumActaNews/179158",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4c7rjk6ag2r"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Houthi Missile Strike Hits Kingdom Tower in Riyadh",
+      "region": "Middle East",
+      "countries": [
+        "SAU",
+        "YEM"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the 99-story Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people and causing structural damage. The unprecedented cross-border strike penetrated Saudi air defenses following earlier evacuation warnings issued by the rebel group. In response, Saudi-backed forces and regional allies escalated retaliatory airstrikes against Houthi-held targets in Sanaa and Taiz.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/78981",
+        "https://t.me/osint613/18547",
+        "https://www.cna.com.tw/news/aopl/202612090109.aspx"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Russian Missile and Drone Barrages Target Ukraine's Infrastructure and Bolkhov Plant",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian forces executed a precision missile strike on the Atlant-Aero drone manufacturing facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. The attack resulted in 14 reported fatalities, dozens of injuries, and significant disruption to a key supplier of Russian military drones. Regional authorities declared a state of emergency following the high-casualty cross-border strike.",
+      "synthesis": "Russian forces conducted a major combined strike across Ukraine utilizing Iskander-M ballistic missiles, Kh-32 cruise missiles, and hypersonic Zircon missiles against Kyiv, Dnipro, and electrical substations. Simultaneously, Ukrainian forces executed a precision cruise missile strike on the Bolkhov Semiconductor Devices Plant in Russia's Oryol region, destroying production workshops and reportedly causing casualties among personnel supplying Russia's military industry.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-        "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24",
-        "https://bsky.app/profile/noelreports.com/post/3n4cis6gbj224"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Houthi Missile Attack Strikes Riyadh's Kingdom Tower, Injuring 13",
-      "region": "Middle East",
-      "countries": [
-        "YEM",
-        "SAU"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the landmark Kingdom Centre skyscraper in Riyadh, Saudi Arabia, following an earlier evacuation warning. The impact caused structural damage and injured at least 13 people, prompting heavy retaliatory airstrikes by the Saudi-led coalition against Houthi-held targets in Sanaa, Taiz, and Saada.",
-      "source_urls": [
-        "https://aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-        "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
-        "https://t.me/osint613/18547"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "South Korean National Assembly Impeaches Chief Justice in Constitutional First",
-      "region": "East Asia",
-      "countries": [
-        "KOR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "In an unprecedented constitutional development, South Korea's parliament voted to impeach Supreme Court Chief Justice Cho Hee-dae amid intense political fallout over martial law cases. The motion passed with 169 votes, immediately suspending him from office pending a final determination by the Constitutional Court.",
-      "source_urls": [
-        "https://aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
-        "https://cna.com.tw/news/aopl/202612100245.aspx"
+        "https://t.me/war_monitor/48291",
+        "https://t.me/militarysummary/33585",
+        "bsky.app/profile/noelreports.com/post/3n4ddutw36224"
       ]
     },
     {
       "rank": 4,
-      "title": "Coordinated AI-Driven Cyberattacks Disrupt State Unemployment Systems Across 17 US States",
-      "region": "North America",
+      "title": "EU Lawmakers Agree to Create Continental 'Military Schengen' Zone",
+      "region": "Europe",
       "countries": [
-        "USA"
+        "DEU",
+        "FRA",
+        "POL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "At least 17 U.S. state unemployment benefit systems were targeted in a coordinated wave of artificial intelligence-driven cyberattacks involving fraudulent claims and altered banking data. The scale of the digital assault forced at least seven state agencies to temporarily take their online portals offline to safeguard user data.",
+      "synthesis": "EU lawmakers and the European Council reached a provisional agreement to establish a military Schengen zone designed to expedite continental defense readiness. The framework requires member states to approve cross-border military transport permits within five calendar days during peacetime. The legislative push reflects growing security concerns regarding potential Russian aggression and the need for rapid force mobility across Europe.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/78975",
-        "https://cna.com.tw/news/aopl/202612100086.aspx",
-        "https://t.me/osint613/18600"
+        "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+        "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
       ]
     },
     {
       "rank": 5,
-      "title": "Vladimir Putin Outlines War Objectives and Kaliningrad Buildup During Press Conference",
-      "region": "Eastern Europe",
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "During a high-profile press conference and public Q&A session, Russian President Vladimir Putin stated that full capture of Donetsk Oblast is expected by spring 2027 and declined to set a timeline for ending the war. Putin also announced plans to establish a new combined arms army of over 40,000 personnel in the Kaliningrad region and warned of potential Russian vessel seizures if Baltic Sea friction persists.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/78973",
-        "https://bsky.app/profile/apnews.com/post/3n4cscau2es2f",
-        "https://t.me/geopolitics_prime/78963"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "FBI Director Kash Patel Conducts Unannounced Moscow Visit for Security Talks",
-      "region": "Eurasia / North America",
-      "countries": [
-        "USA",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The United States confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with FSB Director Alexander Bortnikov. This engagement marks the first official visit to Russia by an active FBI director since 2013, generating significant diplomatic and security scrutiny.",
-      "source_urls": [
-        "https://aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Far-Right AfD Secures Historic State Government Power in Germany",
-      "region": "Europe",
-      "countries": [
-        "DEU"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The far-right Alternative for Germany (AfD) party breached traditional political firewalls by assuming state government power in Saxony-Anhalt under Ulrich Siegmund. The breakthrough has triggered sharp political controversy and internal debate across German mainstream parties regarding coalition stability and the rise of right-wing extremism.",
-      "source_urls": [
-        "https://bbc.co.uk/news/articles/cw5y177rm3rlo",
-        "https://aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Colombia President Survives Drone Assassination Attempt That Kills Civilian",
-      "region": "Latin America",
-      "countries": [
-        "COL"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Colombian President Gustavo Petro's helicopter was targeted in a hostile drone strike carrying explosives while visiting the southwest region. Although the device missed the aircraft, the subsequent explosion killed a nearby civilian bystander. President Petro formally designated the incident a terrorist assassination attempt.",
-      "source_urls": [
-        "https://bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-        "https://aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Iran Declares Nationwide Public Shutdown Amid Fuel Shortages and Flu Surge",
+      "title": "Iran Closes Educational Institutions Amid Severe Energy Shortages and Sanctions",
       "region": "Middle East",
       "countries": [
         "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Iranian authorities implemented an unexpected nationwide public holiday and office shutdown driven by acute winter fuel deficits, surging influenza infections, and mounting economic strain. The domestic crisis coincides with intensified U.S. sanctions and maritime security friction in the Strait of Hormuz.",
+      "synthesis": "Tehran and multiple Iranian provinces ordered the closure of schools, universities, and government offices, declaring emergency public shutdowns to conserve energy. The acute power and fuel deficits have been severely exacerbated by ongoing conflict with the United States and a strict naval blockade that has reduced seaborne oil exports to near zero, validating maximum pressure strategies.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
-        "https://bbc.co.uk/news/articles/cm04w2vdw7d0o"
+        "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+        "https://www.cna.com.tw/news/aopl/202612110009.aspx",
+        "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
+      "region": "Eurasia",
+      "countries": [
+        "USA",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. government confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with senior Russian security officials, including FSB chief Alexander Bortnikov. This engagement marks the first official visit by an active FBI director to Russia since 2013, signaling direct high-level bilateral communication channels amid broader geopolitical tensions.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+        "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
+        "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice",
+      "region": "East Asia",
+      "countries": [
+        "KOR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "In an unprecedented constitutional move, South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law cases. The motion passed with 169 votes, immediately suspending him pending a final determination by the Constitutional Court.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+        "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+        "https://www.cna.com.tw/news/aopl/202612100245.aspx"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Nvidia CEO Testifies Before Congress Over Illicit Chip Diversion to China",
+      "region": "North America / East Asia",
+      "countries": [
+        "USA",
+        "CHN",
+        "TWN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. House Intelligence Committee for closed-door hearings, acknowledging unauthorized diversions of restricted AI chips to China. Nvidia disclosed potential material fines and export-control penalties, slashed Huang's base pay to $1, and announced stricter internal verification frameworks to prevent supply chain leaks.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dksrhnjs2h",
+        "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+        "https://www.cna.com.tw/news/aopl/202612100038.aspx"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Colombian President Gustavo Petro Survives Drone Assassination Attempt",
+      "region": "Latin America",
+      "countries": [
+        "COL"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Colombian President Gustavo Petro's helicopter was targeted in an explosive drone attack while visiting the southwest region of the country. While the aircraft evaded direct impact, the drone crashed nearby, killing a female civilian on the ground. President Petro designated the incident a terrorist assassination attempt, prompting the immediate deployment of additional military security forces.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+        "https://www.cna.com.tw/news/aopl/202612100105.aspx",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
       ]
     },
     {
       "rank": 10,
-      "title": "US Federal Reserve Raises Interest Rates in Final Meeting of the Year",
+      "title": "AI-Driven Cyberattacks Disrupt Unemployment Systems Across 17 U.S. States",
       "region": "North America",
       "countries": [
         "USA"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "The U.S. Federal Reserve voted unanimously to raise benchmark interest rates by 25 basis points in its final policy meeting of the year. The decision was enacted despite direct executive pushback and correspondence from White House aides demanding rate cuts, signaling continued monetary tightening to combat persistent inflation.",
+      "threat_level": "HIGH",
+      "synthesis": "A coordinated wave of artificial intelligence-driven cyberattacks struck unemployment benefit systems across at least 17 U.S. states over a six-day period. The automated attacks involved fraudulent filings and altered banking credentials, forcing at least seven state agencies to temporarily take their online portals offline to safeguard infrastructure and data.",
       "source_urls": [
-        "https://aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
-        "https://cna.com.tw/news/aopl/202612100030.aspx"
+        "https://t.me/geopolitics_prime/78975",
+        "https://www.cna.com.tw/news/aopl/202612100086.aspx",
+        "https://bsky.app/profile/apnews.com/post/3n4bphn23yp2h"
       ]
     }
   ],
@@ -197,80 +205,17 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261204-070",
-      "created_at": "2026-12-04T01:57:14.462730+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-12-11",
-      "target_region": "United States / Indo-Pacific",
-      "prediction": "The U.S. Department of Defense will release a formal assessment outlining adjustments to the AUKUS submarine timeline due to ongoing domestic shipbuilding constraints before December 11, 2026.",
-      "rationale": "Given intense public debate and congressional scrutiny regarding U.S. naval industrial capacity and submarine delivery shortfalls, defense officials will face mounting pressure to address alliance milestones. Sustained policy commentary from analysts and lawmakers makes an official scoping statement or progress review likely within the week.",
-      "metric": "USNI News or Breaking Defense will report on an official DOD AUKUS timeline adjustment or programmatic review by 2026-12-11.",
-      "confidence_score": 0.65,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261204-071",
-      "created_at": "2026-12-04T01:57:14.462730+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-12-11",
-      "target_region": "Middle East / Europe",
-      "prediction": "The European Union Naval Force will release detailed inspection findings and registry verification documents regarding the intercepted shadow tanker MT Soufia 1 before December 11, 2026.",
-      "rationale": "Given the unprecedented nature of boarding a suspected Russian shadow fleet tanker in the Arabian Sea, international maritime legal teams will quickly compile evidentiary documentation. Public interest and sanctions enforcement mandates will drive EU naval public affairs to publish formal vessel status reports within a week.",
-      "metric": "EU NAVFOR official portal or maritime trade publications will publish verified inspection results for MT Soufia 1 by 2026-12-11.",
-      "confidence_score": 0.6,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261204-072",
-      "created_at": "2026-12-04T01:57:14.462730+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-12-11",
-      "target_region": "China",
-      "prediction": "Chinese state media or municipal discipline inspection organs will announce the formal opening of a corruption investigation against at least one additional high-ranking provincial or ministerial official before December 11, 2026.",
-      "rationale": "Given recent high-level purges and Xi Jinping's deliberate strategy of instilling insecurity among senior bureaucrats, the ongoing anti-corruption campaign maintains high momentum. Accelerated administrative enforcement cycles suggest further disciplinary announcements will follow recent leadership churn.",
-      "metric": "Xinhua or Reuters will report the formal investigation of a senior Chinese official by 2026-12-11.",
-      "confidence_score": 0.58,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261210-088",
-      "created_at": "2026-12-10T10:25:09.551232+00:00",
+      "forecast_id": "FC-20261211-091",
+      "created_at": "2026-12-11T01:11:13.459087+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-11",
-      "target_region": "Middle East",
-      "target_countries": [
-        "ISR"
-      ],
-      "prediction": "The Israeli Knesset will successfully convene to hold a vote of confidence on Gadi Eisenkot's prospective minority government, officially ending Benjamin Netanyahu's tenure as prime minister.",
-      "rationale": "Given that Eisenkot has finalized coalition agreements with key religious and domestic factions and the Knesset schedule is formally set for Thursday following previous procedural delays, the confidence vote will pass because coalition whipping has secured a narrow working majority.",
-      "metric": "Reuters or AP will confirm the Knesset passing the confidence vote and swearing in Gadi Eisenkot by 2026-12-11.",
-      "confidence_score": 0.82,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261210-089",
-      "created_at": "2026-12-10T10:25:09.551232+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-11",
+      "evaluation_date": "2026-12-12",
       "target_region": "North America",
       "target_countries": [
         "USA"
       ],
-      "prediction": "The United States Senate will pass the stopgap continuing resolution to fund the federal government and avert a government shutdown prior to the December 11 deadline.",
-      "rationale": "Given that the U.S. House has already approved the temporary spending bill and congressional leadership faces intense pressure to prevent a government funding lapse, final Senate passage will occur because bipartisan consensus on a short-term stopgap outweighs remaining policy disputes.",
-      "metric": "Reuters or AP will confirm Senate passage of the stopgap funding bill by 2026-12-11.",
+      "prediction": "The United States Senate will pass a short-term stopgap funding bill to avert a federal government shutdown before the impending deadline.",
+      "rationale": "Given ongoing bipartisan convergence reported by congressional leadership and looming procedural deadlines, a short-term continuing resolution will clear the Senate because neither party wants to absorb the political fallout of a holiday-season government shutdown.",
+      "metric": "Reuters or AP will confirm Senate passage of the short-term funding bill by 2026-12-12.",
       "confidence_score": 0.84,
       "status": "PENDING",
       "actual_outcome": null,
@@ -278,18 +223,92 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261210-090",
-      "created_at": "2026-12-10T10:25:09.551232+00:00",
+      "forecast_id": "FC-20261211-092",
+      "created_at": "2026-12-11T01:11:13.459087+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-11",
+      "evaluation_date": "2026-12-12",
+      "target_region": "Middle East",
+      "target_countries": [
+        "ISR"
+      ],
+      "prediction": "The newly sworn-in Israeli government led by Prime Minister Gadi Eisenkot will officially convene its inaugural cabinet meeting in Jerusalem.",
+      "rationale": "Given that Gadi Eisenkot was formally sworn in as prime minister, the new administration will immediately hold its first structured cabinet session to establish policy priorities and manage the transition from the previous government.",
+      "metric": "Times of Israel or Reuters will report on the completion of the inaugural cabinet meeting by 2026-12-12.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261211-093",
+      "created_at": "2026-12-11T01:11:13.459087+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-12",
+      "target_region": "North America",
+      "target_countries": [
+        "USA"
+      ],
+      "prediction": "The U.S. House of Representatives will advance the annual National Defense Authorization Act (NDAA) floor debate following committee finalizations.",
+      "rationale": "Given the scheduled legislative calendar and finalization of text incorporating defense authorizations and chip curbs, the House will proceed with floor action because leadership has prioritized passing the package prior to year-end legislative recesses.",
+      "metric": "Breaking Defense or USNI News will confirm House floor action on the NDAA by 2026-12-12.",
+      "confidence_score": 0.78,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261211-094",
+      "created_at": "2026-12-11T01:11:13.459087+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-18",
       "target_region": "East Asia",
       "target_countries": [
+        "PRK",
         "KOR"
       ],
-      "prediction": "The South Korean parliament will execute a plenary floor vote on the impeachment motion targeting Supreme Court Chief Justice Cho Hee-dae.",
-      "rationale": "Given that South Korea's governing party has formally filed the impeachment motion and scheduled legislative dockets are proceeding amid intense constitutional friction over martial law judicial fallout, the parliamentary vote will occur because ruling party momentum guarantees floor scheduling.",
-      "metric": "Reuters or CNA will confirm the conclusion of the South Korean parliamentary impeachment vote on the Chief Justice by 2026-12-11.",
-      "confidence_score": 0.8,
+      "prediction": "North Korea will conduct additional short-range ballistic missile tests or artillery drills off its eastern coastline.",
+      "rationale": "Given Pyonyang's recent multi-day testing cadence following high-level diplomatic contacts and strategic signaling, North Korea will continue periodic weapons testing because historical patterns show missile launches routinely follow high-level leadership summits.",
+      "metric": "Reuters or Yonhap will report a new North Korean missile launch or artillery test by 2026-12-18.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261211-095",
+      "created_at": "2026-12-11T01:11:13.459087+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-18",
+      "target_region": "Latin America",
+      "target_countries": [
+        "BRA",
+        "CHN"
+      ],
+      "prediction": "Brazilian financial authorities will finalize and publish the formal pricing structure for their inaugural sovereign panda bond issuance in China.",
+      "rationale": "Given Brazil's newly announced sovereign panda bond initiative to deepen bilateral financial integration, treasury officials will release final pricing and yield details because market placement procedures naturally follow initial issuance announcements.",
+      "metric": "Financial Times or Reuters will publish the final pricing details of Brazil's panda bonds by 2026-12-18.",
+      "confidence_score": 0.72,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261211-096",
+      "created_at": "2026-12-11T01:11:13.459087+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-18",
+      "target_region": "Europe",
+      "target_countries": [
+        "DEU"
+      ],
+      "prediction": "German federal ministries will release preliminary implementation guidelines for the newly agreed European 'Military Schengen' fast-track transit rules.",
+      "rationale": "Given the provisional agreement reached between EU lawmakers and the Council regarding five-day cross-border military transit authorizations, Berlin will initiate domestic regulatory alignment because federal defense planners prioritize rapid operational readiness.",
+      "metric": "Breaking Defense or European defense wires will report on German implementation steps for the Military Schengen rules by 2026-12-18.",
+      "confidence_score": 0.68,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -297,20 +316,20 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 40.7,
-    "mean_brier_score": 0.2947,
-    "total_evaluated": 81,
+    "rolling_accuracy_pct": 42.5,
+    "mean_brier_score": 0.2865,
+    "total_evaluated": 87,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 62,
-        "accuracy_pct": 41.9,
-        "mean_brier": 0.2975
+        "evaluated": 65,
+        "accuracy_pct": 44.6,
+        "mean_brier": 0.2853
       },
       "1-week": {
-        "evaluated": 17,
-        "accuracy_pct": 35.3,
-        "mean_brier": 0.2941
+        "evaluated": 20,
+        "accuracy_pct": 35.0,
+        "mean_brier": 0.298
       },
       "1-month": {
         "evaluated": 2,

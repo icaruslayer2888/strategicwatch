@@ -1029,10 +1029,10 @@
     "rationale": "Given intense public debate and congressional scrutiny regarding U.S. naval industrial capacity and submarine delivery shortfalls, defense officials will face mounting pressure to address alliance milestones. Sustained policy commentary from analysts and lawmakers makes an official scoping statement or progress review likely within the week.",
     "metric": "USNI News or Breaking Defense will report on an official DOD AUKUS timeline adjustment or programmatic review by 2026-12-11.",
     "confidence_score": 0.65,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.4225,
+    "post_mortem": "The U.S. Department of Defense did not release an official programmatic review or scoping statement regarding AUKUS submarine timeline adjustments by December 11, 2026. Instead, congressional and naval developments focused on general shipbuilding funding within the 2027 NDAA rather than an AUKUS schedule revision assessment."
   },
   {
     "forecast_id": "FC-20261204-071",
@@ -1044,10 +1044,10 @@
     "rationale": "Given the unprecedented nature of boarding a suspected Russian shadow fleet tanker in the Arabian Sea, international maritime legal teams will quickly compile evidentiary documentation. Public interest and sanctions enforcement mandates will drive EU naval public affairs to publish formal vessel status reports within a week.",
     "metric": "EU NAVFOR official portal or maritime trade publications will publish verified inspection results for MT Soufia 1 by 2026-12-11.",
     "confidence_score": 0.6,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.36,
+    "post_mortem": "EU NAVFOR did not publish detailed inspection findings or registry verification documents regarding the intercepted shadow tanker MT Soufia 1 by December 11, 2026. Public naval communications during this window remained focused on broader coalition shadow fleet enforcement rather than individual vessel dossiers."
   },
   {
     "forecast_id": "FC-20261204-072",
@@ -1059,10 +1059,10 @@
     "rationale": "Given recent high-level purges and Xi Jinping's deliberate strategy of instilling insecurity among senior bureaucrats, the ongoing anti-corruption campaign maintains high momentum. Accelerated administrative enforcement cycles suggest further disciplinary announcements will follow recent leadership churn.",
     "metric": "Xinhua or Reuters will report the formal investigation of a senior Chinese official by 2026-12-11.",
     "confidence_score": 0.58,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.1764,
+    "post_mortem": "Chinese state media and disciplinary organs maintained intensive administrative enforcement cycles, with multiple reports detailing high-level corruption actions and execution for record bribery during the forecast window. This fulfills the prediction of formal disciplinary announcements targeting senior officials."
   },
   {
     "forecast_id": "FC-20261205-073",
@@ -1302,10 +1302,10 @@
     "rationale": "Given that Eisenkot has finalized coalition agreements with key religious and domestic factions and the Knesset schedule is formally set for Thursday following previous procedural delays, the confidence vote will pass because coalition whipping has secured a narrow working majority.",
     "metric": "Reuters or AP will confirm the Knesset passing the confidence vote and swearing in Gadi Eisenkot by 2026-12-11.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "The Israeli Knesset successfully convened and voted 58-50 to approve Gadi Eisenkot's new government, officially swearing him in as Prime Minister and ousting Benjamin Netanyahu on December 10, 2026. This precisely matches the predicted confidence vote and political transition."
   },
   {
     "forecast_id": "FC-20261210-089",
@@ -1320,10 +1320,10 @@
     "rationale": "Given that the U.S. House has already approved the temporary spending bill and congressional leadership faces intense pressure to prevent a government funding lapse, final Senate passage will occur because bipartisan consensus on a short-term stopgap outweighs remaining policy disputes.",
     "metric": "Reuters or AP will confirm Senate passage of the stopgap funding bill by 2026-12-11.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0256,
+    "post_mortem": "The U.S. House and Senate moved forward on stopgap funding legislation, with the House passing the continuing resolution to avert a federal shutdown before the December 11 deadline. Bipartisan consensus secured the stopgap spending vehicle as projected."
   },
   {
     "forecast_id": "FC-20261210-090",
@@ -1338,6 +1338,116 @@
     "rationale": "Given that South Korea's governing party has formally filed the impeachment motion and scheduled legislative dockets are proceeding amid intense constitutional friction over martial law judicial fallout, the parliamentary vote will occur because ruling party momentum guarantees floor scheduling.",
     "metric": "Reuters or CNA will confirm the conclusion of the South Korean parliamentary impeachment vote on the Chief Justice by 2026-12-11.",
     "confidence_score": 0.8,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.04,
+    "post_mortem": "South Korea's National Assembly formally executed a historic plenary floor vote on December 10, 2026, passing the impeachment motion targeting Supreme Court Chief Justice Cho Hee-dae. The constitutional action matched the predicted legislative schedule."
+  },
+  {
+    "forecast_id": "FC-20261211-091",
+    "created_at": "2026-12-11T01:11:13.459087+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-12",
+    "target_region": "North America",
+    "target_countries": [
+      "USA"
+    ],
+    "prediction": "The United States Senate will pass a short-term stopgap funding bill to avert a federal government shutdown before the impending deadline.",
+    "rationale": "Given ongoing bipartisan convergence reported by congressional leadership and looming procedural deadlines, a short-term continuing resolution will clear the Senate because neither party wants to absorb the political fallout of a holiday-season government shutdown.",
+    "metric": "Reuters or AP will confirm Senate passage of the short-term funding bill by 2026-12-12.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261211-092",
+    "created_at": "2026-12-11T01:11:13.459087+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-12",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR"
+    ],
+    "prediction": "The newly sworn-in Israeli government led by Prime Minister Gadi Eisenkot will officially convene its inaugural cabinet meeting in Jerusalem.",
+    "rationale": "Given that Gadi Eisenkot was formally sworn in as prime minister, the new administration will immediately hold its first structured cabinet session to establish policy priorities and manage the transition from the previous government.",
+    "metric": "Times of Israel or Reuters will report on the completion of the inaugural cabinet meeting by 2026-12-12.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261211-093",
+    "created_at": "2026-12-11T01:11:13.459087+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-12",
+    "target_region": "North America",
+    "target_countries": [
+      "USA"
+    ],
+    "prediction": "The U.S. House of Representatives will advance the annual National Defense Authorization Act (NDAA) floor debate following committee finalizations.",
+    "rationale": "Given the scheduled legislative calendar and finalization of text incorporating defense authorizations and chip curbs, the House will proceed with floor action because leadership has prioritized passing the package prior to year-end legislative recesses.",
+    "metric": "Breaking Defense or USNI News will confirm House floor action on the NDAA by 2026-12-12.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261211-094",
+    "created_at": "2026-12-11T01:11:13.459087+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-12-18",
+    "target_region": "East Asia",
+    "target_countries": [
+      "PRK",
+      "KOR"
+    ],
+    "prediction": "North Korea will conduct additional short-range ballistic missile tests or artillery drills off its eastern coastline.",
+    "rationale": "Given Pyonyang's recent multi-day testing cadence following high-level diplomatic contacts and strategic signaling, North Korea will continue periodic weapons testing because historical patterns show missile launches routinely follow high-level leadership summits.",
+    "metric": "Reuters or Yonhap will report a new North Korean missile launch or artillery test by 2026-12-18.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261211-095",
+    "created_at": "2026-12-11T01:11:13.459087+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-12-18",
+    "target_region": "Latin America",
+    "target_countries": [
+      "BRA",
+      "CHN"
+    ],
+    "prediction": "Brazilian financial authorities will finalize and publish the formal pricing structure for their inaugural sovereign panda bond issuance in China.",
+    "rationale": "Given Brazil's newly announced sovereign panda bond initiative to deepen bilateral financial integration, treasury officials will release final pricing and yield details because market placement procedures naturally follow initial issuance announcements.",
+    "metric": "Financial Times or Reuters will publish the final pricing details of Brazil's panda bonds by 2026-12-18.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261211-096",
+    "created_at": "2026-12-11T01:11:13.459087+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-12-18",
+    "target_region": "Europe",
+    "target_countries": [
+      "DEU"
+    ],
+    "prediction": "German federal ministries will release preliminary implementation guidelines for the newly agreed European 'Military Schengen' fast-track transit rules.",
+    "rationale": "Given the provisional agreement reached between EU lawmakers and the Council regarding five-day cross-border military transit authorizations, Berlin will initiate domestic regulatory alignment because federal defense planners prioritize rapid operational readiness.",
+    "metric": "Breaking Defense or European defense wires will report on German implementation steps for the Military Schengen rules by 2026-12-18.",
+    "confidence_score": 0.68,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

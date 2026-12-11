@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10T17:22:36.611163+00:00",
-  "rolling_brier_score": 0.2947,
-  "accuracy_percentage": 40.7,
-  "total_evaluated": 81,
+  "last_updated": "2026-12-11T01:11:13.459087+00:00",
+  "rolling_brier_score": 0.2865,
+  "accuracy_percentage": 42.5,
+  "total_evaluated": 87,
   "rules": [
     {
       "rule_id": "R-001",
@@ -22,7 +22,7 @@
       "rule_id": "R-003",
       "category": "Legislative Scheduling, Statutory, and Regulatory Docket Latency",
       "rule": "Only forecast legislative floor votes, statutory filings, or defense nominee confirmations on 24-48h horizons when a scheduled parliamentary calendar item or official docket date is already confirmed; account for weekend recesses and coalition negotiations.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, FC-20261207-079, and FC-20261209-085/086.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, FC-20261207-079, FC-20261209-085/086, and FC-20261210-088/089/090.",
       "active": true
     },
     {
@@ -73,18 +73,25 @@
       "rule": "When evaluating scheduled 24h political or legislative actions (such as confidence votes, confirmations, or floor votes), account for last-minute procedural adjournments and coalition brinkmanship by discounting confidence even when a calendar item is formally set.",
       "learned_from": "FC-20261209-086.",
       "active": true
+    },
+    {
+      "rule_id": "R-011",
+      "category": "Strategic Program Review & Maritime Interception Public Reporting Latency",
+      "rule": "Broad programmatic scoping, defense strategy adjustments (such as AUKUS timeline reviews), and tactical vessel inspection dossier releases should not be projected on 1-week horizons based solely on ongoing theater activity; institutional reviews and interagency public affairs alignment routinely default to broader policy updates rather than granular case files.",
+      "learned_from": "FC-20261204-070 and FC-20261204-071.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 62,
-      "accuracy_pct": 41.9,
-      "mean_brier": 0.2975
+      "evaluated": 65,
+      "accuracy_pct": 44.6,
+      "mean_brier": 0.2853
     },
     "1-week": {
-      "evaluated": 17,
-      "accuracy_pct": 35.3,
-      "mean_brier": 0.2941
+      "evaluated": 20,
+      "accuracy_pct": 35.0,
+      "mean_brier": 0.298
     },
     "1-month": {
       "evaluated": 2,

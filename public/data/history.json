@@ -1,5 +1,166 @@
 [
   {
+    "timestamp": "2026-12-11T01:11:13.459087+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Benjamin Netanyahu",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former IDF chief and Yashar party leader Gadi Eisenkot has been sworn in as Israel's 15th prime minister following a 58-50 Knesset vote. The political transition marks the end of Benjamin Netanyahu's tenure, who transitions to opposition leader and has condemned the incoming coalition. Eisenkot's new minority government has pledged to confront Iranian nuclear ambitions, address IDF recruitment shortages, and eliminate Hamas rule.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "https://t.me/BellumActaNews/179158",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4c7rjk6ag2r"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Houthi Missile Strike Hits Kingdom Tower in Riyadh",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the 99-story Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people and causing structural damage. The unprecedented cross-border strike penetrated Saudi air defenses following earlier evacuation warnings issued by the rebel group. In response, Saudi-backed forces and regional allies escalated retaliatory airstrikes against Houthi-held targets in Sanaa and Taiz.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/78981",
+          "https://t.me/osint613/18547",
+          "https://www.cna.com.tw/news/aopl/202612090109.aspx"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russian Missile and Drone Barrages Target Ukraine's Infrastructure and Bolkhov Plant",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces conducted a major combined strike across Ukraine utilizing Iskander-M ballistic missiles, Kh-32 cruise missiles, and hypersonic Zircon missiles against Kyiv, Dnipro, and electrical substations. Simultaneously, Ukrainian forces executed a precision cruise missile strike on the Bolkhov Semiconductor Devices Plant in Russia's Oryol region, destroying production workshops and reportedly causing casualties among personnel supplying Russia's military industry.",
+        "source_urls": [
+          "https://t.me/war_monitor/48291",
+          "https://t.me/militarysummary/33585",
+          "bsky.app/profile/noelreports.com/post/3n4ddutw36224"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "EU Lawmakers Agree to Create Continental 'Military Schengen' Zone",
+        "region": "Europe",
+        "countries": [
+          "DEU",
+          "FRA",
+          "POL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "EU lawmakers and the European Council reached a provisional agreement to establish a military Schengen zone designed to expedite continental defense readiness. The framework requires member states to approve cross-border military transport permits within five calendar days during peacetime. The legislative push reflects growing security concerns regarding potential Russian aggression and the need for rapid force mobility across Europe.",
+        "source_urls": [
+          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+          "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Iran Closes Educational Institutions Amid Severe Energy Shortages and Sanctions",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tehran and multiple Iranian provinces ordered the closure of schools, universities, and government offices, declaring emergency public shutdowns to conserve energy. The acute power and fuel deficits have been severely exacerbated by ongoing conflict with the United States and a strict naval blockade that has reduced seaborne oil exports to near zero, validating maximum pressure strategies.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+          "https://www.cna.com.tw/news/aopl/202612110009.aspx",
+          "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
+        "region": "Eurasia",
+        "countries": [
+          "USA",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. government confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with senior Russian security officials, including FSB chief Alexander Bortnikov. This engagement marks the first official visit by an active FBI director to Russia since 2013, signaling direct high-level bilateral communication channels amid broader geopolitical tensions.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+          "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
+          "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice",
+        "region": "East Asia",
+        "countries": [
+          "KOR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "In an unprecedented constitutional move, South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law cases. The motion passed with 169 votes, immediately suspending him pending a final determination by the Constitutional Court.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+          "bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
+          "https://www.cna.com.tw/news/aopl/202612100245.aspx"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Nvidia CEO Testifies Before Congress Over Illicit Chip Diversion to China",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "CHN",
+          "TWN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. House Intelligence Committee for closed-door hearings, acknowledging unauthorized diversions of restricted AI chips to China. Nvidia disclosed potential material fines and export-control penalties, slashed Huang's base pay to $1, and announced stricter internal verification frameworks to prevent supply chain leaks.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dksrhnjs2h",
+          "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+          "https://www.cna.com.tw/news/aopl/202612100038.aspx"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Colombian President Gustavo Petro Survives Drone Assassination Attempt",
+        "region": "Latin America",
+        "countries": [
+          "COL"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Colombian President Gustavo Petro's helicopter was targeted in an explosive drone attack while visiting the southwest region of the country. While the aircraft evaded direct impact, the drone crashed nearby, killing a female civilian on the ground. President Petro designated the incident a terrorist assassination attempt, prompting the immediate deployment of additional military security forces.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
+          "https://www.cna.com.tw/news/aopl/202612100105.aspx",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "AI-Driven Cyberattacks Disrupt Unemployment Systems Across 17 U.S. States",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A coordinated wave of artificial intelligence-driven cyberattacks struck unemployment benefit systems across at least 17 U.S. states over a six-day period. The automated attacks involved fraudulent filings and altered banking credentials, forcing at least seven state agencies to temporarily take their online portals offline to safeguard infrastructure and data.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/78975",
+          "https://www.cna.com.tw/news/aopl/202612100086.aspx",
+          "https://bsky.app/profile/apnews.com/post/3n4bphn23yp2h"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-10T17:22:36.611163+00:00",
     "top_events": [
       {
@@ -3273,112 +3434,6 @@
         "synthesis": "Iraqi political leaders convened a national dialogue meeting in Baghdad on December 1 to address mounting friction between the federal government and the Kurdistan Regional Government. The talks center on Prime Minister Ali al-Zaidi's initiatives to assert central administrative control over border crossings and suppress illicit oil smuggling in the northern region. The diplomatic engagement seeks to avert a broader domestic political rupture between Baghdad and Erbil.",
         "source_urls": [
           "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-03T01:55:44.790686+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "U.S. Declares Syria Eligible for Military Assistance",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "President Donald Trump issued a presidential determination declaring Syria eligible for U.S. military assistance. The decision coincides with ongoing diplomatic and political initiatives inside Syria, including efforts to integrate Kurdish political figures into national institutions, strengthen bilateral ties with Jordan, and build international backing for Damascus's regional positions.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "EU Naval Forces Intercept Russian Shadow Fleet Tanker in Arabian Sea",
-        "region": "Middle East / Indian Ocean",
-        "threat_level": "HIGH",
-        "synthesis": "For the first time, European Union naval forces intercepted a suspected Russian shadow fleet tanker in the Arabian Sea. The Spanish Navy frigate ESPS Santa María conducted a flag verification boarding of the Mozambique-flagged tanker MT Soufia 1 over suspicions that the vessel operated without a valid nationality.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Australia and Solomon Islands Sign New Security Treaty",
-        "region": "Asia-Pacific",
-        "threat_level": "MODERATE",
-        "synthesis": "Solomon Islands Prime Minister Matthew Wale indicated that the country will let its 2022 security pact with China lapse following the signing of a new security treaty with Australia. The agreement effectively restores Australia as the Solomon Islands' primary security partner, marking a significant geopolitical realignment in the South Pacific.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "U.S. Strike in Caribbean Kills Six on Alleged Drug Boat",
-        "region": "Latin America / Caribbean",
-        "threat_level": "ELEVATED",
-        "synthesis": "U.S. forces operating under Joint Task Force Western Hemisphere carried out a strike against an alleged drug boat in the Caribbean, killing six people. The engagement marked the first strike in over a month and brought total fatalities from U.S. counter-narcotics strikes to at least 244 since the initiative was announced.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/first-u-s-strike-in-over-a-month-on-alleged-drug-boat-kills-6"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Jensen Huang Testifies Before Congress Amid Nvidia Geopolitical Controversy",
-        "region": "North America",
-        "threat_level": "HIGH",
-        "synthesis": "Nvidia co-founder and CEO Jensen Huang testified before congressional lawmakers for hours regarding export controls, supply chain security, and a burgeoning intelligence and smuggling controversy. The hearing occurred concurrently with Nvidia's major Washington conference, highlighting intense political scrutiny on tech executives and semiconductor supply chains.",
-        "source_urls": [
-          "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-          "https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "NSA Urges Immediate Shift to Post-Quantum Encryption",
-        "region": "North America",
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. National Security Agency issued urgent guidance directing an immediate transition to post-quantum cryptography for all National Security Systems. The directive underscores growing fears regarding advanced state-sponsored cyber espionage and quantum computing capabilities threatening legacy encryption standards.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Israeli Defense Giants Form Strategic Partnerships with Morocco's Al Nasr Industries",
-        "region": "Middle East / North Africa",
-        "threat_level": "MODERATE",
-        "synthesis": "Major Israeli defense contractors announced formal industrial partnerships with Morocco's Al Nasr Industries. The agreements deepen military-industrial cooperation between Jerusalem and Rabat, expanding regional defense manufacturing networks.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Iraqi Leaders Convene National Dialogue Amid Kurdistan Revenue and Border Disputes",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "Iraqi political leaders held a national dialogue meeting in Baghdad to address mounting friction between the federal government and the Kurdistan Region. The tensions stem from Prime Minister Ali al-Zaidi’s efforts to assert central control over border crossings and suppress illicit oil smuggling.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/baghdad-hosts-national-dialogue-meeting-amid-tensions-with-kurdistan-region.php"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "USS John F. Kennedy Powers Naval Station Norfolk via Onboard Nuclear Reactors",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The U.S. Navy's newest aircraft carrier, the future USS John F. Kennedy (CVN-79), successfully integrated its atomic-powered steam turbines into the electrical grid at Naval Station Norfolk. The vessel took over baseline power provision from local utility Dominion Energy while pierside.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Indian Parliament Clears Controversial Delimitation Bill",
-        "region": "South Asia",
-        "threat_level": "MODERATE",
-        "synthesis": "The BJP government secured a comfortable majority in the Lok Sabha to pass a controversial delimitation bill after it previously stalled months prior. The legislative milestone marks a major step forward for the ruling party's domestic restructuring agenda.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/bjp-governments-controversial-delimitation-bill-clears-major-hurdle-on-way-to-becoming-law/"
         ]
       }
     ]
