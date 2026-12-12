@@ -1,5 +1,171 @@
 [
   {
+    "timestamp": "2026-12-12T11:58:52.107666+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Netanyahu Coalition",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former IDF Chief of General Staff Gadi Eisenkot successfully formed a new governing coalition and was sworn in as Israel's 15th prime minister following a 58-50 vote of confidence in the Knesset, officially ending Benjamin Netanyahu's extended wartime governance. Netanyahu denounced the new minority administration as illegitimate and called on supporters to initiate mass street demonstrations across Tel Aviv. The incoming government immediately installed Avigdor Liberman as Defense Minister and initiated diplomatic outreach with Washington, even as incoming officials indicated skepticism toward immediate preemptive strikes against Iran.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612110026.aspx"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Explosion Rips Through Prva Iskra Munitions Factory Near Belgrade",
+        "region": "Balkans",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A catastrophic explosion tore through the state-affiliated Prva Iskra defense and explosives manufacturing facility in Barič, roughly 18 miles southwest of Belgrade, injuring hundreds and prompting emergency town-wide evacuations. Serbian Defense Minister Bratislav Gašić confirmed that investigators have not ruled out foreign sabotage, noting heightened scrutiny over Serbian munitions supply lines delivering shells to Ukraine and Israel. Area medical facilities were placed on critical alert as search-and-rescue teams comb through heavily leveled production warehouses and structural debris.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4htay5fa22h",
+          "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+          "https://www.cna.com.tw/news/aopl/202612120097.aspx"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russia Conducts Mass Strategic Missile Barrage Across Ukraine and Targets Civilian Bus in Zaporizhzhia",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian aerospace and strategic rocket forces launched an extensive multi-wave bombardment involving over 150 strike drones alongside Iskander-M ballistic, Kh-22/32 supersonic, and Zircon hypersonic missiles targeting electrical and transit infrastructure across Ukraine. Guided aerial bomb strikes critically crippled the Kherson Combined Heat and Power Plant, rendering the facility inoperable for the remainder of the winter. Concurrently, a targeted Russian strike on a municipal commuter bus in Zaporizhzhia killed at least 20 civilians and wounded 11 others, followed by double-tap drone attacks obstructing emergency first responders.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4hthabhvc2h",
+          "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j",
+          "https://t.me/war_monitor/48291"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Targeted Kyiv Car Bombing Assassinates Brigadier General Serhii Sirchenko",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A high-explosive device detonated beneath a vehicle near St. Sophia Square in central Kyiv, killing Ukrainian Brigadier General Serhii Sirchenko alongside two senior officers from Operational Command North and a drone directorate commander. Ukrainian prosecutors classified the blast as a state-sponsored terrorist attack directed by Russian intelligence services to disrupt senior military leadership. The Security Service of Ukraine (SBU) identified retired military officer Viktor Kopeikin, an individual holding a Russian passport acquired in occupied Crimea, as the prime operative who fled toward the Polish border prior to detonation.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
+          "https://bsky.app/profile/noelreports.com/post/3n4hsubsx422h",
+          "https://t.me/ClashReport/109981"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Ukraine Executes Deep Precision Strikes on Russian Defense Industrial Plants",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces conducted a coordinated wave of long-range cruise missile and drone strikes against key facilities sustaining Russia's defense-industrial supply chain. In Oryol Oblast, precision strikes heavily degraded workshops at the Bolkhov Semiconductor Devices Plant, a critical supplier of diode arrays and microelectronics for Iskander and Kinzhal missile systems. Additional strikes ignited prolonged blazes at the Novatek gas processing facility at Ust-Luga and devastated the Atlant-Aero drone factory in Taganrog, where regional authorities confirmed 14 fatalities.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4fb25fthc2h",
+          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
+          "https://bsky.app/profile/noelreports.com/post/3n4fwqfve4k2d"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and 3,404-Prisoner Swap",
+        "region": "Eastern Europe",
+        "countries": [
+          "USA",
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. President Donald Trump convened high-level bilateral calls with Vladimir Putin and Volodymyr Zelensky, culminating in mutual diplomatic consent for temporary combat pauses spanning New Year (Dec 31–Jan 2) and Orthodox Christmas (Jan 6–8). The arrangement is anchored by a verified agreement to conduct a major exchange of 3,404 prisoners of war, dividing 1,702 personnel between each belligerent. Despite contentious calls regarding broader war-termination terms and front-line casualty figures, both sides affirmed procedural preparations for the upcoming truces.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d",
+          "https://t.me/ClashReport/109991"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Trump Administration Delivers Ultimatum Threatening Military Action Against Cuba",
+        "region": "Latin America & Caribbean",
+        "countries": [
+          "USA",
+          "CUB",
+          "TUR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Reports indicate the Trump administration drafted contingency directives evaluating direct military intervention in Cuba to compel the removal of the country's ruling executive leadership before the end of the year. Diplomatic channels reportedly presented Cuban President Miguel Díaz-Canel and Raúl Castro with an ultimatum offering political exile in Turkey as an alternative to imminent enforcement operations. The aggressive posturing follows persistent economic grid collapse across the island and parallels prior direct U.S. executive operations in the Caribbean basin.",
+        "source_urls": [
+          "https://t.me/ClashReport/110029",
+          "https://www.cna.com.tw/news/aopl/202612120096.aspx",
+          "https://t.me/BellumActaNews/179194"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Iran Issues Strait of Hormuz Commercial Shipping Ban Amid Domestic Grid Crises",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA",
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Persian Gulf Strait Authority announced a 24-month ban barring any commercial vessels calling at Israeli ports from transiting the Strait of Hormuz starting January 1, 2027, as the IRGC launched anti-ship missiles and claimed seizures of U.S. REMUS 600 underwater drones. Concurrently, an ongoing U.S. naval blockade has reduced Iranian seaborne oil exports to near zero, exacerbating acute domestic natural gas and electricity shortfalls. The regime mandated nationwide Saturday closures and suspended university instruction across 25 provinces, triggering student protests at the University of Tehran.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+          "https://t.me/AMK_Mapping/41872",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Fatal Neo-Nazi Terror Attack at Milwaukee Islamic Center",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A 19-year-old extremist donning body armor emblazoned with a swastika executed an armed attack during a livestream outside the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old mosque volunteer. The perpetrator was engaged and neutralized on site by another armed individual before law enforcement tactical units secured the perimeter. Federal and local authorities initiated hate crime and domestic terrorism investigations following nationwide threats directed at Islamic community centers.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612120033.aspx",
+          "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Coordinated Cyber Offensives Paralyze US State Portals and Expose Global Passport Systems",
+        "region": "Global",
+        "countries": [
+          "USA",
+          "GBR",
+          "NGA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Maryland Governor Wes Moore declared a state of emergency after a widespread cyberattack forced state unemployment insurance and civic service portals offline, marking disruption across at least 17 U.S. states. Simultaneously, independent cybersecurity researchers exposed systemic flaws across government immigration and border management portals spanning six nations, including the UK and Nigeria. The vulnerability leaked millions of sensitive passport files and travel records belonging to international royalty, tech executives, and high-profile heads of state.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4glzaz27c2r",
+          "https://bsky.app/profile/reuters.com/post/3n4gttd5xub27",
+          "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-12T05:13:03.336085+00:00",
     "top_events": [
       {
@@ -3558,112 +3724,6 @@
         "synthesis": "The French Navy officially stood up its first operational unmanned surface and sub-surface warfare formation, the Atlantic Naval Drone Flotilla (Flottille Atlantique de Drones Navals - FADN), based at Brest. The unit transitions traditional mine countermeasures into an autonomous robotic capability designed to operate across contested maritime domains. The move reflects European naval acceleration toward unmanned and autonomous platforms for critical subsea and coastal infrastructure protection.",
         "source_urls": [
           "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T06:58:45.318096+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Nvidia CEO Jensen Huang Testifies Before U.S. Senate",
-        "region": "North America",
-        "threat_level": "HIGH",
-        "synthesis": "Nvidia CEO Jensen Huang appeared before the U.S. Senate for an extensive three-hour hearing addressing a growing smuggling and intelligence controversy surrounding his links to China and advanced chip exports. Lawmakers intensely questioned Huang regarding corporate compliance and oversight in light of allegations tying executive relationships to Chinese intelligence networks. The high-profile Capitol Hill appearance marks a major escalation in Washington's scrutiny of the semiconductor sector's cross-border exposure.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
-          "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Russian Strike on Kyiv Damages German Embassy",
-        "region": "Eastern Europe",
-        "threat_level": "CRITICAL",
-        "synthesis": "A Russian kinetic strike targeting Kyiv resulted in direct structural damage to the German Embassy during a major security conference. European diplomats strongly berated Moscow over the attack and the broader conduct of the war in Ukraine. The incident underscores the persistent hazard to diplomatic missions operating within Ukraine amid escalating strategic bombardment.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "EU Naval Forces Intercept Russian Shadow Tanker in Arabian Sea",
-        "region": "Middle East / Indian Ocean",
-        "threat_level": "HIGH",
-        "synthesis": "The Spanish Navy frigate ESPS Santa María (F81), operating under European Union Naval Force Atalanta, intercepted and boarded the Mozambique-flagged tanker MT Soufia 1 in the Arabian Sea. This marks the first time EU naval forces have intervened against a suspected Russian shadow fleet tanker outside European waters. The boarding was conducted under suspicions that the vessel was operating without proper national registration, challenging enforcement evasion tactics.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "President Trump Declares Syria Eligible for U.S. Military Assistance",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "U.S. President Donald Trump issued a presidential determination declaring Syria eligible for American military assistance. The policy shift coincides with ongoing diplomatic initiatives to integrate Kurdish political figures into national governance structures, strengthen bilateral ties with Jordan, and build international consensus on Damascus's regional positions. The move signals a potential pivot in Washington's stabilization framework for post-conflict Syria.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "French Navy Establishes First Dedicated Naval Drone Unit",
-        "region": "Western Europe",
-        "threat_level": "MODERATE",
-        "synthesis": "The French Navy formally transformed its existing mine countermeasures flotilla into the service's first dedicated naval drone unit, designated the 'Flottille Atlantique de Drones Navals' (FADN). Announced by French Navy Adm. Christophe Cluzel at the Brest Naval Base, the restructuring institutionalizes uncrewed systems into core operational clearance missions. This structural pivot reflects broader naval modernization priorities prioritizing autonomous mine warfare.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Ukraine Moves to Consolidate Long-Range Strike Command",
-        "region": "Eastern Europe",
-        "threat_level": "CRITICAL",
-        "synthesis": "Kyiv has initiated structural reforms to establish a unified command dedicated exclusively to long-range deep-strike operations. The consolidation is designed to streamline tactical coordination and maximize strike efficiency as the ongoing conflict increasingly centers on strategic bombardment. The newly centralized structure aims to optimize resource allocation across dispersed drone and missile units.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Anduril Selects Ursa Major for Second Solid Rocket Motor Source",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "Defense technology firm Anduril selected Ursa Major as a second-source supplier for solid propulsion systems for its developmental missile program. Under a multi-year agreement, the partnership aims to expand manufacturing capacity and mitigate supply chain vulnerabilities in critical missile component sectors. The contract highlights private defense innovators' push to diversify propulsion options for advanced tactical munitions.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Senate Armed Services Committee Advances Navy Civilian Leadership Nominees",
-        "region": "North America",
-        "threat_level": "LOW",
-        "synthesis": "The Senate Armed Services Committee cleared the nominations of the Navy's top three civilian leadership candidates, sending them to the full Senate for a confirmatory vote. The slate includes Acting Secretary of the Navy Hung Cao, Navy Undersecretary nominee Bill Toti, and assistant secretary for research, development, and acquisition nominee Richard Breckenridge. The advancement paves the way for permanent civilian oversight personnel to take office.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Indonesian Papuan Clashes Leave 17 Dead Following Independence Protests",
-        "region": "Southeast Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Violent clashes erupted across Indonesia’s Papua region, resulting in 17 fatalities following student-led demonstrations marking the anniversary of Papua's historical declaration of independence from Dutch rule. Security forces mobilized to contain the unrest amid heightened regional tensions and enduring separatism pressures. The flare-up underscores severe underlying security challenges in Indonesia's eastern provinces.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "USCGC Polar Star Deploys for Annual Operation Deep Freeze",
-        "region": "Antarctica",
-        "threat_level": "LOW",
-        "synthesis": "The U.S. Coast Guard heavy icebreaker USCGC Polar Star (WAGB-10) departed Seattle for Antarctica to commence Operation Deep Freeze. Over a five-month deployment, the vessel will carve navigation channels through heavy polar ice to deliver critical cargo, food, and fuel personnel to U.S. scientific stations on the continent. The mission underscores ongoing American polar operational commitments.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/03/polar-star-heads-to-antarctica-for-annual-operation-deep-freeze"
         ]
       }
     ]

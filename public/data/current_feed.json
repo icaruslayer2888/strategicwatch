@@ -1,156 +1,165 @@
 {
-  "last_updated": "2026-12-12T05:13:03.336085+00:00",
+  "last_updated": "2026-12-12T11:58:52.107666+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Gadi Eisenkot Unseats Benjamin Netanyahu, Sworn In as Israel's Prime Minister",
+      "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Netanyahu Coalition",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Former military chief Gadi Eisenkot secured a Knesset majority to become Israel's new prime minister, ending Benjamin Netanyahu's prolonged tenure. The transition introduced a new security-heavy cabinet, prompting Netanyahu to call for large-scale opposition protests while international leaders engaged the incoming administration.",
+      "synthesis": "Former IDF Chief of General Staff Gadi Eisenkot successfully formed a new governing coalition and was sworn in as Israel's 15th prime minister following a 58-50 vote of confidence in the Knesset, officially ending Benjamin Netanyahu's extended wartime governance. Netanyahu denounced the new minority administration as illegitimate and called on supporters to initiate mass street demonstrations across Tel Aviv. The incoming government immediately installed Avigdor Liberman as Defense Minister and initiated diplomatic outreach with Washington, even as incoming officials indicated skepticism toward immediate preemptive strikes against Iran.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/",
-        "https://t.me/BellumActaNews/179158",
-        "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612110026.aspx"
       ]
     },
     {
       "rank": 2,
-      "title": "U.S. Congress Passes Stopgap Funding Bill to Avert Government Shutdown",
-      "region": "North America",
+      "title": "Massive Explosion Rips Through Prva Iskra Munitions Factory Near Belgrade",
+      "region": "Balkans",
       "countries": [
-        "USA"
+        "SRB"
       ],
-      "threat_level": "LOW",
-      "synthesis": "The U.S. Senate and House approved a continuing resolution extending federal agency funding through March 19, successfully averting an imminent government shutdown. The legislation includes provisions for Department of Defense artificial intelligence and shipbuilding initiatives.",
+      "threat_level": "HIGH",
+      "synthesis": "A catastrophic explosion tore through the state-affiliated Prva Iskra defense and explosives manufacturing facility in Barič, roughly 18 miles southwest of Belgrade, injuring hundreds and prompting emergency town-wide evacuations. Serbian Defense Minister Bratislav Gašić confirmed that investigators have not ruled out foreign sabotage, noting heightened scrutiny over Serbian munitions supply lines delivering shells to Ukraine and Israel. Area medical facilities were placed on critical alert as search-and-rescue teams comb through heavily leveled production warehouses and structural debris.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
-        "https://t.me/osint613/18716"
+        "https://bsky.app/profile/noelreports.com/post/3n4htay5fa22h",
+        "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
+        "https://www.cna.com.tw/news/aopl/202612120097.aspx"
       ]
     },
     {
       "rank": 3,
-      "title": "Massive Russian Combined Missile and Drone Barrage Targets Ukrainian Infrastructure",
-      "region": "Eastern Europe",
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a massive combined aerial assault comprising over 150 drones and numerous ballistic and cruise missiles targeting Ukrainian energy grids, bridges, and transport infrastructure. Striking across multiple regions including Kyiv, Zaporizhzhia, and Dnipro, the attacks caused severe civilian casualties and infrastructure damage.",
-      "source_urls": [
-        "https://t.me/war_monitor/48291",
-        "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j",
-        "https://t.me/militarysummary/33588"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Targeted Car Bombing in Central Kyiv Kills Senior Ukrainian Military Officers",
+      "title": "Russia Conducts Mass Strategic Missile Barrage Across Ukraine and Targets Civilian Bus in Zaporizhzhia",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "A vehicle explosion in central Kyiv killed four individuals, including Ukrainian Brigadier General Serhiy Sirchenko and other senior military personnel. Ukrainian authorities classified the targeted blast as a Russian state-sponsored terrorist attack and opened a formal criminal investigation.",
+      "synthesis": "Russian aerospace and strategic rocket forces launched an extensive multi-wave bombardment involving over 150 strike drones alongside Iskander-M ballistic, Kh-22/32 supersonic, and Zircon hypersonic missiles targeting electrical and transit infrastructure across Ukraine. Guided aerial bomb strikes critically crippled the Kherson Combined Heat and Power Plant, rendering the facility inoperable for the remainder of the winter. Concurrently, a targeted Russian strike on a municipal commuter bus in Zaporizhzhia killed at least 20 civilians and wounded 11 others, followed by double-tap drone attacks obstructing emergency first responders.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n4hthabhvc2h",
+        "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j",
+        "https://t.me/war_monitor/48291"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Targeted Kyiv Car Bombing Assassinates Brigadier General Serhii Sirchenko",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "A high-explosive device detonated beneath a vehicle near St. Sophia Square in central Kyiv, killing Ukrainian Brigadier General Serhii Sirchenko alongside two senior officers from Operational Command North and a drone directorate commander. Ukrainian prosecutors classified the blast as a state-sponsored terrorist attack directed by Russian intelligence services to disrupt senior military leadership. The Security Service of Ukraine (SBU) identified retired military officer Viktor Kopeikin, an individual holding a Russian passport acquired in occupied Crimea, as the prime operative who fled toward the Polish border prior to detonation.",
       "source_urls": [
         "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-        "https://t.me/ClashReport/109981",
-        "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v"
+        "https://bsky.app/profile/noelreports.com/post/3n4hsubsx422h",
+        "https://t.me/ClashReport/109981"
       ]
     },
     {
       "rank": 5,
-      "title": "Targeted Extremist Shooting at Milwaukee Islamic Center Leaves Two Dead",
+      "title": "Ukraine Executes Deep Precision Strikes on Russian Defense Industrial Plants",
+      "region": "Eastern Europe",
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian forces conducted a coordinated wave of long-range cruise missile and drone strikes against key facilities sustaining Russia's defense-industrial supply chain. In Oryol Oblast, precision strikes heavily degraded workshops at the Bolkhov Semiconductor Devices Plant, a critical supplier of diode arrays and microelectronics for Iskander and Kinzhal missile systems. Additional strikes ignited prolonged blazes at the Novatek gas processing facility at Ust-Luga and devastated the Atlant-Aero drone factory in Taganrog, where regional authorities confirmed 14 fatalities.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n4fb25fthc2h",
+        "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
+        "https://bsky.app/profile/noelreports.com/post/3n4fwqfve4k2d"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and 3,404-Prisoner Swap",
+      "region": "Eastern Europe",
+      "countries": [
+        "USA",
+        "RUS",
+        "UKR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump convened high-level bilateral calls with Vladimir Putin and Volodymyr Zelensky, culminating in mutual diplomatic consent for temporary combat pauses spanning New Year (Dec 31–Jan 2) and Orthodox Christmas (Jan 6–8). The arrangement is anchored by a verified agreement to conduct a major exchange of 3,404 prisoners of war, dividing 1,702 personnel between each belligerent. Despite contentious calls regarding broader war-termination terms and front-line casualty figures, both sides affirmed procedural preparations for the upcoming truces.",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+        "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d",
+        "https://t.me/ClashReport/109991"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Trump Administration Delivers Ultimatum Threatening Military Action Against Cuba",
+      "region": "Latin America & Caribbean",
+      "countries": [
+        "USA",
+        "CUB",
+        "TUR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Reports indicate the Trump administration drafted contingency directives evaluating direct military intervention in Cuba to compel the removal of the country's ruling executive leadership before the end of the year. Diplomatic channels reportedly presented Cuban President Miguel Díaz-Canel and Raúl Castro with an ultimatum offering political exile in Turkey as an alternative to imminent enforcement operations. The aggressive posturing follows persistent economic grid collapse across the island and parallels prior direct U.S. executive operations in the Caribbean basin.",
+      "source_urls": [
+        "https://t.me/ClashReport/110029",
+        "https://www.cna.com.tw/news/aopl/202612120096.aspx",
+        "https://t.me/BellumActaNews/179194"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Iran Issues Strait of Hormuz Commercial Shipping Ban Amid Domestic Grid Crises",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "USA",
+        "ISR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Persian Gulf Strait Authority announced a 24-month ban barring any commercial vessels calling at Israeli ports from transiting the Strait of Hormuz starting January 1, 2027, as the IRGC launched anti-ship missiles and claimed seizures of U.S. REMUS 600 underwater drones. Concurrently, an ongoing U.S. naval blockade has reduced Iranian seaborne oil exports to near zero, exacerbating acute domestic natural gas and electricity shortfalls. The regime mandated nationwide Saturday closures and suspended university instruction across 25 provinces, triggering student protests at the University of Tehran.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+        "https://t.me/AMK_Mapping/41872",
+        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Fatal Neo-Nazi Terror Attack at Milwaukee Islamic Center",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A 19-year-old gunman wearing body armor adorned with a swastika opened fire during a livestream at an Islamic center in Milwaukee, Wisconsin, killing two people including the suspect. Local and federal law enforcement are investigating the assault as a racially and religiously motivated extremist attack.",
+      "synthesis": "A 19-year-old extremist donning body armor emblazoned with a swastika executed an armed attack during a livestream outside the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old mosque volunteer. The perpetrator was engaged and neutralized on site by another armed individual before law enforcement tactical units secured the perimeter. Federal and local authorities initiated hate crime and domestic terrorism investigations following nationwide threats directed at Islamic community centers.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612120012.aspx",
-        "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ga6wvb6j25"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "EU Lawmakers Agree on 'Military Schengen' Zone to Fast-Track Defense Transport",
-      "region": "Europe",
-      "countries": [],
-      "threat_level": "HIGH",
-      "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a military Schengen zone. The framework requires member states to approve cross-border military transport permits within five calendar days to enhance continental defense readiness against external threats.",
-      "source_urls": [
-        "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s",
-        "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "U.S. Air Force Restricts Platform One Software Following Chinese Code Discovery",
-      "region": "North America",
-      "countries": [
-        "USA",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. Air Force restricted access to its flagship software delivery environment, Platform One, after security audits detected embedded Chinese-origin source code. Military officials initiated comprehensive supply-chain inspections to assess potential vulnerabilities in defense software networks.",
-      "source_urls": [
-        "https://t.me/osintdefender/20957",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dgyowenb2x",
-        "https://bsky.app/profile/reuters.com/post/3n4dqwfwunc22"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Massive Explosion Destroys Serbian State Defense Facility in Barič",
-      "region": "Europe",
-      "countries": [
-        "SRB"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A massive explosion occurred at an industrial facility belonging to the Serbian state-affiliated defense manufacturer Namenska Corporation in Barič, southwest of Belgrade. The blast caused widespread structural damage to the manufacturing site and nearby civilian residences.",
-      "source_urls": [
-        "https://t.me/BellumActaNews/179197",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4gzyavqsg2x"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Global Cyber Breach Exposes Passport Data of Millions Across Six Countries",
-      "region": "Global",
-      "countries": [
-        "GBR",
-        "NGA",
-        "SGP"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A sophisticated cybersecurity breach targeting international immigration and border management systems across six nations exposed passport records and visa data for millions of travelers, including prominent political figures and executives. Affected governments launched coordinated counterintelligence and forensic investigations.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612100362.aspx"
+        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612120033.aspx",
+        "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "Japan Approves Five-Year, $410 Billion Defense Expansion Plan",
-      "region": "East Asia",
+      "title": "Coordinated Cyber Offensives Paralyze US State Portals and Expose Global Passport Systems",
+      "region": "Global",
       "countries": [
-        "JPN"
+        "USA",
+        "GBR",
+        "NGA"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Japanese Prime Minister Sanae Takaichi unveiled a record five-year defense budget totaling ¥66.3 trillion ($410 billion), aiming to elevate national security expenditures to 3% of GDP by fiscal year 2031. The roadmap accelerates long-range missile arsenals, drone development, and regional deterrence capabilities.",
+      "threat_level": "HIGH",
+      "synthesis": "Maryland Governor Wes Moore declared a state of emergency after a widespread cyberattack forced state unemployment insurance and civic service portals offline, marking disruption across at least 17 U.S. states. Simultaneously, independent cybersecurity researchers exposed systemic flaws across government immigration and border management portals spanning six nations, including the UK and Nigeria. The vulnerability leaked millions of sensitive passport files and travel records belonging to international royalty, tech executives, and high-profile heads of state.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m",
-        "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
-        "https://www.cna.com.tw/news/aopl/202612110283.aspx"
+        "https://bsky.app/profile/apnews.com/post/3n4glzaz27c2r",
+        "https://bsky.app/profile/reuters.com/post/3n4gttd5xub27",
+        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
       ]
     }
   ],
