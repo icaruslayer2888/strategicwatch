@@ -4,16 +4,16 @@
     "name": "War on the Rocks",
     "url": "https://warontherocks.com/feed/",
     "category": "Defense Analysis",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
-    "article_count": 5
+    "article_count": 4
   },
   {
     "id": "defone",
     "name": "Defense One (Bluesky)",
     "url": "https://bsky.app/profile/defenseone.bsky.social/rss",
     "category": "Defense Policy",
-    "last_polled": "2026-12-11T19:04:27.659625+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 5
   },
@@ -22,7 +22,7 @@
     "name": "Institute for the Study of War",
     "url": "https://bsky.app/profile/thestudyofwar.bsky.social/rss",
     "category": "Conflict Analysis",
-    "last_polled": "2026-12-11T20:59:12.873046+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 8
   },
@@ -31,34 +31,34 @@
     "name": "Foreign Policy",
     "url": "https://foreignpolicy.com/feed/",
     "category": "Geopolitics",
-    "last_polled": "2026-12-11T15:26:31.667104+00:00",
+    "last_polled": "2026-12-12T03:18:48.631908+00:00",
     "status": "OK",
-    "article_count": 20
+    "article_count": 21
   },
   {
     "id": "diplomat",
     "name": "The Diplomat",
     "url": "https://thediplomat.com/feed/",
     "category": "Asia-Pacific",
-    "last_polled": "2026-12-11T22:06:11.329499+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 26
+    "article_count": 28
   },
   {
     "id": "reuters",
     "name": "Reuters World News",
     "url": "https://bsky.app/profile/reuters.com/rss",
     "category": "World News",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 28
+    "article_count": 30
   },
   {
     "id": "chatham",
     "name": "Chatham House",
     "url": "https://bsky.app/profile/chathamhouse.org/rss",
     "category": "Policy Research",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 4
   },
@@ -67,7 +67,7 @@
     "name": "Long War Journal",
     "url": "https://www.longwarjournal.org/feed",
     "category": "Counterterrorism",
-    "last_polled": "2026-12-11T19:04:27.659625+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 5
   },
@@ -76,16 +76,16 @@
     "name": "USNI News",
     "url": "https://news.usni.org/feed",
     "category": "Naval & Maritime",
-    "last_polled": "2026-12-11T20:59:12.873046+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 6
+    "article_count": 7
   },
   {
     "id": "breakdef",
     "name": "Breaking Defense",
     "url": "https://breakingdefense.com/feed/",
     "category": "Defense Industry",
-    "last_polled": "2026-12-11T15:26:31.667104+00:00",
+    "last_polled": "2026-12-12T03:18:48.631908+00:00",
     "status": "OK",
     "article_count": 15
   },
@@ -94,7 +94,7 @@
     "name": "CSIS (Bluesky)",
     "url": "https://bsky.app/profile/csis.org/rss",
     "category": "Strategic Studies",
-    "last_polled": "2026-12-11T22:06:11.329499+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 22
   },
@@ -103,7 +103,7 @@
     "name": "RUSI",
     "url": "https://bsky.app/profile/rusi.bsky.social/rss",
     "category": "Security Research",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 0
   },
@@ -112,7 +112,7 @@
     "name": "The War Zone",
     "url": "https://www.twz.com/feed",
     "category": "Military Technology",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 9
   },
@@ -121,7 +121,7 @@
     "name": "Al Jazeera English",
     "url": "https://www.aljazeera.com/xml/rss/all.xml",
     "category": "World News",
-    "last_polled": "2026-12-11T19:04:27.659625+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 25
   },
@@ -130,16 +130,16 @@
     "name": "BBC World",
     "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "category": "World News",
-    "last_polled": "2026-12-11T20:59:12.873046+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 25
+    "article_count": 28
   },
   {
     "id": "apnews",
     "name": "AP News (Bluesky)",
     "url": "https://bsky.app/profile/apnews.com/rss",
     "category": "World News",
-    "last_polled": "2026-12-11T15:26:31.667104+00:00",
+    "last_polled": "2026-12-12T03:18:48.631908+00:00",
     "status": "OK",
     "article_count": 30
   },
@@ -148,7 +148,7 @@
     "name": "Faytuks Network (Bluesky)",
     "url": "https://bsky.app/profile/faytuksnetwork.bsky.social/rss",
     "category": "OSINT Breaking",
-    "last_polled": "2026-12-11T22:06:11.329499+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 30
   },
@@ -157,7 +157,7 @@
     "name": "NOELreports (Bluesky)",
     "url": "https://bsky.app/profile/noelreports.com/rss",
     "category": "Conflict OSINT",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 30
   },
@@ -166,16 +166,16 @@
     "name": "Liveuamap (Bluesky)",
     "url": "https://bsky.app/profile/liveuamap.com/rss",
     "category": "Conflict Mapping",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
-    "article_count": 5
+    "article_count": 4
   },
   {
     "id": "bellingcat",
     "name": "Bellingcat (Bluesky)",
     "url": "https://bsky.app/profile/bellingcat.com/rss",
     "category": "Investigative OSINT",
-    "last_polled": "2026-12-11T19:04:27.659625+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 1
   },
@@ -184,25 +184,25 @@
     "name": "GeoConfirmed (Bluesky)",
     "url": "https://bsky.app/profile/geoconfirmed.org/rss",
     "category": "Geolocation OSINT",
-    "last_polled": "2026-12-11T20:59:12.873046+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 0
+    "article_count": 3
   },
   {
     "id": "tg_osintdefender",
     "name": "OSINTdefender (Telegram)",
     "url": "https://t.me/s/osintdefender",
     "category": "OSINT Breaking",
-    "last_polled": "2026-12-11T15:26:31.667104+00:00",
+    "last_polled": "2026-12-12T03:18:48.631908+00:00",
     "status": "OK",
-    "article_count": 11
+    "article_count": 20
   },
   {
     "id": "tg_clashreport",
     "name": "Clash Report (Telegram)",
     "url": "https://t.me/s/ClashReport",
     "category": "Conflict OSINT",
-    "last_polled": "2026-12-11T22:06:11.329499+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 20
   },
@@ -211,16 +211,16 @@
     "name": "Bellum Acta News (Telegram)",
     "url": "https://t.me/s/BellumActaNews",
     "category": "OSINT Breaking",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 16
+    "article_count": 15
   },
   {
     "id": "tg_warmonitor",
     "name": "War Monitor (Telegram)",
     "url": "https://t.me/s/war_monitor",
     "category": "Conflict OSINT",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 20
   },
@@ -229,7 +229,7 @@
     "name": "Geopolitics Prime (Telegram)",
     "url": "https://t.me/s/geopolitics_prime",
     "category": "Geopolitics",
-    "last_polled": "2026-12-11T19:04:27.659625+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 19
   },
@@ -238,7 +238,7 @@
     "name": "OSINT613 (Telegram)",
     "url": "https://t.me/s/osint613",
     "category": "Middle East / Maritime",
-    "last_polled": "2026-12-11T20:59:12.873046+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 20
   },
@@ -247,16 +247,16 @@
     "name": "AMK Mapping (Telegram)",
     "url": "https://t.me/s/AMK_Mapping",
     "category": "Conflict Mapping",
-    "last_polled": "2026-12-11T15:26:31.667104+00:00",
+    "last_polled": "2026-12-12T03:18:48.631908+00:00",
     "status": "OK",
-    "article_count": 18
+    "article_count": 12
   },
   {
     "id": "tg_deepstateua",
     "name": "DeepStateUA (Telegram)",
     "url": "https://t.me/s/DeepStateUA",
     "category": "Conflict Mapping",
-    "last_polled": "2026-12-11T22:06:11.329499+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 19
   },
@@ -265,16 +265,16 @@
     "name": "Military Summary (Telegram)",
     "url": "https://t.me/s/militarysummary",
     "category": "Conflict Analysis",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 16
+    "article_count": 19
   },
   {
     "id": "bbc_africa",
     "name": "BBC World — Africa",
     "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
     "category": "Africa",
-    "last_polled": "2026-12-11T17:15:51.507287+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
     "article_count": 11
   },
@@ -283,25 +283,25 @@
     "name": "BBC World — Latin America",
     "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
     "category": "Latin America",
-    "last_polled": "2026-12-11T19:04:27.659625+00:00",
+    "last_polled": "2026-12-12T01:22:35.700997+00:00",
     "status": "OK",
-    "article_count": 4
+    "article_count": 3
   },
   {
     "id": "bbc_asia",
     "name": "BBC World — Asia",
     "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
     "category": "Asia-Pacific",
-    "last_polled": "2026-12-11T20:59:12.873046+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
-    "article_count": 12
+    "article_count": 11
   },
   {
     "id": "cna_taiwan",
     "name": "Focus Taiwan (CNA)",
     "url": "https://feeds.feedburner.com/rsscna/intworld",
     "category": "Taiwan / Indo-Pacific",
-    "last_polled": "2026-12-11T15:26:31.667104+00:00",
+    "last_polled": "2026-12-12T03:18:48.631908+00:00",
     "status": "OK",
     "article_count": 20
   },
@@ -310,7 +310,7 @@
     "name": "The Japan Times",
     "url": "https://www.japantimes.co.jp/feed/",
     "category": "East Asia",
-    "last_polled": "2026-12-11T22:06:11.329499+00:00",
+    "last_polled": "2026-12-12T05:13:03.336085+00:00",
     "status": "OK",
     "article_count": 30
   }

@@ -1356,10 +1356,10 @@
     "rationale": "Given ongoing bipartisan convergence reported by congressional leadership and looming procedural deadlines, a short-term continuing resolution will clear the Senate because neither party wants to absorb the political fallout of a holiday-season government shutdown.",
     "metric": "Reuters or AP will confirm Senate passage of the short-term funding bill by 2026-12-12.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0256,
+    "post_mortem": "The U.S. Senate successfully passed the stopgap spending measure extending government funding through March 19, averting an imminent shutdown before the deadline. Multiple major outlets confirmed the passage and transmission of the bill to the White House on December 11-12."
   },
   {
     "forecast_id": "FC-20261211-092",
@@ -1374,10 +1374,10 @@
     "rationale": "Given that Gadi Eisenkot was formally sworn in as prime minister, the new administration will immediately hold its first structured cabinet session to establish policy priorities and manage the transition from the previous government.",
     "metric": "Times of Israel or Reuters will report on the completion of the inaugural cabinet meeting by 2026-12-12.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Following his confirmation and swearing-in as Israel's prime minister, Gadi Eisenkot officially convened his government's inaugural cabinet meeting on December 11. Reporting from international and Israeli media verified that the new cabinet assembled to establish governance priorities."
   },
   {
     "forecast_id": "FC-20261211-093",
@@ -1392,10 +1392,10 @@
     "rationale": "Given the scheduled legislative calendar and finalization of text incorporating defense authorizations and chip curbs, the House will proceed with floor action because leadership has prioritized passing the package prior to year-end legislative recesses.",
     "metric": "Breaking Defense or USNI News will confirm House floor action on the NDAA by 2026-12-12.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6084,
+    "post_mortem": "The National Defense Authorization Act failed to advance to House floor debate during the forecast window. Key defense policy and authorization legislation stalled after bipartisan pushback and failed procedural votes tied to restrictions on Iran war funding."
   },
   {
     "forecast_id": "FC-20261211-094",
@@ -1448,6 +1448,61 @@
     "rationale": "Given the provisional agreement reached between EU lawmakers and the Council regarding five-day cross-border military transit authorizations, Berlin will initiate domestic regulatory alignment because federal defense planners prioritize rapid operational readiness.",
     "metric": "Breaking Defense or European defense wires will report on German implementation steps for the Military Schengen rules by 2026-12-18.",
     "confidence_score": 0.68,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261212-097",
+    "created_at": "2026-12-12T05:13:03.336085+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-13",
+    "target_region": "Europe",
+    "target_countries": [
+      "RUS",
+      "UKR"
+    ],
+    "prediction": "The European Union will formally adopt the 22nd sanctions package against Russia during the Foreign Affairs Council ministerial meeting.",
+    "rationale": "Given that EU ambassadors reached provisional political consensus on the 22nd restrictive package targeting shadow fleet vessels and financial entities, formal ministerial adoption is expected because interagency clearance cycles and scheduled Council agendas are finalized for the weekend session.",
+    "metric": "Reuters or AP News will publish confirmation of the EU formally adopting the 22nd Russia sanctions package by 2026-12-13.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261212-098",
+    "created_at": "2026-12-12T05:13:03.336085+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-13",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR"
+    ],
+    "prediction": "Israeli Prime Minister Gadi Eisenkot will convene his newly sworn-in cabinet for an emergency security assessment regarding regional deterrence posture.",
+    "rationale": "Given that newly installed heads of government routinely execute inaugural administrative actions and convene initial sessions immediately upon taking office following cabinet swearing-in, a high-level security convening is expected because the administration faces active cross-border friction and cabinet handoffs.",
+    "metric": "Times of Israel or Haaretz will report on the convening of the Israeli security cabinet meeting led by Gadi Eisenkot by 2026-12-13.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261212-099",
+    "created_at": "2026-12-12T05:13:03.336085+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-13",
+    "target_region": "North America",
+    "target_countries": [
+      "USA"
+    ],
+    "prediction": "U.S. President Donald Trump will sign the stopgap spending bill passed by the Senate into law to officially enact federal agency funding.",
+    "rationale": "Given that both chambers of Congress successfully passed the continuing resolution ahead of the statutory funding expiration, presidential enactment is expected because the legislation removes imminent shutdown risks and requires prompt executive signature before the weekend deadline.",
+    "metric": "Associated Press or Reuters will confirm President Trump signing the federal funding stopgap bill by 2026-12-13.",
+    "confidence_score": 0.85,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T22:06:11.329499+00:00",
-  "rolling_brier_score": 0.2865,
-  "accuracy_percentage": 42.5,
-  "total_evaluated": 87,
+  "last_updated": "2026-12-12T05:13:03.336085+00:00",
+  "rolling_brier_score": 0.2844,
+  "accuracy_percentage": 43.3,
+  "total_evaluated": 90,
   "rules": [
     {
       "rule_id": "R-001",
@@ -71,7 +71,7 @@
       "rule_id": "R-010",
       "category": "Procedural Delay & Parliamentary Schedule Volatility",
       "rule": "When evaluating scheduled 24h political or legislative actions (such as confidence votes, confirmations, or floor votes), account for last-minute procedural adjournments and coalition brinkmanship by discounting confidence even when a calendar item is formally set.",
-      "learned_from": "FC-20261209-086.",
+      "learned_from": "FC-20261209-086 and FC-20261211-093.",
       "active": true
     },
     {
@@ -80,13 +80,27 @@
       "rule": "Broad programmatic scoping, defense strategy adjustments (such as AUKUS timeline reviews), and tactical vessel inspection dossier releases should not be projected on 1-week horizons based solely on ongoing theater activity; institutional reviews and interagency public affairs alignment routinely default to broader policy updates rather than granular case files.",
       "learned_from": "FC-20261204-070 and FC-20261204-071.",
       "active": true
+    },
+    {
+      "rule_id": "R-012",
+      "category": "Statutory Deadline Urgency & Bipartisan Fiscal Convergence",
+      "rule": "Recognize that impending statutory expiration dates (such as government funding deadlines) heavily compress partisan distance, making stopgap measure passage highly probable on 24h horizons despite prior rhetoric, provided bill text is actively moving through chambers.",
+      "learned_from": "FC-20261211-091.",
+      "active": true
+    },
+    {
+      "rule_id": "R-013",
+      "category": "Inaugural Executive Actions & Cabinet Convening Cadence",
+      "rule": "Newly installed heads of government or newly confirmed cabinets routinely execute inaugural administrative actions and convene initial sessions immediately upon taking office; calibrate high confidence on introductory cabinet meetings occurring within the first 24-48 hours post-swearing-in.",
+      "learned_from": "FC-20261211-092.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 65,
-      "accuracy_pct": 44.6,
-      "mean_brier": 0.2853
+      "evaluated": 68,
+      "accuracy_pct": 45.6,
+      "mean_brier": 0.2825
     },
     "1-week": {
       "evaluated": 20,
