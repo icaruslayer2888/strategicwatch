@@ -1,165 +1,162 @@
 {
-  "last_updated": "2026-12-12T11:58:52.107666+00:00",
+  "last_updated": "2026-12-12T18:00:43.633512+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Netanyahu Coalition",
+      "title": "Gadi Eisenkot Unseats Benjamin Netanyahu to Become Israeli Prime Minister",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Former IDF Chief of General Staff Gadi Eisenkot successfully formed a new governing coalition and was sworn in as Israel's 15th prime minister following a 58-50 vote of confidence in the Knesset, officially ending Benjamin Netanyahu's extended wartime governance. Netanyahu denounced the new minority administration as illegitimate and called on supporters to initiate mass street demonstrations across Tel Aviv. The incoming government immediately installed Avigdor Liberman as Defense Minister and initiated diplomatic outreach with Washington, even as incoming officials indicated skepticism toward immediate preemptive strikes against Iran.",
+      "synthesis": "Former IDF Chief of Staff Gadi Eisenkot has been sworn in as Israel's 15th Prime Minister after securing a 58-50 Knesset confidence vote to unseat longtime leader Benjamin Netanyahu. Eisenkot's incoming broad coalition ended Netanyahu's wartime government, prompting Netanyahu to denounce the transition as illegitimate and call for mass street demonstrations. In initial executive actions, Eisenkot convened his first cabinet meeting and indicated that current intelligence did not warrant an immediate strike against Iran. The transition has triggered immediate diplomatic realignments, including the resignation of Ambassador to the U.S. Yechiel Leiter and the nomination of Ron Prosor.",
       "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
         "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612110026.aspx"
+        "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/"
       ]
     },
     {
       "rank": 2,
-      "title": "Massive Explosion Rips Through Prva Iskra Munitions Factory Near Belgrade",
-      "region": "Balkans",
+      "title": "Catastrophic Explosions at Serbian Prva Iskra Defense Munitions Facility",
+      "region": "Southeast Europe",
       "countries": [
         "SRB"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A catastrophic explosion tore through the state-affiliated Prva Iskra defense and explosives manufacturing facility in Barič, roughly 18 miles southwest of Belgrade, injuring hundreds and prompting emergency town-wide evacuations. Serbian Defense Minister Bratislav Gašić confirmed that investigators have not ruled out foreign sabotage, noting heightened scrutiny over Serbian munitions supply lines delivering shells to Ukraine and Israel. Area medical facilities were placed on critical alert as search-and-rescue teams comb through heavily leveled production warehouses and structural debris.",
+      "synthesis": "A series of massive industrial explosions ripped through the Prva Iskra defense-affiliated munitions and explosives plant in Barič, southwest of Belgrade. The blasts killed at least 11 workers, injured hundreds more, flattened multiple facility buildings, and forced local civilian evacuations. Belgrade-area hospitals were placed on emergency footing, with neighboring European states offering burn and trauma medical aid. Serbian Defense Minister Bratislav Gašić confirmed that authorities have launched an investigation that explicitly does not rule out foreign sabotage, given the plant's production role in munitions transfers to Western allies.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4htay5fa22h",
         "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-        "https://www.cna.com.tw/news/aopl/202612120097.aspx"
+        "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
+        "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
       ]
     },
     {
       "rank": 3,
-      "title": "Russia Conducts Mass Strategic Missile Barrage Across Ukraine and Targets Civilian Bus in Zaporizhzhia",
+      "title": "Targeted Car Bombing in Central Kyiv Kills Brigadier General Sirchenko",
       "region": "Eastern Europe",
       "countries": [
-        "UKR",
-        "RUS"
+        "UKR"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian aerospace and strategic rocket forces launched an extensive multi-wave bombardment involving over 150 strike drones alongside Iskander-M ballistic, Kh-22/32 supersonic, and Zircon hypersonic missiles targeting electrical and transit infrastructure across Ukraine. Guided aerial bomb strikes critically crippled the Kherson Combined Heat and Power Plant, rendering the facility inoperable for the remainder of the winter. Concurrently, a targeted Russian strike on a municipal commuter bus in Zaporizhzhia killed at least 20 civilians and wounded 11 others, followed by double-tap drone attacks obstructing emergency first responders.",
+      "synthesis": "A vehicle explosion near Sophia Square in central Kyiv killed Ukrainian Brigadier General Serhii Sirchenko, deputy commander of Operational Command North, alongside two senior military officers and another individual. Ukrainian prosecutors and the Security Service of Ukraine (SBU) designated the incident a state-sponsored terrorist assassination and initiated criminal proceedings. Investigators subsequently identified retired officer Viktor Kopeikin, who holds a Russian passport acquired in occupied Crimea, as the prime suspect who fled toward Poland immediately prior to detonation. The strike represents one of the most high-profile assassinations of senior Ukrainian military leadership in the capital since the start of the conflict.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4hthabhvc2h",
-        "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j",
-        "https://t.me/war_monitor/48291"
+        "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
+        "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+        "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v"
       ]
     },
     {
       "rank": 4,
-      "title": "Targeted Kyiv Car Bombing Assassinates Brigadier General Serhii Sirchenko",
+      "title": "Massive Russian Air Barrages Sever Strategic Ukrainian Energy and Transit Infrastructure",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "A high-explosive device detonated beneath a vehicle near St. Sophia Square in central Kyiv, killing Ukrainian Brigadier General Serhii Sirchenko alongside two senior officers from Operational Command North and a drone directorate commander. Ukrainian prosecutors classified the blast as a state-sponsored terrorist attack directed by Russian intelligence services to disrupt senior military leadership. The Security Service of Ukraine (SBU) identified retired military officer Viktor Kopeikin, an individual holding a Russian passport acquired in occupied Crimea, as the prime operative who fled toward the Polish border prior to detonation.",
+      "synthesis": "Russian strategic aviation and naval assets conducted consecutive waves of combined missile and drone assaults striking critical Ukrainian electrical substations, hydro facilities, and Dnipro River crossings. Multiple guided bomb strikes against the Kherson Combined Heat and Power Plant completely disabled the site for the winter season, compelling municipal authorities to issue evacuation advisories. In Zaporizhzhia, a deliberate Russian strike on a municipal commuter bus killed at least 27 civilians, with subsequent drone waves impeding rescue operations. In response, Ukrainian long-range strike units targeted key Russian defense microelectronics and fuel facilities, including the OKB-Planeta plant in Veliky Novgorod and the Novatek terminal at Ust-Luga.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-        "https://bsky.app/profile/noelreports.com/post/3n4hsubsx422h",
-        "https://t.me/ClashReport/109981"
+        "https://bsky.app/profile/reuters.com/post/3n4i755yvtl2u",
+        "https://bsky.app/profile/apnews.com/post/3n4fqxebhjw2x",
+        "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
       ]
     },
     {
       "rank": 5,
-      "title": "Ukraine Executes Deep Precision Strikes on Russian Defense Industrial Plants",
+      "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and Major POW Swap",
       "region": "Eastern Europe",
       "countries": [
         "RUS",
-        "UKR"
+        "UKR",
+        "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces conducted a coordinated wave of long-range cruise missile and drone strikes against key facilities sustaining Russia's defense-industrial supply chain. In Oryol Oblast, precision strikes heavily degraded workshops at the Bolkhov Semiconductor Devices Plant, a critical supplier of diode arrays and microelectronics for Iskander and Kinzhal missile systems. Additional strikes ignited prolonged blazes at the Novatek gas processing facility at Ust-Luga and devastated the Atlant-Aero drone factory in Taganrog, where regional authorities confirmed 14 fatalities.",
+      "synthesis": "Diplomatic telephone consultations brokered by U.S. President Donald Trump resulted in tentative agreements between Moscow and Kyiv for short holiday truces over the New Year and Orthodox Christmas periods. The framework includes a reciprocal exchange of 3,404 prisoners of war, with 1,702 personnel to be repatriated by each side. Trump held contentious 50-minute calls with Ukrainian President Volodymyr Zelensky regarding military loss assessments and defense supplies, while also securing an agreement from Vladimir Putin to release a detained Russian state journalist. Despite high-level political concurrence, frontline units express intense skepticism that combat operations will halt along the line of contact.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4fb25fthc2h",
-        "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-        "https://bsky.app/profile/noelreports.com/post/3n4fwqfve4k2d"
+        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+        "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+        "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
       ]
     },
     {
       "rank": 6,
-      "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and 3,404-Prisoner Swap",
-      "region": "Eastern Europe",
+      "title": "Persian Gulf Maritime Escalation: Hormuz Mine Strike and Iranian Transit Bans",
+      "region": "Middle East",
       "countries": [
+        "IRN",
+        "ISR",
         "USA",
-        "RUS",
-        "UKR"
+        "OMN"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump convened high-level bilateral calls with Vladimir Putin and Volodymyr Zelensky, culminating in mutual diplomatic consent for temporary combat pauses spanning New Year (Dec 31–Jan 2) and Orthodox Christmas (Jan 6–8). The arrangement is anchored by a verified agreement to conduct a major exchange of 3,404 prisoners of war, dividing 1,702 personnel between each belligerent. Despite contentious calls regarding broader war-termination terms and front-line casualty figures, both sides affirmed procedural preparations for the upcoming truces.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Tensions in Persian Gulf maritime corridors escalated sharply after a crude supertanker carrying over two million barrels was abandoned after striking a naval mine in the Strait of Hormuz. In parallel, Iran's maritime authorities issued a formal decree barring any commercial vessels calling at Israeli ports on or after January 1, 2027, from transiting the strait for a 24-month period. The move follows intensifying economic strain inside Iran, where an aggressive U.S. naval enforcement campaign in the Arabian Sea has halted seaborne crude exports and exacerbated nationwide domestic fuel and power crises. The IRGC additionally claimed the capture of a third U.S. Navy REMUS 600 autonomous underwater drone.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-        "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d",
-        "https://t.me/ClashReport/109991"
+        "https://t.me/geopolitics_prime/79058",
+        "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+        "https://www.cna.com.tw/news/aopl/202612110009.aspx"
       ]
     },
     {
       "rank": 7,
-      "title": "Trump Administration Delivers Ultimatum Threatening Military Action Against Cuba",
-      "region": "Latin America & Caribbean",
+      "title": "Belgian Prime Minister Bart De Wever Resigns Over Budget Deficit Impasse",
+      "region": "Western Europe",
       "countries": [
-        "USA",
-        "CUB",
-        "TUR"
+        "BEL"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Reports indicate the Trump administration drafted contingency directives evaluating direct military intervention in Cuba to compel the removal of the country's ruling executive leadership before the end of the year. Diplomatic channels reportedly presented Cuban President Miguel Díaz-Canel and Raúl Castro with an ultimatum offering political exile in Turkey as an alternative to imminent enforcement operations. The aggressive posturing follows persistent economic grid collapse across the island and parallels prior direct U.S. executive operations in the Caribbean basin.",
+      "threat_level": "MODERATE",
+      "synthesis": "Belgian Prime Minister Bart De Wever tendered his formal resignation to King Philippe after protracted five-party coalition negotiations over the national austerity budget collapsed. The breakdown followed weeks of irreconcilable disputes regarding fiscal consolidation targets required under tightened European Union budget deficit rules. The Belgian monarch accepted the resignation and instructed the De Wever cabinet to handle executive governance in a caretaker capacity. The failure plunges Belgium into renewed political and fiscal instability, delaying sovereign policy decisions until new coalition formulas can be negotiated.",
       "source_urls": [
-        "https://t.me/ClashReport/110029",
-        "https://www.cna.com.tw/news/aopl/202612120096.aspx",
-        "https://t.me/BellumActaNews/179194"
+        "https://bsky.app/profile/apnews.com/post/3n4i3r465ec2v",
+        "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+        "https://t.me/ClashReport/110047"
       ]
     },
     {
       "rank": 8,
-      "title": "Iran Issues Strait of Hormuz Commercial Shipping Ban Amid Domestic Grid Crises",
-      "region": "Middle East",
-      "countries": [
-        "IRN",
-        "USA",
-        "ISR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The Persian Gulf Strait Authority announced a 24-month ban barring any commercial vessels calling at Israeli ports from transiting the Strait of Hormuz starting January 1, 2027, as the IRGC launched anti-ship missiles and claimed seizures of U.S. REMUS 600 underwater drones. Concurrently, an ongoing U.S. naval blockade has reduced Iranian seaborne oil exports to near zero, exacerbating acute domestic natural gas and electricity shortfalls. The regime mandated nationwide Saturday closures and suspended university instruction across 25 provinces, triggering student protests at the University of Tehran.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-        "https://t.me/AMK_Mapping/41872",
-        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Fatal Neo-Nazi Terror Attack at Milwaukee Islamic Center",
+      "title": "Fatal Targeted Extremist Shooting at Milwaukee Islamic Center",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A 19-year-old extremist donning body armor emblazoned with a swastika executed an armed attack during a livestream outside the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old mosque volunteer. The perpetrator was engaged and neutralized on site by another armed individual before law enforcement tactical units secured the perimeter. Federal and local authorities initiated hate crime and domestic terrorism investigations following nationwide threats directed at Islamic community centers.",
+      "synthesis": "A 19-year-old gunman wearing body armor bearing a Nazi swastika attacked worshippers at the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old volunteer. The assailant was subsequently neutralized and killed on site by an armed individual before police could take him into custody. Federal and local law enforcement classified the incident as a premeditated, racially and religiously motivated domestic extremist attack and opened parallel hate crime probes. The shooting follows a documented surge in Islamophobic threats and emailed harassment directed against Muslim institutions nationwide over recent weeks.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612120033.aspx",
-        "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+        "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
+        "https://bsky.app/profile/reuters.com/post/3n4gj7nibjz2k"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Catalan Separatist Leader Carles Puigdemont Returns to Spain from Exile",
+      "region": "Europe",
+      "countries": [
+        "ESP"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "Former Catalan regional president Carles Puigdemont arrived in Barcelona, ending nine years of self-imposed exile in Belgium following a Supreme Court determination applying Spain's contested amnesty law. Puigdemont declared his intention to revitalize the Catalan independence movement amidst shifting parliamentary arithmetic in Madrid. His physical return represents a major legal and political stress test for Spanish judicial institutions and tests the stability of the fragile ruling national coalition government. Separatist factions organized welcome rallies across Catalonia as conservative opposition parties denounced the amnesty enforcement.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+        "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+        "https://bsky.app/profile/reuters.com/post/3n4hf65ynu326"
       ]
     },
     {
       "rank": 10,
-      "title": "Coordinated Cyber Offensives Paralyze US State Portals and Expose Global Passport Systems",
+      "title": "Massive Global Border Database Vulnerability Exposes Passport Data of World Leaders",
       "region": "Global",
       "countries": [
-        "USA",
         "GBR",
-        "NGA"
+        "NGA",
+        "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Maryland Governor Wes Moore declared a state of emergency after a widespread cyberattack forced state unemployment insurance and civic service portals offline, marking disruption across at least 17 U.S. states. Simultaneously, independent cybersecurity researchers exposed systemic flaws across government immigration and border management portals spanning six nations, including the UK and Nigeria. The vulnerability leaked millions of sensitive passport files and travel records belonging to international royalty, tech executives, and high-profile heads of state.",
+      "synthesis": "Cybersecurity researchers uncovered critical systemic vulnerabilities across the immigration and electronic visa portals of six nations, exposing millions of international passport and border-movement records. Published leaks included confidential travel profiles, personal identifiers, and visa application data belonging to prominent global figures, heads of state, and technology executives. Affected governments, including the United Kingdom and Nigeria, initiated coordinated multi-agency investigations to remediate exposed APIs and deploy artificial intelligence countermeasures. The incident highlights profound structural weaknesses in third-party public-sector border management infrastructure globally.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4glzaz27c2r",
-        "https://bsky.app/profile/reuters.com/post/3n4gttd5xub27",
-        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+        "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
+        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+        "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
       ]
     }
   ],
