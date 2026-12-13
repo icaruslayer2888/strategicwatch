@@ -1,162 +1,150 @@
 {
-  "last_updated": "2026-12-12T18:00:43.633512+00:00",
+  "last_updated": "2026-12-13T00:00:36.563816+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Gadi Eisenkot Unseats Benjamin Netanyahu to Become Israeli Prime Minister",
+      "title": "US Congress Passes Stopgap Spending Bill Averting Federal Government Shutdown",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "LOW",
+      "synthesis": "The U.S. Senate approved a short-term continuing resolution extending federal agency funding through March 19, which President Trump subsequently signed into law. The legislative action successfully averts an imminent Christmas government shutdown and defers key fiscal showdowns until the newly sworn-in Congress assumes power in early 2027.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister, Ending Netanyahu Era",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Former IDF Chief of Staff Gadi Eisenkot has been sworn in as Israel's 15th Prime Minister after securing a 58-50 Knesset confidence vote to unseat longtime leader Benjamin Netanyahu. Eisenkot's incoming broad coalition ended Netanyahu's wartime government, prompting Netanyahu to denounce the transition as illegitimate and call for mass street demonstrations. In initial executive actions, Eisenkot convened his first cabinet meeting and indicated that current intelligence did not warrant an immediate strike against Iran. The transition has triggered immediate diplomatic realignments, including the resignation of Ambassador to the U.S. Yechiel Leiter and the nomination of Ron Prosor.",
+      "synthesis": "Former military chief Gadi Eisenkot has officially assumed office as Israel's prime minister, successfully ousting long-serving leader Benjamin Netanyahu following a Knesset confidence vote. The political transition introduces a security-heavy cabinet and prompts immediate right-wing civil unrest in Tel Aviv alongside incoming foreign policy recalibrations.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-        "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-        "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Catastrophic Explosions at Serbian Prva Iskra Defense Munitions Facility",
-      "region": "Southeast Europe",
-      "countries": [
-        "SRB"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A series of massive industrial explosions ripped through the Prva Iskra defense-affiliated munitions and explosives plant in Barič, southwest of Belgrade. The blasts killed at least 11 workers, injured hundreds more, flattened multiple facility buildings, and forced local civilian evacuations. Belgrade-area hospitals were placed on emergency footing, with neighboring European states offering burn and trauma medical aid. Serbian Defense Minister Bratislav Gašić confirmed that authorities have launched an investigation that explicitly does not rule out foreign sabotage, given the plant's production role in munitions transfers to Western allies.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-        "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
-        "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
+        "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612110048.aspx"
       ]
     },
     {
       "rank": 3,
-      "title": "Targeted Car Bombing in Central Kyiv Kills Brigadier General Sirchenko",
-      "region": "Eastern Europe",
+      "title": "Catastrophic Explosions Rock Prva Iskra Munitions Factory in Serbia",
+      "region": "Southeastern Europe",
       "countries": [
-        "UKR"
+        "SRB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "A vehicle explosion near Sophia Square in central Kyiv killed Ukrainian Brigadier General Serhii Sirchenko, deputy commander of Operational Command North, alongside two senior military officers and another individual. Ukrainian prosecutors and the Security Service of Ukraine (SBU) designated the incident a state-sponsored terrorist assassination and initiated criminal proceedings. Investigators subsequently identified retired officer Viktor Kopeikin, who holds a Russian passport acquired in occupied Crimea, as the prime suspect who fled toward Poland immediately prior to detonation. The strike represents one of the most high-profile assassinations of senior Ukrainian military leadership in the capital since the start of the conflict.",
+      "synthesis": "A series of massive, high-intensity explosions tore through the Prva Iskra Namenska explosives and munitions manufacturing complex in Barič near Belgrade, resulting in at least 11 deaths and injuring over 1,700 people. Serbian authorities and international investigators have initiated emergency evacuations and are actively investigating potential sabotage amidst high-stakes European defense exports.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-        "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-        "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v"
+        "https://www.cna.com.tw/news/aopl/202612120184.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
       ]
     },
     {
       "rank": 4,
-      "title": "Massive Russian Air Barrages Sever Strategic Ukrainian Energy and Transit Infrastructure",
+      "title": "Trump Mediates Tentative Holiday Ceasefire and Prisoner Exchange Framework Between Russia and Ukraine",
+      "region": "Eastern Europe",
+      "countries": [
+        "USA",
+        "RUS",
+        "UKR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Following contentious direct phone discussions mediated by Donald Trump, Russian and Ukrainian leadership have reportedly signaled support for temporary holiday ceasefires across late December and early January. Concurrently, bilateral negotiators announced a finalized 3,404-person prisoner-of-war exchange, even as heavy kinetic targeting persists across the frontlines.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+        "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Deadly Russian Missile and Drone Strikes Hit Ukrainian Urban Transport and Critical Infrastructure",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian strategic aviation and naval assets conducted consecutive waves of combined missile and drone assaults striking critical Ukrainian electrical substations, hydro facilities, and Dnipro River crossings. Multiple guided bomb strikes against the Kherson Combined Heat and Power Plant completely disabled the site for the winter season, compelling municipal authorities to issue evacuation advisories. In Zaporizhzhia, a deliberate Russian strike on a municipal commuter bus killed at least 27 civilians, with subsequent drone waves impeding rescue operations. In response, Ukrainian long-range strike units targeted key Russian defense microelectronics and fuel facilities, including the OKB-Planeta plant in Veliky Novgorod and the Novatek terminal at Ust-Luga.",
+      "synthesis": "Russian forces launched heavy combined missile and drone barrages across multiple Ukrainian regions, including targeted strikes on passenger transit minibuses in Zaporizhzhia that killed at least 25 civilians. Concurrently, aerial bombardment critically incapacitated the Kherson thermal power plant and struck bridge crossings along the Dnipro River.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4i755yvtl2u",
-        "https://bsky.app/profile/apnews.com/post/3n4fqxebhjw2x",
-        "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and Major POW Swap",
-      "region": "Eastern Europe",
-      "countries": [
-        "RUS",
-        "UKR",
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Diplomatic telephone consultations brokered by U.S. President Donald Trump resulted in tentative agreements between Moscow and Kyiv for short holiday truces over the New Year and Orthodox Christmas periods. The framework includes a reciprocal exchange of 3,404 prisoners of war, with 1,702 personnel to be repatriated by each side. Trump held contentious 50-minute calls with Ukrainian President Volodymyr Zelensky regarding military loss assessments and defense supplies, while also securing an agreement from Vladimir Putin to release a detained Russian state journalist. Despite high-level political concurrence, frontline units express intense skepticism that combat operations will halt along the line of contact.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
-        "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-        "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+        "https://www.cna.com.tw/news/aopl/202612120178.aspx",
+        "https://bsky.app/profile/noelreports.com/post/3n4hs7wvj4c2h"
       ]
     },
     {
       "rank": 6,
-      "title": "Persian Gulf Maritime Escalation: Hormuz Mine Strike and Iranian Transit Bans",
-      "region": "Middle East",
+      "title": "Targeted Terrorist Car Bombing in Central Kyiv Kills Senior Ukrainian Military Commanders",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "ISR",
-        "USA",
-        "OMN"
+        "UKR",
+        "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Tensions in Persian Gulf maritime corridors escalated sharply after a crude supertanker carrying over two million barrels was abandoned after striking a naval mine in the Strait of Hormuz. In parallel, Iran's maritime authorities issued a formal decree barring any commercial vessels calling at Israeli ports on or after January 1, 2027, from transiting the strait for a 24-month period. The move follows intensifying economic strain inside Iran, where an aggressive U.S. naval enforcement campaign in the Arabian Sea has halted seaborne crude exports and exacerbated nationwide domestic fuel and power crises. The IRGC additionally claimed the capture of a third U.S. Navy REMUS 600 autonomous underwater drone.",
+      "synthesis": "A vehicle bomb detonated near Sophia Square in central Kyiv, resulting in multiple fatalities including Brigadier General Serhiy Sirchenko, deputy commander of Operational Command North, and senior unmanned systems officials. Ukrainian prosecutors and the SBU have formally classified the incident as a Russian state-sponsored assassination.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/79058",
-        "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-        "https://www.cna.com.tw/news/aopl/202612110009.aspx"
+        "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
+        "https://t.me/ClashReport/109981"
       ]
     },
     {
       "rank": 7,
-      "title": "Belgian Prime Minister Bart De Wever Resigns Over Budget Deficit Impasse",
-      "region": "Western Europe",
+      "title": "Japan Unveils Massive Five-Year Defense Budget Expansion",
+      "region": "East Asia",
       "countries": [
-        "BEL"
+        "JPN",
+        "USA"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Belgian Prime Minister Bart De Wever tendered his formal resignation to King Philippe after protracted five-party coalition negotiations over the national austerity budget collapsed. The breakdown followed weeks of irreconcilable disputes regarding fiscal consolidation targets required under tightened European Union budget deficit rules. The Belgian monarch accepted the resignation and instructed the De Wever cabinet to handle executive governance in a caretaker capacity. The failure plunges Belgium into renewed political and fiscal instability, delaying sovereign policy decisions until new coalition formulas can be negotiated.",
+      "threat_level": "HIGH",
+      "synthesis": "The Japanese government formally approved a record multi-year defense spending roadmap totaling approximately $410 to $411 billion over five years to scale up long-term strike capabilities and deterrence postures. The historic expenditure surge responds directly to growing regional security threats and sustained strategic pressure from Washington.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4i3r465ec2v",
-        "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
-        "https://t.me/ClashReport/110047"
+        "https://t.me/DeepStateUA/24206",
+        "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m"
       ]
     },
     {
       "rank": 8,
-      "title": "Fatal Targeted Extremist Shooting at Milwaukee Islamic Center",
+      "title": "Targeted Extremist Shooting at Milwaukee Islamic Center Leaves Multiple Casualties",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A 19-year-old gunman wearing body armor bearing a Nazi swastika attacked worshippers at the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old volunteer. The assailant was subsequently neutralized and killed on site by an armed individual before police could take him into custody. Federal and local law enforcement classified the incident as a premeditated, racially and religiously motivated domestic extremist attack and opened parallel hate crime probes. The shooting follows a documented surge in Islamophobic threats and emailed harassment directed against Muslim institutions nationwide over recent weeks.",
+      "synthesis": "A 19-year-old gunman wearing body armor adorned with a swastika carried out a targeted mass shooting at the Islamic Dawah Center in Milwaukee, Wisconsin, killing two individuals before being neutralized on site. Federal and local law enforcement have launched coordinated hate crime and domestic terrorism investigations.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-        "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
-        "https://bsky.app/profile/reuters.com/post/3n4gj7nibjz2k"
+        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "https://t.me/osint613/18717"
       ]
     },
     {
       "rank": 9,
-      "title": "Catalan Separatist Leader Carles Puigdemont Returns to Spain from Exile",
-      "region": "Europe",
+      "title": "Global Immigration Systems Data Breach Exposes Passport Records of World Leaders",
+      "region": "Global",
       "countries": [
-        "ESP"
+        "GBR",
+        "FRA"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Former Catalan regional president Carles Puigdemont arrived in Barcelona, ending nine years of self-imposed exile in Belgium following a Supreme Court determination applying Spain's contested amnesty law. Puigdemont declared his intention to revitalize the Catalan independence movement amidst shifting parliamentary arithmetic in Madrid. His physical return represents a major legal and political stress test for Spanish judicial institutions and tests the stability of the fragile ruling national coalition government. Separatist factions organized welcome rallies across Catalonia as conservative opposition parties denounced the amnesty enforcement.",
+      "threat_level": "HIGH",
+      "synthesis": "A major cybersecurity breach compromising online border management systems across six nations exposed millions of sensitive passport files and visa applications. High-profile international figures, including members of British royalty, French President Emmanuel Macron, and tech executives, were compromised, triggering multi-agency investigations.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-        "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
-        "https://bsky.app/profile/reuters.com/post/3n4hf65ynu326"
+        "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612110279.aspx"
       ]
     },
     {
       "rank": 10,
-      "title": "Massive Global Border Database Vulnerability Exposes Passport Data of World Leaders",
-      "region": "Global",
+      "title": "Iran Imposes Strict Strait of Hormuz Transit Ban on Vessels Calling at Israeli Ports",
+      "region": "Middle East",
       "countries": [
-        "GBR",
-        "NGA",
-        "USA"
+        "IRN",
+        "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Cybersecurity researchers uncovered critical systemic vulnerabilities across the immigration and electronic visa portals of six nations, exposing millions of international passport and border-movement records. Published leaks included confidential travel profiles, personal identifiers, and visa application data belonging to prominent global figures, heads of state, and technology executives. Affected governments, including the United Kingdom and Nigeria, initiated coordinated multi-agency investigations to remediate exposed APIs and deploy artificial intelligence countermeasures. The incident highlights profound structural weaknesses in third-party public-sector border management infrastructure globally.",
+      "synthesis": "The Persian Gulf Strait Authority and Iranian military leadership enacted a formal 24-month ban barring any commercial vessel that calls at Israeli ports from transiting the strategic Strait of Hormuz. The measure sharply escalates maritime choke-point risks and regional economic tensions.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
-        "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-        "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
+        "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+        "https://t.me/geopolitics_prime/78998"
       ]
     }
   ],
@@ -263,18 +251,18 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261212-097",
-      "created_at": "2026-12-12T05:13:03.336085+00:00",
+      "forecast_id": "FC-20261213-100",
+      "created_at": "2026-12-13T00:00:36.563816+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-13",
+      "evaluation_date": "2026-12-14",
       "target_region": "Europe",
       "target_countries": [
-        "RUS",
-        "UKR"
+        "BLR",
+        "RUS"
       ],
-      "prediction": "The European Union will formally adopt the 22nd sanctions package against Russia during the Foreign Affairs Council ministerial meeting.",
-      "rationale": "Given that EU ambassadors reached provisional political consensus on the 22nd restrictive package targeting shadow fleet vessels and financial entities, formal ministerial adoption is expected because interagency clearance cycles and scheduled Council agendas are finalized for the weekend session.",
-      "metric": "Reuters or AP News will publish confirmation of the EU formally adopting the 22nd Russia sanctions package by 2026-12-13.",
+      "prediction": "The European Union Foreign Affairs Council will formally adopt the 22nd sanctions package targeting Russian financial institutions and shadow fleet vessels.",
+      "rationale": "Given that EU ambassadors reached provisional working-level agreement on December 11 for a December 14 adoption target, formal ministerial sign-off is expected because remaining member-state reservations are being actively cleared.",
+      "metric": "Reuters or AP will confirm formal adoption of the 22nd EU sanctions package against Russia by 2026-12-14.",
       "confidence_score": 0.82,
       "status": "PENDING",
       "actual_outcome": null,
@@ -282,17 +270,17 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261212-098",
-      "created_at": "2026-12-12T05:13:03.336085+00:00",
+      "forecast_id": "FC-20261213-101",
+      "created_at": "2026-12-13T00:00:36.563816+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-13",
+      "evaluation_date": "2026-12-14",
       "target_region": "Middle East",
       "target_countries": [
         "ISR"
       ],
-      "prediction": "Israeli Prime Minister Gadi Eisenkot will convene his newly sworn-in cabinet for an emergency security assessment regarding regional deterrence posture.",
-      "rationale": "Given that newly installed heads of government routinely execute inaugural administrative actions and convene initial sessions immediately upon taking office following cabinet swearing-in, a high-level security convening is expected because the administration faces active cross-border friction and cabinet handoffs.",
-      "metric": "Times of Israel or Haaretz will report on the convening of the Israeli security cabinet meeting led by Gadi Eisenkot by 2026-12-13.",
+      "prediction": "Israeli Prime Minister Gadi Eisenkot will convene his newly formed cabinet for an official weekly session focused on security appointments and regional deterrence posture.",
+      "rationale": "Given that the new Israeli government was sworn in late this week amidst intense domestic security friction, an official introductory cabinet meeting will occur because incoming administrations prioritize immediate administrative continuity and briefing coordination.",
+      "metric": "Times of Israel or Reuters will report on the convening of the Israeli cabinet session by 2026-12-14.",
       "confidence_score": 0.84,
       "status": "PENDING",
       "actual_outcome": null,
@@ -300,18 +288,20 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261212-099",
-      "created_at": "2026-12-12T05:13:03.336085+00:00",
+      "forecast_id": "FC-20261213-102",
+      "created_at": "2026-12-13T00:00:36.563816+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-13",
-      "target_region": "North America",
+      "evaluation_date": "2026-12-14",
+      "target_region": "Global",
       "target_countries": [
-        "USA"
+        "USA",
+        "CHN",
+        "BRA"
       ],
-      "prediction": "U.S. President Donald Trump will sign the stopgap spending bill passed by the Senate into law to officially enact federal agency funding.",
-      "rationale": "Given that both chambers of Congress successfully passed the continuing resolution ahead of the statutory funding expiration, presidential enactment is expected because the legislation removes imminent shutdown risks and requires prompt executive signature before the weekend deadline.",
-      "metric": "Associated Press or Reuters will confirm President Trump signing the federal funding stopgap bill by 2026-12-13.",
-      "confidence_score": 0.85,
+      "prediction": "Delegations attending the G20 Leaders' Summit in Florida will issue a joint communiqué addressing international trade frameworks and supply chain security.",
+      "rationale": "Given that heads of state including President Trump and President Xi Jinping are gathering in Florida for high-level bilateral summits on December 14, a formal multilateral closing statement will be published because diplomatic protocols dictate an official summit declaration.",
+      "metric": "AP or Reuters will publish the text of the G20 joint communique by 2026-12-14.",
+      "confidence_score": 0.81,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -319,15 +309,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 43.3,
-    "mean_brier_score": 0.2844,
-    "total_evaluated": 90,
+    "rolling_accuracy_pct": 43.0,
+    "mean_brier_score": 0.2902,
+    "total_evaluated": 93,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 68,
-        "accuracy_pct": 45.6,
-        "mean_brier": 0.2825
+        "evaluated": 71,
+        "accuracy_pct": 45.1,
+        "mean_brier": 0.2903
       },
       "1-week": {
         "evaluated": 20,

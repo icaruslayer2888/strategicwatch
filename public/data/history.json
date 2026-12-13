@@ -1,5 +1,156 @@
 [
   {
+    "timestamp": "2026-12-13T00:00:36.563816+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Congress Passes Stopgap Spending Bill Averting Federal Government Shutdown",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "The U.S. Senate approved a short-term continuing resolution extending federal agency funding through March 19, which President Trump subsequently signed into law. The legislative action successfully averts an imminent Christmas government shutdown and defers key fiscal showdowns until the newly sworn-in Congress assumes power in early 2027.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister, Ending Netanyahu Era",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former military chief Gadi Eisenkot has officially assumed office as Israel's prime minister, successfully ousting long-serving leader Benjamin Netanyahu following a Knesset confidence vote. The political transition introduces a security-heavy cabinet and prompts immediate right-wing civil unrest in Tel Aviv alongside incoming foreign policy recalibrations.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612110048.aspx"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Catastrophic Explosions Rock Prva Iskra Munitions Factory in Serbia",
+        "region": "Southeastern Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A series of massive, high-intensity explosions tore through the Prva Iskra Namenska explosives and munitions manufacturing complex in Barič near Belgrade, resulting in at least 11 deaths and injuring over 1,700 people. Serbian authorities and international investigators have initiated emergency evacuations and are actively investigating potential sabotage amidst high-stakes European defense exports.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612120184.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Trump Mediates Tentative Holiday Ceasefire and Prisoner Exchange Framework Between Russia and Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "USA",
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Following contentious direct phone discussions mediated by Donald Trump, Russian and Ukrainian leadership have reportedly signaled support for temporary holiday ceasefires across late December and early January. Concurrently, bilateral negotiators announced a finalized 3,404-person prisoner-of-war exchange, even as heavy kinetic targeting persists across the frontlines.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Deadly Russian Missile and Drone Strikes Hit Ukrainian Urban Transport and Critical Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched heavy combined missile and drone barrages across multiple Ukrainian regions, including targeted strikes on passenger transit minibuses in Zaporizhzhia that killed at least 25 civilians. Concurrently, aerial bombardment critically incapacitated the Kherson thermal power plant and struck bridge crossings along the Dnipro River.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612120178.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n4hs7wvj4c2h"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Targeted Terrorist Car Bombing in Central Kyiv Kills Senior Ukrainian Military Commanders",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A vehicle bomb detonated near Sophia Square in central Kyiv, resulting in multiple fatalities including Brigadier General Serhiy Sirchenko, deputy commander of Operational Command North, and senior unmanned systems officials. Ukrainian prosecutors and the SBU have formally classified the incident as a Russian state-sponsored assassination.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
+          "https://t.me/ClashReport/109981"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Japan Unveils Massive Five-Year Defense Budget Expansion",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Japanese government formally approved a record multi-year defense spending roadmap totaling approximately $410 to $411 billion over five years to scale up long-term strike capabilities and deterrence postures. The historic expenditure surge responds directly to growing regional security threats and sustained strategic pressure from Washington.",
+        "source_urls": [
+          "https://t.me/DeepStateUA/24206",
+          "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Targeted Extremist Shooting at Milwaukee Islamic Center Leaves Multiple Casualties",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A 19-year-old gunman wearing body armor adorned with a swastika carried out a targeted mass shooting at the Islamic Dawah Center in Milwaukee, Wisconsin, killing two individuals before being neutralized on site. Federal and local law enforcement have launched coordinated hate crime and domestic terrorism investigations.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "https://t.me/osint613/18717"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Global Immigration Systems Data Breach Exposes Passport Records of World Leaders",
+        "region": "Global",
+        "countries": [
+          "GBR",
+          "FRA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A major cybersecurity breach compromising online border management systems across six nations exposed millions of sensitive passport files and visa applications. High-profile international figures, including members of British royalty, French President Emmanuel Macron, and tech executives, were compromised, triggering multi-agency investigations.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612110279.aspx"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Iran Imposes Strict Strait of Hormuz Transit Ban on Vessels Calling at Israeli Ports",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Persian Gulf Strait Authority and Iranian military leadership enacted a formal 24-month ban barring any commercial vessel that calls at Israeli ports from transiting the strategic Strait of Hormuz. The measure sharply escalates maritime choke-point risks and regional economic tensions.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+          "https://t.me/geopolitics_prime/78998"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-12T18:00:43.633512+00:00",
     "top_events": [
       {
@@ -3676,111 +3827,6 @@
         "source_urls": [
           "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
           "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-04T18:53:43.134936+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Russian Strike on Kyiv Damages German Embassy Complex",
-        "region": "Eastern Europe",
-        "threat_level": "HIGH",
-        "synthesis": "A Russian missile and drone strike targeting central Kyiv caused physical damage to the German embassy compound during an ongoing European security conference. European diplomats condemned Moscow's escalated kinetic bombardment of government districts and critical infrastructure. The incident intensifies friction between Russia and NATO member states over the security of diplomatic missions and escalating long-range air strikes.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Trump Declares Syria Eligible for US Military Assistance",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "U.S. President Donald Trump signed a presidential determination establishing Syria as eligible to receive U.S. military assistance. The policy shift occurs amid Damascus's evolving internal negotiations with Kurdish political entities and warming diplomatic ties with Jordan. The decision signals a profound strategic realignment of Washington's regional security posture and counterterrorism strategy in the Levant.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Indonesian President Acknowledges Overlapping South China Sea Claims With Beijing",
-        "region": "Southeast Asia",
-        "threat_level": "ELEVATED",
-        "synthesis": "Indonesian President Prabowo Subianto publicly stated that Indonesia and China possess overlapping maritime claims in the South China Sea. The statement marks an abrupt departure from Jakarta's long-standing legal posture, which consistently rejected China's ten-dash line overlap with its exclusive economic zone near the Natuna Islands. The shift has sparked concerns regarding the erosion of maritime legal precedents and unity among ASEAN littoral nations.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Violent Clashes in Indonesia's Papua Region Leave 17 Dead",
-        "region": "Southeast Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Violent confrontations erupted between Indonesian security forces and demonstrators across the Papua region, leaving at least 17 people dead. The violence escalated following student-led rallies marking the historical anniversary of Papua's declaration of independence from Dutch rule. The deadly escalation highlights persistent separatist tensions and volatile civil unrest despite prolonged security operations.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Ukraine Establishes Unified Long-Range Strike Command",
-        "region": "Eastern Europe",
-        "threat_level": "HIGH",
-        "synthesis": "The Ukrainian Armed Forces initiated steps to consolidate their deep-strike strike units under a single, centralized command structure. The reorganization aims to coordinate reconnaissance, targeting, and resource allocation across drone, cruise missile, and ballistic strike units from multiple military branches. This consolidation responds to the growing strategic reliance on deep bombardment against Russian logistical hubs and energy facilities.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Nvidia CEO Testifies Before US Senate Over China Technology Exposure",
-        "region": "North America",
-        "threat_level": "ELEVATED",
-        "synthesis": "Nvidia Chief Executive Jensen Huang was questioned for more than three hours by the U.S. Senate regarding the corporation's AI chip exports and business ties to China. Lawmakers pressed Huang on potential supply leaks to Chinese entities and national security compliance amidst tightening export restrictions. The high-profile hearing underscores mounting bipartisan pressure from Congress and the administration to enforce stringent barriers around sovereign artificial intelligence computing hardware.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Taliban Dramatically Expands Jihadi Madrasa Infrastructure Across Afghanistan",
-        "region": "South Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Reporting verified that the Taliban has quadrupled the number of religious educational centers across Afghanistan since August 2021, creating roughly 1,100 specialized jihadi madrasas. The institutions are designed to indoctrinate youths and feed military recruitment pipelines, with parallel networks maintained by Al-Qaeda. The institutional expansion entrenches ideological radicalization and creates long-term structural risks of transnational militant staging grounds.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "US and Philippines Conclude 5-Year Supply Chain and Infrastructure Agreement",
-        "region": "Indo-Pacific",
-        "threat_level": "MODERATE",
-        "synthesis": "The United States and the Philippines signed the five-year Economic Prosperity and Resilience Strategic Objective Agreement. The pact focuses on securing critical national infrastructure and diversifying supply chains to insulate both nations from economic coercion. This agreement cements bilateral defense and economic alignment amid ongoing naval confrontations with China in the South China Sea.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "US Space Force and DIU Launch Project Hydra for Resilient Ground Architecture",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "The U.S. Space Force and the Defense Innovation Unit unveiled Project Hydra to integrate previously fragmented military and commercial space ground systems. The project seeks to link disparate ground stations and antenna networks to ensure resilient, interoperable satellite telemetry and data downlinks. The initiative addresses known operational vulnerabilities in satellite command and control during contested space operations.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "French Navy Stands Up First Specialized Maritime Drone Flotilla",
-        "region": "Europe",
-        "threat_level": "LOW",
-        "synthesis": "The French Navy formally transformed its mine countermeasures unit into the Flottille Atlantique de Drones Navals at Brest Naval Base. Announced by Adm. Christophe Cluzel, the unit is the French Navy's first dedicated operational naval drone command. The transition reflects accelerated military adoption of uncrewed surface and sub-surface platforms to mitigate littoral mine warfare threats.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/03/french-navy-establishes-first-drone-unit-for-mine-countermeasure-missions"
         ]
       }
     ]

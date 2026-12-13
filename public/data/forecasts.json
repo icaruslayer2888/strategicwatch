@@ -1467,10 +1467,10 @@
     "rationale": "Given that EU ambassadors reached provisional political consensus on the 22nd restrictive package targeting shadow fleet vessels and financial entities, formal ministerial adoption is expected because interagency clearance cycles and scheduled Council agendas are finalized for the weekend session.",
     "metric": "Reuters or AP News will publish confirmation of the EU formally adopting the 22nd Russia sanctions package by 2026-12-13.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6724,
+    "post_mortem": "While EU ambassadors reached provisional consensus on the 22nd sanctions package against Russia, formal ministerial adoption was targeted for December 14 due to ongoing negotiations over member state reservations. Neither Reuters nor AP reported formal adoption by the Foreign Affairs Council within the forecast window ending December 13."
   },
   {
     "forecast_id": "FC-20261212-098",
@@ -1485,10 +1485,10 @@
     "rationale": "Given that newly installed heads of government routinely execute inaugural administrative actions and convene initial sessions immediately upon taking office following cabinet swearing-in, a high-level security convening is expected because the administration faces active cross-border friction and cabinet handoffs.",
     "metric": "Times of Israel or Haaretz will report on the convening of the Israeli security cabinet meeting led by Gadi Eisenkot by 2026-12-13.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.7056,
+    "post_mortem": "Following the inaugural cabinet convening on December 10–11, Prime Minister Gadi Eisenkot did not convene an emergency security cabinet assessment during the December 12–13 window. Intelligence during this period covered administrative actions such as ambassadorial nominations and domestic protests, with no confirmed emergency security cabinet meeting reported."
   },
   {
     "forecast_id": "FC-20261212-099",
@@ -1503,6 +1503,63 @@
     "rationale": "Given that both chambers of Congress successfully passed the continuing resolution ahead of the statutory funding expiration, presidential enactment is expected because the legislation removes imminent shutdown risks and requires prompt executive signature before the weekend deadline.",
     "metric": "Associated Press or Reuters will confirm President Trump signing the federal funding stopgap bill by 2026-12-13.",
     "confidence_score": 0.85,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0225,
+    "post_mortem": "President Donald Trump signed the stopgap continuing resolution into law on December 12, 2026, extending federal agency funding through March 19. The presidential signature successfully averted an imminent government shutdown following congressional passage."
+  },
+  {
+    "forecast_id": "FC-20261213-100",
+    "created_at": "2026-12-13T00:00:36.563816+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-14",
+    "target_region": "Europe",
+    "target_countries": [
+      "BLR",
+      "RUS"
+    ],
+    "prediction": "The European Union Foreign Affairs Council will formally adopt the 22nd sanctions package targeting Russian financial institutions and shadow fleet vessels.",
+    "rationale": "Given that EU ambassadors reached provisional working-level agreement on December 11 for a December 14 adoption target, formal ministerial sign-off is expected because remaining member-state reservations are being actively cleared.",
+    "metric": "Reuters or AP will confirm formal adoption of the 22nd EU sanctions package against Russia by 2026-12-14.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261213-101",
+    "created_at": "2026-12-13T00:00:36.563816+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-14",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR"
+    ],
+    "prediction": "Israeli Prime Minister Gadi Eisenkot will convene his newly formed cabinet for an official weekly session focused on security appointments and regional deterrence posture.",
+    "rationale": "Given that the new Israeli government was sworn in late this week amidst intense domestic security friction, an official introductory cabinet meeting will occur because incoming administrations prioritize immediate administrative continuity and briefing coordination.",
+    "metric": "Times of Israel or Reuters will report on the convening of the Israeli cabinet session by 2026-12-14.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261213-102",
+    "created_at": "2026-12-13T00:00:36.563816+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-14",
+    "target_region": "Global",
+    "target_countries": [
+      "USA",
+      "CHN",
+      "BRA"
+    ],
+    "prediction": "Delegations attending the G20 Leaders' Summit in Florida will issue a joint communiqué addressing international trade frameworks and supply chain security.",
+    "rationale": "Given that heads of state including President Trump and President Xi Jinping are gathering in Florida for high-level bilateral summits on December 14, a formal multilateral closing statement will be published because diplomatic protocols dictate an official summit declaration.",
+    "metric": "AP or Reuters will publish the text of the G20 joint communique by 2026-12-14.",
+    "confidence_score": 0.81,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

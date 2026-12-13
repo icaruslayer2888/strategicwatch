@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T18:00:43.633512+00:00",
-  "rolling_brier_score": 0.2844,
-  "accuracy_percentage": 43.3,
-  "total_evaluated": 90,
+  "last_updated": "2026-12-13T00:00:36.563816+00:00",
+  "rolling_brier_score": 0.2902,
+  "accuracy_percentage": 43.0,
+  "total_evaluated": 93,
   "rules": [
     {
       "rule_id": "R-001",
@@ -84,8 +84,8 @@
     {
       "rule_id": "R-012",
       "category": "Statutory Deadline Urgency & Bipartisan Fiscal Convergence",
-      "rule": "Recognize that impending statutory expiration dates (such as government funding deadlines) heavily compress partisan distance, making stopgap measure passage highly probable on 24h horizons despite prior rhetoric, provided bill text is actively moving through chambers.",
-      "learned_from": "FC-20261211-091.",
+      "rule": "Recognize that impending statutory expiration dates (such as government funding deadlines) heavily compress partisan and inter-branch friction, making both stopgap legislative passage and rapid executive enactment/signature highly probable on 24h horizons once bill text clears congressional chambers.",
+      "learned_from": "FC-20261211-091 and FC-20261212-099.",
       "active": true
     },
     {
@@ -94,13 +94,27 @@
       "rule": "Newly installed heads of government or newly confirmed cabinets routinely execute inaugural administrative actions and convene initial sessions immediately upon taking office; calibrate high confidence on introductory cabinet meetings occurring within the first 24-48 hours post-swearing-in.",
       "learned_from": "FC-20261211-092.",
       "active": true
+    },
+    {
+      "rule_id": "R-014",
+      "category": "Multilateral Policy Adoption vs. Working-Level Consensus Latency",
+      "rule": "Do not conflate working-level agreements, ambassadorial pacts, or envoy consensus (such as EU Coreper provisional deals) with formal ministerial or council adoption on 24-48h horizons; formal ratification and ministerial sign-off require scheduled council agendas and clearance of remaining member-state reservations.",
+      "learned_from": "FC-20261212-097.",
+      "active": true
+    },
+    {
+      "rule_id": "R-015",
+      "category": "Post-Inaugural Emergency Security Convening Constraints",
+      "rule": "Distinguish routine inaugural cabinet convenings from specialized emergency security cabinet sessions; do not forecast emergency or ad-hoc security cabinet meetings on 24-48h horizons following government formation unless an explicit kinetic trigger, severe border incident, or acute security crisis has occurred.",
+      "learned_from": "FC-20261212-098.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 68,
-      "accuracy_pct": 45.6,
-      "mean_brier": 0.2825
+      "evaluated": 71,
+      "accuracy_pct": 45.1,
+      "mean_brier": 0.2903
     },
     "1-week": {
       "evaluated": 20,
