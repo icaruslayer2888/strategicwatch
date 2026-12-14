@@ -1,5 +1,161 @@
 [
   {
+    "timestamp": "2026-12-14T12:31:05.649641+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "World Leaders Arrive in Miami for G20 Summit Featuring Trump, Xi, and Remote Putin",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN",
+          "RUS"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Heads of state and government, including Chinese President Xi Jinping and Russian Foreign Minister Sergey Lavrov, arrived in Miami, Florida, for the G20 Leaders' Summit hosted by U.S. President Donald Trump. Russian President Vladimir Putin is scheduled to address attendees remotely via video link. Key agenda items center on potential U.S.-China trade truces, ongoing geopolitical conflicts in Ukraine and the Middle East, and emerging AI cybersecurity risks.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4mw2l4a6h25",
+          "https://www.cna.com.tw/news/aopl/202612140113.aspx",
+          "https://t.me/ClashReport/110167"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Catastrophic Munitions Factory Explosions Kill 14 in Barič, Serbia",
+        "region": "Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A series of massive explosions at the Prva Iskra Baric explosives manufacturing facility near Belgrade killed at least 14 people, injured over 1,700, and forced the evacuation of surrounding areas. Seismologists recorded multiple rapid detonations, and state authorities have initiated three days of national mourning while investigating potential foreign sabotage amid ongoing regional arms supply tensions.",
+        "source_urls": [
+          "https://t.me/OSINTdefender/20968",
+          "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "IRGC Launches Ballistic Missiles and Drones Targeting U.S. Facilities in Kuwait",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "KWT",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iran's Islamic Revolutionary Guard Corps launched ballistic missiles and Shahed-136 drones targeting a U.S. radio and drone communications hub at Ali Al-Salem Air Base in Kuwait. The strike prompted severe diplomatic condemnation and active air defense engagement by Kuwaiti military forces as regional kinetic escalations intensify.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+          "https://t.me/AMK_Mapping/41974",
+          "https://t.me/osint613/18792"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Magnitude 5.8 Earthquake Kills 61 in China's Gansu Province",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A magnitude 5.8 earthquake struck northwestern China's Gansu province and neighboring Ningxia, killing at least 61 people and injuring over 100 others. Emergency search and rescue operations are actively working through freezing weather conditions to reach survivors trapped beneath collapsed structures.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n4m7vzi7bn2h",
+          "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Pakistan Confirms Acquisition of Chinese J-35 Stealth Fighters",
+        "region": "South Asia",
+        "countries": [
+          "PAK",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Pakistani Defense Minister Khawaja Asif officially confirmed plans to procure Chinese fifth-generation J-35 stealth fighters. The future operationalization of these platforms will introduce advanced stealth capabilities to the South Asian theater, outpacing regional competitors.",
+        "source_urls": [
+          "https://t.me/ClashReport/110246"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "UK Prime Minister Blames Russian FSB for June Energy Infrastructure Cyberattack",
+        "region": "Europe",
+        "countries": [
+          "GBR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "UK Prime Minister Andy Burnham publicly attributed a June cyberattack on Britain's energy infrastructure to a cyber espionage unit belonging to Russia's FSB. The attribution marks the first official confirmation of a state-sponsored Russian cyber assault directly targeting UK critical energy systems.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612140187.aspx",
+          "https://bsky.app/profile/apnews.com/post/3n4mfrc3p6o2h"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "New Israeli Government Authorizes October 7 State Commission of Inquiry",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot authorized a formal state commission of inquiry to investigate the intelligence and military failures surrounding the October 7, 2023 attacks. Concurrently, the administration faced massive right-wing protests and street blockades led by political opposition.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/osint613/18804",
+          "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Ukrainian Forces Encircle Russian Troops in Kolisnykivka and Recapture Lozova",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces recaptured the village of Lozova along the Borova axis, successfully encircling remaining Russian formations in Kolisnykivka east of the Oskil River. Ukrainian counteroffensives have liberated roughly 150 km² in the Borova direction over the past two months.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/41980"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Explosion at West Bengal Coal Mine Traps Over 50 Workers",
+        "region": "South Asia",
+        "countries": [
+          "IND"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An explosion at an underground coal mine in India's West Bengal state killed at least two miners and left approximately 53 workers trapped underground. High methane concentrations and compromised ventilation systems are severely hampering ongoing rescue operations.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4mjgofnq426",
+          "https://www.cna.com.tw/news/aopl/202612140168.aspx"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Canada and India Conclude Major Free Trade and Defense Agreement",
+        "region": "Asia-Pacific",
+        "countries": [
+          "CAN",
+          "IND"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi successfully concluded negotiations on a comprehensive bilateral free trade and defense agreement. The pact eliminates or reduces tariffs on over 95% of bilateral trade, signaling a formal and robust diplomatic reset following years of friction.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-14T07:59:25.047402+00:00",
     "top_events": [
       {
@@ -4025,119 +4181,6 @@
         "synthesis": "Lebanese President Aoun publicly appealed for public restraint following days of intense pro-Hezbollah demonstrations. The unrest was triggered after Hezbollah leadership called for open-ended street mobilizations, raising domestic sectarian tensions across the country.",
         "source_urls": [
           "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-06T06:54:24.077094+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "China Conducts Orbital Test of Space-Based Anti-Missile Interceptor",
-        "region": "East Asia / Space",
-        "threat_level": "CRITICAL",
-        "synthesis": "The United States confirmed that China recently conducted a test firing of a space-based interceptor launched from an orbital satellite platform. Adm. Sam Paparo, commander of U.S. Indo-Pacific Command, publicly condemned the brazen weaponization of orbital space, noting the serious implications for strategic missile defense architectures. The test demonstrates Beijing's advancing counter-space and orbital interception capabilities designed to target ballistic and hypersonic trajectories above the atmosphere. Pentagon analysts continue to assess telemetry and performance data to determine whether the interceptor successfully destroyed its intended test target.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-          "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-          "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "U.S. Air Force F-16 Crashes in Strait of Hormuz Amid Heightened Conflict with Iran",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "A U.S. Air Force F-16 fighter jet crashed in the Strait of Hormuz during operational patrols as military friction with Iranian forces intensified. The pilot safely ejected into contested waters and was successfully recovered by an autonomous uncrewed surface vessel operated by U.S. forces. The incident coincides with increased cross-strait skirmishes, drone engagements, and Iranian strikes against logistical infrastructure in Bahrain and Kuwait. U.S. Central Command is conducting an investigation into whether mechanical failure or hostile fire caused the downing.",
-        "source_urls": [
-          "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-          "https://warontherocks.com/bridges-blockades-and-political-banishment/"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "North Korea Finalizes Construction of Its First Nuclear-Powered Submarine",
-        "region": "East Asia",
-        "threat_level": "HIGH",
-        "synthesis": "South Korean military intelligence revealed that North Korea's first nuclear-powered submarine has entered the final phase of construction at the Sinpo shipyard. Intelligence assessments indicate Pyongyang made accelerated engineering strides with probable technological assistance from the Russian Federation following bilateral military cooperation agreements. The disclosure followed Kim Jong Un's high-profile state visit to Beijing, underscoring growing diplomatic and military confidence across the regime. Once launched, the submarine will significantly expand the Korean People's Navy's sea-based nuclear second-strike survivability.",
-        "source_urls": [
-          "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-          "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Israeli Airstrike Kills Senior Hamas Commander Nafez Sabih in Gaza City",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "The Israel Defense Forces conducted a targeted precision strike against a residential building in Gaza City, killing senior Hamas commander Nafez Sabih. Medical officials at al-Shifa Hospital confirmed that at least four people were killed and several others wounded in the bombardment. The IDF identified Sabih as a pivotal operational planner responsible for directing ongoing insurgent attacks and re-establishing defensive cells in northern Gaza. The strike reflects an intensifying Israeli operational campaign to eliminate reconstituted mid-level and senior militant leadership across the strip.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Commercial Shipping Cedes De Facto Navigational Control to Iran in Strait of Hormuz",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Maritime intelligence data released by Lloyd's List revealed that nearly 30 percent of vessels navigating the Strait of Hormuz now comply with routing established by Iran's Persian Gulf Strait Authority despite having no Iranian commercial ties. Tehran has successfully imposed operational check-in procedures, effectively creating a sovereign toll and clearance corridor along the critical chokepoint. The compliance rate demonstrates commercial shipping firms' reluctance to risk interception by the Islamic Revolutionary Guard Corps Navy amid surging regional hostility. This institutionalization of Iranian maritime control poses a mounting operational challenge to U.S.-led maritime freedom-of-navigation missions.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-          "https://warontherocks.com/bridges-blockades-and-political-banishment/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "China Unveils Stealth Modular Drone Trimaran Arsenal Ship in Shanghai",
-        "region": "East Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Satellite and shipyard imagery confirmed that China has constructed an uncrewed, low-observable trimaran arsenal ship at a major shipyard in Shanghai. The vessel's hull architecture is purpose-built to maximize payload capacity for modular, containerized anti-ship cruise missiles, air defense interceptors, and reconnaissance sensors. Defense analysts evaluate that this platform is engineered for distributed maritime operations in contested littoral waters surrounding Taiwan and the First Island Chain. The emergence of the trimaran highlights the People's Liberation Army Navy's aggressive integration of massed, attritable autonomous combat systems.",
-        "source_urls": [
-          "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Russia Employs Fabricated Macron-Burnham Audio to Exclude Europe from Peace Talks",
-        "region": "Eastern Europe",
-        "threat_level": "ELEVATED",
-        "synthesis": "Russian officials and state intelligence apparatuses cited a fabricated phone recording between French President Emmanuel Macron and UK political figure Andy Burnham to formally reject European mediation in Ukraine peace talks. Western intelligence and digital forensics experts determined the audio was an AI-generated deepfake crafted to manufacture European diplomatic duplicity. Moscow leveraged the synthetic recording to assert that European capitals are untrustworthy negotiating partners, demanding direct bilateral channels with Washington instead. The incident marks an aggressive expansion of state-sponsored synthetic information warfare aimed at fragmenting transatlantic diplomatic unity.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Israeli Forces Kill Six Armed Militants in Infiltration Attempt in Southern Syria",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "The Israeli military engaged and eliminated six unidentified armed gunmen attempting to cross into its designated security buffer zone in southern Syria. Military officials reported the encounter occurred in a sector where Iranian-aligned proxy cells and Sunni jihadist remnants continue to exploit Syrian governmental security vacuums. The infiltration attempt triggered localized artillery and air sweeps along the Golan frontier to verify whether additional hostile elements breached the line. The skirmish underscores persistent instability along Israel's northern theater as regional actors probe border defenses.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Pentagon and OMB Leadership Demand $1.5 Trillion Defense Budget at Reagan Forum",
-        "region": "North America",
-        "threat_level": "ELEVATED",
-        "synthesis": "At the Reagan National Defense Forum in California, Defense Secretary Pete Hegseth and OMB Director Russell Vought framed an unprecedented $1.5 trillion defense budget request as an absolute national security requirement. Defense leadership warned that current funding levels are insufficient to expand critical munitions lines, sustain submarine hull construction, and deter simultaneous peer aggression from China and Russia. Key congressional defense authorizers and appropriations leaders cautioned that statutory caps and bipartisan resistance make an unfragmented $1.5 trillion baseline unviable, setting up an intense legislative spending standoff.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-          "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/",
-          "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
-          "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Pro-Maduro Collectives Attack Venezuelan Opposition Leader Machado's Convoy",
-        "region": "Latin America",
-        "threat_level": "ELEVATED",
-        "synthesis": "Violent pro-government armed civilian groups (colectivos) ambushed the vehicular convoy of Venezuelan opposition leader María Corina Machado during her 'Pilgrimage of Hope' toward a religious shrine. Attackers hurled projectiles and attempted to block the route, causing damage to security escorts and vehicles while state security forces stood by. The attack represents an escalatory suppression tactic by the Maduro regime as the opposition seeks to rally domestic and international pressure following contested electoral processes. Machado's campaign reiterated that political mobilization will persist despite escalating intimidation and threats to personal security.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226"
         ]
       }
     ]
