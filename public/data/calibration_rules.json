@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T18:57:54.195889+00:00",
-  "rolling_brier_score": 0.2902,
-  "accuracy_percentage": 43.0,
-  "total_evaluated": 93,
+  "last_updated": "2026-12-14T01:15:28.139423+00:00",
+  "rolling_brier_score": 0.3024,
+  "accuracy_percentage": 41.7,
+  "total_evaluated": 96,
   "rules": [
     {
       "rule_id": "R-001",
@@ -99,22 +99,29 @@
       "rule_id": "R-014",
       "category": "Multilateral Policy Adoption vs. Working-Level Consensus Latency",
       "rule": "Do not conflate working-level agreements, ambassadorial pacts, or envoy consensus (such as EU Coreper provisional deals) with formal ministerial or council adoption on 24-48h horizons; formal ratification and ministerial sign-off require scheduled council agendas and clearance of remaining member-state reservations.",
-      "learned_from": "FC-20261212-097.",
+      "learned_from": "FC-20261212-097 and FC-20261213-100.",
       "active": true
     },
     {
       "rule_id": "R-015",
       "category": "Post-Inaugural Emergency Security Convening Constraints",
       "rule": "Distinguish routine inaugural cabinet convenings from specialized emergency security cabinet sessions; do not forecast emergency or ad-hoc security cabinet meetings on 24-48h horizons following government formation unless an explicit kinetic trigger, severe border incident, or acute security crisis has occurred.",
-      "learned_from": "FC-20261212-098.",
+      "learned_from": "FC-20261212-098 and FC-20261213-101.",
+      "active": true
+    },
+    {
+      "rule_id": "R-016",
+      "category": "Multilateral Summit Communiqué & Diplomatic Consensus Friction",
+      "rule": "High-level multilateral summits (such as G20 or climate conferences) frequently generate intense bilateral friction and last-minute impasses over contentious geopolitical language; never forecast the successful publication of a joint consensus communiqué within a tight summit window without verifiable draft text or prior unanimous clearance.",
+      "learned_from": "FC-20261213-102.",
       "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 71,
-      "accuracy_pct": 45.1,
-      "mean_brier": 0.2903
+      "evaluated": 74,
+      "accuracy_pct": 43.2,
+      "mean_brier": 0.306
     },
     "1-week": {
       "evaluated": 20,

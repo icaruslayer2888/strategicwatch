@@ -1522,10 +1522,10 @@
     "rationale": "Given that EU ambassadors reached provisional working-level agreement on December 11 for a December 14 adoption target, formal ministerial sign-off is expected because remaining member-state reservations are being actively cleared.",
     "metric": "Reuters or AP will confirm formal adoption of the 22nd EU sanctions package against Russia by 2026-12-14.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6724,
+    "post_mortem": "There is no reporting in available intelligence from Reuters, AP, or other outlets confirming that the EU Foreign Affairs Council formally adopted the 22nd sanctions package targeting Russian financial institutions and the shadow fleet by December 14, 2026."
   },
   {
     "forecast_id": "FC-20261213-101",
@@ -1540,10 +1540,10 @@
     "rationale": "Given that the new Israeli government was sworn in late this week amidst intense domestic security friction, an official introductory cabinet meeting will occur because incoming administrations prioritize immediate administrative continuity and briefing coordination.",
     "metric": "Times of Israel or Reuters will report on the convening of the Israeli cabinet session by 2026-12-14.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.7056,
+    "post_mortem": "While Prime Minister Eisenkot announced key individual appointments and scheduled a future cabinet vote for an October 7 inquiry, neither Reuters nor the Times of Israel reported the convening of an official weekly cabinet session within the forecast window."
   },
   {
     "forecast_id": "FC-20261213-102",
@@ -1560,6 +1560,64 @@
     "rationale": "Given that heads of state including President Trump and President Xi Jinping are gathering in Florida for high-level bilateral summits on December 14, a formal multilateral closing statement will be published because diplomatic protocols dictate an official summit declaration.",
     "metric": "AP or Reuters will publish the text of the G20 joint communique by 2026-12-14.",
     "confidence_score": 0.81,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6561,
+    "post_mortem": "The G20 summit in Miami convened across December 14–15 amid high diplomatic friction and bilateral side-meetings, but no multilateral joint communiqué was agreed upon or published by AP or Reuters by December 14, 2026."
+  },
+  {
+    "forecast_id": "FC-20261214-103",
+    "created_at": "2026-12-14T01:15:28.139423+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-15",
+    "target_region": "North America",
+    "target_countries": [
+      "USA",
+      "CHN",
+      "ARG"
+    ],
+    "prediction": "Reuters or AP will publish details regarding bilateral trade agreements and economic frameworks signed on the sidelines of the Miami G20 summit by December 15, 2026.",
+    "rationale": "Given ongoing high-level delegations and scheduled leader meetings at the Miami G20 summit, formal public announcements concerning bilateral trade pacts are expected because participating state delegations traditionally utilize the summit's concluding sessions to codify economic agreements.",
+    "metric": "Reuters or AP will confirm specific bilateral trade sign-offs from the Miami G20 summit by 2026-12-15.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261214-104",
+    "created_at": "2026-12-14T01:15:28.139423+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-15",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR",
+      "USA"
+    ],
+    "prediction": "Israeli and US state media outlets will broadcast preliminary official readouts regarding upcoming bilateral strategic coordination meetings between visiting Israeli political figures and U.S. officials by December 15, 2026.",
+    "rationale": "Given pre-announced high-level visits by newly appointed Israeli leadership to North America, formal diplomatic readouts regarding regional security architecture are expected because administrative public affairs offices routinely issue summaries immediately following introductory allied talks.",
+    "metric": "Official state readouts of the U.S.-Israeli meetings will appear on Reuters or AP by 2026-12-15.",
+    "confidence_score": 0.8,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261214-105",
+    "created_at": "2026-12-14T01:15:28.139423+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-15",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "OSINT monitoring channels and frontline reporting wires will document continued localized artillery exchanges and drone activity along the Russo-Ukrainian contact line despite holiday truce discussions by December 15, 2026.",
+    "rationale": "Given historical precedents of operational friction following high-level truce announcements, active frontline engagements will persist because tactical commanders typically require formal written directives and verified verification mechanisms before executing operational pauses.",
+    "metric": "Frontline OSINT reports or military intelligence summaries will confirm active engagements on the Russo-Ukrainian front by 2026-12-15.",
+    "confidence_score": 0.84,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

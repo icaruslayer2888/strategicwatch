@@ -1,170 +1,168 @@
 {
-  "last_updated": "2026-12-13T18:57:54.195889+00:00",
+  "last_updated": "2026-12-14T01:15:28.139423+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "IRGC Escalates Strait of Hormuz Blockade with Naval Mines and Cruise Missiles",
-      "region": "Middle East",
-      "countries": [
-        "IRN",
-        "OMN",
-        "ARE",
-        "USA"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps (IRGC) intensified its interdiction campaign targeting commercial shipping in the Strait of Hormuz, striking five oil tankers with naval mines and launching dozens of anti-ship cruise missiles. Over two million barrels of crude oil were left stranded or abandoned after an oil supertanker was incapacitated. Tehran rejected a UAE-mediated proposal offering humanitarian aid in exchange for a 72-hour maritime pause, demanding comprehensive sanctions relief and an end to naval operations.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4krboipih22",
-        "https://t.me/geopolitics_prime/79123",
-        "https://t.me/AMK_Mapping/41934",
-        "https://t.me/osint613/18737",
-        "https://t.me/geopolitics_prime/79058"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Catastrophic Explosion at Serbian Prva Iskra Munitions Factory Kills 13 and Injures 1,700",
+      "title": "Massive Explosions at Prva Iskra Munitions and Explosives Plant in Serbia",
       "region": "Europe",
       "countries": [
         "SRB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "A sequence of massive explosions destroyed the Prva Iskra Namenska defense-affiliated explosives plant in Barič, southwest of Belgrade, leaving 13 dead and over 1,700 injured. Seismologists documented more than ten detonations within a 15-minute window, forcing localized evacuations as Serbia declared three days of national mourning. State authorities launched an inquiry and explicitly declined to rule out sabotage, noting heightened scrutiny over Serbian munitions transfers to foreign conflict theaters.",
+      "synthesis": "Catastrophic explosions ripped through the Prva Iskra Namenska explosives manufacturing complex in Barič, Serbia, resulting in at least 13 fatalities and over 1,700 injuries. The facility, a key European producer of high-grade military explosives linked to regional arms supply chains, suffered widespread structural devastation. Serbian authorities declared three days of national mourning and initiated intensive probes into potential foreign sabotage.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-        "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
-        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
-        "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+        "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+        "https://www.cna.com.tw/news/aopl/202612120168.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Intense Maritime Strikes and Tanker Incidents in the Strait of Hormuz",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "ARE",
+        "SAU"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Iranian IRGC naval forces launched heavy anti-ship cruise missile barrages and deployed naval mines in the Strait of Hormuz, striking multiple commercial tankers and cargo vessels. The sustained attacks severely disrupted critical energy shipping lanes and prompted Tehran to reject a UAE-mediated 72-hour pause in exchange for humanitarian aid. The escalation has heightened regional security concerns for international maritime traffic.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n4krboipih22",
+        "https://t.me/AMK_Mapping/41934",
+        "https://t.me/geopolitics_prime/79058",
+        "https://t.me/osint613/18737"
       ]
     },
     {
       "rank": 3,
-      "title": "Russian Deep-Strike Campaign Disables Dnipro Bridges and Zaporizhzhia Hydroelectric Infrastructure",
+      "title": "Widespread Unrest and Protests Erupt in Israel Following Gadi Eisenkot's Government Formation",
+      "region": "Middle East",
+      "countries": [
+        "ISR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The swearing-in of Israel's new coalition government under Prime Minister Gadi Eisenkot ignited intense domestic polarization and mass right-wing street protests in Tel Aviv. Former Prime Minister Benjamin Netanyahu and allied figures challenged the legitimacy of the administration, leading to clashes with police, highway blockades, and dozens of arrests. Concurrently, Eisenkot initiated structural security shifts, including ordering an inquiry into October 7 intelligence failures.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/79095",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i",
+        "https://t.me/osint613/18771",
+        "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "US President Trump Convenes Florida G20 Summit Featuring Virtual Putin and Bilateral Xi Dinner",
+      "region": "North America",
+      "countries": [
+        "USA",
+        "RUS",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "President Donald Trump hosted a G20 leaders' summit in Florida featuring virtual participation by Russian President Vladimir Putin and in-person attendance by Foreign Minister Sergey Lavrov and Chinese President Xi Jinping, while Ukrainian President Volodymyr Zelenskyy was excluded. The gathering saw sharp diplomatic friction and contentious pre-summit calls regarding Ukraine peace negotiations. Trump and Xi are scheduled to hold a high-stakes bilateral dinner meeting.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+        "https://t.me/ClashReport/110167",
+        "https://www.cna.com.tw/news/aopl/202612130003.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Massive Ukrainian Drone Strikes Target Russian Industrial and Chemical Infrastructure",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian long-range drones executed coordinated precision strikes against strategic Russian defense and chemical facilities, igniting a major fire at the SIBUR-owned Voronezhsintezkauchuk synthetic rubber plant in Voronezh. Additional successful strikes hit microelectronics and semiconductor enterprises supporting missile logistics, including the OKB-Planeta facility in Veliky Novgorod and sites in Oryol and Tula regions.",
+      "source_urls": [
+        "https://t.me/ClashReport/110169",
+        "https://bsky.app/profile/noelreports.com/post/3n4l7rki5os2j",
+        "https://bsky.app/profile/noelreports.com/post/3n4idapnbzc2h",
+        "https://t.me/AMK_Mapping/41893"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Canada and India Conclude Major Free Trade and Defense Agreement",
+      "region": "Global",
+      "countries": [
+        "CAN",
+        "IND"
+      ],
+      "threat_level": "LOW",
+      "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi finalized a comprehensive bilateral free trade and defense agreement during Modi's official visit to Canada. The pact eliminates or reduces tariffs on over 95 percent of bilateral trade, formalizing a significant diplomatic and economic reset following years of severe tensions.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n4iy3rbsz625",
+        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Massive Protests Sweep Germany Following AfD State-Level Executive Breakthrough",
+      "region": "Europe",
+      "countries": [
+        "DEU"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "An estimated 130,000 demonstrators rallied across 16 German state capitals after the far-right Alternative for Germany (AfD) party secured its first state-level executive premier position in Saxony-Anhalt. The monumental political shift catalyzed broad cross-state backing in the Bundesrat to establish a joint working group examining constitutional legal pathways to ban the party.",
+      "source_urls": [
+        "https://t.me/ClashReport/110171",
+        "https://www.cna.com.tw/news/aopl/202612130022.aspx",
+        "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Intensified Russian Missile and Jet-Drone Barrages Decimate Ukrainian Energy Grid",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian aerospace forces executed an intensive interdiction campaign against Ukraine's transportation and energy infrastructure, deploying high-speed Geran-4 and Geran-5 jet-drones alongside cruise missiles. Coordinated strikes targeted the Dnipro Hydroelectric Power Plant in Zaporizhzhia, the critical Kyivska 750 kV substation in Nalivaikivka, and major river crossings, temporarily cutting all operational bridge traffic in Zaporizhzhia. The barrage coincided with heavy frontline attrition and strikes hitting deep-rear industrial sites including Dnipro's Pivdenmash plant.",
+      "synthesis": "Russian forces launched a massive multi-axis aerial assault across Ukraine utilizing strategic bombers, Kh-22/32 cruise missiles, and hundreds of advanced jet-powered Geran-4 and Geran-5 drones. The strikes severely damaged critical electrical substations, including the 750 kV Kyivska substation, and crippled the Kherson combined heat and power plant, leaving tens of thousands without heating during severe winter weather.",
       "source_urls": [
-        "https://t.me/militarysummary/33670",
-        "https://t.me/AMK_Mapping/41942",
         "https://t.me/militarysummary/33652",
-        "https://t.me/militarysummary/33649"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Houthis Launch Retaliatory Strikes on Saudi Energy Infrastructure as Coalition Bombards Yemen",
-      "region": "Middle East",
-      "countries": [
-        "SAU",
-        "YEM"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Yemen's Houthi forces launched multi-axis missile and drone operations against Saudi Arabia, targeting the GASCO gas facility supplying Riyadh, Pumping Station No. 9 on the East-West pipeline, and the port of Jeddah. In response, Saudi-led coalition airstrikes across Sanaa, Saada, and Hodeidah killed at least 72 people and wounded dozens more over a 24-hour window. Compounding regional violence, Houthi suicide drones separately hit coastguard headquarters in Aden, killing four.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/79107",
-        "https://t.me/AMK_Mapping/41926",
-        "https://bsky.app/profile/reuters.com/post/3n4isgzizlp27",
-        "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Domestic Political Turmoil and Clashes Erupt Across Tel Aviv Following Formation of Eisenkot Government",
-      "region": "Middle East",
-      "countries": [
-        "ISR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Violent street clashes and highway blockades erupted in Tel Aviv after Benjamin Netanyahu and right-wing allies organized mass demonstrations disputing the legitimacy of Prime Minister Gadi Eisenkot's incoming administration. Israeli security forces deployed water cannons and arrested dozens of demonstrators following assaults on journalists and threats against cabinet ministers. The domestic rupture follows reports that Eisenkot's cabinet halted operational plans for an immediate military strike on Iran, prompting fierce condemnation from the displaced right-wing coalition.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/79115",
-        "https://t.me/geopolitics_prime/79095",
-        "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Trump Pushes Ukraine Settlement and Ceasefire Framework While Excluding Kyiv from G20",
-      "region": "North America / Eastern Europe",
-      "countries": [
-        "USA",
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump held tense phone discussions with Ukrainian President Volodymyr Zelenskyy, urging Kyiv to enter direct negotiations in Moscow while confirming that U.S. Patriot interceptor deliveries remain halted. Both Moscow and Kyiv signaled qualified preliminary support for Trump-mediated holiday ceasefires and a 3,404-person prisoner exchange, despite skepticism among frontline commanders. Zelenskyy publicly denounced his exclusion from the upcoming G20 summit in Miami, which will feature virtual participation by Russian President Vladimir Putin.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy",
-        "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
-        "https://bsky.app/profile/noelreports.com/post/3n4ija2tx2k2h",
-        "https://cna.com.tw/news/aopl/202612130006.aspx"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Targeted Extremist Shooting at Milwaukee Mosque Leaves Two Dead, Prompting Federal Inquiries",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A 19-year-old gunman wearing swastika-emblazoned body armor opened fire during a livestream at the Islamic Dawah Center in Milwaukee, killing a 21-year-old volunteer before being neutralized by an armed civilian. The fatal assault sparked widespread civil demonstrations and immediate federal hate-crime investigations. Subsequent street altercations and clashes broke out at the memorial site after right-wing agitators arrived, prompting further law enforcement detentions.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-        "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing",
-        "https://t.me/BellumActaNews/179211",
-        "https://cna.com.tw/news/aopl/202612130078.aspx"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Belgian Prime Minister Bart De Wever Resigns Following Budget Talks Collapse",
-      "region": "Europe",
-      "countries": [
-        "BEL"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "Belgian Prime Minister Bart De Wever submitted his resignation to King Philippe after months of negotiations on national budget reforms and austerity measures broke down across the five-party coalition. The monarch formally accepted the resignation and instructed the cabinet to oversee government administration in a caretaker capacity. The sudden political collapse plunges Belgium into renewed fiscal instability and protracted coalition negotiations.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
-        "https://t.me/ClashReport/110047",
-        "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+        "https://bsky.app/profile/noelreports.com/post/3n4kyzspmns2j",
+        "https://bsky.app/profile/noelreports.com/post/3n4k7fa5uvc2j",
+        "https://t.me/AMK_Mapping/41889"
       ]
     },
     {
       "rank": 9,
-      "title": "Canada and India Finalize Historic Free Trade Agreement to Restore Bilateral Relations",
-      "region": "South Asia / North America",
+      "title": "US Vice President JD Vance Declares End of Globalism at G20 Corporate Address",
+      "region": "North America",
       "countries": [
-        "CAN",
-        "IND"
+        "USA"
       ],
-      "threat_level": "LOW",
-      "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi completed negotiations on a comprehensive bilateral free trade and defense agreement, dismantling tariffs across over 95% of mutual merchandise trade. The pact represents an institutional reset following months of heightened diplomatic tensions surrounding transnational allegations. Modi's visit to Toronto nevertheless drew organized demonstrations and diaspora counter-protests outside diplomatic venues.",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. Vice President JD Vance delivered an address to Fortune 100 executives and global leaders ahead of the G20 summit, bluntly declaring that 'the era of globalism is over.' Vance emphasized an aggressive nationalist and protectionist economic statecraft that treats offshoring as a severe liability, urging heavy domestic labor investment.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain",
-        "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india"
+        "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+        "https://t.me/ClashReport/110065",
+        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/"
       ]
     },
     {
       "rank": 10,
-      "title": "Mass Demonstrations Erupt Across Germany Demanding Ban of Far-Right AfD",
-      "region": "Europe",
+      "title": "Deadly Houthi Retaliatory Drone and Missile Strikes Hit Saudi Critical Infrastructure",
+      "region": "Middle East",
       "countries": [
-        "DEU"
+        "YEM",
+        "SAU"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Over 130,000 demonstrators mobilized across 16 state capitals in Germany after the Alternative for Germany (AfD) secured regional executive leadership in Saxony-Anhalt, its first state premier role. Protesters demanded federal initiation of constitutional court proceedings to ban the party, citing its announced policies on deportation task forces and civil service vetting. The political shift represents a major crack in Germany's traditional political cordon sanitaire amid intensifying national polarization.",
+      "threat_level": "HIGH",
+      "synthesis": "Yemen's Houthi movement executed multiple cross-border military operations targeting strategic Saudi infrastructure, including pumping station No. 9 on the East-West pipeline, Jeddah port, and gas processing plants. The escalating attacks disrupted key Gulf energy logistics and prompted Saudi Crown Prince Mohammed bin Salman to cancel his G20 attendance while Defense Minister Prince Khalid bin Salman traveled to the U.S. to urge de-escalation.",
       "source_urls": [
-        "https://cna.com.tw/news/aopl/202612130022.aspx",
-        "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/far-right-male-cabinet-germany-polarization"
+        "https://t.me/geopolitics_prime/79139",
+        "https://t.me/ClashReport/110154",
+        "https://t.me/AMK_Mapping/41926"
       ]
     }
   ],
@@ -271,18 +269,19 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261213-100",
-      "created_at": "2026-12-13T00:00:36.563816+00:00",
+      "forecast_id": "FC-20261214-103",
+      "created_at": "2026-12-14T01:15:28.139423+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-14",
-      "target_region": "Europe",
+      "evaluation_date": "2026-12-15",
+      "target_region": "North America",
       "target_countries": [
-        "BLR",
-        "RUS"
+        "USA",
+        "CHN",
+        "ARG"
       ],
-      "prediction": "The European Union Foreign Affairs Council will formally adopt the 22nd sanctions package targeting Russian financial institutions and shadow fleet vessels.",
-      "rationale": "Given that EU ambassadors reached provisional working-level agreement on December 11 for a December 14 adoption target, formal ministerial sign-off is expected because remaining member-state reservations are being actively cleared.",
-      "metric": "Reuters or AP will confirm formal adoption of the 22nd EU sanctions package against Russia by 2026-12-14.",
+      "prediction": "Reuters or AP will publish details regarding bilateral trade agreements and economic frameworks signed on the sidelines of the Miami G20 summit by December 15, 2026.",
+      "rationale": "Given ongoing high-level delegations and scheduled leader meetings at the Miami G20 summit, formal public announcements concerning bilateral trade pacts are expected because participating state delegations traditionally utilize the summit's concluding sessions to codify economic agreements.",
+      "metric": "Reuters or AP will confirm specific bilateral trade sign-offs from the Miami G20 summit by 2026-12-15.",
       "confidence_score": 0.82,
       "status": "PENDING",
       "actual_outcome": null,
@@ -290,38 +289,38 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261213-101",
-      "created_at": "2026-12-13T00:00:36.563816+00:00",
+      "forecast_id": "FC-20261214-104",
+      "created_at": "2026-12-14T01:15:28.139423+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-14",
+      "evaluation_date": "2026-12-15",
       "target_region": "Middle East",
       "target_countries": [
-        "ISR"
+        "ISR",
+        "USA"
       ],
-      "prediction": "Israeli Prime Minister Gadi Eisenkot will convene his newly formed cabinet for an official weekly session focused on security appointments and regional deterrence posture.",
-      "rationale": "Given that the new Israeli government was sworn in late this week amidst intense domestic security friction, an official introductory cabinet meeting will occur because incoming administrations prioritize immediate administrative continuity and briefing coordination.",
-      "metric": "Times of Israel or Reuters will report on the convening of the Israeli cabinet session by 2026-12-14.",
-      "confidence_score": 0.84,
+      "prediction": "Israeli and US state media outlets will broadcast preliminary official readouts regarding upcoming bilateral strategic coordination meetings between visiting Israeli political figures and U.S. officials by December 15, 2026.",
+      "rationale": "Given pre-announced high-level visits by newly appointed Israeli leadership to North America, formal diplomatic readouts regarding regional security architecture are expected because administrative public affairs offices routinely issue summaries immediately following introductory allied talks.",
+      "metric": "Official state readouts of the U.S.-Israeli meetings will appear on Reuters or AP by 2026-12-15.",
+      "confidence_score": 0.8,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261213-102",
-      "created_at": "2026-12-13T00:00:36.563816+00:00",
+      "forecast_id": "FC-20261214-105",
+      "created_at": "2026-12-14T01:15:28.139423+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-14",
-      "target_region": "Global",
+      "evaluation_date": "2026-12-15",
+      "target_region": "Eastern Europe",
       "target_countries": [
-        "USA",
-        "CHN",
-        "BRA"
+        "UKR",
+        "RUS"
       ],
-      "prediction": "Delegations attending the G20 Leaders' Summit in Florida will issue a joint communiqué addressing international trade frameworks and supply chain security.",
-      "rationale": "Given that heads of state including President Trump and President Xi Jinping are gathering in Florida for high-level bilateral summits on December 14, a formal multilateral closing statement will be published because diplomatic protocols dictate an official summit declaration.",
-      "metric": "AP or Reuters will publish the text of the G20 joint communique by 2026-12-14.",
-      "confidence_score": 0.81,
+      "prediction": "OSINT monitoring channels and frontline reporting wires will document continued localized artillery exchanges and drone activity along the Russo-Ukrainian contact line despite holiday truce discussions by December 15, 2026.",
+      "rationale": "Given historical precedents of operational friction following high-level truce announcements, active frontline engagements will persist because tactical commanders typically require formal written directives and verified verification mechanisms before executing operational pauses.",
+      "metric": "Frontline OSINT reports or military intelligence summaries will confirm active engagements on the Russo-Ukrainian front by 2026-12-15.",
+      "confidence_score": 0.84,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -329,15 +328,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 43.0,
-    "mean_brier_score": 0.2902,
-    "total_evaluated": 93,
+    "rolling_accuracy_pct": 41.7,
+    "mean_brier_score": 0.3024,
+    "total_evaluated": 96,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 71,
-        "accuracy_pct": 45.1,
-        "mean_brier": 0.2903
+        "evaluated": 74,
+        "accuracy_pct": 43.2,
+        "mean_brier": 0.306
       },
       "1-week": {
         "evaluated": 20,

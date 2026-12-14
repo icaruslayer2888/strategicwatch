@@ -1,5 +1,174 @@
 [
   {
+    "timestamp": "2026-12-14T01:15:28.139423+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Massive Explosions at Prva Iskra Munitions and Explosives Plant in Serbia",
+        "region": "Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Catastrophic explosions ripped through the Prva Iskra Namenska explosives manufacturing complex in Barič, Serbia, resulting in at least 13 fatalities and over 1,700 injuries. The facility, a key European producer of high-grade military explosives linked to regional arms supply chains, suffered widespread structural devastation. Serbian authorities declared three days of national mourning and initiated intensive probes into potential foreign sabotage.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+          "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+          "https://www.cna.com.tw/news/aopl/202612120168.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Intense Maritime Strikes and Tanker Incidents in the Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "ARE",
+          "SAU"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iranian IRGC naval forces launched heavy anti-ship cruise missile barrages and deployed naval mines in the Strait of Hormuz, striking multiple commercial tankers and cargo vessels. The sustained attacks severely disrupted critical energy shipping lanes and prompted Tehran to reject a UAE-mediated 72-hour pause in exchange for humanitarian aid. The escalation has heightened regional security concerns for international maritime traffic.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4krboipih22",
+          "https://t.me/AMK_Mapping/41934",
+          "https://t.me/geopolitics_prime/79058",
+          "https://t.me/osint613/18737"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Widespread Unrest and Protests Erupt in Israel Following Gadi Eisenkot's Government Formation",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The swearing-in of Israel's new coalition government under Prime Minister Gadi Eisenkot ignited intense domestic polarization and mass right-wing street protests in Tel Aviv. Former Prime Minister Benjamin Netanyahu and allied figures challenged the legitimacy of the administration, leading to clashes with police, highway blockades, and dozens of arrests. Concurrently, Eisenkot initiated structural security shifts, including ordering an inquiry into October 7 intelligence failures.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79095",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i",
+          "https://t.me/osint613/18771",
+          "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US President Trump Convenes Florida G20 Summit Featuring Virtual Putin and Bilateral Xi Dinner",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "RUS",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "President Donald Trump hosted a G20 leaders' summit in Florida featuring virtual participation by Russian President Vladimir Putin and in-person attendance by Foreign Minister Sergey Lavrov and Chinese President Xi Jinping, while Ukrainian President Volodymyr Zelenskyy was excluded. The gathering saw sharp diplomatic friction and contentious pre-summit calls regarding Ukraine peace negotiations. Trump and Xi are scheduled to hold a high-stakes bilateral dinner meeting.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+          "https://t.me/ClashReport/110167",
+          "https://www.cna.com.tw/news/aopl/202612130003.aspx",
+          "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Massive Ukrainian Drone Strikes Target Russian Industrial and Chemical Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian long-range drones executed coordinated precision strikes against strategic Russian defense and chemical facilities, igniting a major fire at the SIBUR-owned Voronezhsintezkauchuk synthetic rubber plant in Voronezh. Additional successful strikes hit microelectronics and semiconductor enterprises supporting missile logistics, including the OKB-Planeta facility in Veliky Novgorod and sites in Oryol and Tula regions.",
+        "source_urls": [
+          "https://t.me/ClashReport/110169",
+          "https://bsky.app/profile/noelreports.com/post/3n4l7rki5os2j",
+          "https://bsky.app/profile/noelreports.com/post/3n4idapnbzc2h",
+          "https://t.me/AMK_Mapping/41893"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Canada and India Conclude Major Free Trade and Defense Agreement",
+        "region": "Global",
+        "countries": [
+          "CAN",
+          "IND"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi finalized a comprehensive bilateral free trade and defense agreement during Modi's official visit to Canada. The pact eliminates or reduces tariffs on over 95 percent of bilateral trade, formalizing a significant diplomatic and economic reset following years of severe tensions.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n4iy3rbsz625",
+          "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Massive Protests Sweep Germany Following AfD State-Level Executive Breakthrough",
+        "region": "Europe",
+        "countries": [
+          "DEU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An estimated 130,000 demonstrators rallied across 16 German state capitals after the far-right Alternative for Germany (AfD) party secured its first state-level executive premier position in Saxony-Anhalt. The monumental political shift catalyzed broad cross-state backing in the Bundesrat to establish a joint working group examining constitutional legal pathways to ban the party.",
+        "source_urls": [
+          "https://t.me/ClashReport/110171",
+          "https://www.cna.com.tw/news/aopl/202612130022.aspx",
+          "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Intensified Russian Missile and Jet-Drone Barrages Decimate Ukrainian Energy Grid",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a massive multi-axis aerial assault across Ukraine utilizing strategic bombers, Kh-22/32 cruise missiles, and hundreds of advanced jet-powered Geran-4 and Geran-5 drones. The strikes severely damaged critical electrical substations, including the 750 kV Kyivska substation, and crippled the Kherson combined heat and power plant, leaving tens of thousands without heating during severe winter weather.",
+        "source_urls": [
+          "https://t.me/militarysummary/33652",
+          "https://bsky.app/profile/noelreports.com/post/3n4kyzspmns2j",
+          "https://bsky.app/profile/noelreports.com/post/3n4k7fa5uvc2j",
+          "https://t.me/AMK_Mapping/41889"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "US Vice President JD Vance Declares End of Globalism at G20 Corporate Address",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "U.S. Vice President JD Vance delivered an address to Fortune 100 executives and global leaders ahead of the G20 summit, bluntly declaring that 'the era of globalism is over.' Vance emphasized an aggressive nationalist and protectionist economic statecraft that treats offshoring as a severe liability, urging heavy domestic labor investment.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
+          "https://t.me/ClashReport/110065",
+          "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Deadly Houthi Retaliatory Drone and Missile Strikes Hit Saudi Critical Infrastructure",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemen's Houthi movement executed multiple cross-border military operations targeting strategic Saudi infrastructure, including pumping station No. 9 on the East-West pipeline, Jeddah port, and gas processing plants. The escalating attacks disrupted key Gulf energy logistics and prompted Saudi Crown Prince Mohammed bin Salman to cancel his G20 attendance while Defense Minister Prince Khalid bin Salman traveled to the U.S. to urge de-escalation.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79139",
+          "https://t.me/ClashReport/110154",
+          "https://t.me/AMK_Mapping/41926"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-13T18:57:54.195889+00:00",
     "top_events": [
       {
@@ -3908,118 +4077,6 @@
         "synthesis": "The Israel Defense Forces reported that troops killed six unidentified gunmen during a suspected infiltration attempt near the security zone in southern Syria. The engagement underscores ongoing security vacuums and active militant networks in regions where Damascus struggles to assert territorial control.",
         "source_urls": [
           "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-05T18:40:46.389163+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "China Conducts Orbital Test of Satellite-Launched Anti-Missile Interceptor",
-        "region": "East Asia",
-        "threat_level": "HIGH",
-        "synthesis": "The Pentagon confirmed that China conducted an exoatmospheric weapons test involving a space-based interceptor launched directly from an orbiting satellite. The test highlights the accelerating weaponization of orbital platforms and offensive counter-space capabilities by the People's Liberation Army. Western intelligence analysts assess the maneuver demonstrates nascent space-to-space interception architecture designed to neutralize ballistic or orbital threats. The event significantly escalates bilateral strategic competition between Washington and Beijing in the exoatmospheric defense domain.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-          "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "US F-16 Crashes in Strait of Hormuz as Maritime Standoff with Iran Escalates",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "An American F-16 fighter jet crashed in the Strait of Hormuz during operational sorties, prompting an immediate search and rescue operation where the pilot was recovered via an uncrewed surface vessel. The loss occurs alongside intensified skirmishes and harassment by Iranian forces against regional shipping and naval assets. Lloyd's List Intelligence reported that nearly a third of commercial ships transiting the strait have begun complying with Iran's unilateral maritime routing directives under the Persian Gulf Strait Authority. The operational tempo reflects acute friction as US sanctions pressure mounts and Tehran expands asymmetric littoral interdictions.",
-        "source_urls": [
-          "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-          "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-          "https://warontherocks.com/bridges-blockades-and-political-banishment/"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "North Korea Enters Final Construction Stages of First Nuclear-Powered Submarine",
-        "region": "East Asia",
-        "threat_level": "HIGH",
-        "synthesis": "South Korean intelligence reported that North Korea has entered the final construction phase of its first nuclear-powered submarine at the Sinpo South Shipyard. The development follows substantial technical assistance suspected to have originated from Moscow in exchange for North Korean conventional munitions and personnel deployments. The disclosure coincides with Kim Jong Un concluding a high-profile state visit to Beijing intended to reinforce Pyongyang's diplomatic posture. Fielding an operational nuclear-powered hull would dramatically improve the survivability and endurance of North Korea's sea-based nuclear strike leg.",
-        "source_urls": [
-          "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-          "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Russian Strike Damages German Embassy in Kyiv Amid Peace Process Obstruction",
-        "region": "Europe",
-        "threat_level": "HIGH",
-        "synthesis": "A coordinated Russian missile and drone assault targeting infrastructure in central Kyiv inflicted structural damage on the German embassy complex. European diplomats condemned the strike during an ongoing regional security conference, warning Moscow of severe diplomatic repercussions. Concurrently, Russian officials cited a fabricated telephone exchange between European leaders to justify rejecting European Union participation in potential peace negotiations. The dual actions highlight the Kremlin's hardening diplomatic obstructionism and willingness to risk direct damage to NATO member diplomatic installations.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
-          "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Ukraine Consolidates Deep-Strike Capabilities Under Unified Command Structure",
-        "region": "Europe",
-        "threat_level": "HIGH",
-        "synthesis": "The Ukrainian General Staff announced formal measures to centralize all long-range strike operations under a newly created unified command. The structural overhaul merges drone strike wings, long-range missile artillery, and special operations reconnaissance units into a single operational targeting cell. The consolidation is intended to streamline multi-domain synchronization and accelerate target cycle generation across Russian territory. Ukrainian military leadership stated the reform addresses coordination bottlenecks as strategic bombardment increasingly shapes the operational balance.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/ukraine-moves-to-create-unified-command-for-long-range-strikes.php"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Indonesian President Acknowledges Overlapping Maritime Claims with China",
-        "region": "Indo-Pacific",
-        "threat_level": "ELEVATED",
-        "synthesis": "Indonesian President Prabowo Subianto publicly stated that Indonesia and China have overlapping maritime jurisdictional claims in the South China Sea. The statement departs from Jakarta's long-standing legal posture maintaining that Indonesia is a non-claimant state whose exclusive economic zone around the Natuna Islands simply intersects China's illegal ten-dash line. Regional defense analysts express concern that the shift concedes legitimacy to Beijing's expansive maritime boundaries. The diplomatic recalibration complicates ASEAN maritime solidarity in countering Chinese coast guard encroachments.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Israeli Military Neutralizes Armed Infiltration Unit in Southern Syria",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "The Israel Defense Forces engaged and killed six unidentified armed militants attempting to infiltrate across the demarcation perimeter in southern Syria. The clash took place adjacent to the Israeli-controlled security zone where Iranian proxy networks and local militant cells remain active. The Damascus government has faced severe constraints in stabilizing the southern governorates and disarming non-state actors. The incident underscores fragile frontier dynamics and raises the potential for tactical escalation across the Syrian-Israeli border corridor.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "United States and Philippines Sign Five-Year Strategic Infrastructure Pact",
-        "region": "Indo-Pacific",
-        "threat_level": "ELEVATED",
-        "synthesis": "Washington and Manila signed the five-year Economic Prosperity and Resilience Strategic Objective Agreement to bolster Philippine critical infrastructure and logistical security. The bilateral pact focuses on developing resilient supply chain corridors, enhancing telecommunications security, and expanding port modernization. The initiative is a cornerstone of the broader US regional strategy to de-risk key industrial supply nodes from Chinese influence. The signing formalizes deeper operational and economic integration between the treaty allies amidst sustained maritime tensions.",
-        "source_urls": [
-          "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Nvidia CEO Testifies Before US Senate Over China Semiconductor Exposure",
-        "region": "North America",
-        "threat_level": "ELEVATED",
-        "synthesis": "Nvidia Chief Executive Jensen Huang underwent more than three hours of sharp bipartisan questioning during a United States Senate committee hearing regarding high-end microchip sales and foreign supply chains. Lawmakers scrutinized the company's compliance with export control parameters and potential diversion pathways of advanced AI accelerator chips into China. The hearing reflected growing congressional resolve to restrict dual-use computational technologies critical to PLA modernization. The proceedings signal likely tightening of export licensing mechanisms for commercial frontier AI hardware.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
-          "https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "US Navy Vice Chief Retires Amid Unresolved Senate Confirmation Stalled Docket",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "Vice Chief of Naval Operations Admiral James Kilby retired after 44 years of naval service during a formal ceremony in Arlington, Virginia. With the Senate yet to confirm designated nominee Vice Admiral Skillman, Vice Admiral Michael Wosje has been designated to assume VCNO responsibilities in an interim capacity. The vacancy at the second-highest operational billet occurs during complex fleet force structure evaluations following the cancellation of the Constellation-class frigate. The leadership transition leaves key programmatic and operational oversight functions under temporary stewardship during critical budget cycles.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
-          "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity"
         ]
       }
     ]
