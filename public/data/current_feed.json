@@ -1,168 +1,172 @@
 {
-  "last_updated": "2026-12-14T01:15:28.139423+00:00",
+  "last_updated": "2026-12-14T07:59:25.047402+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Massive Explosions at Prva Iskra Munitions and Explosives Plant in Serbia",
-      "region": "Europe",
+      "title": "Iranian IRGC Launches Drone and Missile Strike on Kuwaiti Airbase",
+      "region": "Middle East",
       "countries": [
-        "SRB"
+        "IRN",
+        "KWT",
+        "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Catastrophic explosions ripped through the Prva Iskra Namenska explosives manufacturing complex in Barič, Serbia, resulting in at least 13 fatalities and over 1,700 injuries. The facility, a key European producer of high-grade military explosives linked to regional arms supply chains, suffered widespread structural devastation. Serbian authorities declared three days of national mourning and initiated intensive probes into potential foreign sabotage.",
+      "synthesis": "Iran's Islamic Revolutionary Guard Corps (IRGC) claimed missile and drone strikes targeting Kuwait's Ali Al Salem Air Base, specifically claiming to hit a command and communication facility housing U.S. unmanned aerial operations. The Kuwaiti military confirmed air defense systems actively intercepted multiple hostile unmanned aircraft entering sovereign airspace. Kuwait's Ministry of Foreign Affairs condemned the hostile assault as a severe violation of regional security. The incident marks a serious kinetic spillover of regional hostilities into Gulf Cooperation Council territory.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-        "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
-        "https://www.cna.com.tw/news/aopl/202612120168.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
+        "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+        "https://bsky.app/profile/reuters.com/post/3n4lzs2tmpt2k",
+        "https://t.me/geoprime/79151"
       ]
     },
     {
       "rank": 2,
-      "title": "Intense Maritime Strikes and Tanker Incidents in the Strait of Hormuz",
+      "title": "IRGC Escalates Commercial Maritime Strikes and Mining in the Strait of Hormuz",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "ARE",
-        "SAU"
+        "OMN",
+        "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iranian IRGC naval forces launched heavy anti-ship cruise missile barrages and deployed naval mines in the Strait of Hormuz, striking multiple commercial tankers and cargo vessels. The sustained attacks severely disrupted critical energy shipping lanes and prompted Tehran to reject a UAE-mediated 72-hour pause in exchange for humanitarian aid. The escalation has heightened regional security concerns for international maritime traffic.",
+      "synthesis": "The Iranian IRGC intensified its maritime interdiction campaign across the Strait of Hormuz, firing dozens of anti-ship cruise missiles and deploying naval mines against commercial traffic. At least five tankers, including a crude supertanker carrying over two million barrels, sustained severe hull damage and caught fire from naval mine detonations. Iranian authorities formally rejected a U.S.-mediated proposal routed through the UAE offering humanitarian supplies in exchange for a 72-hour maritime pause. Concurrently, Iranian military commanders announced the downing of a U.S. Air Force MQ-9 Reaper combat drone operating off the coast near Bushehr.",
       "source_urls": [
+        "https://t.me/AMK_Mapping/41972",
         "https://bsky.app/profile/reuters.com/post/3n4krboipih22",
-        "https://t.me/AMK_Mapping/41934",
         "https://t.me/geopolitics_prime/79058",
         "https://t.me/osint613/18737"
       ]
     },
     {
       "rank": 3,
-      "title": "Widespread Unrest and Protests Erupt in Israel Following Gadi Eisenkot's Government Formation",
+      "title": "Deadly Industrial Explosions Devastate Serbian Munitions Plant in Barič",
+      "region": "Balkans",
+      "countries": [
+        "SRB"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A series of massive explosions tore through the state-linked Prva Iskra Namenska defense explosives factory in Barič, outside Belgrade, killing at least 14 people and injuring more than 1,700. The blasts flattened large sections of the facility, caused widespread structural damage in surrounding residential zones, and triggered the evacuation of thousands of residents. Serbian defense and interior authorities placed national defense installations on high alert and launched an intensive investigation, stating that external sabotage has not been ruled out. The government declared three days of national mourning as emergency response and medical operations continued.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/apnews.com/post/3n4l7k3cuee2k",
+        "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Magnitude 5.8 Earthquake Strikes Northwest China, Killing Over 60",
+      "region": "East Asia",
+      "countries": [
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A magnitude 5.8 earthquake struck northwest China's Gansu province and the adjacent Ningxia Hui Autonomous Region early Monday morning. Chinese provincial disaster authorities confirmed that at least 61 people were killed, nearly 90 were injured, and dozens were trapped beneath collapsed structures. Heavy structural damage to residential homes and rural infrastructure was reported across the epicenter zone. State disaster response mechanisms deployed emergency civil protection, search-and-rescue teams, and medical relief personnel to affected communities.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+        "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+        "https://bsky.app/profile/apnews.com/post/3n4lwqlmv4z2u"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Houthis Strike Saudi Infrastructure as Taiz Ground Combat Resumes",
+      "region": "Middle East",
+      "countries": [
+        "SAU",
+        "YEM"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Yemen's Houthi movement carried out a coordinated sequence of retaliatory drone and missile attacks against critical Saudi economic infrastructure, targeting Pumping Station No. 9 on the East-West oil pipeline, the port of Jeddah, and southwestern power stations. Simultaneously, intense frontline ground combat and heavy airstrikes erupted around the besieged city of Taiz and Saada province, leaving dozens dead and wounding over 70 civilians. The escalating security crisis prompted Saudi Crown Prince Mohammed bin Salman to cancel his attendance at the G20 summit. In response, Saudi Defense Minister Khalid bin Salman traveled to Florida to confer directly with U.S. leadership regarding Gulf deterrence.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/79139",
+        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4lcnfawfr2g",
+        "https://t.me/ClashReport/110154",
+        "https://bsky.app/profile/reuters.com/post/3n4isgzizlp27"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Russian Winter Air Campaign Deploys Jet-Powered Geran Drones Against Ukrainian Energy Grid",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Russian forces launched sweeping aerial barrages exceeding 150 drones and cruise missiles, introducing the jet-powered Geran-5 and optical-guided Geran-5K strike platforms. The precision strikes caused catastrophic structural damage to the Kherson Combined Heat and Power Plant, completely severing winter heating for 26,000 residents, while also hitting critical substations in Kyiv and Zhytomyr and targeting crossings over the Dnipro in Zaporizhzhia. A Russian missile attack on a passenger bus in Zaporizhzhia killed 27 civilians in a documented double-tap strike. Frontline engagements coincided with contentious bilateral phone discussions where U.S. President Trump urged Ukraine toward immediate settlement talks.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/14/world/politics/ukraine-battlefield-russian-strikes/",
+        "https://t.me/ClashReport/110071",
+        "https://bsky.app/profile/noelreports.com/post/3n4hs7wvj4c2h",
+        "https://bsky.app/profile/reuters.com/post/3n4i755yvtl2u"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Violent Right-Wing Riots Erupt in Tel Aviv Following Israeli Government Formation",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The swearing-in of Israel's new coalition government under Prime Minister Gadi Eisenkot ignited intense domestic polarization and mass right-wing street protests in Tel Aviv. Former Prime Minister Benjamin Netanyahu and allied figures challenged the legitimacy of the administration, leading to clashes with police, highway blockades, and dozens of arrests. Concurrently, Eisenkot initiated structural security shifts, including ordering an inquiry into October 7 intelligence failures.",
+      "synthesis": "Violent demonstrations and major highway blockades erupted across Tel Aviv following the swearing-in of a new coalition government led by centrist Prime Minister Gadi Eisenkot. Supporters of ousted leader Benjamin Netanyahu clashed with police, assaulted journalists, and blocked the Ayalon Highway, prompting authorities to deploy water cannons and make multiple arrests. In parallel, Prime Minister Eisenkot initiated an independent commission of inquiry into the October 7 intelligence failures, while new Foreign Minister Yair Lapid signaled a diplomatic reset toward European partners and designated violent West Bank settlers as terrorists. Outgoing defense officials publicly accused incoming Defense Minister Avigdor Lieberman of discarding established operational strike plans against Iran.",
       "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/",
         "https://t.me/geopolitics_prime/79095",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i",
-        "https://t.me/osint613/18771",
         "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
       ]
     },
     {
-      "rank": 4,
-      "title": "US President Trump Convenes Florida G20 Summit Featuring Virtual Putin and Bilateral Xi Dinner",
-      "region": "North America",
-      "countries": [
-        "USA",
-        "RUS",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "President Donald Trump hosted a G20 leaders' summit in Florida featuring virtual participation by Russian President Vladimir Putin and in-person attendance by Foreign Minister Sergey Lavrov and Chinese President Xi Jinping, while Ukrainian President Volodymyr Zelenskyy was excluded. The gathering saw sharp diplomatic friction and contentious pre-summit calls regarding Ukraine peace negotiations. Trump and Xi are scheduled to hold a high-stakes bilateral dinner meeting.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-        "https://t.me/ClashReport/110167",
-        "https://www.cna.com.tw/news/aopl/202612130003.aspx",
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/trump-putin-zoom-g20-zelenskyy/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Massive Ukrainian Drone Strikes Target Russian Industrial and Chemical Infrastructure",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian long-range drones executed coordinated precision strikes against strategic Russian defense and chemical facilities, igniting a major fire at the SIBUR-owned Voronezhsintezkauchuk synthetic rubber plant in Voronezh. Additional successful strikes hit microelectronics and semiconductor enterprises supporting missile logistics, including the OKB-Planeta facility in Veliky Novgorod and sites in Oryol and Tula regions.",
-      "source_urls": [
-        "https://t.me/ClashReport/110169",
-        "https://bsky.app/profile/noelreports.com/post/3n4l7rki5os2j",
-        "https://bsky.app/profile/noelreports.com/post/3n4idapnbzc2h",
-        "https://t.me/AMK_Mapping/41893"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Canada and India Conclude Major Free Trade and Defense Agreement",
-      "region": "Global",
-      "countries": [
-        "CAN",
-        "IND"
-      ],
-      "threat_level": "LOW",
-      "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi finalized a comprehensive bilateral free trade and defense agreement during Modi's official visit to Canada. The pact eliminates or reduces tariffs on over 95 percent of bilateral trade, formalizing a significant diplomatic and economic reset following years of severe tensions.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n4iy3rbsz625",
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Massive Protests Sweep Germany Following AfD State-Level Executive Breakthrough",
+      "rank": 8,
+      "title": "Russian Cyber Operations Target UK Energy Sector and European Infrastructure",
       "region": "Europe",
       "countries": [
-        "DEU"
+        "GBR",
+        "RUS",
+        "IRL",
+        "HUN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "An estimated 130,000 demonstrators rallied across 16 German state capitals after the far-right Alternative for Germany (AfD) party secured its first state-level executive premier position in Saxony-Anhalt. The monumental political shift catalyzed broad cross-state backing in the Bundesrat to establish a joint working group examining constitutional legal pathways to ban the party.",
+      "synthesis": "UK Prime Minister Andy Burnham formally confirmed that Russia was responsible for an offensive cyberattack on the British energy sector, representing the first direct state cyber strike on the country's power infrastructure. In parallel, the UK Atomic Energy Authority confirmed an intrusion into its corporate networks, while British military units acknowledged carrying out retaliatory cyber strikes and satellite-jamming operations against Russian command nodes. Across continental Europe, cyberattacks compromised third-party payment infrastructure servicing Ryanair, Jet2, and Wizz Air, exposing personal records for over 575,000 airline passengers. Threat actors also targeted industrial systems at a Dutch water park and targeted a Ukrainian drone manufacturing site operating in Germany.",
       "source_urls": [
-        "https://t.me/ClashReport/110171",
-        "https://www.cna.com.tw/news/aopl/202612130022.aspx",
-        "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Intensified Russian Missile and Jet-Drone Barrages Decimate Ukrainian Energy Grid",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a massive multi-axis aerial assault across Ukraine utilizing strategic bombers, Kh-22/32 cruise missiles, and hundreds of advanced jet-powered Geran-4 and Geran-5 drones. The strikes severely damaged critical electrical substations, including the 750 kV Kyivska substation, and crippled the Kherson combined heat and power plant, leaving tens of thousands without heating during severe winter weather.",
-      "source_urls": [
-        "https://t.me/militarysummary/33652",
-        "https://bsky.app/profile/noelreports.com/post/3n4kyzspmns2j",
-        "https://bsky.app/profile/noelreports.com/post/3n4k7fa5uvc2j",
-        "https://t.me/AMK_Mapping/41889"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4mf55gk5h2g",
+        "https://www.cna.com.tw/news/aopl/202612130033.aspx",
+        "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4idc2sxnn24"
       ]
     },
     {
       "rank": 9,
-      "title": "US Vice President JD Vance Declares End of Globalism at G20 Corporate Address",
+      "title": "G20 Summit Convenes in Miami Amid Geopolitical Fractures and Bilateral Deals",
       "region": "North America",
       "countries": [
-        "USA"
+        "USA",
+        "CHN",
+        "RUS",
+        "VNM",
+        "IDN"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "U.S. Vice President JD Vance delivered an address to Fortune 100 executives and global leaders ahead of the G20 summit, bluntly declaring that 'the era of globalism is over.' Vance emphasized an aggressive nationalist and protectionist economic statecraft that treats offshoring as a severe liability, urging heavy domestic labor investment.",
+      "threat_level": "ELEVATED",
+      "synthesis": "World leaders convened in Miami for the G20 summit hosted by U.S. President Donald Trump, marked by diplomatic tension over the exclusion of Ukrainian President Volodymyr Zelenskyy and remote virtual participation by Russian President Vladimir Putin. Russian Foreign Minister Sergey Lavrov and Chinese President Xi Jinping arrived for high-stakes bilateral engagements amid escalating regional wars. On the summit sidelines, Washington secured strategic economic pacts, including seven memoranda of understanding totaling $3.4 billion with Indonesia and a bilateral agreement with Vietnam eliminating tariffs on incoming American industrial and agricultural goods. Vice President JD Vance addressed business leaders at the summit, formally proclaiming the end of globalism in favor of protectionist trade realignment.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-        "https://t.me/ClashReport/110065",
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/vance-us-executives-g20-globalism/"
+        "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+        "https://bsky.app/profile/reuters.com/post/3n4m2vro2mz2k",
+        "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612140005.aspx"
       ]
     },
     {
       "rank": 10,
-      "title": "Deadly Houthi Retaliatory Drone and Missile Strikes Hit Saudi Critical Infrastructure",
-      "region": "Middle East",
+      "title": "Belgian Prime Minister Bart De Wever Resigns Following Budget Coalition Collapse",
+      "region": "Western Europe",
       "countries": [
-        "YEM",
-        "SAU"
+        "BEL"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Yemen's Houthi movement executed multiple cross-border military operations targeting strategic Saudi infrastructure, including pumping station No. 9 on the East-West pipeline, Jeddah port, and gas processing plants. The escalating attacks disrupted key Gulf energy logistics and prompted Saudi Crown Prince Mohammed bin Salman to cancel his G20 attendance while Defense Minister Prince Khalid bin Salman traveled to the U.S. to urge de-escalation.",
+      "threat_level": "MODERATE",
+      "synthesis": "Belgian Prime Minister Bart De Wever submitted his resignation to King Philippe after months of contentious five-party coalition negotiations collapsed over the national budget and fiscal reform packages. The failure to reconcile party positions on public expenditure and austerity measures prompted the monarch to accept the resignation and transition the cabinet into a caretaker governance capacity. The political stalemate plunges Belgium into renewed institutional uncertainty while freezing major budgetary planning. The collapse reflects broader fiscal strain across European economies navigating economic stagnation and expanding defense commitments.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/79139",
-        "https://t.me/ClashReport/110154",
-        "https://t.me/AMK_Mapping/41926"
+        "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/ClashReport/110047",
+        "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss"
       ]
     }
   ],
