@@ -1,155 +1,174 @@
 {
-  "last_updated": "2026-12-14T12:31:05.649641+00:00",
+  "last_updated": "2026-12-14T18:11:19.615778+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "World Leaders Arrive in Miami for G20 Summit Featuring Trump, Xi, and Remote Putin",
-      "region": "North America",
+      "title": "Catastrophic Explosion at Serbian Prva Iskra Munitions Facility Kills 14 and Triggers Sabotage Probe",
+      "region": "Balkans / Europe",
       "countries": [
-        "USA",
-        "CHN",
-        "RUS"
+        "SRB"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Heads of state and government, including Chinese President Xi Jinping and Russian Foreign Minister Sergey Lavrov, arrived in Miami, Florida, for the G20 Leaders' Summit hosted by U.S. President Donald Trump. Russian President Vladimir Putin is scheduled to address attendees remotely via video link. Key agenda items center on potential U.S.-China trade truces, ongoing geopolitical conflicts in Ukraine and the Middle East, and emerging AI cybersecurity risks.",
+      "threat_level": "CRITICAL",
+      "synthesis": "A series of massive explosions rocked the Prva Iskra Barič explosives plant near Belgrade, killing at least 14 people and injuring over 1,700, including local residents and foreign contract workers. The facility was a critical European manufacturer of Soviet-standard explosives supplying Serbian munitions firms Krušik and Sloboda, which feed artillery shell production pipelines for Ukraine. The Serbian government instituted three days of national mourning and heightened security around all state defense infrastructure. High-level criminal and counterintelligence investigations were initiated to determine whether the blast was accidental or the result of state-sponsored foreign sabotage.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4mw2l4a6h25",
-        "https://www.cna.com.tw/news/aopl/202612140113.aspx",
-        "https://t.me/ClashReport/110167"
+        "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/OSINTdefender/20968",
+        "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "Catastrophic Munitions Factory Explosions Kill 14 in Barič, Serbia",
-      "region": "Europe",
-      "countries": [
-        "SRB"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A series of massive explosions at the Prva Iskra Baric explosives manufacturing facility near Belgrade killed at least 14 people, injured over 1,700, and forced the evacuation of surrounding areas. Seismologists recorded multiple rapid detonations, and state authorities have initiated three days of national mourning while investigating potential foreign sabotage amid ongoing regional arms supply tensions.",
-      "source_urls": [
-        "https://t.me/OSINTdefender/20968",
-        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "IRGC Launches Ballistic Missiles and Drones Targeting U.S. Facilities in Kuwait",
+      "title": "Maritime Crisis in Strait of Hormuz as Tankers Struck and IRGC Targets Kuwait Airbase",
       "region": "Middle East",
       "countries": [
         "IRN",
         "KWT",
+        "ARE",
+        "IND",
         "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps launched ballistic missiles and Shahed-136 drones targeting a U.S. radio and drone communications hub at Ali Al-Salem Air Base in Kuwait. The strike prompted severe diplomatic condemnation and active air defense engagement by Kuwaiti military forces as regional kinetic escalations intensify.",
+      "synthesis": "Maritime security severely deteriorated across the Strait of Hormuz after multiple commercial oil tankers sustained severe damage and caught fire from naval mines and anti-ship cruise missiles. An attack on the UAE-flagged dhow MSV Emirates 5 caused multiple Indian crew casualties and disappearances. Concurrently, Iran's Islamic Revolutionary Guard Corps launched ballistic missiles and Shahed drones targeting a U.S. drone communications command hub at Ali Al-Salem Air Base in Kuwait, prompting Kuwaiti air defenses to engage. Tehran formally rejected U.S.-mediated maritime pause proposals, escalating confrontation over Gulf shipping lanes and drawing warnings of direct U.S. military strikes.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+        "https://t.me/osint613/18827",
+        "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
         "https://t.me/AMK_Mapping/41974",
-        "https://t.me/osint613/18792"
+        "https://bsky.app/profile/reuters.com/post/3n4mzw6476y2n"
       ]
     },
     {
-      "rank": 4,
-      "title": "Magnitude 5.8 Earthquake Kills 61 in China's Gansu Province",
+      "rank": 3,
+      "title": "Magnitude 5.8 Earthquake Strikes Gansu and Ningxia in Northwest China, Killing at Least 61",
       "region": "East Asia",
       "countries": [
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A magnitude 5.8 earthquake struck northwestern China's Gansu province and neighboring Ningxia, killing at least 61 people and injuring over 100 others. Emergency search and rescue operations are actively working through freezing weather conditions to reach survivors trapped beneath collapsed structures.",
+      "synthesis": "A powerful magnitude 5.8 earthquake struck northwest China's Gansu province and adjacent areas of Ningxia early Monday, causing extensive structural damage and collapsing thousands of homes. Official casualty counts confirmed at least 61 dead and over 116 injured across affected rural communities. Emergency response teams and military personnel were mobilized to carry out search and rescue operations under sub-zero winter temperatures. The disaster marks China's deadliest seismic event of 2026, severely disrupting local transport and electrical infrastructure.",
       "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
         "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n4m7vzi7bn2h",
-        "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
+        "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
       ]
     },
     {
-      "rank": 5,
-      "title": "Pakistan Confirms Acquisition of Chinese J-35 Stealth Fighters",
-      "region": "South Asia",
-      "countries": [
-        "PAK",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Pakistani Defense Minister Khawaja Asif officially confirmed plans to procure Chinese fifth-generation J-35 stealth fighters. The future operationalization of these platforms will introduce advanced stealth capabilities to the South Asian theater, outpacing regional competitors.",
-      "source_urls": [
-        "https://t.me/ClashReport/110246"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "UK Prime Minister Blames Russian FSB for June Energy Infrastructure Cyberattack",
-      "region": "Europe",
-      "countries": [
-        "GBR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "UK Prime Minister Andy Burnham publicly attributed a June cyberattack on Britain's energy infrastructure to a cyber espionage unit belonging to Russia's FSB. The attribution marks the first official confirmation of a state-sponsored Russian cyber assault directly targeting UK critical energy systems.",
-      "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612140187.aspx",
-        "https://bsky.app/profile/apnews.com/post/3n4mfrc3p6o2h"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "New Israeli Government Authorizes October 7 State Commission of Inquiry",
+      "rank": 4,
+      "title": "Israeli Prime Minister Eisenkot Authorizes October 7 Inquiry as Tel Aviv Erupts in Right-Wing Protests",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot authorized a formal state commission of inquiry to investigate the intelligence and military failures surrounding the October 7, 2023 attacks. Concurrently, the administration faced massive right-wing protests and street blockades led by political opposition.",
+      "threat_level": "HIGH",
+      "synthesis": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot unanimously authorized a formal state commission of inquiry into the institutional, political, and intelligence failures surrounding the October 7, 2023 attacks. In parallel, newly appointed Foreign Minister Yair Lapid announced intentions to restore strained diplomatic ties with European nations and crack down on settler violence while maintaining an operational stance against Hamas. The government transition ignited violent right-wing protests and major highway blockades across Tel Aviv led by opposition figures, resulting in confrontations with police and dozens of arrests. Outgoing leaders also engaged in bitter public handovers over strategic strike plans against Iran.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
         "https://t.me/osint613/18804",
-        "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/"
+        "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Wave of Advanced AI-Driven Cyberattacks Strikes US Federal Agencies and UK Energy Sector",
+      "region": "North America / Western Europe",
+      "countries": [
+        "USA",
+        "GBR",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "An extensive cyber campaign exploiting Microsoft software via AI-powered tooling breached nearly 80 U.S. federal and state entities, including NASA, the Department of Energy, and the Social Security Administration. In response to compromised databases, federal authorities severed operational links to state unemployment verification systems. Simultaneously, British Prime Minister Andy Burnham formally attributed a destructive cyber assault on the United Kingdom's energy sector to the 16th Centre of Russia's FSB, imposing retaliatory sanctions on the unit. NATO cyber defense leadership publicly warned member states to decouple non-essential critical infrastructure from open networks to counter autonomous AI penetration vectors.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/79174",
+        "https://bsky.app/profile/reuters.com/post/3n4n3d2usui2b",
+        "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+        "https://t.me/ClashReport/110249"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Russia Proposes Multi-Holiday Ceasefire While Continuing Winter Infrastructure Interdiction in Ukraine",
+      "region": "Eastern Europe",
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Russian Ministry of Defence unilaterally announced three planned holiday ceasefires along the Ukrainian front lines covering Catholic Christmas, New Year, and Orthodox Christmas. However, frontline operations remained intense as Russian aviation deployed new jet-powered Geran-4 and Geran-5K camera-guided strike drones against Ukrainian electrical substations and Dnipro River bridge crossings in Zaporizhzhia and Dnipro. Concurrently, President Vladimir Putin declared that Russia placed the Sarmat intercontinental ballistic missile system on combat readiness, warning NATO states against direct military escalation. Ukrainian officials noted interceptor shortages while European allies initiated discussions to pool Patriot missile stockpiles.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+        "https://t.me/militarysummary/33690",
+        "https://bsky.app/profile/noelreports.com/post/3n4k7fa5uvc2j",
+        "https://t.me/AMK_Mapping/41931"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Houthi Forces Launch Heavy Taiz Offensive and Target Saudi Strategic Energy Pipelines",
+      "region": "Middle East",
+      "countries": [
+        "YEM",
+        "SAU"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Yemen's Houthi forces launched a major multi-axis ground assault against the government-controlled city of Taiz, sparking the heaviest clashes since 2015 and inflicting civilian casualties when artillery hit al-Thawra General Hospital. In retaliation and power projection, Houthis claimed drone and missile strikes targeting critical Saudi infrastructure, including Jeddah port and Pumping Station No. 9 on the East-West pipeline. The Saudi-led coalition conducted intensive counter-airstrikes against Houthi mountain redoubts and staging facilities across Sanaa, Saada, and Hodeidah, causing heavy casualties. The flare-up prompted Saudi Crown Prince Mohammed bin Salman to cancel his attendance at the G20 summit.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4lcnfawfr2g",
+        "https://t.me/geopolitics_prime/79139",
+        "https://t.me/geopolitics_prime/79107"
       ]
     },
     {
       "rank": 8,
-      "title": "Ukrainian Forces Encircle Russian Troops in Kolisnykivka and Recapture Lozova",
+      "title": "Ukrainian Precision Strikes Target Russian Solid-Propellant Plants and Long-Range Aviation Bases",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces recaptured the village of Lozova along the Borova axis, successfully encircling remaining Russian formations in Kolisnykivka east of the Oskil River. Ukrainian counteroffensives have liberated roughly 150 km² in the Borova direction over the past two months.",
+      "synthesis": "Ukrainian long-range strike drones and special operations forces successfully attacked the Voronezhsintezkauchuk synthetic rubber plant in Voronezh, igniting a massive blaze at a key facility supplying materials for Iskander solid rocket fuel and heavy military tires. Simultaneous drone operations struck an aviation plant in Taganrog responsible for repairing A-50 and Tu-95MS strategic aircraft, setting off secondary explosions at an adjacent munitions depot. Ukrainian forces also targeted the Nikolskoye oil pumping station on the Druzhba pipeline network in Tambov and eliminated an Iskander ballistic launcher inside Russian territory. The wave underscores Ukraine's prioritized deep interdiction of Russia's strategic aerospace logistics and missile production chains.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/41980"
+        "https://bsky.app/profile/noelreports.com/post/3n4n4cmf5322i",
+        "https://bsky.app/profile/noelreports.com/post/3n4mid6hggc2i",
+        "https://t.me/ClashReport/110169",
+        "https://bsky.app/profile/noelreports.com/post/3n4mqp57ffc2i"
       ]
     },
     {
       "rank": 9,
-      "title": "Explosion at West Bengal Coal Mine Traps Over 50 Workers",
-      "region": "South Asia",
+      "title": "G20 Summit Convenes in Miami Amid Diplomatic Rifts Over Ukraine and Trade Policy",
+      "region": "North America",
       "countries": [
-        "IND"
+        "USA",
+        "CHN",
+        "RUS"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "An explosion at an underground coal mine in India's West Bengal state killed at least two miners and left approximately 53 workers trapped underground. High methane concentrations and compromised ventilation systems are severely hampering ongoing rescue operations.",
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. President Donald Trump convened heads of state in Florida for the G20 summit, hosting Chinese President Xi Jinping for bilateral dinner discussions on trade and artificial intelligence controls. Diplomatic tension overshadowed proceedings due to the exclusion of Ukrainian President Volodymyr Zelenskyy, the physical arrival of Russian Foreign Minister Sergey Lavrov, and a scheduled virtual address by Vladimir Putin. European leaders, including the British prime minister, declined a walkout in favor of directly confronting Russian leadership during plenary sessions. In parallel sideline talks, the U.S. moved toward a market-opening bilateral trade deal with Vietnam.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4mjgofnq426",
-        "https://www.cna.com.tw/news/aopl/202612140168.aspx"
+        "https://bsky.app/profile/reuters.com/post/3n4mx4zawjk2l",
+        "https://www.cna.com.tw/news/aopl/202612140113.aspx",
+        "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+        "https://t.me/ClashReport/110167"
       ]
     },
     {
       "rank": 10,
-      "title": "Canada and India Conclude Major Free Trade and Defense Agreement",
-      "region": "Asia-Pacific",
+      "title": "Canada and India Conclude Comprehensive Free Trade Accord in Diplomatic Reset",
+      "region": "North America / South Asia",
       "countries": [
         "CAN",
         "IND"
       ],
       "threat_level": "LOW",
-      "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi successfully concluded negotiations on a comprehensive bilateral free trade and defense agreement. The pact eliminates or reduces tariffs on over 95% of bilateral trade, signaling a formal and robust diplomatic reset following years of friction.",
+      "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi finalized negotiations on a landmark bilateral free trade and economic agreement, eliminating or sharply reducing tariffs on more than 95 percent of traded goods. The agreement effectively closes years of acute bilateral diplomatic estrangement stemming from foreign interference and diaspora security disputes. The pact establishes joint supply chain initiatives and defense-industrial cooperation frameworks, setting a bilateral target to double two-way trade volumes by 2030. Industry bodies across both nations welcomed the agreement as a vital economic stabilizing mechanism.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
+        "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
+        "https://bsky.app/profile/apnews.com/post/3n4iy3rbsz625"
       ]
     }
   ],

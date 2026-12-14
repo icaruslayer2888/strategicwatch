@@ -1,5 +1,180 @@
 [
   {
+    "timestamp": "2026-12-14T18:11:19.615778+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Catastrophic Explosion at Serbian Prva Iskra Munitions Facility Kills 14 and Triggers Sabotage Probe",
+        "region": "Balkans / Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A series of massive explosions rocked the Prva Iskra Barič explosives plant near Belgrade, killing at least 14 people and injuring over 1,700, including local residents and foreign contract workers. The facility was a critical European manufacturer of Soviet-standard explosives supplying Serbian munitions firms Krušik and Sloboda, which feed artillery shell production pipelines for Ukraine. The Serbian government instituted three days of national mourning and heightened security around all state defense infrastructure. High-level criminal and counterintelligence investigations were initiated to determine whether the blast was accidental or the result of state-sponsored foreign sabotage.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/OSINTdefender/20968",
+          "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Maritime Crisis in Strait of Hormuz as Tankers Struck and IRGC Targets Kuwait Airbase",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "KWT",
+          "ARE",
+          "IND",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Maritime security severely deteriorated across the Strait of Hormuz after multiple commercial oil tankers sustained severe damage and caught fire from naval mines and anti-ship cruise missiles. An attack on the UAE-flagged dhow MSV Emirates 5 caused multiple Indian crew casualties and disappearances. Concurrently, Iran's Islamic Revolutionary Guard Corps launched ballistic missiles and Shahed drones targeting a U.S. drone communications command hub at Ali Al-Salem Air Base in Kuwait, prompting Kuwaiti air defenses to engage. Tehran formally rejected U.S.-mediated maritime pause proposals, escalating confrontation over Gulf shipping lanes and drawing warnings of direct U.S. military strikes.",
+        "source_urls": [
+          "https://t.me/osint613/18827",
+          "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+          "https://t.me/AMK_Mapping/41974",
+          "https://bsky.app/profile/reuters.com/post/3n4mzw6476y2n"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Magnitude 5.8 Earthquake Strikes Gansu and Ningxia in Northwest China, Killing at Least 61",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A powerful magnitude 5.8 earthquake struck northwest China's Gansu province and adjacent areas of Ningxia early Monday, causing extensive structural damage and collapsing thousands of homes. Official casualty counts confirmed at least 61 dead and over 116 injured across affected rural communities. Emergency response teams and military personnel were mobilized to carry out search and rescue operations under sub-zero winter temperatures. The disaster marks China's deadliest seismic event of 2026, severely disrupting local transport and electrical infrastructure.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Israeli Prime Minister Eisenkot Authorizes October 7 Inquiry as Tel Aviv Erupts in Right-Wing Protests",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot unanimously authorized a formal state commission of inquiry into the institutional, political, and intelligence failures surrounding the October 7, 2023 attacks. In parallel, newly appointed Foreign Minister Yair Lapid announced intentions to restore strained diplomatic ties with European nations and crack down on settler violence while maintaining an operational stance against Hamas. The government transition ignited violent right-wing protests and major highway blockades across Tel Aviv led by opposition figures, resulting in confrontations with police and dozens of arrests. Outgoing leaders also engaged in bitter public handovers over strategic strike plans against Iran.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "https://t.me/osint613/18804",
+          "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Wave of Advanced AI-Driven Cyberattacks Strikes US Federal Agencies and UK Energy Sector",
+        "region": "North America / Western Europe",
+        "countries": [
+          "USA",
+          "GBR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An extensive cyber campaign exploiting Microsoft software via AI-powered tooling breached nearly 80 U.S. federal and state entities, including NASA, the Department of Energy, and the Social Security Administration. In response to compromised databases, federal authorities severed operational links to state unemployment verification systems. Simultaneously, British Prime Minister Andy Burnham formally attributed a destructive cyber assault on the United Kingdom's energy sector to the 16th Centre of Russia's FSB, imposing retaliatory sanctions on the unit. NATO cyber defense leadership publicly warned member states to decouple non-essential critical infrastructure from open networks to counter autonomous AI penetration vectors.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79174",
+          "https://bsky.app/profile/reuters.com/post/3n4n3d2usui2b",
+          "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+          "https://t.me/ClashReport/110249"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Russia Proposes Multi-Holiday Ceasefire While Continuing Winter Infrastructure Interdiction in Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Russian Ministry of Defence unilaterally announced three planned holiday ceasefires along the Ukrainian front lines covering Catholic Christmas, New Year, and Orthodox Christmas. However, frontline operations remained intense as Russian aviation deployed new jet-powered Geran-4 and Geran-5K camera-guided strike drones against Ukrainian electrical substations and Dnipro River bridge crossings in Zaporizhzhia and Dnipro. Concurrently, President Vladimir Putin declared that Russia placed the Sarmat intercontinental ballistic missile system on combat readiness, warning NATO states against direct military escalation. Ukrainian officials noted interceptor shortages while European allies initiated discussions to pool Patriot missile stockpiles.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+          "https://t.me/militarysummary/33690",
+          "https://bsky.app/profile/noelreports.com/post/3n4k7fa5uvc2j",
+          "https://t.me/AMK_Mapping/41931"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Houthi Forces Launch Heavy Taiz Offensive and Target Saudi Strategic Energy Pipelines",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemen's Houthi forces launched a major multi-axis ground assault against the government-controlled city of Taiz, sparking the heaviest clashes since 2015 and inflicting civilian casualties when artillery hit al-Thawra General Hospital. In retaliation and power projection, Houthis claimed drone and missile strikes targeting critical Saudi infrastructure, including Jeddah port and Pumping Station No. 9 on the East-West pipeline. The Saudi-led coalition conducted intensive counter-airstrikes against Houthi mountain redoubts and staging facilities across Sanaa, Saada, and Hodeidah, causing heavy casualties. The flare-up prompted Saudi Crown Prince Mohammed bin Salman to cancel his attendance at the G20 summit.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4lcnfawfr2g",
+          "https://t.me/geopolitics_prime/79139",
+          "https://t.me/geopolitics_prime/79107"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Ukrainian Precision Strikes Target Russian Solid-Propellant Plants and Long-Range Aviation Bases",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian long-range strike drones and special operations forces successfully attacked the Voronezhsintezkauchuk synthetic rubber plant in Voronezh, igniting a massive blaze at a key facility supplying materials for Iskander solid rocket fuel and heavy military tires. Simultaneous drone operations struck an aviation plant in Taganrog responsible for repairing A-50 and Tu-95MS strategic aircraft, setting off secondary explosions at an adjacent munitions depot. Ukrainian forces also targeted the Nikolskoye oil pumping station on the Druzhba pipeline network in Tambov and eliminated an Iskander ballistic launcher inside Russian territory. The wave underscores Ukraine's prioritized deep interdiction of Russia's strategic aerospace logistics and missile production chains.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4n4cmf5322i",
+          "https://bsky.app/profile/noelreports.com/post/3n4mid6hggc2i",
+          "https://t.me/ClashReport/110169",
+          "https://bsky.app/profile/noelreports.com/post/3n4mqp57ffc2i"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "G20 Summit Convenes in Miami Amid Diplomatic Rifts Over Ukraine and Trade Policy",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN",
+          "RUS"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "U.S. President Donald Trump convened heads of state in Florida for the G20 summit, hosting Chinese President Xi Jinping for bilateral dinner discussions on trade and artificial intelligence controls. Diplomatic tension overshadowed proceedings due to the exclusion of Ukrainian President Volodymyr Zelenskyy, the physical arrival of Russian Foreign Minister Sergey Lavrov, and a scheduled virtual address by Vladimir Putin. European leaders, including the British prime minister, declined a walkout in favor of directly confronting Russian leadership during plenary sessions. In parallel sideline talks, the U.S. moved toward a market-opening bilateral trade deal with Vietnam.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4mx4zawjk2l",
+          "https://www.cna.com.tw/news/aopl/202612140113.aspx",
+          "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+          "https://t.me/ClashReport/110167"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Canada and India Conclude Comprehensive Free Trade Accord in Diplomatic Reset",
+        "region": "North America / South Asia",
+        "countries": [
+          "CAN",
+          "IND"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi finalized negotiations on a landmark bilateral free trade and economic agreement, eliminating or sharply reducing tariffs on more than 95 percent of traded goods. The agreement effectively closes years of acute bilateral diplomatic estrangement stemming from foreign interference and diaspora security disputes. The pact establishes joint supply chain initiatives and defense-industrial cooperation frameworks, setting a bilateral target to double two-way trade volumes by 2030. Industry bodies across both nations welcomed the agreement as a vital economic stabilizing mechanism.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
+          "https://bsky.app/profile/apnews.com/post/3n4iy3rbsz625"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-14T12:31:05.649641+00:00",
     "top_events": [
       {
@@ -4067,120 +4242,6 @@
         "synthesis": "Russian diplomatic officials utilized a fabricated telephone conversation between French President Emmanuel Macron and UK political figure Andy Burnham to justify barring European powers from direct participation in Ukraine peace negotiations. Independent digital forensic experts determined the recorded dialogue was an artificial deepfake designed to sow division among Western allies. Moscow's weaponization of synthetic media signals an escalatory effort to bypass European diplomatic institutions in favor of bilateral diplomacy with Washington.",
         "source_urls": [
           "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-06T12:46:42.498646+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Iran Seizes US Sea Drone Following F-16 Incident in Strait of Hormuz",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "Following the crash of a U.S. F-16 fighter jet over the Strait of Hormuz where the pilot was rescued by an uncrewed surface vessel, Iranian forces successfully intercepted and seized the U.S. sea drone. The incident compounds ongoing friction over maritime security in the Persian Gulf, where roughly a third of commercial traffic navigates Iran's mandated routing system. Tehran has leveraged local smuggling networks and cove speedboats near Oman's Khasab to mask kinetic actions against shipping.",
-        "source_urls": [
-          "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
-          "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
-          "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Pentagon Confirms Chinese Test of Orbital Space-Based Missile Interceptor",
-        "region": "East Asia",
-        "threat_level": "CRITICAL",
-        "synthesis": "U.S. Indo-Pacific Command leadership and Pentagon spokespersons confirmed that China recently executed a test of a space-based anti-missile interceptor fired from an orbiting satellite. U.S. officials expressed alarm over the brazen weaponization of space. The event coincides with the public revelation of a novel, highly modular Chinese trimaran uncrewed arsenal ship designed for containerized weapons payloads.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
-          "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-          "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Defense Budget Clash: Trump Administration Pushes $1.5T Ask Amid Congressional Pushback",
-        "region": "North America",
-        "threat_level": "HIGH",
-        "synthesis": "At the Reagan National Defense Forum, OMB Director Russell Vought and Defense Secretary nominee Pete Hegseth defended a $1.5 trillion defense budget request as an absolute necessity to prevent industrial stagnation and support key submarine and munitions manufacturing lines. Congressional appropriators, including House Defense Appropriations Chairman Ken Calvert, warned that Republicans will need to pursue a piecemeal approach because Democrats view the massive funding increase as unrealistic.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
-          "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
-          "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-          "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Russia Fabricates Phone Call to Exclude European Nations from Ukraine Peace Talks",
-        "region": "Europe",
-        "threat_level": "HIGH",
-        "synthesis": "Intelligence and foreign policy experts revealed that a purported phone conversation between Western officials and French President Emmanuel Macron was entirely fabricated by Russia. Moscow utilized the fake dialogue as a pretext to systematically exclude European powers from participating in prospective Ukraine peace negotiations.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Israeli Forces Eliminate Gunmen in Southern Syria Infiltration Attempt",
-        "region": "Middle East",
-        "threat_level": "ELEVATED",
-        "synthesis": "The Israel Defense Forces reported the killing of six unidentified gunmen near the security buffer zone in southern Syria during an apparent cross-border infiltration attempt. The incident highlights persistent security vacuums and active terrorist networks operating in southern Syrian territories where Damascus struggles to enforce institutional control.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/israeli-forces-kill-6-gunmen-in-southern-syria-infiltration-attempt.php"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Taliban Dramatically Expands Jihadi Madrasa Networks Across Afghanistan",
-        "region": "South Asia",
-        "threat_level": "ELEVATED",
-        "synthesis": "Reports indicate the Taliban has more than quadrupled religious educational infrastructure across Afghanistan since August 2021, establishing roughly 1,100 ideological madrasas. These institutions function as primary indoctrination centers and recruitment pipelines for the regime, alongside parallel networks maintained by Al Qaeda.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "U.S. Navy Leadership Transition: Adm. Kilby Retires as VCNO Amid Pending Senate Nominations",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "Vice Chief of Naval Operations Adm. James Kilby formally retired after 44 years of service during a ceremony at Joint Base Myer-Henderson Hall. Vice Adm. Michael Wosje stepped in to handle Vice Chief duties in an interim capacity while the nomination of Rear Adm. Ralph Skillman awaits confirmation in the U.S. Senate.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/04/vcno-adm-kilby-retires-vice-adm-wosje-to-take-over-in-acting-capacity",
-          "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Ecuadorian Local Election Results Deliver Sharp Rebuke to President Noboa",
-        "region": "Latin America",
-        "threat_level": "MODERATE",
-        "synthesis": "Voters in Ecuador delivered a significant political rebuke to President Daniel Noboa in recent municipal and local elections. The electoral setback underscores domestic public fatigue and backlash against his administration's hardline security alignment and joint maritime security operations with Washington.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/ecuador-elections-noboa-trump-us-security-boat-strikes/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Air Force and DIU Select Seven Vendors for Mass-Market Attritable Aircraft Program",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "The Department of the Air Force and the Defense Innovation Unit selected seven defense tech contenders to advance in the Mass-Market Attritable (MMA) program. The initiative aims to develop low-cost uncrewed systems capable of replacing aging platforms like the MQ-9 Reaper.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Lebanese President Aoun Urges Calm Amid Open-Ended Protests Called by Hezbollah",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Lebanese President Aoun publicly appealed for public restraint following days of intense pro-Hezbollah demonstrations. The unrest was triggered after Hezbollah leadership called for open-ended street mobilizations, raising domestic sectarian tensions across the country.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
         ]
       }
     ]
