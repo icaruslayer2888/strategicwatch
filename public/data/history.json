@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-15T07:37:57.504464+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US and India Sign $500B Trade Agreement at G20 Summit",
+        "region": "South Asia / North America",
+        "countries": [
+          "USA",
+          "IND"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "US President Donald Trump and Indian Prime Minister Narendra Modi formalized a landmark $500 billion bilateral trade agreement on the sidelines of the G20 summit in Miami. The deal concludes over a year of protracted trade negotiations and aims to significantly expand bilateral commercial flows and strengthen strategic supply-chain linkages between Washington and New Delhi. The agreement was signed alongside parallel pacts with Vietnam as part of the administration's broader trade realignment efforts.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4omuuwg3g2p",
+          "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+          "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Iran Claims Strikes on US Communications Hub in Kuwait Amid Strait of Hormuz Naval Mine Attacks",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "KWT",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Iranian IRGC claimed missile and drone strikes targeting a U.S. drone communication and radio center at Ali Al-Salem Air Base in Kuwait, drawing severe condemnation from Kuwaiti authorities. Concurrently, regional maritime security deteriorated further as multiple commercial oil tankers sustained severe damage and caught fires after striking naval mines in the Strait of Hormuz. Iranian military officials warned that Tehran will immediately target any regional facility or asset used to launch attacks against its territory.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/41974",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4og37nyk42t",
+          "https://t.me/geopolitics_prime/79196"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russia Agrees to Holiday Ceasefires While Putin Denies Invasion at G20",
+        "region": "Eastern Europe / Global",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Kremlin announced a series of three temporary holiday ceasefires spanning late December and early January in Ukraine, though frontline kinetic exchanges persist. Speaking virtually at the G20 summit in Miami, Russian President Vladimir Putin asserted that the war in Ukraine was not an invasion, prompting sharp denunciations from European leaders. Concurrently, European NATO allies discussed establishing a joint Patriot interceptor missile reserve pool to ensure uninterrupted supplies for Kyiv.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "https://t.me/militarysummary/33690",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ocylolf42a"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister and Approves October 7 Inquiry",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Gadi Eisenkot was sworn in as Israel's new Prime Minister following a government transition, immediately pledging to dismantle Hamas within 18 months and authorizing a formal state commission of inquiry into the October 7 intelligence and military failures. Under the new administration, the Israeli Air Force conducted airstrikes targeting Hezbollah infrastructure in eastern Lebanon, while right-wing political opposition sparked volatile street demonstrations in Tel Aviv.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "https://t.me/geopolitics_prime/79193"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua and Plans Extraditions",
+        "region": "South America",
+        "countries": [
+          "COL",
+          "CUB",
+          "NIC"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as communist authoritarian regimes and ordering diplomatic staff to depart within 24 hours. The move comes amid surging domestic security operations, including plans to extradite four rebel-linked suspects to the United States over an alleged assassination plot, following a coordinated wave of armed attacks in the Cauca department.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Magnitude 5.8 Earthquake Kills Dozens in Northwest China's Gansu Province",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A strong magnitude 5.8 earthquake struck northwestern China's Gansu province and neighboring Ningxia region, killing at least 61 people and injuring over 100 others. Emergency rescue and recovery teams were deployed to search for survivors trapped under collapsed residential structures amidst freezing winter weather conditions.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n4m7vzi7bn2h"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Venezuela Grants Mass Presidential Pardons to Over 1,000 Detainees",
+        "region": "South America",
+        "countries": [
+          "VEN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Venezuelan interim authorities led by Delcy Rodríguez issued a presidential pardon decree freeing more than 1,000 political detainees and prisoners prosecuted for destabilization and political violence. The mass release prompted emotional family reunions and drew cautious praise from international rights groups and U.S. officials following sustained diplomatic pressure.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4okazrowm2q",
+          "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "UK Blames Russian FSB for Summer Energy Sector Cyberattack and Imposes Sanctions",
+        "region": "Europe",
+        "countries": [
+          "GBR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "British Prime Minister Andy Burnham formally accused Russia of executing an offensive cyberattack against the UK's critical energy infrastructure during the summer, attributing the operation to an elite cyber espionage unit within Russia's FSB. In response, London announced new targeted sanctions against the intelligence unit, matching parallel European Union measures penalizing Iranian and Russian cyber actors.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612140187.aspx",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4mf55gk5h2g"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Death Toll Rises to 14 Following Catastrophic Industrial Explosion at Serbian Munitions Plant",
+        "region": "Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The death toll from a massive industrial explosion at the Prva Iskra explosives and munitions manufacturing facility in Barič, Serbia, rose to 14, with over 1,700 injured and extensive blast damage sustained across surrounding residential areas. Serbian authorities declared national mourning and launched a high-level investigation to determine whether the blast resulted from industrial error or foreign sabotage, given the plant's crucial role in supplying explosive components to European markets.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+          "https://bsky.app/profile/apnews.com/post/3n4l7k3cuee2k"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Senegal’s President Faye Bypasses Parliament to Enact 2027 Budget for IMF Loan",
+        "region": "Africa",
+        "countries": [
+          "SEN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Senegalese President Bassirou Diomaye Faye bypassed the national legislature via executive decree to enact the 2027 state budget. The decisive maneuver was undertaken to satisfy structural requirements and secure a critical $2.2 billion financial bailout package from the International Monetary Fund (IMF).",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T01:15:43.780446+00:00",
     "top_events": [
       {
@@ -4184,121 +4344,6 @@
         "source_urls": [
           "https://t.me/geoprime/78839",
           "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3zooj2svp2r"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-07T00:45:47.281649+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "US Military Downed Own F-16 Over Strait of Hormuz in Friendly Fire Incident",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "The US military confirmed that a US Air Force F-16 fighter jet operating near the Strait of Hormuz was downed due to 'incorrect targeting' by another US aircraft. The pilot ejected successfully and was rescued by an uncrewed surface vessel (drone boat) amidst heightened US-Iran maritime friction. The Pentagon and regional commands are conducting inquiries into the friendly fire engagement as skirmishes in the strategic waterway continue.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-          "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Gadi Eisenkot Announces Coalition Agreement to Form New Israeli Government, Unseating Netanyahu",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Israeli centrist Yashar party leader Gadi Eisenkot announced the formation of a new emergency government coalition, aiming to replace longtime Prime Minister Benjamin Netanyahu. Eisenkot presented the framework to the public and invited Likud to participate ahead of a formal confidence vote in the Knesset. If ratified, the coalition marks a historic transition in Israeli wartime leadership.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Houthi Drone Strikes High-Rise Tower in Central Riyadh",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Yemen's Houthi movement launched an uncrewed aerial vehicle attack targeting a prominent tower in Riyadh, Saudi Arabia. The strike came directly following coalition airstrikes against Houthi targets in Sanaa, signaling rapid reciprocal escalation. The breach of Saudi capital air defense highlights expanding retaliatory strike reach across the Arabian Peninsula.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Militant Car Bombing Hits Pakistan's Reko Diq Mining Camp, Killing Eight",
-        "region": "South Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Militants conducted a massive vehicle-borne improvised explosive device (VBIED) assault against the Reko Diq copper-gold mining compound in Balochistan, Pakistan, detonating an explosive-packed car. The attack killed at least eight people, including three foreign nationals, while dozens of personnel were briefly held hostage. The strike severely threatens critical infrastructure and foreign resource extraction projects in western Pakistan.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Pacific Commander Details Chinese Orbital Space Weapon Interceptor Test",
-        "region": "Indo-Pacific",
-        "threat_level": "HIGH",
-        "synthesis": "US Indo-Pacific Command chief Adm. Sam Paparo disclosed operational details regarding a recent Chinese orbital missile interceptor test, expressing serious concern over Beijing's employment of space-based kinetic capabilities. Concurrently, naval analysts documented a new Chinese trimaran uncrewed surface combatant fitted for containerized offensive missile systems in Shanghai shipyards. The revelations demonstrate accelerated PLA efforts in counter-space doctrine and modular naval autonomy.",
-        "source_urls": [
-          "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-          "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Israeli Airstrike Kills Hamas Military Chief Nafez Sabih in Gaza",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "The Israel Defense Forces confirmed the targeted killing of Nafez Sabih, identified as a senior leader in Hamas's military wing, in an overnight precision strike in Gaza. The IDF stated the operation neutralized an imminent operational threat directing militia operations. The strike eliminates a key tactical commander amid ongoing urban combat operations across the enclave.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "UN Report Reveals Taliban Integrating Al-Qaeda Affiliates into Afghan Security Forces",
-        "region": "South Asia",
-        "threat_level": "ELEVATED",
-        "synthesis": "A United Nations Monitoring Team assessment confirmed that the Afghan Taliban continues to harbor, finance, and support transnational terrorist organizations, including Tehrik-i-Taliban Pakistan (TTP) and the Turkistan Islamic Party. The report details that the Taliban has issued national identity documents and absorbed foreign fighters into its formal security and administrative apparatus. The findings confirm systematic non-compliance with international counterterrorism commitments.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/taliban-continues-to-shelter-and-support-foreign-terrorist-groups-in-afghanistan.php"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Trump Administration Officials Push Unprecedented $1.5 Trillion Defense Budget",
-        "region": "North America",
-        "threat_level": "MODERATE",
-        "synthesis": "At the Reagan National Defense Forum, top national security officials including Pete Hegseth and OMB Director Russell Vought framed an unprecedented $1.5 trillion defense spending request as an absolute necessity for industrial reconstitution. Key congressional leaders, including House Defense Appropriations Chairman Ken Calvert, responded that funding scaling must proceed piecemeal amid steep fiscal pushback from Democrats. The public debate outlines a looming Capitol Hill budget standoff over shipbuilding and munitions procurement.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
-          "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
-          "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Adama Barrow Wins Third Presidential Term in The Gambia",
-        "region": "Africa",
-        "threat_level": "MODERATE",
-        "synthesis": "Official election tallies in The Gambia confirmed incumbent President Adama Barrow won re-election to a third term with roughly 39 percent of the vote. Barrow narrowly defeated veteran opposition leader Ousainou Darboe in a competitive ballot. International observers monitored the process closely as the West African state maintains post-Jammeh democratic stability.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Armed Conflict Derails WHO Ebola Containment in Eastern DR Congo",
-        "region": "Africa",
-        "threat_level": "ELEVATED",
-        "synthesis": "World Health Organization leadership warned that intensifying violence and militia activity in the eastern Democratic Republic of the Congo are actively crippling Ebola containment efforts. Simultaneously, Australian health authorities placed a traveler returning from the DRC into isolation for Ebola diagnostic evaluation after non-specific symptoms emerged. The dual developments highlight serious biosecurity containment vulnerabilities amid regional conflict.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
         ]
       }
     ]
