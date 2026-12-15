@@ -1,159 +1,167 @@
 {
-  "last_updated": "2026-12-15T15:29:40.814858+00:00",
+  "last_updated": "2026-12-15T22:11:17.703682+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US and India Sign $500B Trade Agreement at G20 Summit",
-      "region": "South Asia / North America",
+      "title": "US and India Sign Massive $500 Billion Trade Agreement",
+      "region": "North America / South Asia",
       "countries": [
         "USA",
         "IND"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "US President Donald Trump and Indian Prime Minister Narendra Modi formalized a landmark $500 billion bilateral trade agreement on the sidelines of the G20 summit in Miami. The deal concludes over a year of protracted trade negotiations and aims to significantly expand bilateral commercial flows and strengthen strategic supply-chain linkages between Washington and New Delhi. The agreement was signed alongside parallel pacts with Vietnam as part of the administration's broader trade realignment efforts.",
+      "threat_level": "LOW",
+      "synthesis": "President Donald Trump and Indian Prime Minister Narendra Modi signed a landmark bilateral trade pact worth at least $500 billion covering aircraft, energy, and technology sectors at the G20 summit in Florida. Under the agreement, India has agreed to eliminate all tariffs on American industrial goods and commit substantial purchasing power toward US products. The deal marks a major milestone in resolving previous bilateral tariff disputes and realigning commercial ties.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4omuuwg3g2p",
-        "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-        "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/"
+        "https://t.me/ClashReport/110641",
+        "https://t.me/DeepStateUA/24225",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal"
       ]
     },
     {
       "rank": 2,
-      "title": "Iran Claims Strikes on US Communications Hub in Kuwait Amid Strait of Hormuz Naval Mine Attacks",
-      "region": "Middle East",
+      "title": "Russia and Ukraine Conduct Massive 500-for-500 Prisoner Exchange",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "KWT",
-        "USA"
+        "UKR",
+        "RUS",
+        "BLR"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "The Iranian IRGC claimed missile and drone strikes targeting a U.S. drone communication and radio center at Ali Al-Salem Air Base in Kuwait, drawing severe condemnation from Kuwaiti authorities. Concurrently, regional maritime security deteriorated further as multiple commercial oil tankers sustained severe damage and caught fires after striking naval mines in the Strait of Hormuz. Iranian military officials warned that Tehran will immediately target any regional facility or asset used to launch attacks against its territory.",
+      "threat_level": "HIGH",
+      "synthesis": "Russia and Ukraine commenced the largest prisoner-of-war exchange of the conflict to date, with initial batches involving 500 detainees from each side transported through Belarus. The massive transfer was facilitated with mediation from the United Arab Emirates and the United States. This exchange coincides with announced plans for holiday ceasefires across the front line.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/41974",
-        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4og37nyk42t",
-        "https://t.me/geopolitics_prime/79196"
+        "https://t.me/DeepStateUA/24230",
+        "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+        "https://bsky.app/profile/noelreports.com/post/3n4prnsb2x22y"
       ]
     },
     {
       "rank": 3,
-      "title": "Russia Agrees to Holiday Ceasefires While Putin Denies Invasion at G20",
-      "region": "Eastern Europe / Global",
+      "title": "Strait of Hormuz Tanker Blasts and Iranian US Drone Recovery Claims",
+      "region": "Middle East",
       "countries": [
-        "RUS",
-        "UKR"
+        "IRN",
+        "OMN",
+        "USA",
+        "QAT"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The Kremlin announced a series of three temporary holiday ceasefires spanning late December and early January in Ukraine, though frontline kinetic exchanges persist. Speaking virtually at the G20 summit in Miami, Russian President Vladimir Putin asserted that the war in Ukraine was not an invasion, prompting sharp denunciations from European leaders. Concurrently, European NATO allies discussed establishing a joint Patriot interceptor missile reserve pool to ensure uninterrupted supplies for Kyiv.",
+      "threat_level": "CRITICAL",
+      "synthesis": "The IRGC Navy reported that multiple commercial oil and LNG tankers suffered explosions and fires after striking naval mines in the eastern Strait of Hormuz near Oman's Khasab port. Concurrently, Iranian military officials asserted they have seized intact advanced US maritime hardware, including autonomous surface and underwater vehicles, while warning that U.S. security guarantees cannot ensure safe commercial passage.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-        "https://t.me/militarysummary/33690",
-        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ocylolf42a"
+        "https://t.me/geopolitics_prime/79223",
+        "https://t.me/geopolitics_prime/79209",
+        "https://t.me/osint613/18904"
       ]
     },
     {
       "rank": 4,
-      "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister and Approves October 7 Inquiry",
-      "region": "Middle East",
+      "title": "G20 Summit Convenes in Florida Amid Sharp Geopolitical Clashes",
+      "region": "North America / Global",
       "countries": [
-        "ISR"
+        "USA",
+        "RUS",
+        "CHN",
+        "BRA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Gadi Eisenkot was sworn in as Israel's new Prime Minister following a government transition, immediately pledging to dismantle Hamas within 18 months and authorizing a formal state commission of inquiry into the October 7 intelligence and military failures. Under the new administration, the Israeli Air Force conducted airstrikes targeting Hezbollah infrastructure in eastern Lebanon, while right-wing political opposition sparked volatile street demonstrations in Tel Aviv.",
+      "synthesis": "World leaders gathered for the G20 Leaders' Summit hosted by US President Donald Trump in Florida, which featured intense diplomatic friction over the war in Ukraine and trade policies. Russian President Vladimir Putin addressed the summit virtually, denying the invasion of Ukraine and drawing sharp condemnation from European leaders like German Chancellor Friedrich Merz. Simultaneously, Brazil, Canada, and Mexico established a joint cooperation format to counter protectionist U.S. trade pressures.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-        "https://t.me/geopolitics_prime/79193"
+        "https://t.me/ClashReport/110581",
+        "https://t.me/DeepStateUA/24238",
+        "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
       ]
     },
     {
       "rank": 5,
-      "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua and Plans Extraditions",
-      "region": "South America",
-      "countries": [
-        "COL",
-        "CUB",
-        "NIC"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as communist authoritarian regimes and ordering diplomatic staff to depart within 24 hours. The move comes amid surging domestic security operations, including plans to extradite four rebel-linked suspects to the United States over an alleged assassination plot, following a coordinated wave of armed attacks in the Cauca department.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Magnitude 5.8 Earthquake Kills Dozens in Northwest China's Gansu Province",
+      "title": "Deadly Earthquake Strikes Northwest China's Gansu Province",
       "region": "East Asia",
       "countries": [
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A strong magnitude 5.8 earthquake struck northwestern China's Gansu province and neighboring Ningxia region, killing at least 61 people and injuring over 100 others. Emergency rescue and recovery teams were deployed to search for survivors trapped under collapsed residential structures amidst freezing winter weather conditions.",
+      "synthesis": "A powerful magnitude 5.8 earthquake struck China's northwestern Gansu province and neighboring regions, killing at least 61 people and injuring over 140 others. The disaster forced more than 7,000 residents into emergency tents and temporary shelters. Rescue operations have been severely hampered by sub-zero winter temperatures and severe cold waves.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
-        "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n4m7vzi7bn2h"
+        "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+        "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
+        "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Trump Clears F-35 and F-16 Sales to Turkey Following S-400 Agreement",
+      "region": "Middle East / Europe",
+      "countries": [
+        "USA",
+        "TUR"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "U.S. President Donald Trump announced that Turkey's long-delayed acquisitions of F-35 and F-16 fighter jets are cleared to proceed. The breakthrough follows an understanding where Ankara reportedly moves to transfer or dispose of its Russian S-400 air defense missile systems. The decision marks a significant recalibration of U.S.-Turkey defense industrial relations.",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to",
+        "https://t.me/osint613/18936",
+        "https://t.me/ClashReport/110449"
       ]
     },
     {
       "rank": 7,
-      "title": "Venezuela Grants Mass Presidential Pardons to Over 1,000 Detainees",
-      "region": "South America",
+      "title": "Over 50 Miners Trapped Following Underground Explosion in West Bengal",
+      "region": "South Asia",
       "countries": [
-        "VEN"
+        "IND"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Venezuelan interim authorities led by Delcy Rodríguez issued a presidential pardon decree freeing more than 1,000 political detainees and prisoners prosecuted for destabilization and political violence. The mass release prompted emotional family reunions and drew cautious praise from international rights groups and U.S. officials following sustained diplomatic pressure.",
+      "threat_level": "HIGH",
+      "synthesis": "Emergency search and rescue operations continued for over 36 hours following a powerful underground explosion at an Eastern Coalfields mine in India's West Bengal state. The blast killed at least two miners and left over 50 workers trapped underground. Relief efforts have faced extreme hurdles due to high methane concentrations, toxic gas accumulation, and deep shaft depths.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n4okazrowm2q",
-        "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine",
+        "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
+        "https://bsky.app/profile/apnews.com/post/3n4mjgofnq426"
       ]
     },
     {
       "rank": 8,
-      "title": "UK Blames Russian FSB for Summer Energy Sector Cyberattack and Imposes Sanctions",
-      "region": "Europe",
+      "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua, Expels Envoys",
+      "region": "Latin America",
       "countries": [
-        "GBR",
-        "RUS"
+        "COL",
+        "CUB",
+        "NIC"
       ],
       "threat_level": "HIGH",
-      "synthesis": "British Prime Minister Andy Burnham formally accused Russia of executing an offensive cyberattack against the UK's critical energy infrastructure during the summer, attributing the operation to an elite cyber espionage unit within Russia's FSB. In response, London announced new targeted sanctions against the intelligence unit, matching parallel European Union measures penalizing Iranian and Russian cyber actors.",
+      "synthesis": "Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as communist authoritarian regimes. Colombian authorities ordered all diplomatic staff and envoys from both nations to depart the country within shortened 24-hour deadlines. The rupture follows escalating domestic security incidents and regional political friction.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612140187.aspx",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4mf55gk5h2g"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4prfhp6zl2d",
+        "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+        "https://t.me/BellumActaNews/179260"
       ]
     },
     {
       "rank": 9,
-      "title": "Death Toll Rises to 14 Following Catastrophic Industrial Explosion at Serbian Munitions Plant",
-      "region": "Europe",
+      "title": "Israel's New Eisenkot Government Pivots Iran Strategy and Launches State Inquiry",
+      "region": "Middle East",
       "countries": [
-        "SRB"
+        "ISR",
+        "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The death toll from a massive industrial explosion at the Prva Iskra explosives and munitions manufacturing facility in Barič, Serbia, rose to 14, with over 1,700 injured and extensive blast damage sustained across surrounding residential areas. Serbian authorities declared national mourning and launched a high-level investigation to determine whether the blast resulted from industrial error or foreign sabotage, given the plant's crucial role in supplying explosive components to European markets.",
+      "synthesis": "Israel's newly formed government coalition under Prime Minister Gadi Eisenkot has convened its first security cabinet sessions, formally dropping regime change in Iran as a primary strategic goal in favor of neutralizing nuclear and proxy threats. Simultaneously, the cabinet unanimously approved the establishment of a formal state commission of inquiry to investigate the intelligence and military failures surrounding the October 7 attacks.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-        "https://bsky.app/profile/apnews.com/post/3n4l7k3cuee2k"
+        "https://t.me/osint613/18949",
+        "https://t.me/osint613/18943",
+        "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
       ]
     },
     {
       "rank": 10,
-      "title": "Senegal’s President Faye Bypasses Parliament to Enact 2027 Budget for IMF Loan",
-      "region": "Africa",
+      "title": "AI-Driven Cyberattack Wave Compromises Dozens of U.S. Federal Agencies",
+      "region": "North America",
       "countries": [
-        "SEN"
+        "USA"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Senegalese President Bassirou Diomaye Faye bypassed the national legislature via executive decree to enact the 2027 state budget. The decisive maneuver was undertaken to satisfy structural requirements and secure a critical $2.2 billion financial bailout package from the International Monetary Fund (IMF).",
+      "threat_level": "CRITICAL",
+      "synthesis": "Sophisticated AI-assisted hackers exploited a critical Microsoft Internet Information Services (IIS) software weakness to infiltrate approximately 80 federal, state, and local U.S. government agencies, including NASA and the Department of Energy. Cybersecurity authorities warned that generative AI tools are increasingly enabling threat actors to execute automated intrusions and discover zero-day vulnerabilities against critical infrastructure.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+        "https://www.cna.com.tw/news/aopl/202612150158",
+        "https://t.me/geopolitics_prime/79174",
+        "https://bsky.app/profile/reuters.com/post/3n4n3d2usui2b"
       ]
     }
   ],

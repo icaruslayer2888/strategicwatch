@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-15T22:11:17.703682+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US and India Sign Massive $500 Billion Trade Agreement",
+        "region": "North America / South Asia",
+        "countries": [
+          "USA",
+          "IND"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "President Donald Trump and Indian Prime Minister Narendra Modi signed a landmark bilateral trade pact worth at least $500 billion covering aircraft, energy, and technology sectors at the G20 summit in Florida. Under the agreement, India has agreed to eliminate all tariffs on American industrial goods and commit substantial purchasing power toward US products. The deal marks a major milestone in resolving previous bilateral tariff disputes and realigning commercial ties.",
+        "source_urls": [
+          "https://t.me/ClashReport/110641",
+          "https://t.me/DeepStateUA/24225",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Russia and Ukraine Conduct Massive 500-for-500 Prisoner Exchange",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "BLR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russia and Ukraine commenced the largest prisoner-of-war exchange of the conflict to date, with initial batches involving 500 detainees from each side transported through Belarus. The massive transfer was facilitated with mediation from the United Arab Emirates and the United States. This exchange coincides with announced plans for holiday ceasefires across the front line.",
+        "source_urls": [
+          "https://t.me/DeepStateUA/24230",
+          "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+          "https://bsky.app/profile/noelreports.com/post/3n4prnsb2x22y"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Strait of Hormuz Tanker Blasts and Iranian US Drone Recovery Claims",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "USA",
+          "QAT"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The IRGC Navy reported that multiple commercial oil and LNG tankers suffered explosions and fires after striking naval mines in the eastern Strait of Hormuz near Oman's Khasab port. Concurrently, Iranian military officials asserted they have seized intact advanced US maritime hardware, including autonomous surface and underwater vehicles, while warning that U.S. security guarantees cannot ensure safe commercial passage.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79223",
+          "https://t.me/geopolitics_prime/79209",
+          "https://t.me/osint613/18904"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "G20 Summit Convenes in Florida Amid Sharp Geopolitical Clashes",
+        "region": "North America / Global",
+        "countries": [
+          "USA",
+          "RUS",
+          "CHN",
+          "BRA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "World leaders gathered for the G20 Leaders' Summit hosted by US President Donald Trump in Florida, which featured intense diplomatic friction over the war in Ukraine and trade policies. Russian President Vladimir Putin addressed the summit virtually, denying the invasion of Ukraine and drawing sharp condemnation from European leaders like German Chancellor Friedrich Merz. Simultaneously, Brazil, Canada, and Mexico established a joint cooperation format to counter protectionist U.S. trade pressures.",
+        "source_urls": [
+          "https://t.me/ClashReport/110581",
+          "https://t.me/DeepStateUA/24238",
+          "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Deadly Earthquake Strikes Northwest China's Gansu Province",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A powerful magnitude 5.8 earthquake struck China's northwestern Gansu province and neighboring regions, killing at least 61 people and injuring over 140 others. The disaster forced more than 7,000 residents into emergency tents and temporary shelters. Rescue operations have been severely hampered by sub-zero winter temperatures and severe cold waves.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
+          "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
+          "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Trump Clears F-35 and F-16 Sales to Turkey Following S-400 Agreement",
+        "region": "Middle East / Europe",
+        "countries": [
+          "USA",
+          "TUR"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "U.S. President Donald Trump announced that Turkey's long-delayed acquisitions of F-35 and F-16 fighter jets are cleared to proceed. The breakthrough follows an understanding where Ankara reportedly moves to transfer or dispose of its Russian S-400 air defense missile systems. The decision marks a significant recalibration of U.S.-Turkey defense industrial relations.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to",
+          "https://t.me/osint613/18936",
+          "https://t.me/ClashReport/110449"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Over 50 Miners Trapped Following Underground Explosion in West Bengal",
+        "region": "South Asia",
+        "countries": [
+          "IND"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Emergency search and rescue operations continued for over 36 hours following a powerful underground explosion at an Eastern Coalfields mine in India's West Bengal state. The blast killed at least two miners and left over 50 workers trapped underground. Relief efforts have faced extreme hurdles due to high methane concentrations, toxic gas accumulation, and deep shaft depths.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine",
+          "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
+          "https://bsky.app/profile/apnews.com/post/3n4mjgofnq426"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua, Expels Envoys",
+        "region": "Latin America",
+        "countries": [
+          "COL",
+          "CUB",
+          "NIC"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as communist authoritarian regimes. Colombian authorities ordered all diplomatic staff and envoys from both nations to depart the country within shortened 24-hour deadlines. The rupture follows escalating domestic security incidents and regional political friction.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4prfhp6zl2d",
+          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+          "https://t.me/BellumActaNews/179260"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Israel's New Eisenkot Government Pivots Iran Strategy and Launches State Inquiry",
+        "region": "Middle East",
+        "countries": [
+          "ISR",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Israel's newly formed government coalition under Prime Minister Gadi Eisenkot has convened its first security cabinet sessions, formally dropping regime change in Iran as a primary strategic goal in favor of neutralizing nuclear and proxy threats. Simultaneously, the cabinet unanimously approved the establishment of a formal state commission of inquiry to investigate the intelligence and military failures surrounding the October 7 attacks.",
+        "source_urls": [
+          "https://t.me/osint613/18949",
+          "https://t.me/osint613/18943",
+          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "AI-Driven Cyberattack Wave Compromises Dozens of U.S. Federal Agencies",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Sophisticated AI-assisted hackers exploited a critical Microsoft Internet Information Services (IIS) software weakness to infiltrate approximately 80 federal, state, and local U.S. government agencies, including NASA and the Department of Energy. Cybersecurity authorities warned that generative AI tools are increasingly enabling threat actors to execute automated intrusions and discover zero-day vulnerabilities against critical infrastructure.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612150158",
+          "https://t.me/geopolitics_prime/79174",
+          "https://bsky.app/profile/reuters.com/post/3n4n3d2usui2b"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T15:29:40.814858+00:00",
     "top_events": [
       {
@@ -4131,131 +4299,6 @@
   },
   {
     "timestamp": "2026-12-07T18:00:13.099741+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "CENTCOM Confirms F-16 Downed by Friendly Fire Near Strait of Hormuz",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "U.S. Central Command confirmed that an Air Force F-16 fighter jet operating near the Strait of Hormuz was mistakenly engaged and downed by another U.S. military aircraft during heightened regional tensions with Iran. The pilot successfully ejected and was rescued, though the incident prompted the Pentagon to update internal reporting terminology. Simultaneously, Iranian forces claimed the capture of an unmanned U.S. Corsair surface vessel in the vicinity.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-          "https://t.me/osint613/18365",
-          "https://t.me/OSINTdefender/20913"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Gadi Eisenkot Forms New Alternative Israeli Government",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Israeli opposition leader and former military chief Gadi Eisenkot formally notified President Isaac Herzog that he has successfully formed a new governing coalition to challenge Prime Minister Benjamin Netanyahu. The newly formed government awaits parliamentary submission and a confidence vote in the Knesset. Meanwhile, Defense Minister Katz accused Eisenkot of rushing the formation to block potential joint military operations against Iran.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i",
-          "https://t.me/geoprime/78823"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "LG Energy Solution Halts Global Production Following Major Cyberattack",
-        "region": "Global",
-        "threat_level": "HIGH",
-        "synthesis": "Major global battery and EV component manufacturer LG Energy Solution suspended production lines across its international manufacturing plants following an external cyberattack detected early Sunday. The company took its core administrative and operational systems offline as a precautionary measure to contain the digital breach. Operations at select plants have gradually begun resuming as security checks proceed.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n42zjvuona27",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42vqk6dkb23",
-          "https://t.me/osint613/18371"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Militant Attack on Balochistan Mine Kills Eight and Prompts Barrick Suspension",
-        "region": "South Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Armed militants assaulted the Reko Diq copper-gold mining project in Pakistan's Balochistan province, killing eight people, including three foreign nationals from Australia and South Africa, and taking hostages. Pakistani interior officials accused Indian intelligence of masterminding the deadly attack, an allegation strongly rejected by New Delhi. In response to the security breach and hostage executions, Barrick suspended operations at the site.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n435gxsnza22",
-          "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Coordinated Village Attacks in Central Nigeria Result in Heavy Casualties",
-        "region": "Sub-Saharan Africa",
-        "threat_level": "CRITICAL",
-        "synthesis": "Simultaneous armed assaults targeting at least eleven villages across Nigeria's Plateau State left nearly 100 people dead as recovery operations uncovered additional bodies. The coordinated raids caused widespread displacement, property destruction, and profound security concerns across north-central agricultural communities.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-          "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "German Intelligence Expanded Powers and BND Targeting Support for Ukraine",
-        "region": "Europe",
-        "threat_level": "HIGH",
-        "synthesis": "The German Bundestag approved sweeping legislative reforms granting the Federal Intelligence Service (BND) expanded legal authority to conduct covert operations abroad, including offensive cyber operations and sabotage. Media reports indicated that starting January 1, 2027, the BND will station intelligence officers in Ukraine and provide Kyiv with precise coordinates for military targets inside Russia.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4325gabos2b",
-          "https://t.me/osint613/18381",
-          "https://t.me/militarysummary/33475"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Massive Russian Drone Barrage and Ukrainian Infrastructure Strikes",
-        "region": "Eastern Europe",
-        "threat_level": "HIGH",
-        "synthesis": "Russian forces launched a massive overnight aerial barrage consisting of 114 drones—including 78 jet-powered Shahed variants—targeting energy sub-stations, industrial facilities, and logistics nodes across multiple Ukrainian regions including Kyiv, Kryvyi Rih, and Kharkiv. Ukrainian air defenses intercepted or suppressed 88 incoming systems, while persistent strikes caused localized power disruptions and fires.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n42zohkzds2b",
-          "https://t.me/AMK_Mapping/41698",
-          "https://t.me/militarysummary/33476"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "UK Implements Private Anti-Submarine Contracting and Zelenskyy Warnings",
-        "region": "Europe/North Atlantic",
-        "threat_level": "HIGH",
-        "synthesis": "The UK Ministry of Defence contracted private firms such as Ocean Infinity under a £90 million initiative to outsource Russian submarine detection and critical infrastructure protection in the North Atlantic. During a visit to London, Ukrainian President Volodymyr Zelenskyy warned of escalating Russian hybrid attacks on financial markets and declared that Russian warships attacking Ukrainian vessels in neutral waters would face destruction, while also requesting the extension of the British nuclear umbrella.",
-        "source_urls": [
-          "https://t.me/militarysummary/33483",
-          "https://bsky.app/profile/noelreports.com/post/3n432yn4fxk2b",
-          "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Hezbollah-Supporter Protests and Roadblocks Paralyses Beirut Transit",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Protests and roadblocks organized by Hezbollah supporters seeking to pressure the Lebanese government and oppose weapons disarmament measures caused severe travel disruptions around Beirut's main airport road and major bridges. Following days of civil unrest and clashes that injured military personnel, Hezbollah leadership called for routes to be reopened, leading to a partial withdrawal by demonstrators.",
-        "source_urls": [
-          "https://t.me/osint613/18372",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests",
-          "https://t.me/BellumActaNews/179070"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "IRGC Missile Strikes in Strait of Hormuz and CENTCOM Retaliation",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "The Iranian Islamic Revolutionary Guard Corps launched at least 13 anti-ship cruise missiles targeting commercial shipping vessels in the Strait of Hormuz, prompting U.S. retaliatory airstrikes against missile launcher sites in Jask. Concurrently, U.S. Central Command disabled an Angolan-flagged commercial tanker attempting to breach the naval oil blockade against Iran.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41679",
-          "https://t.me/BellumActaNews/179087",
-          "https://t.me/militarysummary/33474"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-07T12:59:19.333793+00:00",
     "top_events": [
       {
         "rank": 1,
