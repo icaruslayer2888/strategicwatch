@@ -1580,10 +1580,10 @@
     "rationale": "Given ongoing high-level delegations and scheduled leader meetings at the Miami G20 summit, formal public announcements concerning bilateral trade pacts are expected because participating state delegations traditionally utilize the summit's concluding sessions to codify economic agreements.",
     "metric": "Reuters or AP will confirm specific bilateral trade sign-offs from the Miami G20 summit by 2026-12-15.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Reuters reported on multiple bilateral trade deals and economic frameworks signed or finalized around the Miami G20 summit during the forecast window. These included reports on the U.S.-Indonesia $3.4 billion bilateral trade memoranda, the finalized India-Canada trade deal, and details on U.S.-India trade arrangements. Consequently, the metric was satisfied within the required timeline."
   },
   {
     "forecast_id": "FC-20261214-104",
@@ -1599,10 +1599,10 @@
     "rationale": "Given pre-announced high-level visits by newly appointed Israeli leadership to North America, formal diplomatic readouts regarding regional security architecture are expected because administrative public affairs offices routinely issue summaries immediately following introductory allied talks.",
     "metric": "Official state readouts of the U.S.-Israeli meetings will appear on Reuters or AP by 2026-12-15.",
     "confidence_score": 0.8,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.64,
+    "post_mortem": "While media reports noted that Prime Minister Gadi Eisenkot was planning a future visit to Florida to meet President Trump, no visiting Israeli political figures conducted formal strategic meetings with published readouts during the evaluation window. Neither Reuters, AP, nor official state media released bilateral readouts of official U.S.-Israeli coordination meetings by December 15, 2026. As a result, the forecast conditions and metric were not met."
   },
   {
     "forecast_id": "FC-20261214-105",
@@ -1618,6 +1618,62 @@
     "rationale": "Given historical precedents of operational friction following high-level truce announcements, active frontline engagements will persist because tactical commanders typically require formal written directives and verified verification mechanisms before executing operational pauses.",
     "metric": "Frontline OSINT reports or military intelligence summaries will confirm active engagements on the Russo-Ukrainian front by 2026-12-15.",
     "confidence_score": 0.84,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0256,
+    "post_mortem": "Frontline OSINT channels including NOELreports, AMK Mapping, and Military Summary documented multiple active ground engagements, artillery strikes, and drone operations on December 14-15. Documented events included Ukrainian paratroopers repelling Russian armored assaults near Pokrovsk and clashes around Solodke and Lozova despite holiday ceasefire discussions. The requirement for documented frontline activity along the contact line was fully met."
+  },
+  {
+    "forecast_id": "FC-20261215-106",
+    "created_at": "2026-12-15T01:15:43.780446+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-16",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The Ukrainian Air Force and regional military administrations will report intercepting incoming Russian Geran-series one-way attack drones or guided aerial bombs launched against infrastructure targets across Dnipropetrovsk, Zaporizhzhia, or Odesa Oblasts before the end of December 16, 2026.",
+    "rationale": "Given sustained nightly Russian aerial sorties targeting Ukrainian energy distribution nodes and transport links ahead of announced late-December holiday pauses, Russian tactical and strategic units are expected to maintain offensive pressure because operational doctrine prioritizes degrading Ukraine's winter grid resilience regardless of preliminary diplomatic signaling.",
+    "metric": "The Ukrainian Air Force Command or regional military administrations (via official Telegram/spokesperson readouts, confirmed by Reuters or Ukrinform) will confirm the launch or interception of Russian Geran drones or guided bombs over Dnipropetrovsk, Zaporizhzhia, or Odesa Oblasts between 2026-12-15T12:00Z and 2026-12-16T23:59Z.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261215-107",
+    "created_at": "2026-12-15T01:15:43.780446+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-16",
+    "target_region": "Southeast Asia",
+    "target_countries": [
+      "VNM",
+      "USA"
+    ],
+    "prediction": "The United States and Vietnam will formally announce the execution of a bilateral trade accord reducing or eliminating tariffs on reciprocal industrial and agricultural trade goods on the sidelines of the G20 summit.",
+    "rationale": "Given pre-negotiated bilateral agreements finalized by trade representatives in the lead-up to the Miami summit, both governments are expected to publicize the signing because executive leadership seeks tangible bilateral trade deliverables amid wider multilateral impasse.",
+    "metric": "The Office of the United States Trade Representative (USTR), Vietnamese state media (VNA), or Reuters/AP will publicly confirm the formal signing or joint declaration of the tariff reduction pact by 2026-12-16T23:59Z.",
+    "confidence_score": 0.77,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261215-108",
+    "created_at": "2026-12-15T01:15:43.780446+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-16",
+    "target_region": "Latin America",
+    "target_countries": [
+      "VEN"
+    ],
+    "prediction": "Venezuelan penal authorities and non-governmental human rights organizations will verify the physical release of an initial group of political detainees following the newly decreed presidential pardon.",
+    "rationale": "Given interim leader Delcy Rodriguez's formal promulgation of the expansive presidential pardon, custodial authorities are expected to initiate the processing and discharge of prisoners because the administration faces urgent diplomatic pressure to demonstrate immediate compliance to international observers.",
+    "metric": "Human rights monitoring organization Foro Penal or major news agencies (Reuters, AP, or AFP) will confirm the discharge of political prisoners from Venezuelan detention facilities by 2026-12-16T23:59Z.",
+    "confidence_score": 0.73,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

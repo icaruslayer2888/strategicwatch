@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14T18:11:19.615778+00:00",
-  "rolling_brier_score": 0.3024,
-  "accuracy_percentage": 41.7,
-  "total_evaluated": 96,
+  "last_updated": "2026-12-15T01:15:43.780446+00:00",
+  "rolling_brier_score": 0.3002,
+  "accuracy_percentage": 42.4,
+  "total_evaluated": 99,
   "rules": [
     {
       "rule_id": "R-001",
@@ -115,13 +115,34 @@
       "rule": "High-level multilateral summits (such as G20 or climate conferences) frequently generate intense bilateral friction and last-minute impasses over contentious geopolitical language; never forecast the successful publication of a joint consensus communiqué within a tight summit window without verifiable draft text or prior unanimous clearance.",
       "learned_from": "FC-20261213-102.",
       "active": true
+    },
+    {
+      "rule_id": "R-017",
+      "category": "Multilateral Summit Bilateral Deliverables vs. Full Consensus",
+      "rule": "While multilateral summits (like the G20) often stall on broad joint communiqués, side meetings frequently yield pre-negotiated bilateral trade memoranda, economic frameworks, or targeted ministerial deals that can be forecast with high confidence when preparatory working-level announcements are already public.",
+      "learned_from": "FC-20261214-103.",
+      "active": true
+    },
+    {
+      "rule_id": "R-018",
+      "category": "VIP Travel Intent vs. Executed Bilateral Engagement Latency",
+      "rule": "Do not treat reported future travel plans or preliminary scheduling leaks of foreign political figures as sufficient evidence for formal bilateral meetings or published readouts within a tight 24-hour window; verify that meetings are active on official daily schedules or backed by immediate tier-1 wire readouts.",
+      "learned_from": "FC-20261214-104.",
+      "active": true
+    },
+    {
+      "rule_id": "R-019",
+      "category": "Active Frontline Persistence Despite Diplomatic Signaling",
+      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods or tentative ceasefire discussions; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting diplomatic talks to induce immediate tactical halts.",
+      "learned_from": "FC-20261214-105.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 74,
-      "accuracy_pct": 43.2,
-      "mean_brier": 0.306
+      "evaluated": 77,
+      "accuracy_pct": 44.2,
+      "mean_brier": 0.3031
     },
     "1-week": {
       "evaluated": 20,
