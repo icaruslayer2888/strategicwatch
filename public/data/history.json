@@ -1,5 +1,165 @@
 [
   {
+    "timestamp": "2026-12-15T15:29:40.814858+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US and India Sign $500B Trade Agreement at G20 Summit",
+        "region": "South Asia / North America",
+        "countries": [
+          "USA",
+          "IND"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "US President Donald Trump and Indian Prime Minister Narendra Modi formalized a landmark $500 billion bilateral trade agreement on the sidelines of the G20 summit in Miami. The deal concludes over a year of protracted trade negotiations and aims to significantly expand bilateral commercial flows and strengthen strategic supply-chain linkages between Washington and New Delhi. The agreement was signed alongside parallel pacts with Vietnam as part of the administration's broader trade realignment efforts.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4omuuwg3g2p",
+          "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+          "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Iran Claims Strikes on US Communications Hub in Kuwait Amid Strait of Hormuz Naval Mine Attacks",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "KWT",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Iranian IRGC claimed missile and drone strikes targeting a U.S. drone communication and radio center at Ali Al-Salem Air Base in Kuwait, drawing severe condemnation from Kuwaiti authorities. Concurrently, regional maritime security deteriorated further as multiple commercial oil tankers sustained severe damage and caught fires after striking naval mines in the Strait of Hormuz. Iranian military officials warned that Tehran will immediately target any regional facility or asset used to launch attacks against its territory.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/41974",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4og37nyk42t",
+          "https://t.me/geopolitics_prime/79196"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russia Agrees to Holiday Ceasefires While Putin Denies Invasion at G20",
+        "region": "Eastern Europe / Global",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Kremlin announced a series of three temporary holiday ceasefires spanning late December and early January in Ukraine, though frontline kinetic exchanges persist. Speaking virtually at the G20 summit in Miami, Russian President Vladimir Putin asserted that the war in Ukraine was not an invasion, prompting sharp denunciations from European leaders. Concurrently, European NATO allies discussed establishing a joint Patriot interceptor missile reserve pool to ensure uninterrupted supplies for Kyiv.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "https://t.me/militarysummary/33690",
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ocylolf42a"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister and Approves October 7 Inquiry",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Gadi Eisenkot was sworn in as Israel's new Prime Minister following a government transition, immediately pledging to dismantle Hamas within 18 months and authorizing a formal state commission of inquiry into the October 7 intelligence and military failures. Under the new administration, the Israeli Air Force conducted airstrikes targeting Hezbollah infrastructure in eastern Lebanon, while right-wing political opposition sparked volatile street demonstrations in Tel Aviv.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "https://t.me/geopolitics_prime/79193"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua and Plans Extraditions",
+        "region": "South America",
+        "countries": [
+          "COL",
+          "CUB",
+          "NIC"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as communist authoritarian regimes and ordering diplomatic staff to depart within 24 hours. The move comes amid surging domestic security operations, including plans to extradite four rebel-linked suspects to the United States over an alleged assassination plot, following a coordinated wave of armed attacks in the Cauca department.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Magnitude 5.8 Earthquake Kills Dozens in Northwest China's Gansu Province",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A strong magnitude 5.8 earthquake struck northwestern China's Gansu province and neighboring Ningxia region, killing at least 61 people and injuring over 100 others. Emergency rescue and recovery teams were deployed to search for survivors trapped under collapsed residential structures amidst freezing winter weather conditions.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n4m7vzi7bn2h"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Venezuela Grants Mass Presidential Pardons to Over 1,000 Detainees",
+        "region": "South America",
+        "countries": [
+          "VEN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Venezuelan interim authorities led by Delcy Rodríguez issued a presidential pardon decree freeing more than 1,000 political detainees and prisoners prosecuted for destabilization and political violence. The mass release prompted emotional family reunions and drew cautious praise from international rights groups and U.S. officials following sustained diplomatic pressure.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4okazrowm2q",
+          "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "UK Blames Russian FSB for Summer Energy Sector Cyberattack and Imposes Sanctions",
+        "region": "Europe",
+        "countries": [
+          "GBR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "British Prime Minister Andy Burnham formally accused Russia of executing an offensive cyberattack against the UK's critical energy infrastructure during the summer, attributing the operation to an elite cyber espionage unit within Russia's FSB. In response, London announced new targeted sanctions against the intelligence unit, matching parallel European Union measures penalizing Iranian and Russian cyber actors.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612140187.aspx",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4mf55gk5h2g"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Death Toll Rises to 14 Following Catastrophic Industrial Explosion at Serbian Munitions Plant",
+        "region": "Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The death toll from a massive industrial explosion at the Prva Iskra explosives and munitions manufacturing facility in Barič, Serbia, rose to 14, with over 1,700 injured and extensive blast damage sustained across surrounding residential areas. Serbian authorities declared national mourning and launched a high-level investigation to determine whether the blast resulted from industrial error or foreign sabotage, given the plant's crucial role in supplying explosive components to European markets.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+          "https://bsky.app/profile/apnews.com/post/3n4l7k3cuee2k"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Senegal’s President Faye Bypasses Parliament to Enact 2027 Budget for IMF Loan",
+        "region": "Africa",
+        "countries": [
+          "SEN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Senegalese President Bassirou Diomaye Faye bypassed the national legislature via executive decree to enact the 2027 state budget. The decisive maneuver was undertaken to satisfy structural requirements and secure a critical $2.2 billion financial bailout package from the International Monetary Fund (IMF).",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T07:37:57.504464+00:00",
     "top_events": [
       {
@@ -4215,135 +4375,6 @@
           "https://t.me/AMK_Mapping/41679",
           "https://t.me/BellumActaNews/179087",
           "https://t.me/militarysummary/33474"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-07T06:38:36.399942+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "US Military Confirms F-16 Downed by Friendly Fire Amid Strait of Hormuz Clashes",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "U.S. Central Command confirmed that an American F-16 fighter jet operating near the Strait of Hormuz was shot down in a friendly fire incident caused by an incorrect targeting error by another U.S. aircraft. The incident took place amid severe naval friction, including IRGC anti-ship cruise missile launches against commercial shipping, U.S. strikes on Iranian coastal missile batteries, and the disabling of an Angolan-flagged tanker attempting to breach naval quarantine measures. The downed pilot successfully ejected and was recovered in a search-and-rescue operation. The Department of Defense confirmed the loss and formally revised its public incident reporting nomenclature regarding allied air engagements.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-          "https://t.me/BellumActaNews/179087",
-          "https://t.me/AMK_Mapping/41679",
-          "https://bsky.app/profile/apnews.com/post/3n3zpsdfz4y26",
-          "https://t.me/osint613/18365"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Houthi Forces Strike Al Faisaliah Tower in Riyadh and Saudi Military Sites",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "Yemen's Houthi movement carried out a significant cross-border escalation by striking the Al Faisaliah Tower, an iconic commercial skyscraper situated in Riyadh's central business district. Concurrently, ballistic missile volleys hit a Saudi military encampment near Najran, resulting in substantial reported casualties among Saudi-aligned forces. The direct targeting of Riyadh's commercial skyline marks a severe departure from localized cross-border harassment. The strikes triggered immediate regional security alarms across the Gulf Cooperation Council.",
-        "source_urls": [
-          "https://t.me/militarysummary/33474",
-          "https://bsky.app/profile/apnews.com/post/3n3zwdtgn3n2x",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3z3v67l2p2w",
-          "https://t.me/AMK_Mapping/41683"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Massive Russian Ballistic and Drone Barrages Heavily Damage Ukrainian Power Grid",
-        "region": "Eastern Europe",
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces executed complex, multi-wave missile and drone strikes utilizing Iskander-M ballistic systems, KN-23 missiles, and Geran-2 loitering munitions across Ukraine. Critical energy installations were damaged, including a DTEK thermal power plant, the Kaniv Hydroelectric Power Plant, and key substations in Poltava, Khmelnytskyi, and Kryvyi Rih. The widespread infrastructural destruction coincides with winter weather intensification and follows IMF downgrades of Ukraine's 2026 economic trajectory due to acute grid degradation. Ukrainian emergency response units were deployed across multiple regions to contain severe substation blazes and mitigate blackouts.",
-        "source_urls": [
-          "https://t.me/militarysummary/33455",
-          "https://t.me/AMK_Mapping/41698",
-          "https://bsky.app/profile/noelreports.com/post/3n3zb4qpvdk2q",
-          "https://t.me/war_monitor/48208"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Gadi Eisenkot Declares Alternative Government Coalition in Israel to Oust Netanyahu",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Former military chief and opposition leader Gadi Eisenkot formally notified Israeli President Isaac Herzog that he has finalized an alternative governing coalition to challenge Prime Minister Benjamin Netanyahu. The parliamentary bloc was formed following protracted political maneuvering and must now proceed to a decisive vote of confidence in the Knesset. Eisenkot accused the incumbent administration of subordinating core national defense requirements to coalition preservation. If ratified, the new government would bring an end to Netanyahu's long-running tenure amid active multi-front conflicts.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l",
-          "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?",
-          "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-          "https://t.me/geoprime/78823"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "LG Energy Solution Halts Global Battery Manufacturing After Severe Cyberattack",
-        "region": "Global",
-        "threat_level": "HIGH",
-        "synthesis": "South Korean battery manufacturing giant LG Energy Solution shut down global factory production lines following the detection of an external cyber intrusion into its enterprise IT systems. Industrial control and network assets were disconnected to isolate the incident and prevent operational payload dissemination. The shutdown impacts key supply chains feeding major electric vehicle manufacturers across Asia, Europe, and North America. Corporate security personnel and cybersecurity specialists are assessing the breadth of data compromise and evaluating conditions for a phased restart.",
-        "source_urls": [
-          "https://t.me/osint613/18371",
-          "https://bsky.app/profile/apnews.com/post/3n42miljhvq26"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Coordinated Village Massacres in Central Nigeria Leave Nearly 100 Dead",
-        "region": "Sub-Saharan Africa",
-        "threat_level": "HIGH",
-        "synthesis": "Coordinated armed assaults targeting at least eleven farming communities in Nigeria's Plateau State resulted in at least 98 confirmed deaths as recovery operations progressed. Heavily armed assailants overran rural settlements, razing civilian homes and displacing thousands of residents across north-central agricultural districts. The attacks represent an acute resurgence of communal and inter-ethnic resource conflict in the Middle Belt region. Nigerian regional security units were deployed to restore order and establish defensive checkpoints across vulnerable corridors.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Militant Car Bombing at Reko Diq Mine in Pakistan Kills Eight, Halts Operations",
-        "region": "South Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Militants conducted a lethal assault involving a large car bomb against the Reko Diq copper-gold mining complex in Pakistan's Balochistan province, killing eight people, including nationals from Australia and South Africa, and seizing dozens of workers as hostages. Following the execution of several abductees, international mining operator Barrick Gold indefinitely suspended site operations. Pakistan's Ministry of Interior publicly attributed operational orchestration of the strike to external intelligence elements, escalating regional friction. The assault severely compromises strategic foreign direct investment initiatives in Pakistan's extractives corridor.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g",
-          "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Violent Civil Unrest and Road Blockades Paralyze Beirut Over Hezbollah Disarmament",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Armed demonstrations and transit blockades mounted by Hezbollah supporters locked down central Beirut and severed access routes to the international airport over multiple nights. The unrest was prompted by domestic government moves to confiscate illicit munitions transfers and investigate Hezbollah logistics through the Judicial Council. Clashes between armed partisans and internal security personnel injured at least eleven Lebanese soldiers, triggering counter-mobilization rhetoric from rival political factions including the Lebanese Forces. Although demonstrators began an orderly withdrawal from the airport highway following leadership directives, domestic tensions regarding paramilitary disarmament remain volatile.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-          "https://t.me/geoprime/78825",
-          "https://t.me/BellumActaNews/179070",
-          "https://t.me/OSINTdefender/20911"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Israeli Targeted Strike Kills Hamas Military Chief Nafez Subaih in Gaza",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "The Israel Defense Forces conducted an overnight precision airstrike in the Gaza Strip that killed Nafez Subaih, the serving chief of Hamas's military wing. The group subsequently issued official communiques confirming his death, noting he was the fifth commander to lead the military wing since October 2023. The targeted elimination disrupts operational leadership succession within the militant organization amid ongoing attrition. Israeli defense officials signaled that operations targeting remaining battalion-level commanders will persist without operational pauses.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n3yusku76c2q",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3ygwrub752y"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Leading AI Developers Halt Cryptographic Research Under NSA Directives",
-        "region": "North America",
-        "threat_level": "ELEVATED",
-        "synthesis": "Major artificial intelligence laboratories including Google, OpenAI, and Anthropic suspended advanced research into AI-driven cryptographic systems following interventions by the U.S. National Security Agency. The NSA issued formal guidance seeking pre-publication review channels, prioritized security clearances for key research personnel, and direct federal visibility into frontier mathematical decryption capabilities. The policy intervention follows mounting institutional apprehension regarding generative AI acceleration undermining foundational public-key cryptography. The research freeze signals an unprecedented level of intelligence oversight across private commercial frontier AI modeling.",
-        "source_urls": [
-          "https://t.me/geoprime/78839",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n3zooj2svp2r"
         ]
       }
     ]
