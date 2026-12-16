@@ -1,5 +1,170 @@
 [
   {
+    "timestamp": "2026-12-16T04:37:33.014371+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Ukraine and Russia Execute Major 1,000-POW Exchange via Belarus",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "BLR",
+          "USA",
+          "ARE"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukraine and Russia carried out a major reciprocal prisoner-of-war exchange mediated by the United States and the United Arab Emirates, trading 500 personnel each on the first day along the Ukrainian-Belarusian border. The exchange marks the opening stage of a broader transfer framework negotiated in Abu Dhabi. Concurrently, Ukrainian President Volodymyr Zelenskyy publicly expressed openness to stepping down and not seeking reelection if it facilitates a lasting, guaranteed end to the war.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Iran Claims Hormuz Tanker Mine Strikes and Mobilizes Counter-Blockade Measures",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA",
+          "OMN",
+          "QAT",
+          "KWT"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Islamic Revolutionary Guard Corps claimed multiple commercial oil and LNG tankers sustained heavy mine impacts and fire in the Strait of Hormuz, including an incident involving a Nakilat-operated Qatari gas carrier off Khasab, Oman. Supreme National Security Council Secretary Mohsen Rezaei stated Iran is actively executing operations to break the U.S. naval blockade and threatened strikes against any regional facility used for operations against Iran. The escalation follows an Iranian ballistic missile and drone strike targeting a U.S. communications installation at Ali Al-Salem Air Base in Kuwait.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russian Ballistic Missile and Drone Salvo Hits Kyiv, Dnipro, and Zaporizhzhia",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a coordinated ballistic barrage using Iskander-M and modified S-400 missiles targeting Kyiv, Dnipro, and Pavlohrad, killing at least seven civilians and wounding twelve in Kyiv's Obolonskyi district. The barrage struck critical logistics, educational structures, and transportation infrastructure following consecutive days of Geran jet-drone attacks across Zaporizhzhia and Rivne. The strikes unfolded despite unilateral Moscow announcements outlining tentative holiday ceasefires for late December.",
+        "source_urls": [
+          "https://t.me/war_monitor/48352",
+          "https://t.me/militarysummary/33719"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "G20 Summit Concludes in Florida Highlighting Western Rift on Russia and Trade",
+        "region": "North America / Global",
+        "countries": [
+          "USA",
+          "RUS",
+          "UKR",
+          "DEU",
+          "FRA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The G20 Leaders' Summit concluded at Trump National Doral Miami, marked by sharp diplomatic divisions over peace negotiations for Ukraine and trade policies. U.S. President Donald Trump publicly criticized Ukrainian leadership for resisting territorial compromises and proposed wartime elections, drawing direct pushback from German Chancellor Friedrich Merz and French President Emmanuel Macron. Russian President Vladimir Putin addressed the leaders virtually to deny that Moscow's actions constitute an invasion, while Foreign Minister Sergey Lavrov engaged in contentious exchanges with European counterparts.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+          "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "United States Concludes Major Bilateral Trade Pacts with India and Vietnam",
+        "region": "Global / Indo-Pacific",
+        "countries": [
+          "USA",
+          "IND",
+          "VNM"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "On the sidelines of the G20 summit, U.S. President Donald Trump finalized separate bilateral trade agreements with Indian Prime Minister Narendra Modi and Vietnamese General Secretary Tô Lâm. The U.S.-India accord outlines Indian commitments to purchase approximately $500 billion in American goods over five years alongside reciprocal tariff eliminations on industrial products. Simultaneously, Vietnam reached a broad tariff-reduction agreement covering almost all U.S. export categories to de-escalate trade frictions.",
+        "source_urls": [
+          "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
+          "https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Canada, Brazil, and Mexico Form Counter-Tariff Economic Cooperation Pact",
+        "region": "Americas",
+        "countries": [
+          "CAN",
+          "BRA",
+          "MEX",
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Following trilateral discussions at the G20 summit, Brazil, Canada, and Mexico agreed to establish a coordinated economic cooperation framework to counter the pressure of sweeping U.S. tariff measures. The initiative aims to deepen trade diversification, cross-border critical mineral supply chains, and mutual investments. Mexican President Claudia Sheinbaum subsequently clarified that the pact is intended to insulate domestic manufacturing rather than establish an adversarial posture against the United States.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
+          "https://reut.rs/3VvDnth"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Colombia Severs Diplomatic Relations with Cuba and Nicaragua, Expelling Envoys",
+        "region": "Latin America",
+        "countries": [
+          "COL",
+          "CUB",
+          "NIC"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Colombian President Abelardo de la Espriella ordered the complete rupture of diplomatic ties with Cuba and Nicaragua, condemning their governments as authoritarian regimes. Diplomatic personnel were ordered to evacuate the country within an expedited 24-hour departure deadline, with the Cuban envoy specifically given until 6:00 PM on December 15. The diplomatic rupture coincides with escalating internal violence in Colombia, including a bombing in Cauca that injured over 50 people at a concert.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4prfhp6zl2d"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Israel Approves Independent State Inquiry Into October 7 Failures",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The Israeli cabinet under Prime Minister Gadi Eisenkot voted unanimously to authorize the establishment of an independent state commission of inquiry into the institutional, intelligence, and operational failures surrounding the October 7, 2023 Hamas attacks. Eisenkot also reiterated an operational timetable aiming to dismantle or neutralize Hamas military capacities within 18 months. The decision prompted political backlash and calls for mass street protests from opposition leader Benjamin Netanyahu and right-wing figures.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Explosion in West Bengal Coal Mine Traps Over 50 Indian Workers",
+        "region": "South Asia",
+        "countries": [
+          "IND"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An underground explosion at an Eastern Coalfields mine in India's West Bengal state killed at least two workers and trapped roughly 50 miners underground. Multi-agency search and rescue efforts entered their second day under critical strain due to severe methane and carbon monoxide gas accumulations and damaged shaft ventilation infrastructure. Emergency personnel deployed specialized extraction equipment while medical units established triage sites at the surface.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Deadly 5.8-Magnitude Earthquake Strikes China's Freezing Gansu Province",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "A magnitude 5.8 earthquake struck northwestern China's Gansu province, killing at least 62 people, injuring over 140, and displacing more than 7,000 residents into temporary shelters. Rescue operations have been severely complicated by a regional cold wave that plunged temperatures well below freezing, threatening hypothermia among trapped and displaced civilians. The Ministry of Emergency Management deployed tents, heaters, and emergency provisions as search teams combed collapsed masonry structures.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
+          "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-15T22:11:17.703682+00:00",
     "top_events": [
       {
@@ -4293,131 +4458,6 @@
         "source_urls": [
           "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
           "https://bsky.app/profile/reuters.com/post/3n43sppmdo52u"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-07T18:00:13.099741+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "CENTCOM Confirms F-16 Downed by Friendly Fire Near Strait of Hormuz",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "U.S. Central Command confirmed that an Air Force F-16 fighter jet operating near the Strait of Hormuz was mistakenly engaged and downed by another U.S. military aircraft during heightened regional tensions with Iran. The pilot successfully ejected and was rescued, though the incident prompted the Pentagon to update internal reporting terminology. Simultaneously, Iranian forces claimed the capture of an unmanned U.S. Corsair surface vessel in the vicinity.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-          "https://t.me/osint613/18365",
-          "https://t.me/OSINTdefender/20913"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Gadi Eisenkot Forms New Alternative Israeli Government",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Israeli opposition leader and former military chief Gadi Eisenkot formally notified President Isaac Herzog that he has successfully formed a new governing coalition to challenge Prime Minister Benjamin Netanyahu. The newly formed government awaits parliamentary submission and a confidence vote in the Knesset. Meanwhile, Defense Minister Katz accused Eisenkot of rushing the formation to block potential joint military operations against Iran.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n42jmf6tvc2l",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i",
-          "https://t.me/geoprime/78823"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "LG Energy Solution Halts Global Production Following Major Cyberattack",
-        "region": "Global",
-        "threat_level": "HIGH",
-        "synthesis": "Major global battery and EV component manufacturer LG Energy Solution suspended production lines across its international manufacturing plants following an external cyberattack detected early Sunday. The company took its core administrative and operational systems offline as a precautionary measure to contain the digital breach. Operations at select plants have gradually begun resuming as security checks proceed.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n42zjvuona27",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42vqk6dkb23",
-          "https://t.me/osint613/18371"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Militant Attack on Balochistan Mine Kills Eight and Prompts Barrick Suspension",
-        "region": "South Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Armed militants assaulted the Reko Diq copper-gold mining project in Pakistan's Balochistan province, killing eight people, including three foreign nationals from Australia and South Africa, and taking hostages. Pakistani interior officials accused Indian intelligence of masterminding the deadly attack, an allegation strongly rejected by New Delhi. In response to the security breach and hostage executions, Barrick suspended operations at the site.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n435gxsnza22",
-          "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n3yprjrir42g"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Coordinated Village Attacks in Central Nigeria Result in Heavy Casualties",
-        "region": "Sub-Saharan Africa",
-        "threat_level": "CRITICAL",
-        "synthesis": "Simultaneous armed assaults targeting at least eleven villages across Nigeria's Plateau State left nearly 100 people dead as recovery operations uncovered additional bodies. The coordinated raids caused widespread displacement, property destruction, and profound security concerns across north-central agricultural communities.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98",
-          "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n3yqxok7d42r"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "German Intelligence Expanded Powers and BND Targeting Support for Ukraine",
-        "region": "Europe",
-        "threat_level": "HIGH",
-        "synthesis": "The German Bundestag approved sweeping legislative reforms granting the Federal Intelligence Service (BND) expanded legal authority to conduct covert operations abroad, including offensive cyber operations and sabotage. Media reports indicated that starting January 1, 2027, the BND will station intelligence officers in Ukraine and provide Kyiv with precise coordinates for military targets inside Russia.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4325gabos2b",
-          "https://t.me/osint613/18381",
-          "https://t.me/militarysummary/33475"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Massive Russian Drone Barrage and Ukrainian Infrastructure Strikes",
-        "region": "Eastern Europe",
-        "threat_level": "HIGH",
-        "synthesis": "Russian forces launched a massive overnight aerial barrage consisting of 114 drones—including 78 jet-powered Shahed variants—targeting energy sub-stations, industrial facilities, and logistics nodes across multiple Ukrainian regions including Kyiv, Kryvyi Rih, and Kharkiv. Ukrainian air defenses intercepted or suppressed 88 incoming systems, while persistent strikes caused localized power disruptions and fires.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n42zohkzds2b",
-          "https://t.me/AMK_Mapping/41698",
-          "https://t.me/militarysummary/33476"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "UK Implements Private Anti-Submarine Contracting and Zelenskyy Warnings",
-        "region": "Europe/North Atlantic",
-        "threat_level": "HIGH",
-        "synthesis": "The UK Ministry of Defence contracted private firms such as Ocean Infinity under a £90 million initiative to outsource Russian submarine detection and critical infrastructure protection in the North Atlantic. During a visit to London, Ukrainian President Volodymyr Zelenskyy warned of escalating Russian hybrid attacks on financial markets and declared that Russian warships attacking Ukrainian vessels in neutral waters would face destruction, while also requesting the extension of the British nuclear umbrella.",
-        "source_urls": [
-          "https://t.me/militarysummary/33483",
-          "https://bsky.app/profile/noelreports.com/post/3n432yn4fxk2b",
-          "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Hezbollah-Supporter Protests and Roadblocks Paralyses Beirut Transit",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Protests and roadblocks organized by Hezbollah supporters seeking to pressure the Lebanese government and oppose weapons disarmament measures caused severe travel disruptions around Beirut's main airport road and major bridges. Following days of civil unrest and clashes that injured military personnel, Hezbollah leadership called for routes to be reopened, leading to a partial withdrawal by demonstrators.",
-        "source_urls": [
-          "https://t.me/osint613/18372",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests",
-          "https://t.me/BellumActaNews/179070"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "IRGC Missile Strikes in Strait of Hormuz and CENTCOM Retaliation",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "The Iranian Islamic Revolutionary Guard Corps launched at least 13 anti-ship cruise missiles targeting commercial shipping vessels in the Strait of Hormuz, prompting U.S. retaliatory airstrikes against missile launcher sites in Jask. Concurrently, U.S. Central Command disabled an Angolan-flagged commercial tanker attempting to breach the naval oil blockade against Iran.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41679",
-          "https://t.me/BellumActaNews/179087",
-          "https://t.me/militarysummary/33474"
         ]
       }
     ]

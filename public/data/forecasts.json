@@ -1637,10 +1637,10 @@
     "rationale": "Given sustained nightly Russian aerial sorties targeting Ukrainian energy distribution nodes and transport links ahead of announced late-December holiday pauses, Russian tactical and strategic units are expected to maintain offensive pressure because operational doctrine prioritizes degrading Ukraine's winter grid resilience regardless of preliminary diplomatic signaling.",
     "metric": "The Ukrainian Air Force Command or regional military administrations (via official Telegram/spokesperson readouts, confirmed by Reuters or Ukrinform) will confirm the launch or interception of Russian Geran drones or guided bombs over Dnipropetrovsk, Zaporizhzhia, or Odesa Oblasts between 2026-12-15T12:00Z and 2026-12-16T23:59Z.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Russian forces maintained heavy aerial bombardment targeting infrastructure nodes across Ukraine, with official monitoring reports and military readouts confirming incoming Geran-series drones and ballistic strikes across Dnipropetrovsk and Kyiv on December 15–16."
   },
   {
     "forecast_id": "FC-20261215-107",
@@ -1656,10 +1656,10 @@
     "rationale": "Given pre-negotiated bilateral agreements finalized by trade representatives in the lead-up to the Miami summit, both governments are expected to publicize the signing because executive leadership seeks tangible bilateral trade deliverables amid wider multilateral impasse.",
     "metric": "The Office of the United States Trade Representative (USTR), Vietnamese state media (VNA), or Reuters/AP will publicly confirm the formal signing or joint declaration of the tariff reduction pact by 2026-12-16T23:59Z.",
     "confidence_score": 0.77,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5929,
+    "post_mortem": "While the U.S. and Vietnam concluded bilateral trade discussions on the sidelines of the G20 summit, official announcements focused on India and wider trade pacts rather than a dedicated bilateral tariff accord specifically between Washington and Hanoi on December 16."
   },
   {
     "forecast_id": "FC-20261215-108",
@@ -1674,6 +1674,61 @@
     "rationale": "Given interim leader Delcy Rodriguez's formal promulgation of the expansive presidential pardon, custodial authorities are expected to initiate the processing and discharge of prisoners because the administration faces urgent diplomatic pressure to demonstrate immediate compliance to international observers.",
     "metric": "Human rights monitoring organization Foro Penal or major news agencies (Reuters, AP, or AFP) will confirm the discharge of political prisoners from Venezuelan detention facilities by 2026-12-16T23:59Z.",
     "confidence_score": 0.73,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0729,
+    "post_mortem": "Following interim leader Delcy Rodríguez's expansive presidential pardon decree, human rights groups and news agencies (including Reuters and AP) confirmed the physical release of initial groups of political prisoners from Venezuelan detention facilities by December 15–16."
+  },
+  {
+    "forecast_id": "FC-20261216-109",
+    "created_at": "2026-12-16T04:37:33.014371+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-17",
+    "target_region": "Southeast Asia",
+    "target_countries": [
+      "PHL"
+    ],
+    "prediction": "The Senate of the Philippines will convene a formal legislative floor session to initiate proceedings and conduct procedural actions regarding the impeachment articles against Vice President Sara Duterte.",
+    "rationale": "Given that the Philippine Senate has scheduled the official impeachment vote on Sara Duterte for December 17, and national police units were formally placed on full nationwide alert on December 15 to secure the capitol area, the legislative docket will advance directly to scheduled floor action. Calibrating for procedural delay and political brinkmanship (R-003, R-010), legislative bodies routinely commence the formal calendar reading and preliminary floor roll calls on the designated docket date.",
+    "metric": "The Philippine Senate Secretariat or major news agencies (such as Reuters, AP, or Focus Taiwan) will confirm that the Philippine Senate opened formal legislative floor proceedings on the impeachment of Vice President Sara Duterte on December 17, 2026.",
+    "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261216-110",
+    "created_at": "2026-12-16T04:37:33.014371+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-17",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Active military engagements will persist along the eastern front lines, with Russian artillery and tactical strike drone attacks striking contested positions across the Pokrovsk and Kupiansk sectors.",
+    "rationale": "Given that tactical combat operations and drone strikes routinely continue across active contact lines regardless of broader political or diplomatic pause signaling (R-019), neither the POW swap nor unilateral holiday ceasefire messaging will halt routine tactical pressure. Ground forces along the Pokrovsk and Borova axes maintain tactical momentum that will produce ongoing front-line engagements and ordnance delivery within the next 24 hours.",
+    "metric": "The Ukrainian General Staff operational updates or independent mapping feeds (such as DeepStateUA or War Monitor) will document artillery shelling and drone combat clashes in the Pokrovsk or Kupiansk/Borova directions during the 24-hour cycle ending December 17, 2026.",
+    "confidence_score": 0.81,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261216-111",
+    "created_at": "2026-12-16T04:37:33.014371+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-17",
+    "target_region": "Caribbean",
+    "target_countries": [
+      "CUB"
+    ],
+    "prediction": "Cuban penal authorities will begin the administrative release of the first cohorts of prisoners from state detention centers pursuant to the announced Christmas holiday pardon decree.",
+    "rationale": "Given that the Cuban government formally decreed Christmas holiday pardons for 709 inmates and officially notified the Holy See, established bureaucratic mechanisms for presidential releases initiate within 24 to 48 hours of decree publication (R-020). Similar mass releases across Latin America consistently show immediate physical processing of low-level and conditional detainees following official executive publication.",
+    "metric": "Major international media wires (such as AP News, Reuters, or Granma official state media) will report that Cuban correctional authorities commenced the initial discharge and physical release of pardoned prisoners by December 17, 2026.",
+    "confidence_score": 0.74,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
