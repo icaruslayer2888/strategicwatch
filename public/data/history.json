@@ -1,5 +1,182 @@
 [
   {
+    "timestamp": "2026-12-16T22:26:14.469455+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Russia and Ukraine Execute Massive 3,404-Prisoner Exchange in Belarus",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "BLR"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Ukraine and Russia completed a historic multi-stage prisoner-of-war exchange at the Nova Huta border crossing in Belarus, mediated by U.S. envoys Steve Witkoff and Jared Kushner alongside UAE diplomatic support. Over two days, more than 3,400 military personnel were successfully repatriated in the largest swap of the conflict to date. The humanitarian milestone occurred amidst ongoing hostilities and separate diplomatic debates over regional ceasefire frameworks.",
+        "source_urls": [
+          "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
+          "https://t.me/osint613/18987",
+          "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n4rn7uhfk22x"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Israeli Errant Artillery Strike Kills UN Peacekeepers in Southern Syria",
+        "region": "Middle East",
+        "countries": [
+          "ISR",
+          "SYR",
+          "NPL"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "An IDF artillery battery training or firing near Mount Hermon miscalculated its targeting parameters, sending an errant shell 1.3 kilometers off target into a United Nations outpost. The strike killed three Nepalese UNDOF peacekeepers and wounded up to 15 others. The Israeli military expressed immediate regret, offering medical evacuation assistance and launching a formal Northern Command investigation into the fatal incident.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n4sfomvae42j",
+          "https://t.me/ClashReport/110764",
+          "https://t.me/geopolitics_prime/79264"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Iran Claims Blockade Breaking Operations and Tanker Explosions in Strait of Hormuz",
+        "region": "Middle East / Persian Gulf",
+        "countries": [
+          "IRN",
+          "SAU",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iranian Supreme National Security Council Secretary Mohsen Rezaei and the IRGC Navy announced that operational steps have been initiated to break the U.S. naval blockade. Concurrently, reports and IRGC claims indicated that multiple commercial tankers suffered explosions and fires in the Strait of Hormuz due to naval mine detonations and ship-to-ship incidents. The escalations prompted fresh U.S. State Department security advisories across Gulf states and reciprocal threats of force.",
+        "source_urls": [
+          "https://t.me/osint613/19004",
+          "https://t.me/geopolitics_prime/79268",
+          "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+          "https://t.me/AMK_Mapping/42061"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "G20 Summit Concludes in Miami Amid Transatlantic Fractures and Omission of Ukraine",
+        "region": "Global / North America",
+        "countries": [
+          "USA",
+          "RUS",
+          "UKR",
+          "FRA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The G20 summit hosted by President Trump in Florida concluded with sharp divisions over artificial intelligence governance, trade protectionism, and the war in Ukraine. The official G20 Leaders' Declaration notably omitted mentions of Russia's invasion, drawing sharp rebukes from European leaders like French President Emmanuel Macron and German Chancellor Friedrich Merz over Washington's warming diplomatic engagement with Moscow.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4s2jh2fdp2a",
+          "https://www.cna.com.tw/news/aopl/202612160160.aspx",
+          "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Iraqi Prime Minister Issues Ultimatum and Orders Dissolution of Kataib Hezbollah Brigades",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iraqi Prime Minister Ali al-Zaidi escalated federal security assertions by ordering three Popular Mobilization Forces brigades linked to Kataib Hezbollah to disband within 72 hours and surrender their armaments. Iraqi security forces subsequently deployed concrete blockades around the militia's Jurf al-Sakhar stronghold, prompting high-stakes standoffs and expected emergency mediation visits by Iranian Quds Force commander Ismail Qaani.",
+        "source_urls": [
+          "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+          "https://t.me/osint613/18983",
+          "https://t.me/AMK_Mapping/42050",
+          "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "U.S. and India Finalize Landmark $500 Billion Bilateral Trade Pact",
+        "region": "South Asia / North America",
+        "countries": [
+          "IND",
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "On the sidelines of the G20 summit in Florida, the United States and India formally signed an interim bilateral trade agreement valued at over $500 billion. The pact resolves months of tariff disputes by committing New Delhi to eliminate tariffs on American industrial goods and dramatically expand purchasing across energy, aircraft, and advanced technology sectors.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "https://t.me/DeepStateUA/24225",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal",
+          "https://bsky.app/profile/reuters.com/post/3n4omuuwg3g2p"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Ukrainian Long-Range Strike Destroys Russian Perm Powder and Rocket Fuel Plant",
+        "region": "Eastern Europe / Russia",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces executed a record long-range cruise missile strike using FP-5 Flamingo missiles, hitting the Perm Powder Plant located over 1,500 to 2,100 kilometers inside Russian territory. The precision strike caused severe structural damage to boiler facilities, killed at least one worker, and disrupted critical gunpowder and solid rocket fuel manufacturing capabilities amid sub-zero winter weather.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
+          "https://bsky.app/profile/noelreports.com/post/3n4rk5z5rfc2x",
+          "https://t.me/AMK_Mapping/42040"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Deadly Russian Ballistic Missile Barrages Strike Kyiv and Ukrainian Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces unleashed heavy coordinated salvoes comprising over 140 missiles and loitering munitions targeting critical infrastructure and civilian areas across multiple Ukrainian regions, including Kyiv, Kharkiv, and Dnipro. Ballistic impacts in Kyiv resulted in at least seven civilian fatalities and widespread structural damage to power and transit facilities, matching intensive counter-air engagements by Ukrainian air defenses.",
+        "source_urls": [
+          "https://t.me/militarysummary/33756",
+          "https://t.me/war_monitor/48352",
+          "https://t.me/militarysummary/33733",
+          "https://www.cna.com.tw/news/aopl/202612160176.aspx"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Colombia Severely Breaks Diplomatic Relations with Cuba and Nicaragua",
+        "region": "Latin America",
+        "countries": [
+          "COL",
+          "CUB",
+          "NIC"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Fulfilling hardline campaign commitments, Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as authoritarian communist regimes. All diplomatic staff and embassy personnel were ordered to leave the country under compressed 24-hour departure deadlines, causing a major regional diplomatic rupture.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4odxis6a52d",
+          "https://t.me/osint613/18890"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Venezuelan Interim Government Executes Mass Pardons Releasing Over 1,000 Detainees",
+        "region": "Latin America",
+        "countries": [
+          "VEN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Venezuelan authorities under Interim President Delcy Rodríguez signed a sweeping presidential amnesty decree authorizing the release of more than 1,000 political prisoners and individuals detained during prior civil unrest. Human rights groups confirmed the initial liberation of over 140 political detainees, a move welcomed by international observers amidst ongoing economic and diplomatic pressures.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4pocffonc2f",
+          "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-16T16:27:50.771124+00:00",
     "top_events": [
       {
@@ -4469,128 +4646,6 @@
           "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
           "https://bsky.app/profile/apnews.com/post/3n466amo2he2v",
           "https://t.me/geopolitics_prime/78893"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-09T06:32:56.493020+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Houthi Missile Attack Damages Kingdom Tower and Olaya District in Riyadh",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "Houthi forces launched ballistic missiles targeting Riyadh following evacuation warnings, striking the base and structure of the landmark Kingdom Centre Tower in the Olaya financial district. The unprecedented strike inflicted significant structural damage, injured at least 13 civilians of various nationalities, and triggered air raid alerts across Saudi Arabia's Eastern Province.",
-        "source_urls": [
-          "https://t.me/ClashReport/109434",
-          "https://t.me/osint613/18523",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n47akee6sw2w"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Far-Right AfD Wins Historic State Government Power in Saxony-Anhalt",
-        "region": "Europe",
-        "threat_level": "HIGH",
-        "synthesis": "The Alternative for Germany (AfD) party shattered the country's longstanding political cordon sanitaire as regional lawmakers elected Ulrich Siegmund as minister-president in Saxony-Anhalt. This marks the first time a far-right nationalist party has formed a German state government since World War II, sparking immediate candlelight protests and intensifying national debate over domestic political polarization.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
-          "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
-          "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "US Defense Secretary Threatens Ukraine Aid Halt and European Troop Withdrawal",
-        "region": "North America / Europe",
-        "threat_level": "CRITICAL",
-        "synthesis": "U.S. Defense Secretary Pete Hegseth warned that Washington will completely cease military aid, intelligence sharing, and withdraw U.S. forces from Europe if Congress fails to pass a federal funding bill before the December 11 deadline. President Trump echoed these warnings, linking the potential government shutdown to a mandatory global repositioning of U.S. troops.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
-          "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-          "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Cross-Border Retaliatory Airstrikes Erupt Between Afghanistan and Pakistan",
-        "region": "South Asia",
-        "threat_level": "HIGH",
-        "synthesis": "Afghanistan conducted retaliatory airstrikes targeting Pakistani military and intelligence assets in Balochistan and Nimroz province, reportedly resulting in 24 casualties. The strikes followed prior Pakistani air raids in Afghanistan that killed over three dozen militants linked to an assault on the Reko Diq mining project, sharply escalating bilateral border tensions.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
-          "https://bit.ly/4tOvFXU"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Department of Justice Indicts Executives Over Illicit Nvidia Chip Diversion",
-        "region": "North America / East Asia",
-        "threat_level": "HIGH",
-        "synthesis": "U.S. federal prosecutors charged a Chinese CEO and international executives with orchestrating illicit procurement schemes to smuggle restricted Nvidia advanced AI servers and semiconductors to China. The high-profile indictment highlights persistent clandestine networks attempting to bypass strategic U.S. technology export controls.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
-          "https://bsky.app/profile/apnews.com/post/3n46aasur5n25",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Coordinated Gunmen Attacks Leave At Least 80 Dead in Nigeria's Plateau State",
-        "region": "Africa",
-        "threat_level": "CRITICAL",
-        "synthesis": "Armed assailants swept through multiple rural communities in Nigeria's Plateau State, killing at least 80 people in coordinated massacres. The brutal assaults underscore worsening communal violence and severe security instability across the country's Middle Belt region.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Ukrainian AI-Enabled Interceptor Successfully Downs Jet-Powered Geran-5 Drone",
-        "region": "Eastern Europe",
-        "threat_level": "HIGH",
-        "synthesis": "The Ukrainian Ministry of Defense confirmed its first successful kinetic interception of a Russian jet-powered Geran-5 loitering munition using an AI-guided interceptor drone developed by Perennial Autonomy. The automated targeting system eliminates human reaction latency, enabling high-speed head-on destruction of advanced aerial targets.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n465p4ocdc2b",
-          "https://t.me/DeepStateUA/24161"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Gadi Eisenkot Announces Proposed Israeli Government, Sparking Fierce Political Standoff",
-        "region": "Middle East",
-        "threat_level": "HIGH",
-        "synthesis": "Israeli opposition leader Gadi Eisenkot announced the formation of a prospective coalition government to unseat Prime Minister Benjamin Netanyahu. Incumbent leaders condemned the move as a 'government of national disaster,' while defense officials accused Eisenkot of rushing the agreement to preempt potential joint U.S.-Israeli military strikes against Iran.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n42wmfnawz2i"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Coordinated Houthi Anti-Ship Missile Strikes and Maritime Mine Incidents in Strait of Hormuz",
-        "region": "Middle East",
-        "threat_level": "CRITICAL",
-        "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) and Houthi forces escalated maritime disruptions in the Strait of Hormuz by launching multiple anti-ship cruise missiles and claiming that commercial oil and gas tankers—including a Qatari LNG carrier—struck sea mines and caught fire. Qatar strongly condemned the attacks as regional shipping security deteriorated.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41713",
-          "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45idchv5z23"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Massive Russian Ballistic Missile and Drone Barrages Target Ukrainian Infrastructure",
-        "region": "Eastern Europe",
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched heavy overnight barrages utilizing Iskander-M and modified S-400 ballistic missiles alongside over one hundred strike drones, targeting thermal power plants, gas facilities, and industrial infrastructure in Kyiv, Zaporizhzhia, and Brovary. The widespread strikes caused severe power disruptions and forced emergency utility measures across several Ukrainian regions.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41736",
-          "https://bsky.app/profile/noelreports.com/post/3n46qj2f3ik2b",
-          "https://bsky.app/profile/noelreports.com/post/3n45amrntrk2b"
         ]
       }
     ]
