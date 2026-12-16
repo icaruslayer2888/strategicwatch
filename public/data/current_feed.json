@@ -1,164 +1,185 @@
 {
-  "last_updated": "2026-12-16T04:37:33.014371+00:00",
+  "last_updated": "2026-12-16T10:40:13.051836+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Ukraine and Russia Execute Major 1,000-POW Exchange via Belarus",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS",
-        "BLR",
-        "USA",
-        "ARE"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukraine and Russia carried out a major reciprocal prisoner-of-war exchange mediated by the United States and the United Arab Emirates, trading 500 personnel each on the first day along the Ukrainian-Belarusian border. The exchange marks the opening stage of a broader transfer framework negotiated in Abu Dhabi. Concurrently, Ukrainian President Volodymyr Zelenskyy publicly expressed openness to stepping down and not seeking reelection if it facilitates a lasting, guaranteed end to the war.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Iran Claims Hormuz Tanker Mine Strikes and Mobilizes Counter-Blockade Measures",
+      "title": "Iran Mobilizes Forces to Breach US Naval Blockade as Tanker Mine Strikes Escalate in Strait of Hormuz",
       "region": "Middle East",
       "countries": [
         "IRN",
         "USA",
-        "OMN",
-        "QAT",
-        "KWT"
+        "OMN"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The Islamic Revolutionary Guard Corps claimed multiple commercial oil and LNG tankers sustained heavy mine impacts and fire in the Strait of Hormuz, including an incident involving a Nakilat-operated Qatari gas carrier off Khasab, Oman. Supreme National Security Council Secretary Mohsen Rezaei stated Iran is actively executing operations to break the U.S. naval blockade and threatened strikes against any regional facility used for operations against Iran. The escalation follows an Iranian ballistic missile and drone strike targeting a U.S. communications installation at Ali Al-Salem Air Base in Kuwait.",
+      "synthesis": "Iran's Supreme National Security Council ordered its armed forces to actively challenge and break the United States naval blockade of Iranian ports, directing strikes against US Navy vessels that attempt to intercept shipping. Simultaneously, multiple commercial tankers transiting near the Strait of Hormuz and Oman's Khasab port—including a Nakilat-operated Qatari LNG carrier and oil tankers—caught fire after suffering explosions attributed to naval mines. IRGC Navy officials claimed that commercial vessels had ignored regional directives and declared that US naval escorts cannot guarantee safe transit. The escalation marks an acute standoff over maritime freedom of navigation through the global energy choke point.",
       "source_urls": [
+        "https://t.me/OSINTdefender/20977",
         "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss"
+        "https://t.me/osint613/18966",
+        "https://bsky.app/profile/reuters.com/post/3n4mzw6476y2n"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ukraine and Russia Execute Multi-Thousand Prisoner Exchange Amid Lethal Missile Strikes on Kyiv and Perm",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS",
+        "BLR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Ukraine and Russia conducted the largest prisoner-of-war exchange of the conflict along the Belarusian border, swapping over 1,700 detainees per side in coordinated stages mediated by the United States and the United Arab Emirates. Despite the humanitarian swap and an agreed holiday ceasefire framework, kinetic engagements continued intensely across the theater. Russian forces launched salvos of Iskander-M and modified S-400 ballistic missiles targeting Kyiv, Dnipro, and Pavlohrad, killing at least seven civilians in the Ukrainian capital and damaging energy transit bridges in Zaporizhzhia. Concurrently, Ukrainian forces launched deep strikes using FP-5 Flamingo cruise missiles against the Perm Gunpowder Plant in the Russian interior.",
+      "source_urls": [
+        "https://t.me/AMK_Mapping/42056",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612160176.aspx",
+        "https://t.me/AMK_Mapping/42040"
       ]
     },
     {
       "rank": 3,
-      "title": "Russian Ballistic Missile and Drone Salvo Hits Kyiv, Dnipro, and Zaporizhzhia",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a coordinated ballistic barrage using Iskander-M and modified S-400 missiles targeting Kyiv, Dnipro, and Pavlohrad, killing at least seven civilians and wounding twelve in Kyiv's Obolonskyi district. The barrage struck critical logistics, educational structures, and transportation infrastructure following consecutive days of Geran jet-drone attacks across Zaporizhzhia and Rivne. The strikes unfolded despite unilateral Moscow announcements outlining tentative holiday ceasefires for late December.",
-      "source_urls": [
-        "https://t.me/war_monitor/48352",
-        "https://t.me/militarysummary/33719"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "G20 Summit Concludes in Florida Highlighting Western Rift on Russia and Trade",
+      "title": "G20 Summit in Miami Concludes with Declaration Omitting Ukraine War, Widening Transatlantic Rift",
       "region": "North America / Global",
       "countries": [
         "USA",
         "RUS",
-        "UKR",
+        "FRA",
         "DEU",
-        "FRA"
+        "IND"
       ],
       "threat_level": "ELEVATED",
-      "synthesis": "The G20 Leaders' Summit concluded at Trump National Doral Miami, marked by sharp diplomatic divisions over peace negotiations for Ukraine and trade policies. U.S. President Donald Trump publicly criticized Ukrainian leadership for resisting territorial compromises and proposed wartime elections, drawing direct pushback from German Chancellor Friedrich Merz and French President Emmanuel Macron. Russian President Vladimir Putin addressed the leaders virtually to deny that Moscow's actions constitute an invasion, while Foreign Minister Sergey Lavrov engaged in contentious exchanges with European counterparts.",
+      "synthesis": "The G20 Leaders' Summit concluded at Trump National Doral Miami, issuing a joint declaration that entirely omitted any mention of the war in Ukraine or condemnation of Russia's invasion. The text sparked sharp pushback from European leaders, including French President Emmanuel Macron and German Chancellor Friedrich Merz, who publicly confronted Russian Foreign Minister Sergey Lavrov over heavy Russian military casualties. The United States leveraged bilateral sideline meetings to finalize massive trade frameworks, including an interim $500 billion purchase pact with India and tariff reductions with Vietnam. In response to mounting US tariff pressures, the leaders of Brazil, Canada, and Mexico established a trilateral economic cooperation format to diversify supply chains and critical minerals.",
       "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612160160.aspx",
+        "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
         "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
-        "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/"
+        "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Iraqi Prime Minister Dissolves Kataib Hezbollah Brigades and Blockades Jurf al-Sakhar Stronghold",
+      "region": "Middle East",
+      "countries": [
+        "IRQ",
+        "IRN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Iraqi Prime Minister Ali al-Zaidi ordered the formal dissolution and weapons surrender of three Popular Mobilisation Forces brigades (Brigades 45, 46, and 47) tied to Iran-backed Kataib Hezbollah following their refusal to vacate the strategic stronghold of Jurf al-Sakhar. Iraqi federal security forces deployed concrete blast barriers to seal all entryways to the base and issued a 72-hour compliance ultimatum. The sweeping enforcement action triggered sharp warnings of armed backlash from aligned political factions, including the Badr bloc. The standoff marks the most direct central government challenge against pro-Iranian paramilitary autonomy inside Iraq in years.",
+      "source_urls": [
+        "https://t.me/AMK_Mapping/42050",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4rjcvjfqf2o",
+        "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband",
+        "https://t.me/osint613/18969"
       ]
     },
     {
       "rank": 5,
-      "title": "United States Concludes Major Bilateral Trade Pacts with India and Vietnam",
-      "region": "Global / Indo-Pacific",
+      "title": "United States Clears F-35 Sales to Turkey Following Agreement to Offload Russian S-400 Systems",
+      "region": "Middle East / NATO",
       "countries": [
+        "TUR",
         "USA",
-        "IND",
-        "VNM"
+        "RUS",
+        "IDN"
       ],
-      "threat_level": "LOW",
-      "synthesis": "On the sidelines of the G20 summit, U.S. President Donald Trump finalized separate bilateral trade agreements with Indian Prime Minister Narendra Modi and Vietnamese General Secretary Tô Lâm. The U.S.-India accord outlines Indian commitments to purchase approximately $500 billion in American goods over five years alongside reciprocal tariff eliminations on industrial products. Simultaneously, Vietnam reached a broad tariff-reduction agreement covering almost all U.S. export categories to de-escalate trade frictions.",
+      "threat_level": "ELEVATED",
+      "synthesis": "The United States reached an agreement with Turkey permitting Ankara to purchase F-35 and modern F-16 fighter aircraft, resolving a multi-year defense rift that had sidelined Turkey from the fifth-generation stealth program. The breakthrough came after Turkish President Recep Tayyip Erdoğan committed to divesting Turkey's Russian-supplied S-400 surface-to-air missile batteries, with preliminary logistics underway to transfer the systems to Indonesia. Following bilateral talks at the G20 summit, US President Trump confirmed that defense export clearance had been granted. The transition represents a major realignment in NATO southeastern flank interoperability and alters regional aerial balances across the Aegean and Eastern Mediterranean.",
       "source_urls": [
-        "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-        "https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/"
+        "https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/",
+        "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+        "https://t.me/ClashReport/110449",
+        "https://t.me/osint613/18936"
       ]
     },
     {
       "rank": 6,
-      "title": "Canada, Brazil, and Mexico Form Counter-Tariff Economic Cooperation Pact",
-      "region": "Americas",
+      "title": "North Korea Launches Ballistic Missiles and Designates Japan as Explicit Target in Revised Nuclear Plan",
+      "region": "East Asia",
       "countries": [
-        "CAN",
-        "BRA",
-        "MEX",
-        "USA"
+        "PRK",
+        "JPN",
+        "KOR"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Following trilateral discussions at the G20 summit, Brazil, Canada, and Mexico agreed to establish a coordinated economic cooperation framework to counter the pressure of sweeping U.S. tariff measures. The initiative aims to deepen trade diversification, cross-border critical mineral supply chains, and mutual investments. Mexican President Claudia Sheinbaum subsequently clarified that the pact is intended to insulate domestic manufacturing rather than establish an adversarial posture against the United States.",
+      "threat_level": "HIGH",
+      "synthesis": "North Korea launched multiple projectiles, including at least one close-range ballistic missile toward the Sea of Japan and additional munitions toward the Yellow Sea. The kinetic demonstrations followed formal pronouncements from Pyongyang that the regime has revised its nuclear buildup doctrine to explicitly designate Japanese territory and allied bases as primary operational targets. The launches prompted enhanced tracking and radar coordination by South Korean and Japanese defense forces. The test series occurred directly against the backdrop of Japanese Prime Minister Sanae Takaichi's diplomatic sideline meetings at the G20 and Tokyo's preparations to unveil an updated, self-defense-focused National Security Strategy.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
-        "https://reut.rs/3VvDnth"
+        "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/north-korea-missiles-g20-south-korea/",
+        "https://www.cna.com.tw/news/aopl/202612160215.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
+        "https://www.cna.com.tw/news/aopl/202612150018.aspx"
       ]
     },
     {
       "rank": 7,
-      "title": "Colombia Severs Diplomatic Relations with Cuba and Nicaragua, Expelling Envoys",
-      "region": "Latin America",
+      "title": "Israel's Eisenkot Cabinet Convenes, Authorizes October 7 State Commission, and Strikes Hezbollah in Lebanon",
+      "region": "Middle East",
       "countries": [
-        "COL",
-        "CUB",
-        "NIC"
+        "ISR",
+        "LBN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Colombian President Abelardo de la Espriella ordered the complete rupture of diplomatic ties with Cuba and Nicaragua, condemning their governments as authoritarian regimes. Diplomatic personnel were ordered to evacuate the country within an expedited 24-hour departure deadline, with the Cuban envoy specifically given until 6:00 PM on December 15. The diplomatic rupture coincides with escalating internal violence in Colombia, including a bombing in Cauca that injured over 50 people at a concert.",
+      "synthesis": "The newly installed Israeli cabinet under Prime Minister Gadi Eisenkot convened for its inaugural sessions, unanimously approving the establishment of a state commission of inquiry into the military, intelligence, and political failures surrounding the October 7, 2023 attacks. In a significant strategic recalibration, the governing coalition formally dropped regime change in Iran from its policy goals, refocusing priorities on neutralizing proxy infrastructure and preventing nuclear proliferation. Concurrently, the Israeli Air Force conducted deep airstrikes targeting underground Hezbollah weapons manufacturing and storage facilities in Lebanon's Bekaa Valley. Meanwhile, domestic political friction escalated as right-wing opposition protests led to civil unrest and mob assaults in Jerusalem.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4prfhp6zl2d"
+        "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+        "https://t.me/osint613/18949",
+        "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+        "https://t.me/ClashReport/110717"
       ]
     },
     {
       "rank": 8,
-      "title": "Israel Approves Independent State Inquiry Into October 7 Failures",
-      "region": "Middle East",
+      "title": "Colombia Expels Cuban and Nicaraguan Diplomats Amid Sharp Spike in Guerrilla Drone and Bomb Attacks",
+      "region": "Latin America",
       "countries": [
-        "ISR"
+        "COL",
+        "CUB",
+        "NIC",
+        "USA"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "The Israeli cabinet under Prime Minister Gadi Eisenkot voted unanimously to authorize the establishment of an independent state commission of inquiry into the institutional, intelligence, and operational failures surrounding the October 7, 2023 Hamas attacks. Eisenkot also reiterated an operational timetable aiming to dismantle or neutralize Hamas military capacities within 18 months. The decision prompted political backlash and calls for mass street protests from opposition leader Benjamin Netanyahu and right-wing figures.",
+      "threat_level": "HIGH",
+      "synthesis": "Colombian President Abelardo de la Espriella severed diplomatic relations with Cuba and Nicaragua, designating both as authoritarian communist regimes and giving their diplomatic missions 24 hours to depart the country. The abrupt diplomatic break occurred amid severe internal security degradation, including a mass casualty explosion at a concert in Cauca that injured over 50 people and coordinated guerrilla strikes that killed six soldiers via aerial drones. In rural Cauca, armed assailants executed an indiscriminate village assault that left 13 civilians dead. Colombian authorities also confirmed plans to extradite to the United States four captured FARC-EMC operatives implicated in assassination plots against the president.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+        "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia",
+        "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4n357b5zm2g"
       ]
     },
     {
       "rank": 9,
-      "title": "Explosion in West Bengal Coal Mine Traps Over 50 Indian Workers",
-      "region": "South Asia",
+      "title": "Venezuela Enacts Sweeping Presidential Pardon Releasing Over 1,000 Detainees",
+      "region": "Latin America",
       "countries": [
-        "IND"
+        "VEN",
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "An underground explosion at an Eastern Coalfields mine in India's West Bengal state killed at least two workers and trapped roughly 50 miners underground. Multi-agency search and rescue efforts entered their second day under critical strain due to severe methane and carbon monoxide gas accumulations and damaged shaft ventilation infrastructure. Emergency personnel deployed specialized extraction equipment while medical units established triage sites at the surface.",
+      "threat_level": "MODERATE",
+      "synthesis": "Venezuelan Interim President Delcy Rodríguez signed a landmark executive pardon decree authorizing the release of more than 1,000 individuals detained in connection with political protests and anti-government demonstrations. Human rights monitoring groups and legal non-governmental organizations confirmed the physical release of more than 140 political prisoners within hours of the order taking effect. The decree follows months of intense international diplomatic mediation, sanctions pressure, and direct engagement with Washington. While families celebrated the rapid releases across multiple penitentiaries, Venezuelan officials appealed to the European Union to permanently abandon proposed punitive sanctions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n4pocffonc2f",
+        "https://bsky.app/profile/apnews.com/post/3n4plmomwtq2x"
       ]
     },
     {
       "rank": 10,
-      "title": "Deadly 5.8-Magnitude Earthquake Strikes China's Freezing Gansu Province",
-      "region": "East Asia",
+      "title": "Sudanese Military Executes Drone Strikes Killing Over 150 RSF Fighters in South Darfur",
+      "region": "Horn of Africa",
       "countries": [
-        "CHN"
+        "SDN",
+        "ETH",
+        "ARE"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "A magnitude 5.8 earthquake struck northwestern China's Gansu province, killing at least 62 people, injuring over 140, and displacing more than 7,000 residents into temporary shelters. Rescue operations have been severely complicated by a regional cold wave that plunged temperatures well below freezing, threatening hypothermia among trapped and displaced civilians. The Ministry of Emergency Management deployed tents, heaters, and emergency provisions as search teams combed collapsed masonry structures.",
+      "threat_level": "HIGH",
+      "synthesis": "The Sudanese Armed Forces conducted heavy precision drone strikes, reportedly utilizing Bayraktar Akinci UCAVs, against the Rapid Support Forces' Moraya Jangi military headquarters and training facility north of Nyala in South Darfur. Military authorities confirmed that at least 150 to 160 RSF fighters were killed in the bombardment during a large-scale paramilitary assembly. The strike coincides with a catastrophic famine across Darfur that has isolated civilian populations and driven sharp spikes in infant mortality due to armed interdiction of humanitarian convoys. Geopolitical tensions further mounted as Khartoum accused neighboring Ethiopia of facilitating RSF logistical buildups along the border.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
-        "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n4pj3takfv2a",
+        "https://bsky.app/profile/apnews.com/post/3n4rl7m36fs2j",
+        "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss"
       ]
     }
   ],
