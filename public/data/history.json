@@ -1,5 +1,181 @@
 [
   {
+    "timestamp": "2026-12-17T23:20:24.867185+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Iran and Allied Militias Expand Maritime Attacks Across Strait of Hormuz and Gulf of Aden",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "SAU",
+          "IRQ",
+          "DJI",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) and affiliated regional forces significantly escalated strikes against commercial shipping across the Strait of Hormuz, Persian Gulf, and Gulf of Aden, utilizing anti-ship cruise missiles, loitering munitions, and naval mines. Over a 48-hour period, at least eight tankers were targeted and struck near Basra, the UAE coast, and the central Strait of Hormuz, while a commercial vessel was fatally struck and sank 33 nautical miles off Djibouti with multiple casualties. Iran's military leadership declared that armed forces have been mobilized to systematically breach and counter the U.S. naval blockade, warning that unapproved maritime traffic faces interdiction even outside the strait. In response to the intensifying transit disruption and surging war risk insurance premiums, Brent crude futures surged past $90 per barrel.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c",
+          "https://t.me/osint613/19063",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vaku42al2e",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4smarsfad2e"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Israeli Artillery Strike Kills UN Peacekeepers in Southern Syria",
+        "region": "Middle East",
+        "countries": [
+          "ISR",
+          "SYR",
+          "NPL"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "An Israeli artillery barrage struck a United Nations Disengagement Observer Force (UNDOF) position near Mount Hermon in southern Syria, killing up to four Nepalese peacekeepers and wounding several others. The Israel Defense Forces characterized the incident as an accidental errant strike that deviated roughly 1.3 kilometers off target and announced an internal senior command inquiry. The strike triggered sharp international condemnation from the United Nations, Nepal, Syria, and regional Arab governments, intensifying scrutiny over Israeli military deployments beyond the Golan Heights buffer zone. The incident comes as the UN Security Council prepares to review and renew the expiring UNDOF peacekeeping mandate.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+          "https://www.cna.com.tw/news/aopl/202612170024.aspx",
+          "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
+        "region": "Southeast Asia",
+        "countries": [
+          "PHL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges stemming from unexplained wealth and fiscal misconduct. The verdict permanently removes Duterte from executive office and disqualifies her from holding future public office, preventing a planned run in the 2028 presidential election. The conviction marks the formal collapse of the ruling political alliance between the Marcos and Duterte dynasties and catalyzed rival political mobilizations in Manila. Security agencies deployed enhanced force postures nationwide to mitigate the threat of civil unrest and political violence.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4ujx7rv3l2p",
+          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612170266.aspx"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US Defense Leadership Evaluates Contingency Planning Against Cuba",
+        "region": "Americas / Caribbean",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. defense leadership convened high-level operational planning sessions targeting Cuba, involving the Secretary of Defense alongside commanders from U.S. Southern Command (SOUTHCOM) and the Joint Special Operations Command (JSOC). Concurrently, the Pentagon initiated troop and rotary-wing deployments to regional staging installations, including Naval Station Guantanamo Bay and bases in Puerto Rico, ostensibly under the aegis of readiness exercises. U.S. Air Force B-52 strategic bombers also conducted high-profile operational flights across the Gulf of Mexico and coastal Florida. The heightened military posture coincides with acute diplomatic friction and expanding U.S. sanctions targeting Havana's energy supply lines.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vlmwmdof2c",
+          "https://t.me/BellumActaNews/179296",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4srcjsska2o",
+          "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Ukraine and Russia Exchange Thousands of POWs in Belarus-Brokered Swap",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "BLR",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukraine and Russia concluded the largest prisoner-of-war exchange of the war, repatriating over 2,000 captured personnel across multiple phases conducted at the Nova Huta crossing along the Belarus border. The high-volume swaps were monitored directly by U.S. diplomatic envoys Steve Witkoff and Jared Kushner following weeks of backchannel humanitarian negotiations. Despite the logistical breakthrough, Ukrainian officials confirmed that detained Azov Regiment combatants were excluded from the arrangement, leaving over 130 critically ill personnel in Russian custody. Both sides maintained intense front-line artillery exchanges and air strikes throughout the duration of the transfer operations.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
+          "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
+          "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/militarysummary/33777"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Ukrainian Deep Strikes Interdict Russian Munitions Plants as Russian Salvos Pummel Power Grid",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian defense forces conducted deep-penetration strikes using long-range FP-5 Flamingo cruise missiles and strike drones, successfully damaging the Perm Powder Plant more than 1,600 kilometers inside Russia and targeting the Kerch Bridge structure. Russian retaliatory barrages deployed over 150 jet-powered Shahed drones and Iskander-M ballistic missiles against Ukrainian critical infrastructure, causing widespread blackouts and severely damaging transit bridges across the Dnieper River in Zaporizhzhia. Strikes also impacted rail hubs in Merefa and thermal generation plants in Kyiv and Dnipro. Russian defense authorities claimed substantial degradation of the Ukrainian electrical grid, while Ukrainian regional authorities initiated mandatory civilian evacuations along the Kakhovka Reservoir.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
+          "https://bsky.app/profile/noelreports.com/post/3n4vlkn73f22z",
+          "https://t.me/AMK_Mapping/42075",
+          "https://t.me/militarysummary/33733"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Iraqi Government Demands Dissolution of Kataib Hezbollah Brigades",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iraqi Prime Minister Ali al-Zaidi issued an executive ultimatum ordering the dissolution of three Popular Mobilization Forces brigades affiliated with Iran-aligned Kataib Hezbollah and mandating the surrender of their Jurf al-Sakhar stronghold. Iraqi security forces established concrete cordons around militia facilities after the group initially defied the directive. While dozens of fighters subsequently began vacating designated positions under mounting political pressure, Iranian Quds Force leadership prepared emergency consultations in Baghdad to manage the confrontation. The standoff marks one of the most assertive domestic attempts by the central Iraqi government to curb autonomous paramilitary power.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+          "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4rjcvjfqf2o"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "US Congress Overrides Presidential Veto to Enact Epstein Transparency Law",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The United States Congress enacted the Epstein Files Transparency Act II by executing an overwhelming bipartisan override of President Donald Trump's veto. The House of Representatives voted 415-5 and the Senate followed with a 98-1 tally to exceed the constitutionally mandated two-thirds threshold. The statute legally compels the Department of Justice to unseal and publicly release extensive investigative records regarding Jeffrey Epstein and creates judicial mechanisms enabling victims and state officials to sue for compliance. President Trump condemned the enactment as unconstitutional, setting up an imminent inter-branch legal battle over executive privilege and evidentiary disclosure.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
+          "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
+          "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "US State Department and Justice Department Suffer Major Cyber Incursions",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. State Department disconnected several core internal networks and computer systems following a confirmed security incident attributed to sophisticated intrusion activity. The outage followed a concurrent breach of Department of Justice emergency notification systems, which security analysts linked to advanced AI-enabled exploitation tools impacting dozens of federal agencies. Federal law enforcement and counterintelligence agencies mobilized rapid-response teams to contain the compromises and prevent unauthorized lateral data movement. The coordinated intrusions highlight compounding vulnerabilities across classified and administrative government networks.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4vcrwc2e22o",
+          "https://t.me/osint613/19067",
+          "https://www.cna.com.tw/news/aopl/202612170043.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "European Union and India Finalize Historic Free Trade Agreement",
+        "region": "Europe / South Asia",
+        "countries": [
+          "IND",
+          "BEL",
+          "DEU",
+          "FRA"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "The European Union and India formally signed a comprehensive free trade agreement in Brussels, creating a combined preferential trading zone encompassing two billion people. The pact eliminates or drastically reduces tariffs on over 96.6% of goods traded bilaterally, significantly opening Indian industrial and agricultural markets while securing European access to South Asian supply chains. The signing represents a major strategic diversification milestone for both Brussels and New Delhi amid intensifying global tariff shocks and transatlantic trade uncertainties. The treaty now moves forward to parliamentary ratification procedures across EU member states.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-17T14:52:18.020689+00:00",
     "top_events": [
       {
@@ -4508,169 +4684,6 @@
         "source_urls": [
           "https://www.cna.com.tw/news/aopl/202612100105.aspx",
           "https://www.aljazeera.com/video/newsfeed/2026/12/09/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-09T18:13:17.474056+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Houthi Projectile Strike on Riyadh Skyscraper Results in Casualties and Structural Damage",
-        "region": "Middle East",
-        "countries": [
-          "SAU",
-          "YEM"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Following prior evacuation warnings issued by Houthi military spokesmen, a ballistic missile and drone attack struck the landmark Kingdom Centre skyscraper in Riyadh, Saudi Arabia, injuring 13 people and causing direct upper-structure damage. Saudi air defenses intercepted several incoming assets over the capital, while coalition forces responded by striking launch platforms in Saada, Yemen. The unprecedented strike intensifies regional escalation and highlights ongoing vulnerabilities in critical Saudi infrastructure.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
-          "https://t.me/ClashReport/109434"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Far-Right AfD Candidate Ulrich Siegmund Elected Minister-President in Saxony-Anhalt",
-        "region": "Europe",
-        "countries": [
-          "DEU"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Regional lawmakers in Saxony-Anhalt elected far-right Alternative for Germany (AfD) politician Ulrich Siegmund as minister-president after he secured the necessary absolute majority following an initial ballot shortfall. This marks the first time a far-right political party has formed a state government in Germany since World War II. The historic breakthrough has triggered widespread political fallout, candlelight protests, and urgent discussions among federal parties regarding potential constitutional countermeasures.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ulrich-siegmund-afd-germany/",
-          "https://bsky.app/profile/apnews.com/post/3n45tja52h62r",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n45qyexw6h2d"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Massive Russian Combined Missile and Drone Barrage Strikes Ukrainian Energy and Transport Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Russian forces launched a massive combined strike campaign comprising approximately 90 to 129 aerial assets, including Iskander-M and S-400 ballistic missiles, cruise missiles, and jet-powered Shahed/Geran-5 drones. The attacks targeted critical energy infrastructure, industrial enterprises in Brovary and Zaporizhzhia, and transport overpasses, resulting in widespread power outages and civilian casualties. In response, Ukrainian air defenses and newly deployed AI-enabled interceptor drones successfully downed multiple incoming platforms.",
-        "source_urls": [
-          "https://t.me/militarysummary/33525",
-          "https://bsky.app/profile/noelreports.com/post/3n47qod3oyk24",
-          "https://t.me/DeepStateUA/24161"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "US Officials and Pentagon Warn of Global Troop Withdrawals and Ukraine Aid Freeze Over Budget Standoff",
-        "region": "North America / Europe",
-        "countries": [
-          "USA",
-          "UKR",
-          "DEU"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "President Donald Trump and Defense Secretary Pete Hegseth warned that if Congress fails to pass a federal spending stopgap or budget deal before the December 11 shutdown deadline, the administration will immediately freeze all foreign assistance including military aid to Ukraine. Furthermore, the standoff forces plans to withdraw U.S. troops from Europe and halt intelligence sharing and logistics support. Congressional leaders are scrambling to advance temporary spending bills to avert the shutdown.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n466fftrgs23",
-          "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/noelreports.com/post/3n443ycbeck2b"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Israeli Opposition Figure Gadi Eisenkot Forms Coalition Government to Challenge Netanyahu",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Israeli opposition leader and former IDF Chief of Staff Gadi Eisenkot announced the formation of an alternative government and secured draft coalition agreements, including arrangements with the ultra-Orthodox United Torah Judaism party. The impending Knesset vote threatens to unseat long-serving Prime Minister Benjamin Netanyahu. In response, Netanyahu and hardline ministers condemned the coalition as a 'government of disaster' and called for mass public protests.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4a2etlb2k2w",
-          "https://www.aljazeera.com/news/2026/12/9/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "US Department of Justice Indicts Executives and Disrupts Illicit Nvidia AI Chip Smuggling Network to China",
-        "region": "North America / East Asia",
-        "countries": [
-          "USA",
-          "SGP",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Department of Justice indicted multiple executives linked to cloud firm Megaspeed for orchestrating an illicit procurement scheme to smuggle billions of dollars worth of restricted Nvidia AI semiconductors to China in violation of export controls. The arrests underscore ongoing clandestine networks seeking to bypass U.S. technology bans, coinciding with increased congressional scrutiny on tech executives regarding supply chain vulnerabilities.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24",
-          "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Communal Violence and Separation Unrest Leave Over 60 Dead in Indonesian Papua",
-        "region": "Southeast Asia",
-        "countries": [
-          "IDN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Severe communal violence and separatist unrest following student protests in Wamena, Papua, resulted in at least 64 deaths and displaced more than 11,000 people, marking the region's deadliest riots in over a decade. Indonesian military and security forces initiated large-scale evacuations, moving thousands of civilians out of the riot-hit city as authorities investigate deep-seated communal and political grievances.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Cross-Border Airstrikes Erupt Between Pakistan and Afghanistan Following Reko Diq Mining Attack",
-        "region": "South Asia",
-        "countries": [
-          "PAK",
-          "AFG"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Following a lethal militant assault on the strategic Reko Diq mining project in Balochistan, Pakistani military forces conducted retaliatory airstrikes inside Afghanistan's Nimroz and Balochistan border regions, reportedly killing over 30 militants and three Afghan soldiers. In response, the Afghan Defense Ministry reported launching counter-strikes on Pakistani intelligence and military assets, causing multiple casualties and escalating regional friction.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n46z7g2jub27",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46ney7oxp2u",
-          "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Hezbollah Supporters Launch Nationwide Protests and Blockades Over State Explosives Legal Case",
-        "region": "Middle East",
-        "countries": [
-          "LBN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Hezbollah organized a general shutdown and nationwide demonstrations, with supporters blocking critical transit arteries including the Beirut airport highway and routes in the Beqaa Valley. The unrest escalated after Lebanese President Joseph Aoun signed a decree transferring an explosives smuggling and storage legal case involving the group to the Supreme Judicial Council. Clashes between protesters and security forces resulted in numerous injuries on both sides.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
-          "https://t.me/tg_geoprime/78915",
-          "https://bsky.app/profile/reuters.com/post/3n47l75eaup2m"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "US Treasury Imposes Sweeping Sanctions Under 'Operation Economic Outcast' Targeting Iran Oil Networks",
-        "region": "Middle East",
-        "countries": [
-          "USA",
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "U.S. Treasury Secretary Scott Bessent announced a major sanctions package under 'Operation Economic Outcast,' targeting Iranian shipping networks, maritime intermediaries, specific elites, and an international shadow tanker fleet facilitating Iranian oil exports. The measures coincide with severe domestic gas shortages and public shutdowns inside Iran, as Washington moves to completely neutralize Tehran's remaining oil revenues by the end of the month.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-          "https://t.me/geopolitics_prime/78893",
-          "https://t.me/osint613/18461"
         ]
       }
     ]

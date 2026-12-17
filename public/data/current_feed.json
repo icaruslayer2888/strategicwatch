@@ -1,63 +1,79 @@
 {
-  "last_updated": "2026-12-17T14:52:18.020689+00:00",
+  "last_updated": "2026-12-17T23:20:24.867185+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Iranian Forces and Regional Proxies Escalate Maritime Attacks Across Persian Gulf and Bab al-Mandeb",
+      "title": "Iran and Allied Militias Expand Maritime Attacks Across Strait of Hormuz and Gulf of Aden",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "DJI",
+        "SAU",
         "IRQ",
-        "ARE",
-        "SAU"
+        "DJI",
+        "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy and regional proxy factions initiated an aggressive maritime campaign, firing anti-ship cruise missiles, deploying naval mines, and launching drone strikes across critical regional chokepoints. A commercial tanker sank off Djibouti following projectile impacts, leaving multiple seafarers missing, while other vessels sustained damage near Basra, the Strait of Hormuz, and Fujairah. The IRGC claimed responsibility for targeting vessels allegedly operating under U.S. naval protection, warning that ships violating transit directives would face kinetic interdiction. Concurrently, Iranian air defense units intercepted a U.S. MQM-170 drone near Qeshm Island as Tehran mobilized military units to openly challenge the U.S. maritime blockade.",
+      "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) and affiliated regional forces significantly escalated strikes against commercial shipping across the Strait of Hormuz, Persian Gulf, and Gulf of Aden, utilizing anti-ship cruise missiles, loitering munitions, and naval mines. Over a 48-hour period, at least eight tankers were targeted and struck near Basra, the UAE coast, and the central Strait of Hormuz, while a commercial vessel was fatally struck and sank 33 nautical miles off Djibouti with multiple casualties. Iran's military leadership declared that armed forces have been mobilized to systematically breach and counter the U.S. naval blockade, warning that unapproved maritime traffic faces interdiction even outside the strait. In response to the intensifying transit disruption and surging war risk insurance premiums, Brent crude futures surged past $90 per barrel.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ukf6kbaa2o",
-        "https://t.me/osint613/19037"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c",
+        "https://t.me/osint613/19063",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vaku42al2e",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4smarsfad2e"
       ]
     },
     {
       "rank": 2,
-      "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte from Office",
-      "region": "Southeast Asia",
-      "countries": [
-        "PHL"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges relating to unexplained wealth. The ruling resulted in her immediate removal from executive office and imposed a permanent disqualification from holding future public office in the country. The conviction culminates months of escalating political confrontation between President Ferdinand Marcos Jr.'s administration and the Duterte political dynasty. The disqualification formally removes Duterte from the 2028 presidential race, precipitating widespread political realignments and street mobilization by rival factions across major urban centers.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4ujx7rv3l2p",
-        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612170266.aspx",
-        "https://bsky.app/profile/apnews.com/post/3n4u5hl6ibe2k"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Israeli Artillery Strike Hits UN Position in Southern Syria, Killing Peacekeepers",
+      "title": "Israeli Artillery Strike Kills UN Peacekeepers in Southern Syria",
       "region": "Middle East",
       "countries": [
         "ISR",
         "SYR",
         "NPL"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "An Israeli artillery barrage struck a United Nations Disengagement Observer Force (UNDOF) outpost near Mount Hermon in southern Syria, killing at least four Nepalese peacekeepers and wounding up to fifteen others. The Israel Defense Forces stated the strike was accidental, attributing the impact to a battery shell that veered over a kilometer off target, and established an expert inquiry led by Central Command. Wounded personnel were evacuated to Israeli medical facilities while Syria, Nepal, and Arab regional governments issued severe diplomatic condemnations. The strike sharply escalates friction surrounding Israel's forward posture and incursions within the Syrian buffer zone following the collapse of the Assad government.",
+      "threat_level": "CRITICAL",
+      "synthesis": "An Israeli artillery barrage struck a United Nations Disengagement Observer Force (UNDOF) position near Mount Hermon in southern Syria, killing up to four Nepalese peacekeepers and wounding several others. The Israel Defense Forces characterized the incident as an accidental errant strike that deviated roughly 1.3 kilometers off target and announced an internal senior command inquiry. The strike triggered sharp international condemnation from the United Nations, Nepal, Syria, and regional Arab governments, intensifying scrutiny over Israeli military deployments beyond the Golan Heights buffer zone. The incident comes as the UN Security Council prepares to review and renew the expiring UNDOF peacekeeping mandate.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612170024.aspx",
-        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
         "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
-        "https://bsky.app/profile/apnews.com/post/3n4sfomvae42j"
+        "https://www.cna.com.tw/news/aopl/202612170024.aspx",
+        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
+      "region": "Southeast Asia",
+      "countries": [
+        "PHL"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges stemming from unexplained wealth and fiscal misconduct. The verdict permanently removes Duterte from executive office and disqualifies her from holding future public office, preventing a planned run in the 2028 presidential election. The conviction marks the formal collapse of the ruling political alliance between the Marcos and Duterte dynasties and catalyzed rival political mobilizations in Manila. Security agencies deployed enhanced force postures nationwide to mitigate the threat of civil unrest and political violence.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n4ujx7rv3l2p",
+        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612170266.aspx"
       ]
     },
     {
       "rank": 4,
-      "title": "Russia and Ukraine Complete Historic Multi-Thousand Prisoner Exchange in Belarus",
+      "title": "US Defense Leadership Evaluates Contingency Planning Against Cuba",
+      "region": "Americas / Caribbean",
+      "countries": [
+        "USA",
+        "CUB"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. defense leadership convened high-level operational planning sessions targeting Cuba, involving the Secretary of Defense alongside commanders from U.S. Southern Command (SOUTHCOM) and the Joint Special Operations Command (JSOC). Concurrently, the Pentagon initiated troop and rotary-wing deployments to regional staging installations, including Naval Station Guantanamo Bay and bases in Puerto Rico, ostensibly under the aegis of readiness exercises. U.S. Air Force B-52 strategic bombers also conducted high-profile operational flights across the Gulf of Mexico and coastal Florida. The heightened military posture coincides with acute diplomatic friction and expanding U.S. sanctions targeting Havana's energy supply lines.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vlmwmdof2c",
+        "https://t.me/BellumActaNews/179296",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4srcjsska2o",
+        "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Ukraine and Russia Exchange Thousands of POWs in Belarus-Brokered Swap",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
@@ -65,116 +81,95 @@
         "BLR",
         "USA"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Russia and Ukraine executed their largest combined prisoner-of-war exchange since the beginning of the full-scale conflict, releasing over 1,000 service members on each side at the Nova Huta border crossing in Belarus. Mediated by the United States and the United Arab Emirates, the multi-day operation saw direct oversight from senior U.S. envoys Steve Witkoff and Jared Kushner alongside Ukrainian and Russian delegations. The swap returned hundreds of frontline Ukrainian soldiers across branches, though Azov Brigade personnel were notably excluded from the transfers. Despite the rare humanitarian and diplomatic breakthrough, heavy combat and infrastructure strikes continued unabated along active frontlines.",
+      "threat_level": "HIGH",
+      "synthesis": "Ukraine and Russia concluded the largest prisoner-of-war exchange of the war, repatriating over 2,000 captured personnel across multiple phases conducted at the Nova Huta crossing along the Belarus border. The high-volume swaps were monitored directly by U.S. diplomatic envoys Steve Witkoff and Jared Kushner following weeks of backchannel humanitarian negotiations. Despite the logistical breakthrough, Ukrainian officials confirmed that detained Azov Regiment combatants were excluded from the arrangement, leaving over 130 critically ill personnel in Russian custody. Both sides maintained intense front-line artillery exchanges and air strikes throughout the duration of the transfer operations.",
       "source_urls": [
         "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
         "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
         "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/AMK_Mapping/42056"
+        "https://t.me/militarysummary/33777"
       ]
     },
     {
-      "rank": 5,
-      "title": "Ukraine Conducts Deep-Rear Missile Strikes on Strategic Russian Industrial Facilities",
+      "rank": 6,
+      "title": "Ukrainian Deep Strikes Interdict Russian Munitions Plants as Russian Salvos Pummel Power Grid",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian defense forces executed a series of deep-rear strikes against vital Russian defense-industrial installations, deploying indigenously produced FP-5 Flamingo cruise missiles and long-range one-way attack drones. A primary strike targeted the Perm Powder Plant, situated roughly 1,600 to 2,100 kilometers from Ukrainian positions, causing major fires and damage to rocket propellant production infrastructure. Secondary attacks struck the Ryazan oil refinery, setting primary crude processing units ablaze, as well as the OKB-Planeta facility in Veliky Novgorod, which produces critical electronics for Iskander and Kinzhal missiles. The long-range campaign highlights Ukraine's expanding autonomous strike capabilities capable of interdicting critical military manufacturing deep within Russian territory.",
+      "synthesis": "Ukrainian defense forces conducted deep-penetration strikes using long-range FP-5 Flamingo cruise missiles and strike drones, successfully damaging the Perm Powder Plant more than 1,600 kilometers inside Russia and targeting the Kerch Bridge structure. Russian retaliatory barrages deployed over 150 jet-powered Shahed drones and Iskander-M ballistic missiles against Ukrainian critical infrastructure, causing widespread blackouts and severely damaging transit bridges across the Dnieper River in Zaporizhzhia. Strikes also impacted rail hubs in Merefa and thermal generation plants in Kyiv and Dnipro. Russian defense authorities claimed substantial degradation of the Ukrainian electrical grid, while Ukrainian regional authorities initiated mandatory civilian evacuations along the Kakhovka Reservoir.",
       "source_urls": [
         "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
-        "https://bsky.app/profile/noelreports.com/post/3n4rk5z5rfc2x",
-        "https://bsky.app/profile/noelreports.com/post/3n4ucqpnwz22z",
-        "https://bsky.app/profile/noelreports.com/post/3n4upe3nhes2z"
+        "https://bsky.app/profile/noelreports.com/post/3n4vlkn73f22z",
+        "https://t.me/AMK_Mapping/42075",
+        "https://t.me/militarysummary/33733"
       ]
     },
     {
-      "rank": 6,
-      "title": "Iraqi Government Cracks Down on Kataib Hezbollah Following Jurf al-Sakhar Ultimatum",
+      "rank": 7,
+      "title": "Iraqi Government Demands Dissolution of Kataib Hezbollah Brigades",
       "region": "Middle East",
       "countries": [
         "IRQ",
         "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Iraqi Prime Minister Ali al-Zaidi ordered the formal dissolution and weapons surrender of three Popular Mobilization Forces brigades (Brigades 45, 46, and 47) tied directly to the Iran-backed Kataib Hezbollah militia. Federal security forces blockaded the entrances to Kataib Hezbollah's long-held stronghold in Jurf al-Sakhar with concrete blast barriers after the militia rejected a 72-hour vacating ultimatum. Following elevated tensions and backchannel interventions involving IRGC Quds Force leadership, Kataib Hezbollah elements vacated key positions across central Iraq under direct command orders. The operational confrontation reflects Baghdad's intensified efforts to assert sovereignty over Iranian-aligned armed factions and contain domestic paramilitary autonomy.",
+      "synthesis": "Iraqi Prime Minister Ali al-Zaidi issued an executive ultimatum ordering the dissolution of three Popular Mobilization Forces brigades affiliated with Iran-aligned Kataib Hezbollah and mandating the surrender of their Jurf al-Sakhar stronghold. Iraqi security forces established concrete cordons around militia facilities after the group initially defied the directive. While dozens of fighters subsequently began vacating designated positions under mounting political pressure, Iranian Quds Force leadership prepared emergency consultations in Baghdad to manage the confrontation. The standoff marks one of the most assertive domestic attempts by the central Iraqi government to curb autonomous paramilitary power.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
         "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
-        "https://t.me/AMK_Mapping/42050",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4rjcvjfqf2o"
       ]
     },
     {
-      "rank": 7,
-      "title": "European Union and India Sign Historic Comprehensive Free Trade Agreement",
-      "region": "Europe / South Asia",
-      "countries": [
-        "IND",
-        "BEL"
-      ],
-      "threat_level": "LOW",
-      "synthesis": "The European Union and India formally signed a landmark comprehensive Free Trade Agreement in Brussels, creating a combined free trade framework spanning roughly two billion people. The pact eliminates or significantly slashes tariffs across 96.6% of European export goods entering the Indian market while establishing enhanced supply chain and investment protections. The signing concludes protracted bilateral negotiations and serves as a strategic countermeasure to emerging transatlantic trade friction and global tariff realignments. Both parties highlighted the agreement as essential for reinforcing diversified commerce, critical mineral flows, and clean-technology integration.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612170016.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "European Regulators Fine TikTok €1.9B and Advance Strategic Sanctions and Accession Tracks",
-      "region": "Europe",
-      "countries": [
-        "BEL",
-        "RUS",
-        "UKR",
-        "MDA"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "The European Commission levied a record €1.91 billion fine against TikTok under the Digital Services Act, mandating the suspension of features determined to be addictive and detrimental to minors' mental health. Concurrently, EU member states unanimously adopted a 22nd sanctions package targeting Russia, freezing assets of additional financial institutions, sanctioning 74 shadow fleet oil tankers, and targeting Russian space-based communications developers. Additionally, all 27 EU ambassadors approved opening final negotiation clusters 4 and 5 for the accession of Ukraine and Moldova ahead of a formal intergovernmental conference. The synchronized actions demonstrate Brussels' aggressive deployment of regulatory power and multilateral economic statecraft.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612170347.aspx",
-        "https://bsky.app/profile/noelreports.com/post/3n4udsopesc2z",
-        "https://bsky.app/profile/noelreports.com/post/3n4u7oyjhm22z"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "US President Trump Vetoes Congressional Epstein Records Transparency Legislation",
+      "title": "US Congress Overrides Presidential Veto to Enact Epstein Transparency Law",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "President Donald Trump issued an eleventh-hour veto against the bipartisan Epstein Files Transparency Act II shortly before a statutory deadline would have allowed it to become law without his signature. Trump condemned the bill as unconstitutional executive encroachment, declaring he would repeatedly veto identical legislative submissions. The veto prevents the immediate mandatory declassification and release of approximately 2.5 million pages of investigative records held by the Department of Justice and FBI. The decision has provoked severe bipartisan friction on Capitol Hill, with congressional leadership considering veto-override proceedings and alternative investigative pathways.",
+      "synthesis": "The United States Congress enacted the Epstein Files Transparency Act II by executing an overwhelming bipartisan override of President Donald Trump's veto. The House of Representatives voted 415-5 and the Senate followed with a 98-1 tally to exceed the constitutionally mandated two-thirds threshold. The statute legally compels the Department of Justice to unseal and publicly release extensive investigative records regarding Jeffrey Epstein and creates judicial mechanisms enabling victims and state officials to sue for compliance. President Trump condemned the enactment as unconstitutional, setting up an imminent inter-branch legal battle over executive privilege and evidentiary disclosure.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n4tpluei7k2r",
-        "https://bsky.app/profile/apnews.com/post/3n4towivuw32x",
-        "https://t.me/osint613/19039"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
+        "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
+        "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "US State Department and Justice Department Suffer Major Cyber Incursions",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. State Department disconnected several core internal networks and computer systems following a confirmed security incident attributed to sophisticated intrusion activity. The outage followed a concurrent breach of Department of Justice emergency notification systems, which security analysts linked to advanced AI-enabled exploitation tools impacting dozens of federal agencies. Federal law enforcement and counterintelligence agencies mobilized rapid-response teams to contain the compromises and prevent unauthorized lateral data movement. The coordinated intrusions highlight compounding vulnerabilities across classified and administrative government networks.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n4vcrwc2e22o",
+        "https://t.me/osint613/19067",
+        "https://www.cna.com.tw/news/aopl/202612170043.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f"
       ]
     },
     {
       "rank": 10,
-      "title": "Severe AI-Powered Cyberattacks Breach US Justice Department and Cripple Critical Retail Networks",
-      "region": "North America / Oceania / Europe",
+      "title": "European Union and India Finalize Historic Free Trade Agreement",
+      "region": "Europe / South Asia",
       "countries": [
-        "USA",
-        "AUS",
-        "NLD"
+        "IND",
+        "BEL",
+        "DEU",
+        "FRA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "A coordinated wave of advanced AI-driven cyber intrusions breached the U.S. Department of Justice emergency notification network by exploiting Microsoft platform vulnerabilities, compromising systems across approximately 80 government entities. Concurrently, Australian retail conglomerate Woolworths announced that its nationwide e-commerce and delivery operations will remain offline until 2027 following a catastrophic cyberattack that exposed customer personal data. European cybersecurity watchdogs in the Netherlands, Switzerland, and the United Kingdom reported record surges in automated AI attack vectors targeting critical financial and utility networks. The widespread intrusions have accelerated emergency government reviews into critical infrastructure reliance on contractor-managed networks.",
+      "threat_level": "LOW",
+      "synthesis": "The European Union and India formally signed a comprehensive free trade agreement in Brussels, creating a combined preferential trading zone encompassing two billion people. The pact eliminates or drastically reduces tariffs on over 96.6% of goods traded bilaterally, significantly opening Indian industrial and agricultural markets while securing European access to South Asian supply chains. The signing represents a major strategic diversification milestone for both Brussels and New Delhi amid intensifying global tariff shocks and transatlantic trade uncertainties. The treaty now moves forward to parliamentary ratification procedures across EU member states.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612170043.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f",
-        "https://bsky.app/profile/apnews.com/post/3n4u73c5hs22k",
-        "https://bsky.app/profile/reuters.com/post/3n4uq2yqgkk24"
+        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
       ]
     }
   ],
