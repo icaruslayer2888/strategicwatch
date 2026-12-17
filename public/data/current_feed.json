@@ -1,27 +1,42 @@
 {
-  "last_updated": "2026-12-16T22:26:14.469455+00:00",
+  "last_updated": "2026-12-17T04:36:32.066992+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russia and Ukraine Execute Massive 3,404-Prisoner Exchange in Belarus",
+      "title": "Russia and Ukraine Execute Massive Multi-Day Prisoner Swap",
       "region": "Eastern Europe",
       "countries": [
-        "UKR",
         "RUS",
+        "UKR",
         "BLR"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Ukraine and Russia completed a historic multi-stage prisoner-of-war exchange at the Nova Huta border crossing in Belarus, mediated by U.S. envoys Steve Witkoff and Jared Kushner alongside UAE diplomatic support. Over two days, more than 3,400 military personnel were successfully repatriated in the largest swap of the conflict to date. The humanitarian milestone occurred amidst ongoing hostilities and separate diplomatic debates over regional ceasefire frameworks.",
+      "threat_level": "HIGH",
+      "synthesis": "Russia and Ukraine completed a massive, multi-day prisoner exchange at the Belarusian border involving over 3,400 military personnel in total. The unprecedented transfer was facilitated by U.S. diplomatic mediation, with senior American envoys observing the proceedings. The humanitarian breakthrough unfolded amidst ongoing heavy front-line combat and strategic air strikes.",
       "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
         "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
-        "https://t.me/osint613/18987",
-        "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/noelreports.com/post/3n4rn7uhfk22x"
+        "https://www.cna.com.tw/news/aopl/202612160327.aspx"
       ]
     },
     {
       "rank": 2,
-      "title": "Israeli Errant Artillery Strike Kills UN Peacekeepers in Southern Syria",
+      "title": "US and India Sign Landmark $500 Billion Interim Trade Agreement",
+      "region": "South Asia / North America",
+      "countries": [
+        "USA",
+        "IND"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "On the sidelines of the G20 summit in Florida, the United States and India finalized a major interim bilateral trade agreement valued at over $500 billion. Under the pact, India committed to eliminating tariffs on American industrial goods and purchasing extensive U.S. energy and technology products.",
+      "source_urls": [
+        "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/",
+        "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Israeli Artillery Strike Accidentally Hits UN Facility in Southern Syria",
       "region": "Middle East",
       "countries": [
         "ISR",
@@ -29,148 +44,123 @@
         "NPL"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "An IDF artillery battery training or firing near Mount Hermon miscalculated its targeting parameters, sending an errant shell 1.3 kilometers off target into a United Nations outpost. The strike killed three Nepalese UNDOF peacekeepers and wounded up to 15 others. The Israeli military expressed immediate regret, offering medical evacuation assistance and launching a formal Northern Command investigation into the fatal incident.",
+      "synthesis": "An errant Israeli artillery shell struck a United Nations outpost near Mount Hermon in southern Syria, resulting in the deaths of multiple Nepalese peacekeepers and numerous injuries. The Israeli military expressed regret, confirmed the strike was unintentional, and launched an immediate probe.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n4sfomvae42j",
-        "https://t.me/ClashReport/110764",
-        "https://t.me/geopolitics_prime/79264"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Iran Claims Blockade Breaking Operations and Tanker Explosions in Strait of Hormuz",
-      "region": "Middle East / Persian Gulf",
-      "countries": [
-        "IRN",
-        "SAU",
-        "USA"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Iranian Supreme National Security Council Secretary Mohsen Rezaei and the IRGC Navy announced that operational steps have been initiated to break the U.S. naval blockade. Concurrently, reports and IRGC claims indicated that multiple commercial tankers suffered explosions and fires in the Strait of Hormuz due to naval mine detonations and ship-to-ship incidents. The escalations prompted fresh U.S. State Department security advisories across Gulf states and reciprocal threats of force.",
-      "source_urls": [
-        "https://t.me/osint613/19004",
-        "https://t.me/geopolitics_prime/79268",
-        "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-        "https://t.me/AMK_Mapping/42061"
+        "https://www.cna.com.tw/news/aopl/202612170024.aspx",
+        "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "G20 Summit Concludes in Miami Amid Transatlantic Fractures and Omission of Ukraine",
-      "region": "Global / North America",
+      "title": "US Department of Justice Emergency System Breached in AI Hacking Campaign",
+      "region": "North America",
       "countries": [
-        "USA",
-        "RUS",
-        "UKR",
-        "FRA"
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The G20 summit hosted by President Trump in Florida concluded with sharp divisions over artificial intelligence governance, trade protectionism, and the war in Ukraine. The official G20 Leaders' Declaration notably omitted mentions of Russia's invasion, drawing sharp rebukes from European leaders like French President Emmanuel Macron and German Chancellor Friedrich Merz over Washington's warming diplomatic engagement with Moscow.",
+      "threat_level": "CRITICAL",
+      "synthesis": "AI-driven hackers exploited Microsoft system vulnerabilities to breach the U.S. Department of Justice emergency notification system and approximately 80 other federal, state, and local government agencies. The widespread cyber campaign triggered emergency investigations and temporary system shutdowns across multiple departments.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4s2jh2fdp2a",
-        "https://www.cna.com.tw/news/aopl/202612160160.aspx",
-        "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss"
+        "https://www.cna.com.tw/news/aopl/202612170043.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f",
+        "https://www.cna.com.tw/news/aopl/202612150158.aspx"
       ]
     },
     {
       "rank": 5,
-      "title": "Iraqi Prime Minister Issues Ultimatum and Orders Dissolution of Kataib Hezbollah Brigades",
+      "title": "Iranian Maritime Threats Escalate With Oil Tanker Attacks and Blockade Rhetoric",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "IRQ",
+        "SAU"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Tensions in the Persian Gulf and Strait of Hormuz intensified as Iranian forces and proxies targeted multiple commercial oil tankers in Iraqi and Saudi waters with missile and mine strikes. Meanwhile, Iranian leadership announced active operational measures to break the U.S. naval blockade.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n4syzmqrqz2q",
+        "https://t.me/AMK_Mapping/42061",
+        "https://t.me/geopolitics_prime/79209"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "EU and India Formally Sign Landmark Free Trade Agreement",
+      "region": "Europe / South Asia",
+      "countries": [
+        "BEL",
+        "IND",
+        "FRA"
+      ],
+      "threat_level": "LOW",
+      "synthesis": "The European Union and India formally signed a comprehensive free trade agreement in Brussels covering a combined market of two billion people. The pact eliminates or significantly reduces tariffs on 96.6% of EU goods exported to India.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Iraqi Prime Minister Cracks Down on Iran-Backed Kataib Hezbollah Militias",
       "region": "Middle East",
       "countries": [
         "IRQ",
         "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Iraqi Prime Minister Ali al-Zaidi escalated federal security assertions by ordering three Popular Mobilization Forces brigades linked to Kataib Hezbollah to disband within 72 hours and surrender their armaments. Iraqi security forces subsequently deployed concrete blockades around the militia's Jurf al-Sakhar stronghold, prompting high-stakes standoffs and expected emergency mediation visits by Iranian Quds Force commander Ismail Qaani.",
+      "synthesis": "Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of three Popular Mobilization Forces brigades linked to Kataib Hezbollah following a standoff over the strategic Jurf al-Sakhar stronghold. Iraqi security forces subsequently sealed entrances to the base with concrete barriers.",
       "source_urls": [
         "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
-        "https://t.me/osint613/18983",
         "https://t.me/AMK_Mapping/42050",
-        "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "U.S. and India Finalize Landmark $500 Billion Bilateral Trade Pact",
-      "region": "South Asia / North America",
-      "countries": [
-        "IND",
-        "USA"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "On the sidelines of the G20 summit in Florida, the United States and India formally signed an interim bilateral trade agreement valued at over $500 billion. The pact resolves months of tariff disputes by committing New Delhi to eliminate tariffs on American industrial goods and dramatically expand purchasing across energy, aircraft, and advanced technology sectors.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-        "https://t.me/DeepStateUA/24225",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal",
-        "https://bsky.app/profile/reuters.com/post/3n4omuuwg3g2p"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Ukrainian Long-Range Strike Destroys Russian Perm Powder and Rocket Fuel Plant",
-      "region": "Eastern Europe / Russia",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces executed a record long-range cruise missile strike using FP-5 Flamingo missiles, hitting the Perm Powder Plant located over 1,500 to 2,100 kilometers inside Russian territory. The precision strike caused severe structural damage to boiler facilities, killed at least one worker, and disrupted critical gunpowder and solid rocket fuel manufacturing capabilities amid sub-zero winter weather.",
-      "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
-        "https://bsky.app/profile/noelreports.com/post/3n4rk5z5rfc2x",
-        "https://t.me/AMK_Mapping/42040"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4rjcvjfqf2o"
       ]
     },
     {
       "rank": 8,
-      "title": "Deadly Russian Ballistic Missile Barrages Strike Kyiv and Ukrainian Infrastructure",
+      "title": "US Congress Passes 'Porcupine Act' to Streamline Taiwan Arms Sales",
+      "region": "East Asia",
+      "countries": [
+        "USA",
+        "TWN"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "The U.S. House of Representatives passed the 'Porcupine Act' to significantly strengthen Taiwan's defense capabilities by accelerating and streamlining arms sales processes. The legislation has been sent to President Trump for final signature.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aipl/202612170029.aspx"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "G20 Summit Closes in Miami Amid Deep Transatlantic Divides Over Ukraine",
+      "region": "Global",
+      "countries": [
+        "USA",
+        "RUS",
+        "UKR",
+        "DEU"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "The G20 summit concluded in Florida with sharp divisions between the U.S. administration and European leaders over Russia policy and peace negotiations. President Trump criticized Ukrainian leadership and defended direct diplomatic engagement with Moscow, drawing pushback from European counterparts.",
+      "source_urls": [
+        "https://bsky.app/profile/apnews.com/post/3n4s2jh2fdp2a",
+        "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+        "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Ukrainian Long-Range Strikes Hit Perm Powder Plant Deep Inside Russia",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces unleashed heavy coordinated salvoes comprising over 140 missiles and loitering munitions targeting critical infrastructure and civilian areas across multiple Ukrainian regions, including Kyiv, Kharkiv, and Dnipro. Ballistic impacts in Kyiv resulted in at least seven civilian fatalities and widespread structural damage to power and transit facilities, matching intensive counter-air engagements by Ukrainian air defenses.",
-      "source_urls": [
-        "https://t.me/militarysummary/33756",
-        "https://t.me/war_monitor/48352",
-        "https://t.me/militarysummary/33733",
-        "https://www.cna.com.tw/news/aopl/202612160176.aspx"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Colombia Severely Breaks Diplomatic Relations with Cuba and Nicaragua",
-      "region": "Latin America",
-      "countries": [
-        "COL",
-        "CUB",
-        "NIC"
-      ],
       "threat_level": "HIGH",
-      "synthesis": "Fulfilling hardline campaign commitments, Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as authoritarian communist regimes. All diplomatic staff and embassy personnel were ordered to leave the country under compressed 24-hour departure deadlines, causing a major regional diplomatic rupture.",
+      "synthesis": "Ukrainian forces successfully launched FP-5 Flamingo cruise missiles over 1,600 kilometers into Russian territory, striking the Perm Powder Plant in a deep rear attack. The strikes damaged a boiler house and disrupted critical propellant and gunpowder manufacturing amidst severe winter conditions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4odxis6a52d",
-        "https://t.me/osint613/18890"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Venezuelan Interim Government Executes Mass Pardons Releasing Over 1,000 Detainees",
-      "region": "Latin America",
-      "countries": [
-        "VEN"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "Venezuelan authorities under Interim President Delcy Rodríguez signed a sweeping presidential amnesty decree authorizing the release of more than 1,000 political prisoners and individuals detained during prior civil unrest. Human rights groups confirmed the initial liberation of over 140 political detainees, a move welcomed by international observers amidst ongoing economic and diplomatic pressures.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/reuters.com/post/3n4pocffonc2f",
-        "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon"
+        "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
+        "https://bsky.app/profile/noelreports.com/post/3n4rk5z5rfc2x",
+        "https://t.me/AMK_Mapping/42040"
       ]
     }
   ],
@@ -277,55 +267,56 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261216-109",
-      "created_at": "2026-12-16T04:37:33.014371+00:00",
+      "forecast_id": "FC-20261217-112",
+      "created_at": "2026-12-17T04:36:32.066992+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-17",
+      "evaluation_date": "2026-12-18",
+      "target_region": "East Asia",
+      "target_countries": [
+        "USA",
+        "KOR"
+      ],
+      "prediction": "South Korean President Lee Jae-myung will sign a joint defense and alliance modernization memorandum during his bilateral summit with U.S. President Donald Trump at Mar-a-Lago.",
+      "rationale": "Given the officially scheduled December 18 bilateral summit in Florida following the G20, an updated defense cooperation framework is expected because both nations are actively aligning extended deterrence strategies under the Nuclear Consultative Group.",
+      "metric": "Reuters or AP will confirm the signing of a bilateral defense or alliance agreement by 2026-12-18.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261217-113",
+      "created_at": "2026-12-17T04:36:32.066992+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-18",
       "target_region": "Southeast Asia",
       "target_countries": [
         "PHL"
       ],
-      "prediction": "The Senate of the Philippines will convene a formal legislative floor session to initiate proceedings and conduct procedural actions regarding the impeachment articles against Vice President Sara Duterte.",
-      "rationale": "Given that the Philippine Senate has scheduled the official impeachment vote on Sara Duterte for December 17, and national police units were formally placed on full nationwide alert on December 15 to secure the capitol area, the legislative docket will advance directly to scheduled floor action. Calibrating for procedural delay and political brinkmanship (R-003, R-010), legislative bodies routinely commence the formal calendar reading and preliminary floor roll calls on the designated docket date.",
-      "metric": "The Philippine Senate Secretariat or major news agencies (such as Reuters, AP, or Focus Taiwan) will confirm that the Philippine Senate opened formal legislative floor proceedings on the impeachment of Vice President Sara Duterte on December 17, 2026.",
-      "confidence_score": 0.76,
+      "prediction": "The Philippine Senate will complete its scheduled vote on the impeachment of Vice President Sara Duterte.",
+      "rationale": "Given that the Philippine Senate has formally docketed the high-stakes impeachment vote for December 17 amid full national police alert levels, institutional momentum ensures the proceeding will reach a floor decision.",
+      "metric": "Reuters, BBC, or CNA will report the formal Senate vote outcome on the impeachment of Sara Duterte by 2026-12-18.",
+      "confidence_score": 0.78,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261216-110",
-      "created_at": "2026-12-16T04:37:33.014371+00:00",
+      "forecast_id": "FC-20261217-114",
+      "created_at": "2026-12-17T04:36:32.066992+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-17",
-      "target_region": "Eastern Europe",
+      "evaluation_date": "2026-12-18",
+      "target_region": "Middle East",
       "target_countries": [
-        "UKR",
-        "RUS"
+        "LBN",
+        "FRA"
       ],
-      "prediction": "Active military engagements will persist along the eastern front lines, with Russian artillery and tactical strike drone attacks striking contested positions across the Pokrovsk and Kupiansk sectors.",
-      "rationale": "Given that tactical combat operations and drone strikes routinely continue across active contact lines regardless of broader political or diplomatic pause signaling (R-019), neither the POW swap nor unilateral holiday ceasefire messaging will halt routine tactical pressure. Ground forces along the Pokrovsk and Borova axes maintain tactical momentum that will produce ongoing front-line engagements and ordnance delivery within the next 24 hours.",
-      "metric": "The Ukrainian General Staff operational updates or independent mapping feeds (such as DeepStateUA or War Monitor) will document artillery shelling and drone combat clashes in the Pokrovsk or Kupiansk/Borova directions during the 24-hour cycle ending December 17, 2026.",
-      "confidence_score": 0.81,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261216-111",
-      "created_at": "2026-12-16T04:37:33.014371+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-17",
-      "target_region": "Caribbean",
-      "target_countries": [
-        "CUB"
-      ],
-      "prediction": "Cuban penal authorities will begin the administrative release of the first cohorts of prisoners from state detention centers pursuant to the announced Christmas holiday pardon decree.",
-      "rationale": "Given that the Cuban government formally decreed Christmas holiday pardons for 709 inmates and officially notified the Holy See, established bureaucratic mechanisms for presidential releases initiate within 24 to 48 hours of decree publication (R-020). Similar mass releases across Latin America consistently show immediate physical processing of low-level and conditional detainees following official executive publication.",
-      "metric": "Major international media wires (such as AP News, Reuters, or Granma official state media) will report that Cuban correctional authorities commenced the initial discharge and physical release of pardoned prisoners by December 17, 2026.",
-      "confidence_score": 0.74,
+      "prediction": "The United Nations Security Council will adopt the French-sponsored resolution extending the UNIFIL peacekeeping mandate in Lebanon.",
+      "rationale": "Given that France placed the revised draft resolution under a final silence procedure on Wednesday with a pass/fail deadline expiring Thursday, formal adoption is expected because no member state has registered an official objection.",
+      "metric": "UN official press releases or Reuters will confirm the adoption of the UNIFIL mandate extension resolution by 2026-12-18.",
+      "confidence_score": 0.8,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -333,15 +324,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 43.1,
-    "mean_brier_score": 0.2983,
-    "total_evaluated": 102,
+    "rolling_accuracy_pct": 42.9,
+    "mean_brier_score": 0.3021,
+    "total_evaluated": 105,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 80,
-        "accuracy_pct": 45.0,
-        "mean_brier": 0.3005
+        "evaluated": 83,
+        "accuracy_pct": 44.6,
+        "mean_brier": 0.3053
       },
       "1-week": {
         "evaluated": 20,

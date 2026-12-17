@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T22:26:14.469455+00:00",
-  "rolling_brier_score": 0.2983,
-  "accuracy_percentage": 43.1,
-  "total_evaluated": 102,
+  "last_updated": "2026-12-17T04:36:32.066992+00:00",
+  "rolling_brier_score": 0.3021,
+  "accuracy_percentage": 42.9,
+  "total_evaluated": 105,
   "rules": [
     {
       "rule_id": "R-001",
@@ -141,7 +141,7 @@
       "rule_id": "R-020",
       "category": "Executive Decree Execution vs. Institutional Implementation Speed",
       "rule": "When executive authorities issue broad structural decrees (such as sweeping presidential pardons or emergency declarations), anticipate that initial implementation phases—such as physical releases or localized administrative compliance—will initiate rapidly within 24-48 hours and can be forecasted with high confidence when backed by active bureaucratic directives.",
-      "learned_from": "FC-20261215-106 and FC-20261215-108.",
+      "learned_from": "FC-20261215-106, FC-20261215-108, and FC-20261216-111.",
       "active": true
     },
     {
@@ -150,13 +150,27 @@
       "rule": "Do not assume that broad sideline discussions at multilateral summits (like the G20) will result in specific bilateral trade or tariff accords with every participating state; multilateral side meetings frequently produce generalized frameworks or bilateral focus shifts rather than narrow, country-specific commercial agreements.",
       "learned_from": "FC-20261215-107.",
       "active": true
+    },
+    {
+      "rule_id": "R-022",
+      "category": "Scheduled Parliamentary Proceedings vs. Actual Convening Verification",
+      "rule": "The formal scheduling or docketing of a high-stakes legislative proceeding (such as an impeachment vote or leadership challenge) is insufficient to guarantee execution on the target date; parliamentary procedural delays, sudden adjournments, or last-minute quorum drops frequently stall actions, requiring caution even with official calendar items.",
+      "learned_from": "FC-20261216-109.",
+      "active": true
+    },
+    {
+      "rule_id": "R-023",
+      "category": "Theater-Wide vs. Sector-Specific Combat Reporting Granularity",
+      "rule": "Broad theater activity or widespread front-line engagement does not reliably predict active kinetic clashes within specific sub-sectors or micro-locales; restrict high-confidence tactical predictions to sectors with continuous, corroborating OSINT monitoring or active reporting.",
+      "learned_from": "FC-20261216-110.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 80,
-      "accuracy_pct": 45.0,
-      "mean_brier": 0.3005
+      "evaluated": 83,
+      "accuracy_pct": 44.6,
+      "mean_brier": 0.3053
     },
     "1-week": {
       "evaluated": 20,

@@ -1692,10 +1692,10 @@
     "rationale": "Given that the Philippine Senate has scheduled the official impeachment vote on Sara Duterte for December 17, and national police units were formally placed on full nationwide alert on December 15 to secure the capitol area, the legislative docket will advance directly to scheduled floor action. Calibrating for procedural delay and political brinkmanship (R-003, R-010), legislative bodies routinely commence the formal calendar reading and preliminary floor roll calls on the designated docket date.",
     "metric": "The Philippine Senate Secretariat or major news agencies (such as Reuters, AP, or Focus Taiwan) will confirm that the Philippine Senate opened formal legislative floor proceedings on the impeachment of Vice President Sara Duterte on December 17, 2026.",
     "confidence_score": 0.76,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5776,
+    "post_mortem": "While reporting from Focus Taiwan and the BBC noted that the Philippine Senate had scheduled an impeachment vote on Vice President Sara Duterte for December 17, no intelligence items in the monitoring window confirmed that formal floor proceedings were convened or initiated on that date. Without explicit verification of formal floor action taking place on December 17, the forecast metric was not met."
   },
   {
     "forecast_id": "FC-20261216-110",
@@ -1711,10 +1711,10 @@
     "rationale": "Given that tactical combat operations and drone strikes routinely continue across active contact lines regardless of broader political or diplomatic pause signaling (R-019), neither the POW swap nor unilateral holiday ceasefire messaging will halt routine tactical pressure. Ground forces along the Pokrovsk and Borova axes maintain tactical momentum that will produce ongoing front-line engagements and ordnance delivery within the next 24 hours.",
     "metric": "The Ukrainian General Staff operational updates or independent mapping feeds (such as DeepStateUA or War Monitor) will document artillery shelling and drone combat clashes in the Pokrovsk or Kupiansk/Borova directions during the 24-hour cycle ending December 17, 2026.",
     "confidence_score": 0.81,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6561,
+    "post_mortem": "Although intelligence feeds documented ongoing airstrikes, infrastructure attacks, and tactical ground clashes elsewhere along the front (such as the Dobropillya flank and Kharkiv border areas), no operational updates documented combat clashes or artillery strikes specifically in the Pokrovsk or Kupiansk/Borova sectors. Because the designated sector-specific reporting was not corroborated in the intelligence records, the condition was unfulfilled."
   },
   {
     "forecast_id": "FC-20261216-111",
@@ -1729,6 +1729,62 @@
     "rationale": "Given that the Cuban government formally decreed Christmas holiday pardons for 709 inmates and officially notified the Holy See, established bureaucratic mechanisms for presidential releases initiate within 24 to 48 hours of decree publication (R-020). Similar mass releases across Latin America consistently show immediate physical processing of low-level and conditional detainees following official executive publication.",
     "metric": "Major international media wires (such as AP News, Reuters, or Granma official state media) will report that Cuban correctional authorities commenced the initial discharge and physical release of pardoned prisoners by December 17, 2026.",
     "confidence_score": 0.74,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0676,
+    "post_mortem": "On December 16, 2026, BBC World reported on Cuba's announced Christmas release of over 700 prisoners and confirmed that physical releases had begun, noting that an initial small cohort including political prisoners had already been verified as released. This directly satisfies the metric requiring international media confirmation of initial discharges by December 17, 2026."
+  },
+  {
+    "forecast_id": "FC-20261217-112",
+    "created_at": "2026-12-17T04:36:32.066992+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-18",
+    "target_region": "East Asia",
+    "target_countries": [
+      "USA",
+      "KOR"
+    ],
+    "prediction": "South Korean President Lee Jae-myung will sign a joint defense and alliance modernization memorandum during his bilateral summit with U.S. President Donald Trump at Mar-a-Lago.",
+    "rationale": "Given the officially scheduled December 18 bilateral summit in Florida following the G20, an updated defense cooperation framework is expected because both nations are actively aligning extended deterrence strategies under the Nuclear Consultative Group.",
+    "metric": "Reuters or AP will confirm the signing of a bilateral defense or alliance agreement by 2026-12-18.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261217-113",
+    "created_at": "2026-12-17T04:36:32.066992+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-18",
+    "target_region": "Southeast Asia",
+    "target_countries": [
+      "PHL"
+    ],
+    "prediction": "The Philippine Senate will complete its scheduled vote on the impeachment of Vice President Sara Duterte.",
+    "rationale": "Given that the Philippine Senate has formally docketed the high-stakes impeachment vote for December 17 amid full national police alert levels, institutional momentum ensures the proceeding will reach a floor decision.",
+    "metric": "Reuters, BBC, or CNA will report the formal Senate vote outcome on the impeachment of Sara Duterte by 2026-12-18.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261217-114",
+    "created_at": "2026-12-17T04:36:32.066992+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-18",
+    "target_region": "Middle East",
+    "target_countries": [
+      "LBN",
+      "FRA"
+    ],
+    "prediction": "The United Nations Security Council will adopt the French-sponsored resolution extending the UNIFIL peacekeeping mandate in Lebanon.",
+    "rationale": "Given that France placed the revised draft resolution under a final silence procedure on Wednesday with a pass/fail deadline expiring Thursday, formal adoption is expected because no member state has registered an official objection.",
+    "metric": "UN official press releases or Reuters will confirm the adoption of the UNIFIL mandate extension resolution by 2026-12-18.",
+    "confidence_score": 0.8,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
