@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T23:20:24.867185+00:00",
-  "rolling_brier_score": 0.3021,
-  "accuracy_percentage": 42.9,
-  "total_evaluated": 105,
+  "last_updated": "2026-12-18T10:19:13.943245+00:00",
+  "rolling_brier_score": 0.3075,
+  "accuracy_percentage": 42.3,
+  "total_evaluated": 111,
   "rules": [
     {
       "rule_id": "R-001",
@@ -153,9 +153,9 @@
     },
     {
       "rule_id": "R-022",
-      "category": "Scheduled Parliamentary Proceedings vs. Actual Convening Verification",
-      "rule": "The formal scheduling or docketing of a high-stakes legislative proceeding (such as an impeachment vote or leadership challenge) is insufficient to guarantee execution on the target date; parliamentary procedural delays, sudden adjournments, or last-minute quorum drops frequently stall actions, requiring caution even with official calendar items.",
-      "learned_from": "FC-20261216-109.",
+      "category": "Scheduled Parliamentary Proceedings vs. Terminal-Stage Legislative Votes",
+      "rule": "Distinguish preliminary legislative scheduling from terminal-stage proceedings: while initial docketing of contentious motions carries elevated risk of procedural delays, filibusters, or sudden adjournments, formal proceedings that have advanced to active trial floor deliberations and scheduled roll-call votes proceed reliably to recorded outcomes.",
+      "learned_from": "FC-20261216-109 and FC-20261217-113.",
       "active": true
     },
     {
@@ -164,18 +164,53 @@
       "rule": "Broad theater activity or widespread front-line engagement does not reliably predict active kinetic clashes within specific sub-sectors or micro-locales; restrict high-confidence tactical predictions to sectors with continuous, corroborating OSINT monitoring or active reporting.",
       "learned_from": "FC-20261216-110.",
       "active": true
+    },
+    {
+      "rule_id": "R-024",
+      "category": "Sovereign Debt Issuance & Capital Markets Pricing Latency",
+      "rule": "Avoid forecasting final pricing terms, tranche allocations, or coupon announcements for sovereign debt instruments (such as sovereign panda bonds) within 1-week windows based solely on bilateral summit talks or high-level expressions of interest; sovereign syndication requires completed regulatory filings, underwriting syndicate formation, and formal book-building cadences.",
+      "learned_from": "FC-20261211-095.",
+      "active": true
+    },
+    {
+      "rule_id": "R-025",
+      "category": "Administrative Defense Frameworks vs. Capital Procurement Crowding",
+      "rule": "Do not forecast defense ministry publication of technical administrative frameworks or cross-border transit regulations (such as 'Military Schengen' guidelines) on 1-week horizons when institutional attention and public affairs messaging are actively dominated by major weapons procurement announcements or bilateral hardware accords.",
+      "learned_from": "FC-20261211-096.",
+      "active": true
+    },
+    {
+      "rule_id": "R-026",
+      "category": "Head-of-State Bilateral Defense Accords vs. Working-Level Consultative Output",
+      "rule": "Do not forecast executive-level bilateral defense agreements, treaties, or modernization pacts on 24h horizons based on working-level consultative group meetings or joint communiqués; formal presidential or prime ministerial signings require established head-of-state summit agendas, interagency legal sign-off, and explicit official daily scheduling.",
+      "learned_from": "FC-20261217-112.",
+      "active": true
+    },
+    {
+      "rule_id": "R-027",
+      "category": "Multilateral Mandate Expirations vs. Contentious Re-Scoping and Drawdowns",
+      "rule": "Impending statutory or calendar expirations for multilateral peacekeeping mandates (such as UNSC mandates) do not ensure straightforward renewals; avoid forecasting routine extensions on 24-48h horizons when member-state negotiations diverge toward alternative structural drafts, phased drawdowns, or contested mandate redefinitions.",
+      "learned_from": "FC-20261217-114.",
+      "active": true
+    },
+    {
+      "rule_id": "R-028",
+      "category": "Strategic Weapons Testing Cadence Under Regional Geopolitical Pressure",
+      "rule": "Anticipate that strategic missile tests and multi-vector launch demonstrations by contested regional actors reliably occur across 1-week horizons during windows of heightened diplomatic posturing or regional joint exercises; do not mistake rhetorical pauses for operational stand-downs when launch site activity and geopolitical signals align.",
+      "learned_from": "FC-20261211-094.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 83,
-      "accuracy_pct": 44.6,
-      "mean_brier": 0.3053
+      "evaluated": 86,
+      "accuracy_pct": 44.2,
+      "mean_brier": 0.3105
     },
     "1-week": {
-      "evaluated": 20,
-      "accuracy_pct": 35.0,
-      "mean_brier": 0.298
+      "evaluated": 23,
+      "accuracy_pct": 34.8,
+      "mean_brier": 0.3045
     },
     "1-month": {
       "evaluated": 2,

@@ -1411,10 +1411,10 @@
     "rationale": "Given Pyonyang's recent multi-day testing cadence following high-level diplomatic contacts and strategic signaling, North Korea will continue periodic weapons testing because historical patterns show missile launches routinely follow high-level leadership summits.",
     "metric": "Reuters or Yonhap will report a new North Korean missile launch or artillery test by 2026-12-18.",
     "confidence_score": 0.75,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0625,
+    "post_mortem": "On December 16, 2026, reports confirmed North Korea launched multiple ballistic missiles toward both the Sea of Japan (off its eastern coast) and the Yellow Sea. The test was widely covered by international news wires, satisfying the forecast criteria."
   },
   {
     "forecast_id": "FC-20261211-095",
@@ -1430,10 +1430,10 @@
     "rationale": "Given Brazil's newly announced sovereign panda bond initiative to deepen bilateral financial integration, treasury officials will release final pricing and yield details because market placement procedures naturally follow initial issuance announcements.",
     "metric": "Financial Times or Reuters will publish the final pricing details of Brazil's panda bonds by 2026-12-18.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5184,
+    "post_mortem": "No reports from Reuters, the Financial Times, or regional financial wires indicated that Brazilian authorities published final pricing details for sovereign panda bonds during the evaluation period. While bilateral engagements took place at the G20, formal pricing structures were not released."
   },
   {
     "forecast_id": "FC-20261211-096",
@@ -1448,10 +1448,10 @@
     "rationale": "Given the provisional agreement reached between EU lawmakers and the Council regarding five-day cross-border military transit authorizations, Berlin will initiate domestic regulatory alignment because federal defense planners prioritize rapid operational readiness.",
     "metric": "Breaking Defense or European defense wires will report on German implementation steps for the Military Schengen rules by 2026-12-18.",
     "confidence_score": 0.68,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.4624,
+    "post_mortem": "German defense ministries did not release preliminary implementation guidelines for the European 'Military Schengen' transit framework within the forecast window. Media coverage focused on German major weapons procurement and bilateral missile agreements rather than cross-border military transit rules."
   },
   {
     "forecast_id": "FC-20261212-097",
@@ -1748,10 +1748,10 @@
     "rationale": "Given the officially scheduled December 18 bilateral summit in Florida following the G20, an updated defense cooperation framework is expected because both nations are actively aligning extended deterrence strategies under the Nuclear Consultative Group.",
     "metric": "Reuters or AP will confirm the signing of a bilateral defense or alliance agreement by 2026-12-18.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6724,
+    "post_mortem": "There were no reports from Reuters or the AP confirming the signing of a bilateral defense modernization memorandum between President Lee Jae-myung and President Donald Trump by December 18. South Korea's defense interactions were limited to earlier working-level Nuclear Consultative Group communiques."
   },
   {
     "forecast_id": "FC-20261217-113",
@@ -1766,10 +1766,10 @@
     "rationale": "Given that the Philippine Senate has formally docketed the high-stakes impeachment vote for December 17 amid full national police alert levels, institutional momentum ensures the proceeding will reach a floor decision.",
     "metric": "Reuters, BBC, or CNA will report the formal Senate vote outcome on the impeachment of Sara Duterte by 2026-12-18.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0484,
+    "post_mortem": "On December 17, 2026, the Philippine Senate voted 15-4 to convict Vice President Sara Duterte on impeachment charges relating to unexplained wealth, officially removing her from office. The formal vote outcome was extensively documented by AP, Reuters, BBC, and CNA."
   },
   {
     "forecast_id": "FC-20261217-114",
@@ -1785,6 +1785,123 @@
     "rationale": "Given that France placed the revised draft resolution under a final silence procedure on Wednesday with a pass/fail deadline expiring Thursday, formal adoption is expected because no member state has registered an official objection.",
     "metric": "UN official press releases or Reuters will confirm the adoption of the UNIFIL mandate extension resolution by 2026-12-18.",
     "confidence_score": 0.8,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.64,
+    "post_mortem": "The UN Security Council did not adopt an extension of the core UNIFIL mandate by December 18. Instead, France introduced a draft resolution facilitating a phased drawdown and limited engineering tasks without extending the substantive peacekeeping mandate beyond December 31."
+  },
+  {
+    "forecast_id": "FC-20261218-115",
+    "created_at": "2026-12-18T10:19:13.943245+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-19",
+    "target_region": "Western Europe",
+    "target_countries": [
+      "FRA"
+    ],
+    "prediction": "Nationwide civil demonstrations and public transit strikes in France will result in major rail disruptions and police deployments on December 19, 2026.",
+    "rationale": "Given confirmed French intelligence and security advisories preparing for nationwide mass protests scheduled for December 19, widespread street mobilization and localized transit blockades are expected because domestic unions and civil organizations have completed formal strike notices and logistical coordination.",
+    "metric": "Reuters, AP, or France 24 will confirm nationwide demonstrations and commercial transport disruptions across France taking place on 2026-12-19.",
+    "confidence_score": 0.81,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261218-116",
+    "created_at": "2026-12-18T10:19:13.943245+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-19",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "MDA",
+      "BEL"
+    ],
+    "prediction": "The European Union will formally open Chapters 4 and 5 of accession negotiations for Ukraine and Moldova during an intergovernmental conference on December 18-19, 2026.",
+    "rationale": "Given that all 27 EU member states have officially cleared procedural objections and agreed to launch the next negotiation clusters, formal adoption is expected because the ministerial intergovernmental conference has been scheduled on the Brussels docket for December 18-19.",
+    "metric": "The European Council or European Commission will publish an official press release confirming the formal opening of negotiation clusters 4 and 5 with Ukraine and Moldova by 2026-12-19.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261218-117",
+    "created_at": "2026-12-18T10:19:13.943245+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-19",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "OMN",
+      "ARE"
+    ],
+    "prediction": "Commercial shipping insurers will issue expanded maritime war-risk rate hikes or navigation advisory warnings covering the Strait of Hormuz and Gulf of Oman by December 19, 2026.",
+    "rationale": "Given the record barrage of eight tanker strikes by Iran within 24 hours and declared IRGC threats to target vessels indiscriminately, Lloyd's Joint War Committee or major maritime insurers will increase risk surcharges because standard maritime underwriting algorithms automatically trigger coverage re-evaluations following verified multi-vessel kinetic hits.",
+    "metric": "Lloyd's Market Association, UKMTO, or Reuters will report a formal increase in marine insurance war-risk premiums or revised advisory notices for the Strait of Hormuz/Oman transit by 2026-12-19.",
+    "confidence_score": 0.77,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261218-118",
+    "created_at": "2026-12-18T10:19:13.943245+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-12-25",
+    "target_region": "North America / Caribbean",
+    "target_countries": [
+      "USA",
+      "CUB"
+    ],
+    "prediction": "The United States Department of Defense or State Department will officially announce an expanded deployment of personnel or naval maritime security assets to Naval Station Guantanamo Bay by December 25, 2026.",
+    "rationale": "Given verified operational flights from Fort Campbell to Guantanamo Bay and high-level meetings between the U.S. Defense Secretary, SOUTHCOM, and JSOC commanders reviewing Cuba operational plans, an official public-affairs acknowledgement of expanded force posture or training exercise deployments is expected as logistics cycles wrap up.",
+    "metric": "The U.S. Department of Defense or U.S. Southern Command will release a formal briefing or press statement confirming increased troop rotations or active training maneuvers at Naval Station Guantanamo Bay by 2026-12-25.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261218-119",
+    "created_at": "2026-12-18T10:19:13.943245+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-12-25",
+    "target_region": "Middle East",
+    "target_countries": [
+      "LBN",
+      "ISR",
+      "FRA"
+    ],
+    "prediction": "The United Nations Security Council will adopt a French-sponsored resolution restructuring the operational mandate of UNIFIL in southern Lebanon to assist Lebanese Armed Forces engineering and demining by December 25, 2026.",
+    "rationale": "Given that UNIFIL's core mandate approaches expiration on December 31 amid acute ground tensions and Nepalese peacekeeper fatalities, member states will vote to approve France's draft resolution because international consensus favors a phased drawdown framework supporting Lebanese Armed Forces engineering rather than an abrupt mission collapse.",
+    "metric": "The United Nations Security Council will adopt a recorded resolution concerning UNIFIL's phased drawdown and technical assistance mandate by 2026-12-25.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261218-120",
+    "created_at": "2026-12-18T10:19:13.943245+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2026-12-25",
+    "target_region": "East Asia",
+    "target_countries": [
+      "PRK",
+      "KOR",
+      "JPN"
+    ],
+    "prediction": "North Korea will conduct at least one additional ballistic missile test launch off its western or eastern coast by December 25, 2026.",
+    "rationale": "Given the launch of short-range ballistic missiles into the Yellow Sea for two consecutive weeks and recent doctrinal adaptations incorporating drone and tactical missile operational integration, Pyongyang is expected to maintain its multi-vector testing tempo in response to ongoing regional defense posture revisions by Japan and South Korea.",
+    "metric": "South Korea's Joint Chiefs of Staff or the Japanese Ministry of Defense will confirm the detection of a North Korean ballistic missile launch between 2026-12-19 and 2026-12-25.",
+    "confidence_score": 0.73,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

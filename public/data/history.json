@@ -1,5 +1,175 @@
 [
   {
+    "timestamp": "2026-12-18T10:19:13.943245+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Iran Attacks Over Eight Commercial Oil Tankers Across Strait of Hormuz and Persian Gulf",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "IRQ",
+          "SAU",
+          "ARE"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iran and the Islamic Revolutionary Guard Corps launched coordinated maritime attacks striking at least eight commercial oil tankers over a single 24-hour period across the Strait of Hormuz, Persian Gulf, and waters off Iraq. IRGC Navy units claimed strikes utilizing sea mines, anti-ship cruise missiles, and drones, warning all commercial vessels against operating in unauthorized corridors. The attacks mark the heaviest single-day commercial tanker casualty toll since expanded regional hostilities began, driving Brent crude prices sharply higher.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+          "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Ukrainian Forces Conduct Combined Missile and Drone Strike on Kerch Bridge",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces launched an overnight combined strike employing jet-powered drones, conventional UAVs, and cruise missiles against the Crimean Bridge. The railway arch reportedly sustained direct hits, halting commuter rail traffic and prompting emergency transit suspensions and air defense engagements near Port Kavkaz. Russian authorities confirmed the strike while deploying emergency repair crews to assess structural damage to the strategic transit artery.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4wqmcofye2p",
+          "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z",
+          "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte via Impeachment",
+        "region": "Southeast Asia",
+        "countries": [
+          "PHL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Philippine Senate voted 15-4 acting as an impeachment court to convict Vice President Sara Duterte on charges of possessing unexplained wealth. The historic conviction permanently removes Duterte from office and legally bars her from holding future public office, disqualifying her from the upcoming 2028 presidential race. Duterte accepted the verdict, solidifying an irreparable fracture between the Marcos administration and the Duterte political dynasty.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+          "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US Congress Overrides Presidential Veto to Enact Epstein Files Transparency Law",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan supermajorities (415-5 in the House, 98-1 in the Senate) to override President Donald Trump's veto of the Epstein Files Transparency Act II. The enactment mandates the Department of Justice release unredacted investigative records and establishes enforcement mechanisms permitting victims and state attorneys general to sue for compliance. President Trump denounced the measure as unconstitutional, setting the stage for executive-branch court challenges.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+          "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
+          "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "European Union and India Formally Sign Landmark Comprehensive Free Trade Agreement",
+        "region": "Europe / South Asia",
+        "countries": [
+          "IND",
+          "BEL",
+          "DEU",
+          "FRA"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "The European Union and India concluded and formally signed a historic comprehensive free trade agreement in Brussels covering a combined market of two billion people. The agreement slashes or eliminates tariffs on 96.6% of EU goods traded to India and broadens bilateral market access across key industrial and service sectors. The accord marks a major strategic realignment of Indian trade flows away from disrupted Middle Eastern corridors amid rising global tariff shifts.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+          "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Russian Missile and Drone Barrages Heavily Damage Zaporizhzhia and Dnipro Energy Grids",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian aerospace forces launched massive aerial barrages deploying over 190 Geran drones, cruise missiles, and KAB glide bombs targeting 15 Ukrainian regions, focusing heavily on Zaporizhzhia and Dnipropetrovsk. The strikes hit the DniproHES overpass, key Dnieper River bridges, and critical power distribution substations, inflicting severe structural degradation. Ukrainian air defense successfully intercepted or suppressed over 150 drones, but surviving munitions inflicted widespread power outages and infrastructure damage.",
+        "source_urls": [
+          "https://t.me/militarysummary/33791",
+          "https://t.me/AMK_Mapping/42104",
+          "https://bsky.app/profile/noelreports.com/post/3n4wpkmywh22z"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Deadly Israeli Errant Artillery Strike Kills Nepalese UN Peacekeepers in Southern Syria",
+        "region": "Middle East",
+        "countries": [
+          "SYR",
+          "ISR",
+          "NPL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An Israeli artillery barrage veered 1.3 kilometers off target and struck a United Nations Disengagement Observer Force (UNDOF) outpost near Mount Hermon in southern Syria, killing four Nepalese peacekeepers and wounding up to 15 personnel. The Israeli military labeled the strike an accidental targeting error and initiated a high-level command investigation, while Syria, Nepal, and Arab states issued strong diplomatic condemnations. The incident triggered urgent UN Security Council debate over Israeli troop presence in the Golan buffer zone.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+          "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "https://t.me/osint613/19078"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Commercial Tanker Sinks Following Projectile Strike Off Coast of Djibouti",
+        "region": "East Africa / Red Sea",
+        "countries": [
+          "DJI",
+          "YEM"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A commercial tanker suffered catastrophic damage and sank 33 nautical miles northeast of Djibouti after being hit by an unidentified maritime projectile. Maritime agencies reported at least four crew members killed and seven missing, including Indian seafarers, as search-and-rescue assets deployed to the scene. The sinking coincides with fortified Houthi trenching and missile posture across the Bab al-Mandeb strait, compounding transit risks across the Red Sea corridor.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4smarsfad2e"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "US and Egypt Formalize Security Pact to Train New Gaza Civilian Police Force",
+        "region": "Middle East",
+        "countries": [
+          "EGY",
+          "PSE",
+          "USA",
+          "ISR"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The U.S.-backed Board of Peace and the National Committee for the Administration of Gaza signed a formal memorandum of understanding with the Egyptian government to establish and train a new civilian police force for post-war Gaza. An initial cadre of 400 vetted Palestinian recruits will train at Egyptian Interior Ministry academies in Cairo, with planned scaling up to 4,000 personnel. Nearly 300,000 Palestinians submitted applications under the transitional governance framework.",
+        "source_urls": [
+          "https://t.me/osint613/19080",
+          "https://t.me/geopolitics_prime/79330",
+          "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "European Union Levies Landmark €1.91 Billion Penalty on TikTok Under Digital Services Act",
+        "region": "Europe",
+        "countries": [
+          "BEL",
+          "CHN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The European Commission imposed a record €1.91 billion ($2.1 billion) regulatory fine against TikTok for extensive violations of the Digital Services Act regarding minor safety and addictive algorithmic design features. EU regulators simultaneously ordered the suspension of specific app features deemed harmful to young users' mental health. TikTok announced plans to file an immediate legal challenge in the European Court of Justice.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612170347.aspx",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-17T23:20:24.867185+00:00",
     "top_events": [
       {
@@ -4535,155 +4705,6 @@
         "source_urls": [
           "https://aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
           "https://cna.com.tw/news/aopl/202612100030.aspx"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-10T10:25:09.551232+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Houthi Missile Strike Damages Kingdom Tower in Riyadh",
-        "region": "Middle East",
-        "countries": [
-          "SAU",
-          "YEM"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the landmark Kingdom Centre skyscraper in central Riyadh, causing structural damage and injuring at least 13 people. The strike followed prior evacuation warnings issued by the rebel group against Saudi infrastructure. In response, the Saudi-led coalition launched retaliatory airstrikes targeting missile launch platforms and Houthi-held positions in Sanaa, Saada, and Taiz.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-          "https://t.me/osint613/18523"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Far-Right AfD Assumes Power in German State of Saxony-Anhalt",
-        "region": "Europe",
-        "countries": [
-          "DEU"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Regional lawmakers in Saxony-Anhalt elected far-right Alternative for Germany (AfD) politician Ulrich Siegmund as minister-president, marking the first time a nationalist far-right party has assumed state government control in Germany since World War II. The historic breakthrough shattered Germany's traditional political cordon sanitaire and triggered sharp political backlash, candlelight protests, and urgent federal debates among centrist parties.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
-          "https://bsky.app/profile/apnews.com/post/3n45tja52h62r"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "US Department of Justice Indicts Executive Over Illicit Nvidia Chip Diversion to China",
-        "region": "North America / East Asia",
-        "countries": [
-          "USA",
-          "SGP",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "U.S. federal prosecutors indicted a chief executive and charged multiple individuals with conspiring to circumvent export controls and illegally smuggle advanced Nvidia AI semiconductors and server hardware to China. The high-profile case highlights intensifying enforcement actions against clandestine transshipment networks operating through intermediaries in Singapore.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n46bvw5t5s24"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "U.S. Federal Reserve Hikes Interest Rates by 25 Basis Points",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The U.S. Federal Reserve voted unanimously to raise benchmark interest rates by 25 basis points in its final meeting of the year, signaling continued monetary tightening into 2027 to combat persistent inflation pressures. The decision directly defied aggressive public pushback and direct communications from White House officials demanding immediate rate reductions.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612100030.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4bgm6qin52d"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Ukrainian Missile Strike Targets Taganrog Defense Plant",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A Ukrainian cross-border missile strike struck the Atlant-Aero defense manufacturing facility in Taganrog, Russia, which produces components for Molniya and Orion unmanned aerial vehicles. The strike resulted in at least eight fatalities and dozens of injuries, prompting regional authorities to declare a local state of emergency.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41749",
-          "https://bsky.app/profile/reuters.com/post/3n4bdsstti42y"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Coordinated AI Cyberattacks Disrupt Unemployment Systems Across 17 U.S. States",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "At least 17 U.S. state unemployment benefit systems were targeted in a coordinated wave of artificial intelligence-driven cyberattacks over a six-day period. The automated intrusions involved fraudulent claims and altered banking data, forcing at least seven state agencies to temporarily take their online portals offline.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612100086.aspx",
-          "https://t.me/osint613/18600"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "FBI Director Kash Patel Conducts Unannounced Visit to Moscow",
-        "region": "North America / Eurasia",
-        "countries": [
-          "USA",
-          "RUS"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "FBI Director Kash Patel traveled to Moscow for unannounced high-level security talks, marking the first visit by an active U.S. FBI director to Russia since 2013. Patel met with senior Russian counterparts, including FSB Director Alexander Bortnikov, amid ongoing international diplomatic maneuvers.",
-        "source_urls": [
-          "https://t.me/militarysummary/33541",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Coordinated Gunmen Massacres Kill At Least 80 in Plateau State, Nigeria",
-        "region": "West Africa",
-        "countries": [
-          "NGA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Armed assailants launched coordinated raids across multiple villages in Nigeria's Plateau State, killing at least 80 people. The brutal massacre highlights escalating communal violence and deteriorating security conditions across the country's turbulent Middle Belt region.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Iranian Government Declares Nationwide Shutdown Amid Fuel Shortages and Flu Outbreak",
-        "region": "Middle East",
-        "countries": [
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iranian authorities implemented a nationwide public shutdown of government offices and transitioned schools online, driven by acute domestic gas deficits, severe winter energy constraints, and an influenza outbreak. The energy crisis has been heavily exacerbated by ongoing military strikes and international economic sanctions targeting Iranian petroleum infrastructure.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
-          "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Colombian President Gustavo Petro Survives Weaponized Drone Assassination Attempt",
-        "region": "Latin America",
-        "countries": [
-          "COL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Colombian President Gustavo Petro's helicopter was targeted by a hostile explosive drone attack while visiting the southwest region of the country. Although the strike missed the aircraft, the explosion killed a civilian woman on the ground, prompting President Petro to designate the incident a terrorist assassination attempt and deploy additional military forces.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612100105.aspx",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/09/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss"
         ]
       }
     ]

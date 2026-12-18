@@ -1,162 +1,73 @@
 {
-  "last_updated": "2026-12-17T23:20:24.867185+00:00",
+  "last_updated": "2026-12-18T10:19:13.943245+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Iran and Allied Militias Expand Maritime Attacks Across Strait of Hormuz and Gulf of Aden",
+      "title": "Iran Attacks Over Eight Commercial Oil Tankers Across Strait of Hormuz and Persian Gulf",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "SAU",
         "IRQ",
-        "DJI",
-        "USA"
+        "SAU",
+        "ARE"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The Islamic Revolutionary Guard Corps (IRGC) and affiliated regional forces significantly escalated strikes against commercial shipping across the Strait of Hormuz, Persian Gulf, and Gulf of Aden, utilizing anti-ship cruise missiles, loitering munitions, and naval mines. Over a 48-hour period, at least eight tankers were targeted and struck near Basra, the UAE coast, and the central Strait of Hormuz, while a commercial vessel was fatally struck and sank 33 nautical miles off Djibouti with multiple casualties. Iran's military leadership declared that armed forces have been mobilized to systematically breach and counter the U.S. naval blockade, warning that unapproved maritime traffic faces interdiction even outside the strait. In response to the intensifying transit disruption and surging war risk insurance premiums, Brent crude futures surged past $90 per barrel.",
+      "synthesis": "Iran and the Islamic Revolutionary Guard Corps launched coordinated maritime attacks striking at least eight commercial oil tankers over a single 24-hour period across the Strait of Hormuz, Persian Gulf, and waters off Iraq. IRGC Navy units claimed strikes utilizing sea mines, anti-ship cruise missiles, and drones, warning all commercial vessels against operating in unauthorized corridors. The attacks mark the heaviest single-day commercial tanker casualty toll since expanded regional hostilities began, driving Brent crude prices sharply higher.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c",
-        "https://t.me/osint613/19063",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vaku42al2e",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4smarsfad2e"
+        "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+        "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c"
       ]
     },
     {
       "rank": 2,
-      "title": "Israeli Artillery Strike Kills UN Peacekeepers in Southern Syria",
-      "region": "Middle East",
-      "countries": [
-        "ISR",
-        "SYR",
-        "NPL"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "An Israeli artillery barrage struck a United Nations Disengagement Observer Force (UNDOF) position near Mount Hermon in southern Syria, killing up to four Nepalese peacekeepers and wounding several others. The Israel Defense Forces characterized the incident as an accidental errant strike that deviated roughly 1.3 kilometers off target and announced an internal senior command inquiry. The strike triggered sharp international condemnation from the United Nations, Nepal, Syria, and regional Arab governments, intensifying scrutiny over Israeli military deployments beyond the Golan Heights buffer zone. The incident comes as the UN Security Council prepares to review and renew the expiring UNDOF peacekeeping mandate.",
-      "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
-        "https://www.cna.com.tw/news/aopl/202612170024.aspx",
-        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
-      "region": "Southeast Asia",
-      "countries": [
-        "PHL"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges stemming from unexplained wealth and fiscal misconduct. The verdict permanently removes Duterte from executive office and disqualifies her from holding future public office, preventing a planned run in the 2028 presidential election. The conviction marks the formal collapse of the ruling political alliance between the Marcos and Duterte dynasties and catalyzed rival political mobilizations in Manila. Security agencies deployed enhanced force postures nationwide to mitigate the threat of civil unrest and political violence.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4ujx7rv3l2p",
-        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612170266.aspx"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "US Defense Leadership Evaluates Contingency Planning Against Cuba",
-      "region": "Americas / Caribbean",
-      "countries": [
-        "USA",
-        "CUB"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "U.S. defense leadership convened high-level operational planning sessions targeting Cuba, involving the Secretary of Defense alongside commanders from U.S. Southern Command (SOUTHCOM) and the Joint Special Operations Command (JSOC). Concurrently, the Pentagon initiated troop and rotary-wing deployments to regional staging installations, including Naval Station Guantanamo Bay and bases in Puerto Rico, ostensibly under the aegis of readiness exercises. U.S. Air Force B-52 strategic bombers also conducted high-profile operational flights across the Gulf of Mexico and coastal Florida. The heightened military posture coincides with acute diplomatic friction and expanding U.S. sanctions targeting Havana's energy supply lines.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vlmwmdof2c",
-        "https://t.me/BellumActaNews/179296",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4srcjsska2o",
-        "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Ukraine and Russia Exchange Thousands of POWs in Belarus-Brokered Swap",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS",
-        "BLR",
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukraine and Russia concluded the largest prisoner-of-war exchange of the war, repatriating over 2,000 captured personnel across multiple phases conducted at the Nova Huta crossing along the Belarus border. The high-volume swaps were monitored directly by U.S. diplomatic envoys Steve Witkoff and Jared Kushner following weeks of backchannel humanitarian negotiations. Despite the logistical breakthrough, Ukrainian officials confirmed that detained Azov Regiment combatants were excluded from the arrangement, leaving over 130 critically ill personnel in Russian custody. Both sides maintained intense front-line artillery exchanges and air strikes throughout the duration of the transfer operations.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
-        "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
-        "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/militarysummary/33777"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Ukrainian Deep Strikes Interdict Russian Munitions Plants as Russian Salvos Pummel Power Grid",
+      "title": "Ukrainian Forces Conduct Combined Missile and Drone Strike on Kerch Bridge",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian defense forces conducted deep-penetration strikes using long-range FP-5 Flamingo cruise missiles and strike drones, successfully damaging the Perm Powder Plant more than 1,600 kilometers inside Russia and targeting the Kerch Bridge structure. Russian retaliatory barrages deployed over 150 jet-powered Shahed drones and Iskander-M ballistic missiles against Ukrainian critical infrastructure, causing widespread blackouts and severely damaging transit bridges across the Dnieper River in Zaporizhzhia. Strikes also impacted rail hubs in Merefa and thermal generation plants in Kyiv and Dnipro. Russian defense authorities claimed substantial degradation of the Ukrainian electrical grid, while Ukrainian regional authorities initiated mandatory civilian evacuations along the Kakhovka Reservoir.",
+      "synthesis": "Ukrainian forces launched an overnight combined strike employing jet-powered drones, conventional UAVs, and cruise missiles against the Crimean Bridge. The railway arch reportedly sustained direct hits, halting commuter rail traffic and prompting emergency transit suspensions and air defense engagements near Port Kavkaz. Russian authorities confirmed the strike while deploying emergency repair crews to assess structural damage to the strategic transit artery.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
-        "https://bsky.app/profile/noelreports.com/post/3n4vlkn73f22z",
-        "https://t.me/AMK_Mapping/42075",
-        "https://t.me/militarysummary/33733"
+        "https://bsky.app/profile/reuters.com/post/3n4wqmcofye2p",
+        "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z",
+        "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "rank": 7,
-      "title": "Iraqi Government Demands Dissolution of Kataib Hezbollah Brigades",
-      "region": "Middle East",
+      "rank": 3,
+      "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte via Impeachment",
+      "region": "Southeast Asia",
       "countries": [
-        "IRQ",
-        "IRN"
+        "PHL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Iraqi Prime Minister Ali al-Zaidi issued an executive ultimatum ordering the dissolution of three Popular Mobilization Forces brigades affiliated with Iran-aligned Kataib Hezbollah and mandating the surrender of their Jurf al-Sakhar stronghold. Iraqi security forces established concrete cordons around militia facilities after the group initially defied the directive. While dozens of fighters subsequently began vacating designated positions under mounting political pressure, Iranian Quds Force leadership prepared emergency consultations in Baghdad to manage the confrontation. The standoff marks one of the most assertive domestic attempts by the central Iraqi government to curb autonomous paramilitary power.",
+      "synthesis": "The Philippine Senate voted 15-4 acting as an impeachment court to convict Vice President Sara Duterte on charges of possessing unexplained wealth. The historic conviction permanently removes Duterte from office and legally bars her from holding future public office, disqualifying her from the upcoming 2028 presidential race. Duterte accepted the verdict, solidifying an irreparable fracture between the Marcos administration and the Duterte political dynasty.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-        "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4rjcvjfqf2o"
+        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+        "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "rank": 8,
-      "title": "US Congress Overrides Presidential Veto to Enact Epstein Transparency Law",
+      "rank": 4,
+      "title": "US Congress Overrides Presidential Veto to Enact Epstein Files Transparency Law",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "The United States Congress enacted the Epstein Files Transparency Act II by executing an overwhelming bipartisan override of President Donald Trump's veto. The House of Representatives voted 415-5 and the Senate followed with a 98-1 tally to exceed the constitutionally mandated two-thirds threshold. The statute legally compels the Department of Justice to unseal and publicly release extensive investigative records regarding Jeffrey Epstein and creates judicial mechanisms enabling victims and state officials to sue for compliance. President Trump condemned the enactment as unconstitutional, setting up an imminent inter-branch legal battle over executive privilege and evidentiary disclosure.",
+      "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan supermajorities (415-5 in the House, 98-1 in the Senate) to override President Donald Trump's veto of the Epstein Files Transparency Act II. The enactment mandates the Department of Justice release unredacted investigative records and establishes enforcement mechanisms permitting victims and state attorneys general to sue for compliance. President Trump denounced the measure as unconstitutional, setting the stage for executive-branch court challenges.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
+        "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
         "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
         "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
-      "rank": 9,
-      "title": "US State Department and Justice Department Suffer Major Cyber Incursions",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. State Department disconnected several core internal networks and computer systems following a confirmed security incident attributed to sophisticated intrusion activity. The outage followed a concurrent breach of Department of Justice emergency notification systems, which security analysts linked to advanced AI-enabled exploitation tools impacting dozens of federal agencies. Federal law enforcement and counterintelligence agencies mobilized rapid-response teams to contain the compromises and prevent unauthorized lateral data movement. The coordinated intrusions highlight compounding vulnerabilities across classified and administrative government networks.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4vcrwc2e22o",
-        "https://t.me/osint613/19067",
-        "https://www.cna.com.tw/news/aopl/202612170043.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "European Union and India Finalize Historic Free Trade Agreement",
+      "rank": 5,
+      "title": "European Union and India Formally Sign Landmark Comprehensive Free Trade Agreement",
       "region": "Europe / South Asia",
       "countries": [
         "IND",
@@ -165,11 +76,94 @@
         "FRA"
       ],
       "threat_level": "LOW",
-      "synthesis": "The European Union and India formally signed a comprehensive free trade agreement in Brussels, creating a combined preferential trading zone encompassing two billion people. The pact eliminates or drastically reduces tariffs on over 96.6% of goods traded bilaterally, significantly opening Indian industrial and agricultural markets while securing European access to South Asian supply chains. The signing represents a major strategic diversification milestone for both Brussels and New Delhi amid intensifying global tariff shocks and transatlantic trade uncertainties. The treaty now moves forward to parliamentary ratification procedures across EU member states.",
+      "synthesis": "The European Union and India concluded and formally signed a historic comprehensive free trade agreement in Brussels covering a combined market of two billion people. The agreement slashes or eliminates tariffs on 96.6% of EU goods traded to India and broadens bilateral market access across key industrial and service sectors. The accord marks a major strategic realignment of Indian trade flows away from disrupted Middle Eastern corridors amid rising global tariff shifts.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
         "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
         "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Russian Missile and Drone Barrages Heavily Damage Zaporizhzhia and Dnipro Energy Grids",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Russian aerospace forces launched massive aerial barrages deploying over 190 Geran drones, cruise missiles, and KAB glide bombs targeting 15 Ukrainian regions, focusing heavily on Zaporizhzhia and Dnipropetrovsk. The strikes hit the DniproHES overpass, key Dnieper River bridges, and critical power distribution substations, inflicting severe structural degradation. Ukrainian air defense successfully intercepted or suppressed over 150 drones, but surviving munitions inflicted widespread power outages and infrastructure damage.",
+      "source_urls": [
+        "https://t.me/militarysummary/33791",
+        "https://t.me/AMK_Mapping/42104",
+        "https://bsky.app/profile/noelreports.com/post/3n4wpkmywh22z"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Deadly Israeli Errant Artillery Strike Kills Nepalese UN Peacekeepers in Southern Syria",
+      "region": "Middle East",
+      "countries": [
+        "SYR",
+        "ISR",
+        "NPL"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "An Israeli artillery barrage veered 1.3 kilometers off target and struck a United Nations Disengagement Observer Force (UNDOF) outpost near Mount Hermon in southern Syria, killing four Nepalese peacekeepers and wounding up to 15 personnel. The Israeli military labeled the strike an accidental targeting error and initiated a high-level command investigation, while Syria, Nepal, and Arab states issued strong diplomatic condemnations. The incident triggered urgent UN Security Council debate over Israeli troop presence in the Golan buffer zone.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "https://t.me/osint613/19078"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Commercial Tanker Sinks Following Projectile Strike Off Coast of Djibouti",
+      "region": "East Africa / Red Sea",
+      "countries": [
+        "DJI",
+        "YEM"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A commercial tanker suffered catastrophic damage and sank 33 nautical miles northeast of Djibouti after being hit by an unidentified maritime projectile. Maritime agencies reported at least four crew members killed and seven missing, including Indian seafarers, as search-and-rescue assets deployed to the scene. The sinking coincides with fortified Houthi trenching and missile posture across the Bab al-Mandeb strait, compounding transit risks across the Red Sea corridor.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4smarsfad2e"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "US and Egypt Formalize Security Pact to Train New Gaza Civilian Police Force",
+      "region": "Middle East",
+      "countries": [
+        "EGY",
+        "PSE",
+        "USA",
+        "ISR"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "The U.S.-backed Board of Peace and the National Committee for the Administration of Gaza signed a formal memorandum of understanding with the Egyptian government to establish and train a new civilian police force for post-war Gaza. An initial cadre of 400 vetted Palestinian recruits will train at Egyptian Interior Ministry academies in Cairo, with planned scaling up to 4,000 personnel. Nearly 300,000 Palestinians submitted applications under the transitional governance framework.",
+      "source_urls": [
+        "https://t.me/osint613/19080",
+        "https://t.me/geopolitics_prime/79330",
+        "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "European Union Levies Landmark €1.91 Billion Penalty on TikTok Under Digital Services Act",
+      "region": "Europe",
+      "countries": [
+        "BEL",
+        "CHN"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "The European Commission imposed a record €1.91 billion ($2.1 billion) regulatory fine against TikTok for extensive violations of the Digital Services Act regarding minor safety and addictive algorithmic design features. EU regulators simultaneously ordered the suspension of specific app features deemed harmful to young users' mental health. TikTok announced plans to file an immediate legal challenge in the European Court of Justice.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612170347.aspx",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
       ]
     }
   ],
@@ -220,37 +214,76 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261211-094",
-      "created_at": "2026-12-11T01:11:13.459087+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-12-18",
-      "target_region": "East Asia",
+      "forecast_id": "FC-20261218-115",
+      "created_at": "2026-12-18T10:19:13.943245+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-19",
+      "target_region": "Western Europe",
       "target_countries": [
-        "PRK",
-        "KOR"
+        "FRA"
       ],
-      "prediction": "North Korea will conduct additional short-range ballistic missile tests or artillery drills off its eastern coastline.",
-      "rationale": "Given Pyonyang's recent multi-day testing cadence following high-level diplomatic contacts and strategic signaling, North Korea will continue periodic weapons testing because historical patterns show missile launches routinely follow high-level leadership summits.",
-      "metric": "Reuters or Yonhap will report a new North Korean missile launch or artillery test by 2026-12-18.",
-      "confidence_score": 0.75,
+      "prediction": "Nationwide civil demonstrations and public transit strikes in France will result in major rail disruptions and police deployments on December 19, 2026.",
+      "rationale": "Given confirmed French intelligence and security advisories preparing for nationwide mass protests scheduled for December 19, widespread street mobilization and localized transit blockades are expected because domestic unions and civil organizations have completed formal strike notices and logistical coordination.",
+      "metric": "Reuters, AP, or France 24 will confirm nationwide demonstrations and commercial transport disruptions across France taking place on 2026-12-19.",
+      "confidence_score": 0.81,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261211-095",
-      "created_at": "2026-12-11T01:11:13.459087+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2026-12-18",
-      "target_region": "Latin America",
+      "forecast_id": "FC-20261218-116",
+      "created_at": "2026-12-18T10:19:13.943245+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-19",
+      "target_region": "Eastern Europe",
       "target_countries": [
-        "BRA",
-        "CHN"
+        "UKR",
+        "MDA",
+        "BEL"
       ],
-      "prediction": "Brazilian financial authorities will finalize and publish the formal pricing structure for their inaugural sovereign panda bond issuance in China.",
-      "rationale": "Given Brazil's newly announced sovereign panda bond initiative to deepen bilateral financial integration, treasury officials will release final pricing and yield details because market placement procedures naturally follow initial issuance announcements.",
-      "metric": "Financial Times or Reuters will publish the final pricing details of Brazil's panda bonds by 2026-12-18.",
+      "prediction": "The European Union will formally open Chapters 4 and 5 of accession negotiations for Ukraine and Moldova during an intergovernmental conference on December 18-19, 2026.",
+      "rationale": "Given that all 27 EU member states have officially cleared procedural objections and agreed to launch the next negotiation clusters, formal adoption is expected because the ministerial intergovernmental conference has been scheduled on the Brussels docket for December 18-19.",
+      "metric": "The European Council or European Commission will publish an official press release confirming the formal opening of negotiation clusters 4 and 5 with Ukraine and Moldova by 2026-12-19.",
+      "confidence_score": 0.84,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261218-117",
+      "created_at": "2026-12-18T10:19:13.943245+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-19",
+      "target_region": "Middle East",
+      "target_countries": [
+        "IRN",
+        "OMN",
+        "ARE"
+      ],
+      "prediction": "Commercial shipping insurers will issue expanded maritime war-risk rate hikes or navigation advisory warnings covering the Strait of Hormuz and Gulf of Oman by December 19, 2026.",
+      "rationale": "Given the record barrage of eight tanker strikes by Iran within 24 hours and declared IRGC threats to target vessels indiscriminately, Lloyd's Joint War Committee or major maritime insurers will increase risk surcharges because standard maritime underwriting algorithms automatically trigger coverage re-evaluations following verified multi-vessel kinetic hits.",
+      "metric": "Lloyd's Market Association, UKMTO, or Reuters will report a formal increase in marine insurance war-risk premiums or revised advisory notices for the Strait of Hormuz/Oman transit by 2026-12-19.",
+      "confidence_score": 0.77,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261218-118",
+      "created_at": "2026-12-18T10:19:13.943245+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-25",
+      "target_region": "North America / Caribbean",
+      "target_countries": [
+        "USA",
+        "CUB"
+      ],
+      "prediction": "The United States Department of Defense or State Department will officially announce an expanded deployment of personnel or naval maritime security assets to Naval Station Guantanamo Bay by December 25, 2026.",
+      "rationale": "Given verified operational flights from Fort Campbell to Guantanamo Bay and high-level meetings between the U.S. Defense Secretary, SOUTHCOM, and JSOC commanders reviewing Cuba operational plans, an official public-affairs acknowledgement of expanded force posture or training exercise deployments is expected as logistics cycles wrap up.",
+      "metric": "The U.S. Department of Defense or U.S. Southern Command will release a formal briefing or press statement confirming increased troop rotations or active training maneuvers at Naval Station Guantanamo Bay by 2026-12-25.",
       "confidence_score": 0.72,
       "status": "PENDING",
       "actual_outcome": null,
@@ -258,74 +291,40 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261211-096",
-      "created_at": "2026-12-11T01:11:13.459087+00:00",
+      "forecast_id": "FC-20261218-119",
+      "created_at": "2026-12-18T10:19:13.943245+00:00",
       "horizon": "1-week",
-      "evaluation_date": "2026-12-18",
-      "target_region": "Europe",
-      "target_countries": [
-        "DEU"
-      ],
-      "prediction": "German federal ministries will release preliminary implementation guidelines for the newly agreed European 'Military Schengen' fast-track transit rules.",
-      "rationale": "Given the provisional agreement reached between EU lawmakers and the Council regarding five-day cross-border military transit authorizations, Berlin will initiate domestic regulatory alignment because federal defense planners prioritize rapid operational readiness.",
-      "metric": "Breaking Defense or European defense wires will report on German implementation steps for the Military Schengen rules by 2026-12-18.",
-      "confidence_score": 0.68,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261217-112",
-      "created_at": "2026-12-17T04:36:32.066992+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-18",
-      "target_region": "East Asia",
-      "target_countries": [
-        "USA",
-        "KOR"
-      ],
-      "prediction": "South Korean President Lee Jae-myung will sign a joint defense and alliance modernization memorandum during his bilateral summit with U.S. President Donald Trump at Mar-a-Lago.",
-      "rationale": "Given the officially scheduled December 18 bilateral summit in Florida following the G20, an updated defense cooperation framework is expected because both nations are actively aligning extended deterrence strategies under the Nuclear Consultative Group.",
-      "metric": "Reuters or AP will confirm the signing of a bilateral defense or alliance agreement by 2026-12-18.",
-      "confidence_score": 0.82,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261217-113",
-      "created_at": "2026-12-17T04:36:32.066992+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-18",
-      "target_region": "Southeast Asia",
-      "target_countries": [
-        "PHL"
-      ],
-      "prediction": "The Philippine Senate will complete its scheduled vote on the impeachment of Vice President Sara Duterte.",
-      "rationale": "Given that the Philippine Senate has formally docketed the high-stakes impeachment vote for December 17 amid full national police alert levels, institutional momentum ensures the proceeding will reach a floor decision.",
-      "metric": "Reuters, BBC, or CNA will report the formal Senate vote outcome on the impeachment of Sara Duterte by 2026-12-18.",
-      "confidence_score": 0.78,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261217-114",
-      "created_at": "2026-12-17T04:36:32.066992+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-18",
+      "evaluation_date": "2026-12-25",
       "target_region": "Middle East",
       "target_countries": [
         "LBN",
+        "ISR",
         "FRA"
       ],
-      "prediction": "The United Nations Security Council will adopt the French-sponsored resolution extending the UNIFIL peacekeeping mandate in Lebanon.",
-      "rationale": "Given that France placed the revised draft resolution under a final silence procedure on Wednesday with a pass/fail deadline expiring Thursday, formal adoption is expected because no member state has registered an official objection.",
-      "metric": "UN official press releases or Reuters will confirm the adoption of the UNIFIL mandate extension resolution by 2026-12-18.",
-      "confidence_score": 0.8,
+      "prediction": "The United Nations Security Council will adopt a French-sponsored resolution restructuring the operational mandate of UNIFIL in southern Lebanon to assist Lebanese Armed Forces engineering and demining by December 25, 2026.",
+      "rationale": "Given that UNIFIL's core mandate approaches expiration on December 31 amid acute ground tensions and Nepalese peacekeeper fatalities, member states will vote to approve France's draft resolution because international consensus favors a phased drawdown framework supporting Lebanese Armed Forces engineering rather than an abrupt mission collapse.",
+      "metric": "The United Nations Security Council will adopt a recorded resolution concerning UNIFIL's phased drawdown and technical assistance mandate by 2026-12-25.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261218-120",
+      "created_at": "2026-12-18T10:19:13.943245+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2026-12-25",
+      "target_region": "East Asia",
+      "target_countries": [
+        "PRK",
+        "KOR",
+        "JPN"
+      ],
+      "prediction": "North Korea will conduct at least one additional ballistic missile test launch off its western or eastern coast by December 25, 2026.",
+      "rationale": "Given the launch of short-range ballistic missiles into the Yellow Sea for two consecutive weeks and recent doctrinal adaptations incorporating drone and tactical missile operational integration, Pyongyang is expected to maintain its multi-vector testing tempo in response to ongoing regional defense posture revisions by Japan and South Korea.",
+      "metric": "South Korea's Joint Chiefs of Staff or the Japanese Ministry of Defense will confirm the detection of a North Korean ballistic missile launch between 2026-12-19 and 2026-12-25.",
+      "confidence_score": 0.73,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -333,20 +332,20 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.9,
-    "mean_brier_score": 0.3021,
-    "total_evaluated": 105,
+    "rolling_accuracy_pct": 42.3,
+    "mean_brier_score": 0.3075,
+    "total_evaluated": 111,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 83,
-        "accuracy_pct": 44.6,
-        "mean_brier": 0.3053
+        "evaluated": 86,
+        "accuracy_pct": 44.2,
+        "mean_brier": 0.3105
       },
       "1-week": {
-        "evaluated": 20,
-        "accuracy_pct": 35.0,
-        "mean_brier": 0.298
+        "evaluated": 23,
+        "accuracy_pct": 34.8,
+        "mean_brier": 0.3045
       },
       "1-month": {
         "evaluated": 2,
