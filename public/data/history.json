@@ -1,5 +1,182 @@
 [
   {
+    "timestamp": "2026-12-18T16:37:02.252083+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Iran Launches Major Maritime Interdiction Campaign Hitting Record Number of Tankers in Persian Gulf and Bab al-Mandeb",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "ARE",
+          "IRQ",
+          "DJI"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iran's Islamic Revolutionary Guard Corps fired dozens of anti-ship cruise missiles and deployed naval mines across the Strait of Hormuz, Persian Gulf, and surrounding waterways, damaging at least eight commercial oil tankers in a single 24-hour period. Concurrently, a commercial oil tanker sustained catastrophic projectile damage and sank off the coast of Djibouti, resulting in seafarer fatalities and missing crew. Tehran issued formal warnings threatening unrestricted strikes against any vessel operating under U.S. naval protection and demanded financial war compensation from neighboring Arab states. The unprecedented operational surge disrupted commercial shipping lanes and drove international Brent crude prices upward toward $90 per barrel.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
+          "https://t.me/AMK_Mapping/42146",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Ukrainian Forces Strike Strategic Kerch Bridge Railway Infrastructure in Crimea",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian defense forces executed a coordinated overnight strike utilizing jet-powered and conventional attack drones alongside standoff missiles against the Kerch Strait Bridge. Satellite imagery and regional monitoring confirmed structural impacts and track cratering along the railway arch, forcing Russian occupation authorities to halt commuter and logistics rail traffic across the span. The operation formed part of an expansive deep-strike push that Russian air defense officials reported involved over 340 drones theater-wide. The bridge remains a pivotal military logistical artery linking mainland Russia with defensive networks in occupied Crimea.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n4wqmcofye2p",
+          "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z",
+          "https://t.me/AMK_Mapping/42153"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte from Office",
+        "region": "Southeast Asia",
+        "countries": [
+          "PHL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges centering on unexplained wealth and administrative misconduct. The landmark verdict formally stripped Duterte of executive office and instituted an absolute, permanent disqualification from holding public office in the Philippines. The conviction decisively eliminates Duterte from the upcoming 2028 presidential election, where she had been considered a leading contender. The outcome cements an open institutional rupture between President Ferdinand Marcos Jr.'s administration and the political dynasty of former President Rodrigo Duterte.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+          "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/",
+          "https://www.cna.com.tw/news/aopl/202612170266.aspx"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Israeli Artillery Strike Kills UN Peacekeepers in Southern Syria, Prompting Diplomatic Friction",
+        "region": "Middle East",
+        "countries": [
+          "SYR",
+          "ISR",
+          "NPL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "An Israeli artillery strike impacted a United Nations Disengagement Observer Force position near Mount Hermon in southern Syria, killing four Nepalese UN peacekeepers and injuring up to 15 others. Syrian authorities and international envoys condemned the strike as an unprovoked incursion, demanding the full withdrawal of Israeli forces operating within the demilitarized buffer zone. Israeli military leadership claimed the incident was an errant strike resulting from an artillery shell veering 1.3 kilometers off-target and announced an internal investigative inquiry. The incident sharply escalated tensions ahead of crucial UN Security Council deliberations concerning peacekeeping operations and buffer enforcement.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612170024.aspx"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US Congress Overrides Presidential Veto to Enact Epstein Files Transparency Law",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Both chambers of the United States Congress voted by overwhelming bipartisan supermajorities to override President Donald Trump's veto, enacting the Epstein Files Transparency Act II into law. The final votes—415-5 in the House of Representatives and 98-1 in the Senate—handily surpassed the two-thirds threshold required to defeat executive resistance. The statutory framework compels the Department of Justice and Federal Bureau of Investigation to unseal and publish comprehensive investigative records regarding the late Jeffrey Epstein. The White House had labeled the legislation unconstitutional and threatened further legal challenges regarding privacy and executive authority.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Japan Revises National Security Documents, Surging Defense Outlays and Studying Nuclear Submarines",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "CHN",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The Japanese cabinet approved comprehensive updates to its three cornerstone national security documents, officially labeling China as Japan's foremost strategic challenge. The revised framework expands Tokyo's five-year defense budget to 66.3 trillion yen and accelerates investments in long-range counterstrike missiles and cross-domain defense. The updated posture also mandates a formal feasibility assessment and a budgetary decision by fiscal year 2027 on procuring nuclear-powered attack submarines. While preserving Japan's Non-Nuclear Principles, the strategy deepens bilateral nuclear deterrence coordination with the United States amid mounting regional flashpoints.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612180322.aspx",
+          "https://www.cna.com.tw/news/aopl/202612180264.aspx",
+          "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+          "https://t.me/geopolitics_prime/79345"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Iraqi Armed Forces Reclaim Control Over Kataib Hezbollah Strongholds",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Iraqi state security forces moved into and secured strategic positions across Jurf al-Sakhar, Akashat, and Al-Qaim following the enforced withdrawal of the Iran-aligned Kataib Hezbollah militia. Government forces removed militia insignia and established official checkpoints after Prime Minister Ali al-Zaidi declared that autonomous non-state armed actors would no longer be permitted. The redeployment marks one of Baghdad's most direct attempts to rein in Iranian-backed armed factions and assert sovereign command-and-control over disputed security corridors. The move comes as the Iraqi government balances delicate security ties between Washington and Tehran.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
+          "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "European Union Hits TikTok with Landmark €1.9 Billion Regulatory Fine Under Digital Services Act",
+        "region": "Europe",
+        "countries": [
+          "BEL",
+          "CHN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "European Union digital regulators levied a record 1.9 billion euro fine against ByteDance subsidiary TikTok following an extensive investigation under the Digital Services Act. The Commission ruled that TikTok employed deceptive, addictive design architectures that infringed upon child-safety regulations and harmed the mental health of minors. In addition to the fine, Brussels ordered mandatory system modifications, including the deactivation of infinite scrolling and automated video autoplay. TikTok announced plans to legally challenge the ruling, which represents the largest financial sanction imposed under the bloc's enhanced tech regulatory regime.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
+          "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612170347.aspx",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Russian President Decrees Military Expansion to 2.44 Million as Strike Campaign Batters Ukrainian Energy Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russian President Vladimir Putin signed an executive decree expanding the authorized strength of the Russian Armed Forces to 2,443,830 personnel, including over 1.55 million active combat troops. Concurrently, Russian aerospace forces conducted mass strike salvos across 15 Ukrainian oblasts utilizing Geran jet-drones, glide-bombs, and cruise missiles. High-profile targets included the DniproHES hydroelectric overpass in Zaporizhzhia, power substations, and critical transport bridges in eastern Ukraine. Russian defense officials asserted the systemic strikes have severely degraded Ukrainian grid output, while Kyiv enforced emergency power rationing and mandatory evacuations in front-line river settlements.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wvqeinlx2c",
+          "https://t.me/militarysummary/33791",
+          "https://t.me/militarysummary/33762",
+          "https://t.me/geopolitics_prime/79319"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "European Union and India Conclude and Sign Landmark Comprehensive Free Trade Agreement",
+        "region": "Europe / South Asia",
+        "countries": [
+          "IND",
+          "BEL"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "India and the European Union officially signed a comprehensive free trade agreement, creating a liberalized bilateral trading market encompassing over two billion consumers. The historic pact dismantles or substantially lowers tariffs on 96.6% of European Union exports to India while significantly reducing commercial barriers for Indian industrial and agricultural sectors. The agreement concluded following years of protracted negotiations and was catalyzed by geopolitical realignments under shifting U.S. tariff policies. European and Indian trade ministers emphasized that the framework strengthens strategic supply-chain resilience and deepens technical cooperation.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+          "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+          "https://t.me/ClashReport/111072"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-18T10:19:13.943245+00:00",
     "top_events": [
       {
@@ -4552,159 +4729,6 @@
           "https://t.me/geopolitics_prime/78975",
           "https://www.cna.com.tw/news/aopl/202612100086.aspx",
           "https://bsky.app/profile/apnews.com/post/3n4bphn23yp2h"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-10T17:22:36.611163+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Ukrainian Missile Strike Destroys Production Workshops at Taganrog Drone Plant",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian forces executed a precision missile strike on the Atlant-Aero drone manufacturing facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. The attack resulted in 14 reported fatalities, dozens of injuries, and significant disruption to a key supplier of Russian military drones. Regional authorities declared a state of emergency following the high-casualty cross-border strike.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-          "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24",
-          "https://bsky.app/profile/noelreports.com/post/3n4cis6gbj224"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Houthi Missile Attack Strikes Riyadh's Kingdom Tower, Injuring 13",
-        "region": "Middle East",
-        "countries": [
-          "YEM",
-          "SAU"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Yemeni Houthi forces launched a ballistic missile attack that struck the landmark Kingdom Centre skyscraper in Riyadh, Saudi Arabia, following an earlier evacuation warning. The impact caused structural damage and injured at least 13 people, prompting heavy retaliatory airstrikes by the Saudi-led coalition against Houthi-held targets in Sanaa, Taiz, and Saada.",
-        "source_urls": [
-          "https://aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-          "https://bsky.app/profile/apnews.com/post/3n47r5pylhe2v",
-          "https://t.me/osint613/18547"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "South Korean National Assembly Impeaches Chief Justice in Constitutional First",
-        "region": "East Asia",
-        "countries": [
-          "KOR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "In an unprecedented constitutional development, South Korea's parliament voted to impeach Supreme Court Chief Justice Cho Hee-dae amid intense political fallout over martial law cases. The motion passed with 169 votes, immediately suspending him from office pending a final determination by the Constitutional Court.",
-        "source_urls": [
-          "https://aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
-          "https://cna.com.tw/news/aopl/202612100245.aspx"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Coordinated AI-Driven Cyberattacks Disrupt State Unemployment Systems Across 17 US States",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "At least 17 U.S. state unemployment benefit systems were targeted in a coordinated wave of artificial intelligence-driven cyberattacks involving fraudulent claims and altered banking data. The scale of the digital assault forced at least seven state agencies to temporarily take their online portals offline to safeguard user data.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/78975",
-          "https://cna.com.tw/news/aopl/202612100086.aspx",
-          "https://t.me/osint613/18600"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Vladimir Putin Outlines War Objectives and Kaliningrad Buildup During Press Conference",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "During a high-profile press conference and public Q&A session, Russian President Vladimir Putin stated that full capture of Donetsk Oblast is expected by spring 2027 and declined to set a timeline for ending the war. Putin also announced plans to establish a new combined arms army of over 40,000 personnel in the Kaliningrad region and warned of potential Russian vessel seizures if Baltic Sea friction persists.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/78973",
-          "https://bsky.app/profile/apnews.com/post/3n4cscau2es2f",
-          "https://t.me/geopolitics_prime/78963"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "FBI Director Kash Patel Conducts Unannounced Moscow Visit for Security Talks",
-        "region": "Eurasia / North America",
-        "countries": [
-          "USA",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The United States confirmed that FBI Director Kash Patel made an unannounced trip to Moscow to meet with FSB Director Alexander Bortnikov. This engagement marks the first official visit to Russia by an active FBI director since 2013, generating significant diplomatic and security scrutiny.",
-        "source_urls": [
-          "https://aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Far-Right AfD Secures Historic State Government Power in Germany",
-        "region": "Europe",
-        "countries": [
-          "DEU"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The far-right Alternative for Germany (AfD) party breached traditional political firewalls by assuming state government power in Saxony-Anhalt under Ulrich Siegmund. The breakthrough has triggered sharp political controversy and internal debate across German mainstream parties regarding coalition stability and the rise of right-wing extremism.",
-        "source_urls": [
-          "https://bbc.co.uk/news/articles/cw5y177rm3rlo",
-          "https://aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Colombia President Survives Drone Assassination Attempt That Kills Civilian",
-        "region": "Latin America",
-        "countries": [
-          "COL"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Colombian President Gustavo Petro's helicopter was targeted in a hostile drone strike carrying explosives while visiting the southwest region. Although the device missed the aircraft, the subsequent explosion killed a nearby civilian bystander. President Petro formally designated the incident a terrorist assassination attempt.",
-        "source_urls": [
-          "https://bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-          "https://aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Iran Declares Nationwide Public Shutdown Amid Fuel Shortages and Flu Surge",
-        "region": "Middle East",
-        "countries": [
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iranian authorities implemented an unexpected nationwide public holiday and office shutdown driven by acute winter fuel deficits, surging influenza infections, and mounting economic strain. The domestic crisis coincides with intensified U.S. sanctions and maritime security friction in the Strait of Hormuz.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/",
-          "https://bbc.co.uk/news/articles/cm04w2vdw7d0o"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "US Federal Reserve Raises Interest Rates in Final Meeting of the Year",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "The U.S. Federal Reserve voted unanimously to raise benchmark interest rates by 25 basis points in its final policy meeting of the year. The decision was enacted despite direct executive pushback and correspondence from White House aides demanding rate cuts, signaling continued monetary tightening to combat persistent inflation.",
-        "source_urls": [
-          "https://aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
-          "https://cna.com.tw/news/aopl/202612100030.aspx"
         ]
       }
     ]
