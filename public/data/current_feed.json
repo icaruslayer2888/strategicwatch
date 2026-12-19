@@ -1,176 +1,165 @@
 {
-  "last_updated": "2026-12-18T16:37:02.252083+00:00",
+  "last_updated": "2026-12-19T00:07:15.880517+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Iran Launches Major Maritime Interdiction Campaign Hitting Record Number of Tankers in Persian Gulf and Bab al-Mandeb",
+      "title": "Iran Targets Commercial Tankers and US Drones in Strait of Hormuz Escalation",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "OMN",
+        "USA",
         "ARE",
-        "IRQ",
-        "DJI"
+        "IRQ"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps fired dozens of anti-ship cruise missiles and deployed naval mines across the Strait of Hormuz, Persian Gulf, and surrounding waterways, damaging at least eight commercial oil tankers in a single 24-hour period. Concurrently, a commercial oil tanker sustained catastrophic projectile damage and sank off the coast of Djibouti, resulting in seafarer fatalities and missing crew. Tehran issued formal warnings threatening unrestricted strikes against any vessel operating under U.S. naval protection and demanded financial war compensation from neighboring Arab states. The unprecedented operational surge disrupted commercial shipping lanes and drove international Brent crude prices upward toward $90 per barrel.",
+      "synthesis": "Iran's Islamic Revolutionary Guard Corps launched extensive anti-ship missile barrages and set multiple commercial oil tankers ablaze across the Strait of Hormuz, Persian Gulf, and near Iraq's Basra port, alongside shooting down an American drone near Qeshm Island. The single-day maritime strikes represent the heaviest escalation in commercial shipping interdiction since regional hostilities expanded. Tehran concurrently demanded war compensation from regional Arab nations and warned against aiding US naval blockades.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-        "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
         "https://t.me/AMK_Mapping/42146",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c"
+        "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+        "https://t.me/AMK_Mapping/42091"
       ]
     },
     {
       "rank": 2,
-      "title": "Ukrainian Forces Strike Strategic Kerch Bridge Railway Infrastructure in Crimea",
+      "title": "Ukrainian Drone and Missile Strikes Target Kerch Bridge and Russian Refineries",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian defense forces executed a coordinated overnight strike utilizing jet-powered and conventional attack drones alongside standoff missiles against the Kerch Strait Bridge. Satellite imagery and regional monitoring confirmed structural impacts and track cratering along the railway arch, forcing Russian occupation authorities to halt commuter and logistics rail traffic across the span. The operation formed part of an expansive deep-strike push that Russian air defense officials reported involved over 340 drones theater-wide. The bridge remains a pivotal military logistical artery linking mainland Russia with defensive networks in occupied Crimea.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Ukrainian forces launched a massive combined drone and missile assault targeting the strategic railway span of the Crimean Bridge, resulting in structural damage and temporary transit suspensions. Simultaneous Ukrainian drone strikes hit Russian oil infrastructure, including the Ilsky and Ryazan refineries in Krasnodar and Ryazan regions, continuing an intensified interdiction campaign against Russia's energy network and war economy.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n4wqmcofye2p",
-        "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z",
-        "https://t.me/AMK_Mapping/42153"
+        "https://t.me/militarysummary/33809",
+        "https://bsky.app/profile/noelreports.com/post/3n4xta5nki22z",
+        "https://bsky.app/profile/noelreports.com/post/3n4ucqpnwz22z"
       ]
     },
     {
       "rank": 3,
-      "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte from Office",
-      "region": "Southeast Asia",
+      "title": "UN Security Council Adopts Phased Drawdown Resolution for UNIFIL in Lebanon",
+      "region": "Middle East",
       "countries": [
-        "PHL"
+        "LBN",
+        "ISR",
+        "FRA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges centering on unexplained wealth and administrative misconduct. The landmark verdict formally stripped Duterte of executive office and instituted an absolute, permanent disqualification from holding public office in the Philippines. The conviction decisively eliminates Duterte from the upcoming 2028 presidential election, where she had been considered a leading contender. The outcome cements an open institutional rupture between President Ferdinand Marcos Jr.'s administration and the political dynasty of former President Rodrigo Duterte.",
+      "synthesis": "The UN Security Council adopted a French-backed resolution outlining a phased transition and drawdown for UNIFIL peacekeepers in southern Lebanon ahead of mandate expiration. While Beirut cautiously welcomed the measure to avoid an immediate security vacuum, officials expressed alarm over the ongoing absence of a permanent ceasefire and active Israeli military presence across border sectors.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
-        "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/",
-        "https://www.cna.com.tw/news/aopl/202612170266.aspx"
+        "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+        "https://t.me/osint613/19077"
       ]
     },
     {
       "rank": 4,
-      "title": "Israeli Artillery Strike Kills UN Peacekeepers in Southern Syria, Prompting Diplomatic Friction",
-      "region": "Middle East",
+      "title": "Japan Approves Comprehensive Overhaul of National Security Strategy",
+      "region": "East Asia",
       "countries": [
-        "SYR",
-        "ISR",
-        "NPL"
+        "JPN",
+        "CHN",
+        "PRK"
       ],
       "threat_level": "HIGH",
-      "synthesis": "An Israeli artillery strike impacted a United Nations Disengagement Observer Force position near Mount Hermon in southern Syria, killing four Nepalese UN peacekeepers and injuring up to 15 others. Syrian authorities and international envoys condemned the strike as an unprovoked incursion, demanding the full withdrawal of Israeli forces operating within the demilitarized buffer zone. Israeli military leadership claimed the incident was an errant strike resulting from an artillery shell veering 1.3 kilometers off-target and announced an internal investigative inquiry. The incident sharply escalated tensions ahead of crucial UN Security Council deliberations concerning peacekeeping operations and buffer enforcement.",
+      "synthesis": "Tokyo's cabinet enacted a sweeping revision of Japan's foundational national security and defense strategy, officially designating China as its primary strategic challenge. The updated policy significantly expands domestic defense expenditures, accelerates drone procurement, lowers restrictions on military equipment exports, and calls for formal assessments regarding the acquisition of nuclear-powered submarines.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612170024.aspx"
+        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
+        "https://www.cna.com.tw/news/aopl/202612180322.aspx"
       ]
     },
     {
       "rank": 5,
-      "title": "US Congress Overrides Presidential Veto to Enact Epstein Files Transparency Law",
+      "title": "US Congress Overrides Presidential Veto to Enact Epstein Transparency Act",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "Both chambers of the United States Congress voted by overwhelming bipartisan supermajorities to override President Donald Trump's veto, enacting the Epstein Files Transparency Act II into law. The final votes—415-5 in the House of Representatives and 98-1 in the Senate—handily surpassed the two-thirds threshold required to defeat executive resistance. The statutory framework compels the Department of Justice and Federal Bureau of Investigation to unseal and publish comprehensive investigative records regarding the late Jeffrey Epstein. The White House had labeled the legislation unconstitutional and threatened further legal challenges regarding privacy and executive authority.",
+      "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan majorities (including a 415-5 House vote and 98-1 Senate vote) to override President Donald Trump's veto of the Epstein Files Transparency Act II. The rare override successfully enacts legislation mandating the public disclosure of government files related to Jeffrey Epstein without executive signature.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
+        "https://www.cna.com.tw/news/aopl/202612180012.aspx",
+        "https://t.me/geopolitics_prime/79318"
       ]
     },
     {
       "rank": 6,
-      "title": "Japan Revises National Security Documents, Surging Defense Outlays and Studying Nuclear Submarines",
-      "region": "East Asia",
+      "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
+      "region": "Asia-Pacific",
       "countries": [
-        "JPN",
-        "CHN",
-        "USA"
+        "PHL"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "The Japanese cabinet approved comprehensive updates to its three cornerstone national security documents, officially labeling China as Japan's foremost strategic challenge. The revised framework expands Tokyo's five-year defense budget to 66.3 trillion yen and accelerates investments in long-range counterstrike missiles and cross-domain defense. The updated posture also mandates a formal feasibility assessment and a budgetary decision by fiscal year 2027 on procuring nuclear-powered attack submarines. While preserving Japan's Non-Nuclear Principles, the strategy deepens bilateral nuclear deterrence coordination with the United States amid mounting regional flashpoints.",
+      "threat_level": "HIGH",
+      "synthesis": "The Philippine Senate, acting as an impeachment court, convicted Vice President Sara Duterte on charges of possessing unexplained wealth, formally removing her from office. The historic ruling permanently bars Duterte from holding public office, eliminating a major political frontrunner from the upcoming 2028 presidential race.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612180322.aspx",
-        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
-        "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-        "https://t.me/geopolitics_prime/79345"
+        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+        "https://www.cna.com.tw/news/aopl/202612170266.aspx",
+        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 7,
-      "title": "Iraqi Armed Forces Reclaim Control Over Kataib Hezbollah Strongholds",
-      "region": "Middle East",
+      "title": "Drones Strike Three Commercial Vessels Near Romanian Territorial Waters",
+      "region": "Europe",
       "countries": [
-        "IRQ",
-        "IRN"
+        "ROU",
+        "UKR"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi state security forces moved into and secured strategic positions across Jurf al-Sakhar, Akashat, and Al-Qaim following the enforced withdrawal of the Iran-aligned Kataib Hezbollah militia. Government forces removed militia insignia and established official checkpoints after Prime Minister Ali al-Zaidi declared that autonomous non-state armed actors would no longer be permitted. The redeployment marks one of Baghdad's most direct attempts to rein in Iranian-backed armed factions and assert sovereign command-and-control over disputed security corridors. The move comes as the Iraqi government balances delicate security ties between Washington and Tehran.",
+      "threat_level": "HIGH",
+      "synthesis": "Two waves of drone attacks struck three commercial cargo ships operating near the Romanian port of Sulina close to the Ukrainian border, including the Panama-flagged tanker Oris Sofi which caught fire. The strikes left one Turkish captain missing and prompted Romania and Turkey to scramble F-16 fighter jets, marking a sharp escalation of maritime kinetic danger adjacent to NATO territory.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
-        "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+        "https://t.me/militarysummary/33804"
       ]
     },
     {
       "rank": 8,
-      "title": "European Union Hits TikTok with Landmark €1.9 Billion Regulatory Fine Under Digital Services Act",
+      "title": "European Union Regulators Slap TikTok with Record €1.9 Billion Fine",
       "region": "Europe",
       "countries": [
-        "BEL",
-        "CHN"
+        "DEU",
+        "FRA",
+        "BEL"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "European Union digital regulators levied a record 1.9 billion euro fine against ByteDance subsidiary TikTok following an extensive investigation under the Digital Services Act. The Commission ruled that TikTok employed deceptive, addictive design architectures that infringed upon child-safety regulations and harmed the mental health of minors. In addition to the fine, Brussels ordered mandatory system modifications, including the deactivation of infinite scrolling and automated video autoplay. TikTok announced plans to legally challenge the ruling, which represents the largest financial sanction imposed under the bloc's enhanced tech regulatory regime.",
+      "synthesis": "The European Commission imposed a record 1.9 billion euro ($2 billion) fine against TikTok for violating Digital Services Act regulations regarding addictive platform mechanics and minor protection. Regulators mandated immediate operational changes, including removing infinite scroll and autoplay features, prompting TikTok to announce legal challenges.",
       "source_urls": [
         "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
-        "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612170347.aspx",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612170347.aspx"
       ]
     },
     {
       "rank": 9,
-      "title": "Russian President Decrees Military Expansion to 2.44 Million as Strike Campaign Batters Ukrainian Energy Infrastructure",
-      "region": "Eastern Europe",
+      "title": "Magnitude 7.2 Earthquake Strikes Off Hokkaido, Triggering Major Tsunami and Aftershock Advisories",
+      "region": "East Asia",
       "countries": [
-        "RUS",
-        "UKR"
+        "JPN",
+        "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Russian President Vladimir Putin signed an executive decree expanding the authorized strength of the Russian Armed Forces to 2,443,830 personnel, including over 1.55 million active combat troops. Concurrently, Russian aerospace forces conducted mass strike salvos across 15 Ukrainian oblasts utilizing Geran jet-drones, glide-bombs, and cruise missiles. High-profile targets included the DniproHES hydroelectric overpass in Zaporizhzhia, power substations, and critical transport bridges in eastern Ukraine. Russian defense officials asserted the systemic strikes have severely degraded Ukrainian grid output, while Kyiv enforced emergency power rationing and mandatory evacuations in front-line river settlements.",
+      "synthesis": "A powerful preliminary magnitude 7.2 earthquake struck off the coast of eastern Hokkaido near the Kuril Islands, shaking northeastern Japan and triggering tsunami threat alerts from the U.S. Tsunami Warning System. Japanese meteorological authorities subsequently issued a rare advisory warning across multiple prefectures for potential massive subsequent temblors over the coming week.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wvqeinlx2c",
-        "https://t.me/militarysummary/33791",
-        "https://t.me/militarysummary/33762",
-        "https://t.me/geopolitics_prime/79319"
+        "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+        "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+        "https://t.me/osint613/19105"
       ]
     },
     {
       "rank": 10,
-      "title": "European Union and India Conclude and Sign Landmark Comprehensive Free Trade Agreement",
-      "region": "Europe / South Asia",
+      "title": "Iraqi Security Forces Seize Control of Former Kataib Hezbollah Stronghold",
+      "region": "Middle East",
       "countries": [
-        "IND",
-        "BEL"
+        "IRQ"
       ],
-      "threat_level": "LOW",
-      "synthesis": "India and the European Union officially signed a comprehensive free trade agreement, creating a liberalized bilateral trading market encompassing over two billion consumers. The historic pact dismantles or substantially lowers tariffs on 96.6% of European Union exports to India while significantly reducing commercial barriers for Indian industrial and agricultural sectors. The agreement concluded following years of protracted negotiations and was catalyzed by geopolitical realignments under shifting U.S. tariff policies. European and Indian trade ministers emphasized that the framework strengthens strategic supply-chain resilience and deepens technical cooperation.",
+      "threat_level": "HIGH",
+      "synthesis": "Iraqi government security forces entered and asserted formal control over Jurf al-Sakhar, Akashat, and Al-Qaim after fighters from the Iran-backed Kataib Hezbollah militia completed their mandated withdrawal. Prime Minister Ali al-Zaidi's actions mark a direct attempt by Baghdad to curb autonomous non-state armed faction influence across central Iraq.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612170016.aspx",
-        "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-        "https://t.me/ClashReport/111072"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
+        "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-stronghold-jurf-al-sakhar?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
       ]
     }
   ],
@@ -215,64 +204,6 @@
       "rationale": "Given mounting political pressure from hard-right spoilers seeking to capitalize on voter discontent and foreign policy debates regarding Ukraine, coalition friction inside Italy's ruling right wing will intensify. Intra-coalition maneuvering typically peaks months ahead of national elections as rival figures vie for nationalist consolidation.",
       "metric": "ANSA or Politico Europe will report a formal split or coalition challenge involving Italian far-right factions by 2026-12-20.",
       "confidence_score": 0.55,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261218-115",
-      "created_at": "2026-12-18T10:19:13.943245+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-19",
-      "target_region": "Western Europe",
-      "target_countries": [
-        "FRA"
-      ],
-      "prediction": "Nationwide civil demonstrations and public transit strikes in France will result in major rail disruptions and police deployments on December 19, 2026.",
-      "rationale": "Given confirmed French intelligence and security advisories preparing for nationwide mass protests scheduled for December 19, widespread street mobilization and localized transit blockades are expected because domestic unions and civil organizations have completed formal strike notices and logistical coordination.",
-      "metric": "Reuters, AP, or France 24 will confirm nationwide demonstrations and commercial transport disruptions across France taking place on 2026-12-19.",
-      "confidence_score": 0.81,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261218-116",
-      "created_at": "2026-12-18T10:19:13.943245+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-19",
-      "target_region": "Eastern Europe",
-      "target_countries": [
-        "UKR",
-        "MDA",
-        "BEL"
-      ],
-      "prediction": "The European Union will formally open Chapters 4 and 5 of accession negotiations for Ukraine and Moldova during an intergovernmental conference on December 18-19, 2026.",
-      "rationale": "Given that all 27 EU member states have officially cleared procedural objections and agreed to launch the next negotiation clusters, formal adoption is expected because the ministerial intergovernmental conference has been scheduled on the Brussels docket for December 18-19.",
-      "metric": "The European Council or European Commission will publish an official press release confirming the formal opening of negotiation clusters 4 and 5 with Ukraine and Moldova by 2026-12-19.",
-      "confidence_score": 0.84,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261218-117",
-      "created_at": "2026-12-18T10:19:13.943245+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-19",
-      "target_region": "Middle East",
-      "target_countries": [
-        "IRN",
-        "OMN",
-        "ARE"
-      ],
-      "prediction": "Commercial shipping insurers will issue expanded maritime war-risk rate hikes or navigation advisory warnings covering the Strait of Hormuz and Gulf of Oman by December 19, 2026.",
-      "rationale": "Given the record barrage of eight tanker strikes by Iran within 24 hours and declared IRGC threats to target vessels indiscriminately, Lloyd's Joint War Committee or major maritime insurers will increase risk surcharges because standard maritime underwriting algorithms automatically trigger coverage re-evaluations following verified multi-vessel kinetic hits.",
-      "metric": "Lloyd's Market Association, UKMTO, or Reuters will report a formal increase in marine insurance war-risk premiums or revised advisory notices for the Strait of Hormuz/Oman transit by 2026-12-19.",
-      "confidence_score": 0.77,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -336,18 +267,76 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261219-121",
+      "created_at": "2026-12-19T00:07:15.880517+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-20",
+      "target_region": "Middle East",
+      "target_countries": [
+        "IRN",
+        "USA",
+        "ARE"
+      ],
+      "prediction": "The Iranian Islamic Revolutionary Guard Corps Navy will declare expanded exclusion zones across additional sectors of the Persian Gulf and detain at least one foreign-flagged commercial tanker for alleged regulatory non-compliance.",
+      "rationale": "Given ongoing high-volume anti-ship missile strikes and active maritime interdiction drills by the IRGC, further enforcement actions against commercial shipping are expected because Tehran is attempting to assert strict waterway control ahead of its December 31 amnesty deadline.",
+      "metric": "Reuters or AP will report the detention or seizure of a commercial vessel by Iranian naval forces by 2026-12-20.",
+      "confidence_score": 0.76,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261219-122",
+      "created_at": "2026-12-19T00:07:15.880517+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-20",
+      "target_region": "Eastern Europe",
+      "target_countries": [
+        "UKR",
+        "RUS"
+      ],
+      "prediction": "Ukrainian air defense forces will intercept incoming Russian loitering munitions and cruise missile vectors across central and western oblasts during overnight air assault operations.",
+      "rationale": "Given continuous nightly wave attacks utilizing Geran drones and strategic bombers against Ukrainian energy infrastructure, persistent nocturnal aerial incursions are expected because Moscow maintains an active attrition campaign across the theater.",
+      "metric": "Official Ukrainian Air Force daily interception summaries or tier-1 wire services will confirm overnight drone and missile intercepts by 2026-12-20.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261219-123",
+      "created_at": "2026-12-19T00:07:15.880517+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-20",
+      "target_region": "Latin America",
+      "target_countries": [
+        "CUB",
+        "USA"
+      ],
+      "prediction": "Cuban state media will broadcast emergency civil defense exercises and local militia readiness drills across the provinces neighboring Guantanamo Bay.",
+      "rationale": "Given recent high-level US military planning reports regarding Cuba and local air raid siren tests already conducted in Guantánamo, intensified civil defense mobilizations are expected because Havana is actively signaling military preparedness in response to perceived external threats.",
+      "metric": "Reuters, AP, or tier-1 wire services will report on expanded Cuban civil defense mobilization drills by 2026-12-20.",
+      "confidence_score": 0.74,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.3,
-    "mean_brier_score": 0.3075,
-    "total_evaluated": 111,
+    "rolling_accuracy_pct": 41.2,
+    "mean_brier_score": 0.3165,
+    "total_evaluated": 114,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 86,
-        "accuracy_pct": 44.2,
-        "mean_brier": 0.3105
+        "evaluated": 89,
+        "accuracy_pct": 42.7,
+        "mean_brier": 0.322
       },
       "1-week": {
         "evaluated": 23,

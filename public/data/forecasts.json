@@ -1803,10 +1803,10 @@
     "rationale": "Given confirmed French intelligence and security advisories preparing for nationwide mass protests scheduled for December 19, widespread street mobilization and localized transit blockades are expected because domestic unions and civil organizations have completed formal strike notices and logistical coordination.",
     "metric": "Reuters, AP, or France 24 will confirm nationwide demonstrations and commercial transport disruptions across France taking place on 2026-12-19.",
     "confidence_score": 0.81,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6561,
+    "post_mortem": "Although security services were reported on December 17 to be bracing for unrest, the intelligence stream contains no reporting from Reuters, AP, or France 24 confirming nationwide demonstrations or commercial rail disruptions taking place in France on December 19, 2026. Consequently, the specified verification metric was not fulfilled."
   },
   {
     "forecast_id": "FC-20261218-116",
@@ -1823,10 +1823,10 @@
     "rationale": "Given that all 27 EU member states have officially cleared procedural objections and agreed to launch the next negotiation clusters, formal adoption is expected because the ministerial intergovernmental conference has been scheduled on the Brussels docket for December 18-19.",
     "metric": "The European Council or European Commission will publish an official press release confirming the formal opening of negotiation clusters 4 and 5 with Ukraine and Moldova by 2026-12-19.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.7056,
+    "post_mortem": "While EU member states cleared procedural objections on December 17 ahead of a planned intergovernmental conference, no official press release from the European Council or Commission confirming the formal opening of Chapters 4 and 5 was reported in the intelligence stream during the December 18-19 window. As the required institutional confirmation was not documented, the metric was not satisfied."
   },
   {
     "forecast_id": "FC-20261218-117",
@@ -1843,10 +1843,10 @@
     "rationale": "Given the record barrage of eight tanker strikes by Iran within 24 hours and declared IRGC threats to target vessels indiscriminately, Lloyd's Joint War Committee or major maritime insurers will increase risk surcharges because standard maritime underwriting algorithms automatically trigger coverage re-evaluations following verified multi-vessel kinetic hits.",
     "metric": "Lloyd's Market Association, UKMTO, or Reuters will report a formal increase in marine insurance war-risk premiums or revised advisory notices for the Strait of Hormuz/Oman transit by 2026-12-19.",
     "confidence_score": 0.77,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5929,
+    "post_mortem": "Despite ongoing maritime tensions and tanker attacks across regional waterways, there was no report from Lloyd's Market Association, UKMTO, or Reuters announcing formal war-risk premium rate hikes or revised navigation advisories for the Strait of Hormuz and Gulf of Oman within the forecast window. The required insurer and advisory actions were not confirmed."
   },
   {
     "forecast_id": "FC-20261218-118",
@@ -1902,6 +1902,64 @@
     "rationale": "Given the launch of short-range ballistic missiles into the Yellow Sea for two consecutive weeks and recent doctrinal adaptations incorporating drone and tactical missile operational integration, Pyongyang is expected to maintain its multi-vector testing tempo in response to ongoing regional defense posture revisions by Japan and South Korea.",
     "metric": "South Korea's Joint Chiefs of Staff or the Japanese Ministry of Defense will confirm the detection of a North Korean ballistic missile launch between 2026-12-19 and 2026-12-25.",
     "confidence_score": 0.73,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261219-121",
+    "created_at": "2026-12-19T00:07:15.880517+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-20",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "USA",
+      "ARE"
+    ],
+    "prediction": "The Iranian Islamic Revolutionary Guard Corps Navy will declare expanded exclusion zones across additional sectors of the Persian Gulf and detain at least one foreign-flagged commercial tanker for alleged regulatory non-compliance.",
+    "rationale": "Given ongoing high-volume anti-ship missile strikes and active maritime interdiction drills by the IRGC, further enforcement actions against commercial shipping are expected because Tehran is attempting to assert strict waterway control ahead of its December 31 amnesty deadline.",
+    "metric": "Reuters or AP will report the detention or seizure of a commercial vessel by Iranian naval forces by 2026-12-20.",
+    "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261219-122",
+    "created_at": "2026-12-19T00:07:15.880517+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-20",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Ukrainian air defense forces will intercept incoming Russian loitering munitions and cruise missile vectors across central and western oblasts during overnight air assault operations.",
+    "rationale": "Given continuous nightly wave attacks utilizing Geran drones and strategic bombers against Ukrainian energy infrastructure, persistent nocturnal aerial incursions are expected because Moscow maintains an active attrition campaign across the theater.",
+    "metric": "Official Ukrainian Air Force daily interception summaries or tier-1 wire services will confirm overnight drone and missile intercepts by 2026-12-20.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261219-123",
+    "created_at": "2026-12-19T00:07:15.880517+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-20",
+    "target_region": "Latin America",
+    "target_countries": [
+      "CUB",
+      "USA"
+    ],
+    "prediction": "Cuban state media will broadcast emergency civil defense exercises and local militia readiness drills across the provinces neighboring Guantanamo Bay.",
+    "rationale": "Given recent high-level US military planning reports regarding Cuba and local air raid siren tests already conducted in Guantánamo, intensified civil defense mobilizations are expected because Havana is actively signaling military preparedness in response to perceived external threats.",
+    "metric": "Reuters, AP, or tier-1 wire services will report on expanded Cuban civil defense mobilization drills by 2026-12-20.",
+    "confidence_score": 0.74,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

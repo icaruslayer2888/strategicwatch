@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18T16:37:02.252083+00:00",
-  "rolling_brier_score": 0.3075,
-  "accuracy_percentage": 42.3,
-  "total_evaluated": 111,
+  "last_updated": "2026-12-19T00:07:15.880517+00:00",
+  "rolling_brier_score": 0.3165,
+  "accuracy_percentage": 41.2,
+  "total_evaluated": 114,
   "rules": [
     {
       "rule_id": "R-001",
@@ -99,7 +99,7 @@
       "rule_id": "R-014",
       "category": "Multilateral Policy Adoption vs. Working-Level Consensus Latency",
       "rule": "Do not conflate working-level agreements, ambassadorial pacts, or envoy consensus (such as EU Coreper provisional deals) with formal ministerial or council adoption on 24-48h horizons; formal ratification and ministerial sign-off require scheduled council agendas and clearance of remaining member-state reservations.",
-      "learned_from": "FC-20261212-097 and FC-20261213-100.",
+      "learned_from": "FC-20261212-097, FC-20261213-100, and FC-20261218-116.",
       "active": true
     },
     {
@@ -199,13 +199,27 @@
       "rule": "Anticipate that strategic missile tests and multi-vector launch demonstrations by contested regional actors reliably occur across 1-week horizons during windows of heightened diplomatic posturing or regional joint exercises; do not mistake rhetorical pauses for operational stand-downs when launch site activity and geopolitical signals align.",
       "learned_from": "FC-20261211-094.",
       "active": true
+    },
+    {
+      "rule_id": "R-029",
+      "category": "Security Posture Bracing vs. Materialized Civil Disruption",
+      "rule": "Reports that security services are 'bracing' for protests, strikes, or civil unrest do not guarantee that widespread demonstrations or commercial disruptions will materialize in public reporting; verify actualized street mobilization or transit paralysis through tier-1 wire confirmation rather than preemptive security warnings.",
+      "learned_from": "FC-20261218-115.",
+      "active": true
+    },
+    {
+      "rule_id": "R-030",
+      "category": "Maritime Advisory and Insurance Rate Adjustment Latency",
+      "rule": "Do not forecast immediate formal adjustments to war-risk insurance premiums, marine advisory notices, or Lloyd's/UKMTO classifications within 24-hour windows following regional maritime attacks; commercial underwriting bodies and advisory councils operate on deliberate risk-assessment cadences rather than instant kinetic reflexes.",
+      "learned_from": "FC-20261218-117.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 86,
-      "accuracy_pct": 44.2,
-      "mean_brier": 0.3105
+      "evaluated": 89,
+      "accuracy_pct": 42.7,
+      "mean_brier": 0.322
     },
     "1-week": {
       "evaluated": 23,
