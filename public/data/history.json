@@ -1,5 +1,175 @@
 [
   {
+    "timestamp": "2026-12-19T23:43:02.941088+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "IRGC Escalates Anti-Ship Missile Barrage Against Tankers in Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iran's Islamic Revolutionary Guard Corps fired salvos of anti-ship cruise missiles and loitering munitions across the Persian Gulf and Strait of Hormuz, striking at least eight commercial tankers in a single day and setting a daily record for maritime attacks. The strikes specifically targeted oil tankers engaged in ship-to-ship transfers, leaving multiple vessels on fire off Oman and the UAE while Tehran threatened interdiction of regional shipping aiding a U.S. naval blockade. Iranian authorities also issued an ultimatum requiring vessels with previous unauthorized transits to settle compliance violations by December 31, 2026.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "https://t.me/AMK_Mapping/42208",
+          "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Russian Drones Strike Merchant Ships in Romanian Waters Prompting NATO Air Interception",
+        "region": "Eastern Europe",
+        "countries": [
+          "ROU",
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russian aerial strike drones attacked three commercial cargo vessels operating inside Romanian territorial waters near the Black Sea port of Sulina, igniting fires on two ships and leaving a merchant vessel captain missing. The breach prompted Romanian and Turkish fighter jets to scramble, culminating in Romanian F-16 fighters intercepting and downing an intruding drone over the Black Sea. Romanian authorities formally accused Moscow of deliberately endangering commercial navigation in NATO sovereign territory, marking the sixth drone downing by Romania out of nearly 60 recorded airspace violations.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "US Intelligence Assesses Russian GRU Behind Fatal Serbian Explosives Plant Sabotage",
+        "region": "Eastern Europe / Balkans",
+        "countries": [
+          "SRB",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "United States and allied intelligence assessments concluded that Russia's military intelligence service, the GRU, orchestrated the catastrophic December 12 explosions at the Prva Iskra – Namenska munitions plant in Serbia. The industrial blast at the critical European TNT manufacturing facility resulted in at least 16 fatalities and injured over 1,700 people, necessitating residential evacuations and industrial hazard mitigation. The findings align with broader NATO warnings regarding an offensive campaign of coordinated Russian state-sponsored hybrid subversion and sabotage across Europe.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z",
+          "https://bsky.app/profile/reuters.com/post/3n52ebpqn432l",
+          "https://t.me/DeepStateUA/24276"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Ukrainian Missile and Drone Wave Hits Kerch Strait Bridge Railway Span",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces executed a multi-night combined strike campaign against the strategic Kerch Bridge using Neptune cruise missiles and hundreds of long-range strike drones, targeting the railway arch and transit corridors. Russian occupation officials acknowledged localized impacts and suspended rail and vehicular movements across the strait as air defense systems engaged incoming waves. Satellite analysis verified track damage and repair activity as Russian engineering units attempted to install replacement sections to bypass fractured railway infrastructure.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n52kykxyvs2z",
+          "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+          "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "UNSC Mandates Phased UNIFIL Drawdown from Southern Lebanon as Strike Kills Peacekeepers",
+        "region": "Middle East",
+        "countries": [
+          "LBN",
+          "ISR",
+          "NPL",
+          "SYR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The United Nations Security Council adopted a resolution authorizing the phased drawdown and transition of the UNIFIL mission in southern Lebanon, concluding nearly fifty years of continuous operations. The decision coincided with intense regional friction following an Israeli artillery strike that killed four Nepalese UN peacekeepers deployed on the border, prompting Nepal and Syria to formally demand an independent UN accountability review. Beirut voiced cautious acceptance of the phased exit while expressing grave concern regarding security vacuums in the absence of a verified ceasefire.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+          "https://bsky.app/profile/reuters.com/post/3n4znep4gcu2a"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "US Administration Bypasses Congress to Expedite $7 Billion Arms Package to Israel",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "ISR"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The White House invoked emergency administrative procedures to advance an estimated $7 billion foreign military sales package to Israel without conventional congressional review. The transfer encompasses heavy guided munitions, air defense interceptors, and precision strike equipment as part of a broader allied military assistance umbrella. The move drew sharp condemnation from senior congressional lawmakers, who accused the executive branch of bypassing statutory oversight during an active regional escalation.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612190075.aspx"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Escalating US-Cuba Stand-off Involving Guantanamo Military Buildup and Island Defense Drills",
+        "region": "Latin America & Caribbean",
+        "countries": [
+          "CUB",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Cuban President Miguel Díaz-Canel placed armed forces and reservists on alert under the 'Guerra de Todo el Pueblo' doctrine, claiming the country faces military threats comparable to the 1962 missile crisis. The posture follows reported Pentagon planning involving SOUTHCOM and Joint Special Operations Command, accompanied by a near-tripling of U.S. cargo flights and the deployment of several hundred Marines to Naval Station Guantanamo Bay. Simultaneously, Washington levied new sanctions on Cuban financial and energy entities as the island struggles with compounding grid failures.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79397",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4xu5c3nff2o",
+          "https://www.cna.com.tw/news/aopl/202612180306.aspx"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Iraqi Government Forces Kataib Hezbollah Withdrawal in Central Disarmament Drive",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Iraqi security forces asserted control over Jurf al-Sakhar, Akashat, and Al-Qaim after Iran-aligned Kataib Hezbollah units completed their tactical withdrawal under pressure from Prime Minister Ali al-Zaidi. Iraqi authorities dismantled three PMF brigades and seized heavy munitions caches, enforcing a state ultimatum that non-state armed groups must disband and surrender autonomy. The move precipitated political pushback from Iranian clerics and senior militia leadership, who warned Baghdad against attempting to systematically disarm Resistance factions.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+          "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Japan Approves Major National Security Overhaul and Expands Five-Year Defense Budget",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "CHN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The Japanese cabinet approved sweeping revisions to its foundational National Security Strategy, explicitly designating China as Japan's greatest strategic challenge while lifting five-year defense expenditures by 1.5 times to 66.3 trillion yen. The updated doctrine mandates studies on acquiring nuclear-powered submarines by fiscal year 2027, substantially eases defense equipment export restrictions, and accelerates large-scale domestic drone procurement. Beijing lodged sharp diplomatic objections, accusing Tokyo of inciting regional militarization and upending post-war security commitments.",
+        "source_urls": [
+          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+          "https://www.cna.com.tw/news/aopl/202612180264.aspx",
+          "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Houthis Launch Retaliatory Strikes on Saudi Infrastructure Following Coalition Raids on Sanaa",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemen's Houthi movement launched multi-vector missile and drone strikes against Saudi power generation plants and military installations across Jazan and Riyadh, threatening additional attacks against Saudi commercial ports. The bombardment came in direct retaliation for Saudi-led airstrikes that pounded gas distribution stations and infrastructure targets across Sanaa. The rapid cross-border military exchanges mark a sharp escalation in regional energy warfare, threatening shipping routes near the Bab al-Mandab Strait where Houthi forces have entrenched new coastal fortifications.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "https://t.me/AMK_Mapping/42209",
+          "https://bsky.app/profile/reuters.com/post/3n52brgfshj2o"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-19T16:29:59.568012+00:00",
     "top_events": [
       {
@@ -4564,179 +4734,6 @@
           "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m",
           "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
           "https://www.cna.com.tw/news/aopl/202612110283.aspx"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-11T22:06:11.329499+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ending Netanyahu Era",
-        "region": "Middle East",
-        "countries": [
-          "ISR",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former military chief and Yashar party leader Gadi Eisenkot has taken office as Israel's prime minister after winning a 58-50 confidence vote in the Knesset, officially ending Benjamin Netanyahu's prolonged governance. Eisenkot convened his first cabinet meeting, appointing Avigdor Liberman as Defense Minister, Yair Lapid to Foreign Affairs, and Yair Golan to National Security, while pledging to stabilize international standing and reassess military strategy. Netanyahu condemned the incoming minority coalition and called for public protests, though he participated in initial security handoff briefings pressing for strikes against Iran. Following the transfer of power, Israeli Ambassador to the U.S. Yechiel Leiter submitted his resignation, while President Donald Trump extended an official invitation for Eisenkot to visit the White House.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-          "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "https://t.me/ClashReport/109883",
-          "https://www.cna.com.tw/news/aopl/202612110055.aspx"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Targeted Kyiv Car Bombing Kills Brigadier General Sirchenko and Senior Officers",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A car bomb exploded near Sophia Square in central Kyiv, killing four people, including Brigadier General Serhii Sirchenko, the deputy commander of Operational Command North, and Lieutenant Colonel Bogdan Kalinyuk, head of the military's unmanned systems directorate. Ukrainian prosecutors and the Security Service of Ukraine (SBU) opened a formal criminal terrorism investigation, with President Volodymyr Zelensky publicly condemning the targeted assassination as Russian state-sponsored terror. The attack represents one of the most severe targeted security breaches against senior Ukrainian military command personnel within the capital since the start of the conflict. In the aftermath of the blast, several foreign diplomatic missions, including the U.S. Embassy, implemented remote-work protocols citing elevated threat levels.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-          "https://t.me/ClashReport/109981",
-          "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "https://t.me/geopolitics_prime/79023"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Russian Combined Missile-Drone Barrage Paralyzes Ukrainian Energy and Transit",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched a coordinated strategic aerial offensive employing over 150 strike drones alongside Kh-101 cruise missiles, Iskander-M ballistics, and 3M22 Zircon hypersonic missiles against critical Ukrainian infrastructure. The strikes inflicted severe damage on the DniproHES hydroelectric overpass, the Kaniv Hydroelectric Power Plant, the Cherkasy bridge, and power substations across Kyiv, Dnipropetrovsk, and Ternopil. In Zaporizhzhia, a Russian drone struck a municipal transit bus in the Oleksandrivskyi district, killing at least 20 civilians and wounding 11 others. Concurrently, guided aerial bomb attacks knocked the Kherson thermal power plant offline for the winter season, compounding Ukraine's acute power deficit ahead of sub-zero temperatures.",
-        "source_urls": [
-          "https://t.me/ClashReport/109982",
-          "https://t.me/war_monitor/48291",
-          "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-          "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Iran Imposes Hormuz Transit Ban on Israeli-Linked Ships Amid Crippling Domestic Outages",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "USA",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iran's Persian Gulf Strait Authority announced that commercial vessels calling at Israeli ports on or after January 1, 2027, will be barred from navigating the Strait of Hormuz for 24 months, escalating maritime interdiction risks across the Persian Gulf. The naval threat unfolds alongside U.S. Central Command enforcement operations that have intercepted and redirected over 170 commercial vessels in the Arabian Sea, reducing Iranian seaborne oil exports to near zero according to the IMF. Compounding external pressures, severe natural gas deficits and power generation failures forced the Iranian government to mandate nationwide closures across 25 provinces for educational institutions and public offices. Despite severe grid collapse, Tehran deployed anti-ship missile launchers to Bandar-e Jask and reported the seizure of an American REMUS 600 unmanned underwater vehicle.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25",
-          "https://t.me/osint613/18713",
-          "https://www.cna.com.tw/news/aopl/202612110009.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Colombian President Abelardo de la Espriella Survives Explosive Drone Assassination Attempt",
-        "region": "Latin America",
-        "countries": [
-          "COL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Colombian President Abelardo de la Espriella survived an assassination attempt when an explosive-laden drone targeted his presidential helicopter while operating in the nation's southwest. The drone missed the aircraft and detonated upon impacting a nearby residence, killing one civilian woman and severely injuring another bystander. Colombian security services immediately initiated sweeping counter-terror operations, arresting four suspects linked to the coordinated attack. In subsequent military operations, Colombian forces conducted a punitive kinetic raid against an armed camp, killing 20 FARC dissidents.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/reuters.com/post/3n4ehtk7djf2t",
-          "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Ukrainian Precision Missile Strikes Shatter Strategic Russian Defense-Industrial Plants",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian forces conducted long-range missile strikes targeting vital nodes within Russia's defense industrial supply chain, hitting the Bolkhov Semiconductor Devices Plant in Oryol Oblast and the Atlant-Aero drone factory in Taganrog. Cruise missile impacts destroyed reconstructed workshops in Bolkhov that supply microelectronics to at least 19 Russian defense firms producing Iskander-M and Kinzhal missiles, leaving two confirmed dead and 32 workers unaccounted for. In Taganrog, Ukrainian Neptune strikes destroyed three production workshops manufacturing Molniya and Orion attack drones, resulting in 14 confirmed deaths and 78 injuries. Separately, documentation emerged confirming that two leading Russian military scientists working on experimental RS-26 Rubezh and Poseidon torpedo systems were killed during a recent explosion at Russia's Federal Nuclear Center in Sarov.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-          "https://bsky.app/profile/noelreports.com/post/3n4fb25fthc2h",
-          "https://bsky.app/profile/noelreports.com/post/3n4crmbwqcs24",
-          "https://t.me/DeepStateUA/24191"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Foreign Cyber Intrusions Infiltrate U.S. Cyber Command Networks and Platform One",
-        "region": "North America",
-        "countries": [
-          "USA",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "An adversary advanced persistent threat penetrated two internal networks belonging to U.S. Cyber Command, forcing defense authorities to isolate select development pipelines while maintaining operational command integrity. Simultaneously, the U.S. Air Force severely restricted access to its flagship Platform One DevSecOps environment after an artificial intelligence-driven audit discovered embedded Chinese source code in vetted software packages supporting F-35 fighter jet development. In parallel, congressional intelligence committees disclosed that hacker syndicate ShinyHunters successfully infiltrated FBI databases, exfiltrating security clearance files and sensitive personal data belonging to over 100,000 personnel across the federal executive, legislative, and judicial branches.",
-        "source_urls": [
-          "https://t.me/ClashReport/109848",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dgyowenb2x",
-          "https://www.cna.com.tw/news/aopl/202612110025.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4dqepghkb2n"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice Cho Hee-dae",
-        "region": "East Asia",
-        "countries": [
-          "KOR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "In an unprecedented constitutional development, South Korea's National Assembly voted 169-strong to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of judicial overreach and political interference. The impeachment proceedings follow Cho's controversial judicial intervention overturning a 15-year prison sentence for former Prime Minister Han Duck-soo related to the late-2024 emergency martial law declaration. The legislative vote immediately suspends Chief Justice Cho from his constitutional duties pending a final verdict by the Constitutional Court. Tensions peaked around the National Assembly complex prior to the vote as law enforcement investigated a vehicle fire staged outside parliament.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612100245.aspx",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
-          "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/crime-legal/sk-chief-justice-impeach/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "U.S. Navy Establishes 9th Fleet to Consolidate Strategic Nuclear Deterrence Assets",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Chief of Naval Operations Admiral Daryl Caudle formally announced the establishment of the U.S. 9th Fleet, creating a dedicated operational command focused entirely on strategic nuclear deterrence. The newly activated fleet assumes sole operational authority over all 14 Ohio-class ballistic missile submarines—which carry over 70% of the United States' deployed strategic nuclear arsenal—as well as E-6B Mercury airborne command post aircraft formerly coordinated under Task Force 114. This structural reorganization consolidates and streamlines command-and-control protocols over the maritime leg of the U.S. nuclear triad amid escalating global geopolitical confrontations. The activation reflects a fundamental pivot by the Department of the Navy toward dedicated, survivable strategic force posture in contested environments.",
-        "source_urls": [
-          "https://news.usni.org/2026/12/10/cno-caudle-announces-creation-of-u-s-9th-fleet",
-          "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
-          "https://www.cna.com.tw/news/aopl/202612110222.aspx"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "European Union Reaches Historic Agreement on 'Military Schengen' Transport Regulations",
-        "region": "Europe",
-        "countries": [
-          "BEL",
-          "DEU",
-          "FRA",
-          "POL"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The European Council and the European Parliament finalized a provisional legislative agreement establishing a 'Military Schengen' framework to streamline continental troop and material mobility. Under the binding regulations, EU member states are required to process and approve cross-border military transit authorizations within a maximum window of five calendar days, establishing a single mechanism for peacetime and crisis transit. The framework also directs prioritized funding toward dual-use transportation infrastructure to remove physical bottlenecks along strategic corridors facing NATO's eastern flank. The defense initiative reflects accelerating European efforts to decouple military logistics from civilian administrative constraints amid intensifying Russian aggression.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
-          "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnxtmfn22y"
         ]
       }
     ]
