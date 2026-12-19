@@ -1,51 +1,80 @@
 {
-  "last_updated": "2026-12-19T00:07:15.880517+00:00",
+  "last_updated": "2026-12-19T05:55:16.566015+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Iran Targets Commercial Tankers and US Drones in Strait of Hormuz Escalation",
+      "title": "Iranian Anti-Ship Missile and Drone Strikes Hit Multiple Tankers in Strait of Hormuz and Persian Gulf",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "USA",
-        "ARE",
-        "IRQ"
+        "IRQ",
+        "ARE"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps launched extensive anti-ship missile barrages and set multiple commercial oil tankers ablaze across the Strait of Hormuz, Persian Gulf, and near Iraq's Basra port, alongside shooting down an American drone near Qeshm Island. The single-day maritime strikes represent the heaviest escalation in commercial shipping interdiction since regional hostilities expanded. Tehran concurrently demanded war compensation from regional Arab nations and warned against aiding US naval blockades.",
+      "synthesis": "The Islamic Revolutionary Guard Corps launched over 25 anti-ship cruise missiles and drone strikes across the Strait of Hormuz and regional waterways, targeting oil tankers near Iraq's Basra port, the UAE's Fujairah, and adjacent shipping lanes. The high-volume barrage set multiple commercial vessels ablaze, triggering a sharp spike in Brent crude futures to near $90 per barrel and marking an unprecedented single-day maritime escalation amid ongoing regional hostilities.",
       "source_urls": [
         "https://t.me/AMK_Mapping/42146",
-        "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-        "https://t.me/AMK_Mapping/42091"
+        "https://t.me/osint613/19063",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vaku42al2e"
       ]
     },
     {
       "rank": 2,
-      "title": "Ukrainian Drone and Missile Strikes Target Kerch Bridge and Russian Refineries",
+      "title": "Ukrainian Drone and Missile Strikes Target Kerch Bridge Railway Span and Russian Infrastructure",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian forces launched a massive combined drone and missile assault targeting the strategic railway span of the Crimean Bridge, resulting in structural damage and temporary transit suspensions. Simultaneous Ukrainian drone strikes hit Russian oil infrastructure, including the Ilsky and Ryazan refineries in Krasnodar and Ryazan regions, continuing an intensified interdiction campaign against Russia's energy network and war economy.",
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian forces conducted a large-scale combined drone and Neptune missile strike targeting the strategic Kerch Bridge railway arch, resulting in temporary track damage and the suspension of rail traffic. Concurrently, Ukrainian strikes hit Russian energy and military infrastructure, including the Ilsky oil refinery in Krasnodar Krai and the Seshcha airbase, while Russian air defenses claimed the interception of hundreds of incoming unmanned aerial vehicles.",
       "source_urls": [
-        "https://t.me/militarysummary/33809",
-        "https://bsky.app/profile/noelreports.com/post/3n4xta5nki22z",
-        "https://bsky.app/profile/noelreports.com/post/3n4ucqpnwz22z"
+        "https://bsky.app/profile/noelreports.com/post/3n4wsiu42fs2z",
+        "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+        "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z"
       ]
     },
     {
       "rank": 3,
-      "title": "UN Security Council Adopts Phased Drawdown Resolution for UNIFIL in Lebanon",
+      "title": "U.S. Congress Overrides Presidential Veto to Enact Epstein Files Transparency Act",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan majorities—including a 415-5 House vote and a 98-1 Senate vote—to override President Donald Trump's veto of the Epstein Files Transparency Act. The rare legislative override enacts the measure into law, mandating the public release of government investigative records despite executive objections.",
+      "source_urls": [
+        "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
+        "https://t.me/geopolitics_prime/79318"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Japan Approves Major Overhaul of National Security and Defense Strategy",
+      "region": "East Asia",
+      "countries": [
+        "JPN",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Tokyo's cabinet approved a comprehensive revision of its national security and defense strategy documents, officially designating China as its greatest strategic challenge. The updated policy increases its five-year defense budget significantly to 66.3 trillion yen, expands domestic drone and missile programs, lowers restrictions on defense equipment exports, and establishes a fiscal framework to study the acquisition of nuclear-powered submarines.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
+        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+        "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "UN Security Council Approves Phased UNIFIL Peacekeeper Withdrawal from Lebanon",
       "region": "Middle East",
       "countries": [
         "LBN",
-        "ISR",
-        "FRA"
+        "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The UN Security Council adopted a French-backed resolution outlining a phased transition and drawdown for UNIFIL peacekeepers in southern Lebanon ahead of mandate expiration. While Beirut cautiously welcomed the measure to avoid an immediate security vacuum, officials expressed alarm over the ongoing absence of a permanent ceasefire and active Israeli military presence across border sectors.",
+      "synthesis": "The UN Security Council adopted a French-drafted resolution formally initiating a phased transition and drawdown for UNIFIL peacekeepers in southern Lebanon ahead of the mandate expiration. While Beirut cautiously accepted the measure to prevent an immediate security vacuum, officials and regional observers expressed alarm over the absence of a permanent ceasefire and ongoing cross-border friction with Israel.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
         "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
@@ -53,78 +82,31 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Japan Approves Comprehensive Overhaul of National Security Strategy",
-      "region": "East Asia",
-      "countries": [
-        "JPN",
-        "CHN",
-        "PRK"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Tokyo's cabinet enacted a sweeping revision of Japan's foundational national security and defense strategy, officially designating China as its primary strategic challenge. The updated policy significantly expands domestic defense expenditures, accelerates drone procurement, lowers restrictions on military equipment exports, and calls for formal assessments regarding the acquisition of nuclear-powered submarines.",
-      "source_urls": [
-        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
-        "https://www.cna.com.tw/news/aopl/202612180322.aspx"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "US Congress Overrides Presidential Veto to Enact Epstein Transparency Act",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan majorities (including a 415-5 House vote and 98-1 Senate vote) to override President Donald Trump's veto of the Epstein Files Transparency Act II. The rare override successfully enacts legislation mandating the public disclosure of government files related to Jeffrey Epstein without executive signature.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
-        "https://www.cna.com.tw/news/aopl/202612180012.aspx",
-        "https://t.me/geopolitics_prime/79318"
-      ]
-    },
-    {
       "rank": 6,
       "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
-      "region": "Asia-Pacific",
+      "region": "Southeast Asia",
       "countries": [
         "PHL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The Philippine Senate, acting as an impeachment court, convicted Vice President Sara Duterte on charges of possessing unexplained wealth, formally removing her from office. The historic ruling permanently bars Duterte from holding public office, eliminating a major political frontrunner from the upcoming 2028 presidential race.",
+      "synthesis": "The Philippine Senate, acting as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges of possessing unexplained wealth. The historic ruling officially removes her from office, marks the first impeachment conviction of a vice president in the country's history, and permanently bars her from holding public office or participating in the 2028 presidential race.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
         "https://www.cna.com.tw/news/aopl/202612170266.aspx",
-        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/"
       ]
     },
     {
       "rank": 7,
-      "title": "Drones Strike Three Commercial Vessels Near Romanian Territorial Waters",
+      "title": "EU Imposes Record €1.9 Billion Fine on TikTok Under Digital Services Act",
       "region": "Europe",
       "countries": [
-        "ROU",
-        "UKR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Two waves of drone attacks struck three commercial cargo ships operating near the Romanian port of Sulina close to the Ukrainian border, including the Panama-flagged tanker Oris Sofi which caught fire. The strikes left one Turkish captain missing and prompted Romania and Turkey to scramble F-16 fighter jets, marking a sharp escalation of maritime kinetic danger adjacent to NATO territory.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-        "https://t.me/militarysummary/33804"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "European Union Regulators Slap TikTok with Record €1.9 Billion Fine",
-      "region": "Europe",
-      "countries": [
+        "BEL",
         "DEU",
-        "FRA",
-        "BEL"
+        "FRA"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "The European Commission imposed a record 1.9 billion euro ($2 billion) fine against TikTok for violating Digital Services Act regulations regarding addictive platform mechanics and minor protection. Regulators mandated immediate operational changes, including removing infinite scroll and autoplay features, prompting TikTok to announce legal challenges.",
+      "synthesis": "The European Commission levied a record 1.9 billion euro ($2 billion) fine against TikTok for violating Digital Services Act regulations concerning minor protection and addictive algorithmic design, such as infinite scroll and autoplay. The regulatory action represents one of the largest penalties issued under the bloc's enhanced tech governance framework, prompting the platform to announce immediate legal challenges.",
       "source_urls": [
         "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
         "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
@@ -132,34 +114,49 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Magnitude 7.2 Earthquake Strikes Off Hokkaido, Triggering Major Tsunami and Aftershock Advisories",
+      "rank": 8,
+      "title": "Magnitude 7.2 Earthquake Strikes Offshore Northern Japan with Weeklong Seismic Warnings",
       "region": "East Asia",
       "countries": [
-        "JPN",
-        "RUS"
+        "JPN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A powerful preliminary magnitude 7.2 earthquake struck off the coast of eastern Hokkaido near the Kuril Islands, shaking northeastern Japan and triggering tsunami threat alerts from the U.S. Tsunami Warning System. Japanese meteorological authorities subsequently issued a rare advisory warning across multiple prefectures for potential massive subsequent temblors over the coming week.",
+      "synthesis": "A powerful magnitude 7.2 earthquake struck off the coast of eastern Hokkaido and Shikotan near the Kuril Islands, registering an intensity of 5-upper in Betsukai. Japanese authorities issued a rare advisory across seven prefectures and 182 municipalities warning residents to remain vigilant for potential subsequent massive earthquakes over the coming week.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
         "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
         "https://t.me/osint613/19105"
       ]
     },
     {
-      "rank": 10,
-      "title": "Iraqi Security Forces Seize Control of Former Kataib Hezbollah Stronghold",
-      "region": "Middle East",
+      "rank": 9,
+      "title": "Germany Finalizes Major Defense Deals Including $7 Billion KNDS Stake and Patriot Contracts",
+      "region": "Western Europe",
       "countries": [
-        "IRQ"
+        "DEU",
+        "ISR"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi government security forces entered and asserted formal control over Jurf al-Sakhar, Akashat, and Al-Qaim after fighters from the Iran-backed Kataib Hezbollah militia completed their mandated withdrawal. Prime Minister Ali al-Zaidi's actions mark a direct attempt by Baghdad to curb autonomous non-state armed faction influence across central Iraq.",
+      "threat_level": "MODERATE",
+      "synthesis": "The German government finalized a $7 billion acquisition of a stake in European tank manufacturer KNDS and awarded RTX's Raytheon a $1.9 billion contract to produce modernized, highly mobile Patriot fire units informed by Ukrainian operational tactics. Concurrently, the Bundestag approved a $5 billion surface-to-surface missile agreement with Israel's Elbit Systems and Diehl Defence.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
-        "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-stronghold-jurf-al-sakhar?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
+        "https://reut.rs/3W6KnwS",
+        "https://t.me/OSINTdefender/20990",
+        "https://t.me/OSINTdefender/20983"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Deadly Coal Mine Explosion in India Claims at Least 42 Lives",
+      "region": "South Asia",
+      "countries": [
+        "IND"
+      ],
+      "threat_level": "MODERATE",
+      "synthesis": "An underground explosion at a coal mine in eastern India resulted in at least 42 fatalities, with rescue teams exhausting hopes of locating additional survivors. The industrial disaster prompted immediate safety scrutiny across state-linked extraction sites and stands as one of the deadliest mining accidents in the region in recent years.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o",
+        "https://www.cna.com.tw/news/aopl/202612170336.aspx",
+        "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
       ]
     }
   ],

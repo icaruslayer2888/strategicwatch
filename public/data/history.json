@@ -1,5 +1,168 @@
 [
   {
+    "timestamp": "2026-12-19T05:55:16.566015+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Iranian Anti-Ship Missile and Drone Strikes Hit Multiple Tankers in Strait of Hormuz and Persian Gulf",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "IRQ",
+          "ARE"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Islamic Revolutionary Guard Corps launched over 25 anti-ship cruise missiles and drone strikes across the Strait of Hormuz and regional waterways, targeting oil tankers near Iraq's Basra port, the UAE's Fujairah, and adjacent shipping lanes. The high-volume barrage set multiple commercial vessels ablaze, triggering a sharp spike in Brent crude futures to near $90 per barrel and marking an unprecedented single-day maritime escalation amid ongoing regional hostilities.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42146",
+          "https://t.me/osint613/19063",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vaku42al2e"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Ukrainian Drone and Missile Strikes Target Kerch Bridge Railway Span and Russian Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces conducted a large-scale combined drone and Neptune missile strike targeting the strategic Kerch Bridge railway arch, resulting in temporary track damage and the suspension of rail traffic. Concurrently, Ukrainian strikes hit Russian energy and military infrastructure, including the Ilsky oil refinery in Krasnodar Krai and the Seshcha airbase, while Russian air defenses claimed the interception of hundreds of incoming unmanned aerial vehicles.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n4wsiu42fs2z",
+          "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+          "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "U.S. Congress Overrides Presidential Veto to Enact Epstein Files Transparency Act",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan majorities—including a 415-5 House vote and a 98-1 Senate vote—to override President Donald Trump's veto of the Epstein Files Transparency Act. The rare legislative override enacts the measure into law, mandating the public release of government investigative records despite executive objections.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
+          "https://t.me/geopolitics_prime/79318"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Japan Approves Major Overhaul of National Security and Defense Strategy",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tokyo's cabinet approved a comprehensive revision of its national security and defense strategy documents, officially designating China as its greatest strategic challenge. The updated policy increases its five-year defense budget significantly to 66.3 trillion yen, expands domestic drone and missile programs, lowers restrictions on defense equipment exports, and establishes a fiscal framework to study the acquisition of nuclear-powered submarines.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612180264.aspx",
+          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+          "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "UN Security Council Approves Phased UNIFIL Peacekeeper Withdrawal from Lebanon",
+        "region": "Middle East",
+        "countries": [
+          "LBN",
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The UN Security Council adopted a French-drafted resolution formally initiating a phased transition and drawdown for UNIFIL peacekeepers in southern Lebanon ahead of the mandate expiration. While Beirut cautiously accepted the measure to prevent an immediate security vacuum, officials and regional observers expressed alarm over the absence of a permanent ceasefire and ongoing cross-border friction with Israel.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+          "https://t.me/osint613/19077"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
+        "region": "Southeast Asia",
+        "countries": [
+          "PHL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Philippine Senate, acting as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges of possessing unexplained wealth. The historic ruling officially removes her from office, marks the first impeachment conviction of a vice president in the country's history, and permanently bars her from holding public office or participating in the 2028 presidential race.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612170266.aspx",
+          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "EU Imposes Record €1.9 Billion Fine on TikTok Under Digital Services Act",
+        "region": "Europe",
+        "countries": [
+          "BEL",
+          "DEU",
+          "FRA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The European Commission levied a record 1.9 billion euro ($2 billion) fine against TikTok for violating Digital Services Act regulations concerning minor protection and addictive algorithmic design, such as infinite scroll and autoplay. The regulatory action represents one of the largest penalties issued under the bloc's enhanced tech governance framework, prompting the platform to announce immediate legal challenges.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612170347.aspx"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Magnitude 7.2 Earthquake Strikes Offshore Northern Japan with Weeklong Seismic Warnings",
+        "region": "East Asia",
+        "countries": [
+          "JPN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A powerful magnitude 7.2 earthquake struck off the coast of eastern Hokkaido and Shikotan near the Kuril Islands, registering an intensity of 5-upper in Betsukai. Japanese authorities issued a rare advisory across seven prefectures and 182 municipalities warning residents to remain vigilant for potential subsequent massive earthquakes over the coming week.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+          "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+          "https://t.me/osint613/19105"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Germany Finalizes Major Defense Deals Including $7 Billion KNDS Stake and Patriot Contracts",
+        "region": "Western Europe",
+        "countries": [
+          "DEU",
+          "ISR"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The German government finalized a $7 billion acquisition of a stake in European tank manufacturer KNDS and awarded RTX's Raytheon a $1.9 billion contract to produce modernized, highly mobile Patriot fire units informed by Ukrainian operational tactics. Concurrently, the Bundestag approved a $5 billion surface-to-surface missile agreement with Israel's Elbit Systems and Diehl Defence.",
+        "source_urls": [
+          "https://reut.rs/3W6KnwS",
+          "https://t.me/OSINTdefender/20990",
+          "https://t.me/OSINTdefender/20983"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Deadly Coal Mine Explosion in India Claims at Least 42 Lives",
+        "region": "South Asia",
+        "countries": [
+          "IND"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "An underground explosion at a coal mine in eastern India resulted in at least 42 fatalities, with rescue teams exhausting hopes of locating additional survivors. The industrial disaster prompted immediate safety scrutiny across state-linked extraction sites and stands as one of the deadliest mining accidents in the region in recent years.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o",
+          "https://www.cna.com.tw/news/aopl/202612170336.aspx",
+          "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-19T00:07:15.880517+00:00",
     "top_events": [
       {
@@ -4571,169 +4734,6 @@
         "source_urls": [
           "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
           "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-11T07:32:51.608090+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Gadi Eisenkot Unseats Benjamin Netanyahu as Israeli Prime Minister",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former military chief Gadi Eisenkot secured a 58-50 majority in the Knesset to become Israel's 15th prime minister, officially ending Benjamin Netanyahu's long tenure. Eisenkot assembled a broad coalition and held his government's first cabinet meeting, pledging governance for all citizens and closer strategic alignment with Washington. Netanyahu transitioned to opposition leader, condemning the political shift, while key ministers such as Ben-Gvir announced plans for street mobilization.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612110048.aspx",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/10/israels-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Massive Combined Russian Missile and Drone Strikes Hit Ukrainian Energy Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched a large-scale combined missile and drone strike utilizing roughly 29-31 missiles—including Iskander-M, Kh-32, and Zircon hypersonic variants—alongside dozens of loitering munitions. The strikes targeted critical power substations and heating plants in Kyiv, Kharkiv, Dnipro, and Zaporizhzhia, causing widespread fires and localized power outages.",
-        "source_urls": [
-          "https://t.me/militarysummary/33591",
-          "https://t.me/AMK_Mapping/41782",
-          "https://t.me/war_monitor/48291"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "IRGC Navy Captures Intact US REMUS 600 Submersible Drone",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Iranian Revolutionary Guard Corps Navy successfully captured an intact American REMUS 600 autonomous underwater vehicle (UUV) in the Strait of Hormuz. Iranian military officials claimed the captured asset contained sensitive operational navigational and communications data, marking the third such seizure during ongoing regional maritime confrontations.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41796",
-          "https://t.me/geopolitics_prime/78991",
-          "https://t.me/ClashReport/109865"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "US House Votes Again to End War on Iran and Restrict Military Actions",
-        "region": "North America / Middle East",
-        "countries": [
-          "USA",
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. House of Representatives passed a bipartisan resolution ordering President Trump to halt military actions against Iran and cut conflict funding, delivering a political rebuke following regional escalations. Concurrently, the House rejected a $1.15 trillion defense authorization bill as lawmakers clashed over war powers and executive oversight.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612110029.aspx",
-          "https://www.cna.com.tw/news/aopl/202612110018.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Iran Closes Schools and Universities Across 25 Provinces Due to Energy Deficits",
-        "region": "Middle East",
-        "countries": [
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iranian authorities ordered the closure of in-person classes at schools and universities across at least 25 of 31 provinces to conserve power amid severe grid deficiencies. The widespread energy crisis has been sharply exacerbated by wartime infrastructure damage and an effective U.S. naval blockade restricting hydrocarbon movements.",
-        "source_urls": [
-          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25",
-          "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-iran-closes-some-schools-to-save-energy-as-shortages-hit",
-          "https://www.cna.com.tw/news/aopl/202612110009.aspx"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Houthi Strike Hits Riyadh Skyscraper and Triggers Saudi Retaliation",
-        "region": "Middle East",
-        "countries": [
-          "SAU",
-          "YEM"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Yemeni Houthi forces launched a projectile strike that penetrated air defenses and hit the 99-story Kingdom Tower in Riyadh, injuring at least 13 people and prompting Saudi Crown Prince Mohammed bin Salman to skip the upcoming G20 summit. In response, Saudi-led coalition and Yemeni government forces escalated retaliatory airstrikes against Houthi positions in Sanaa, Taiz, and Saada.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4dzlfhdsn2q",
-          "https://t.me/geopolitics_prime/78981",
-          "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "FBI Director Kash Patel Confirms Unannounced Moscow Visit to Meet FSB Chief",
-        "region": "North America / Russia",
-        "countries": [
-          "USA",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "U.S. and Russian officials confirmed that FBI Director Kash Patel conducted an unannounced diplomatic and security visit to Moscow to meet with FSB Director Alexander Bortnikov. The high-level engagement marks the first visit to Moscow by an active FBI director since 2013 amid sensitive bilateral talks.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-          "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4awjoo6j52r"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "EU Lawmakers Reach Agreement on 'Military Schengen' Zone",
-        "region": "Europe",
-        "countries": [
-          "DEU",
-          "FRA",
-          "POL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a 'Military Schengen' zone designed to streamline cross-border military transport permissions. The initiative requires member states to authorize movements of defense equipment within five calendar days to enhance continental deterrence and rapid response readiness.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnxtmfn22y",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Ukrainian Missile Strike Heavily Damages Taganrog Drone Manufacturing Plant",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian precision cruise missiles struck the Atlant-Aero drone manufacturing and defense facility in Taganrog, Russia, destroying three production workshops and damaging a fourth. Regional authorities reported at least 14 fatalities and dozens of injuries, marking one of the deadliest cross-border strikes inside Russian territory.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-          "https://bsky.app/profile/noelreports.com/post/3n4crp3tjwk24"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "South Korean National Assembly Impeaches Supreme Court Chief Justice",
-        "region": "East Asia",
-        "countries": [
-          "KOR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over allegations of political interference and judicial misconduct connected to martial law rulings. The historic constitutional measure immediately suspends the Chief Justice pending a final removal determination by the Constitutional Court.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cptxb7wg2u",
-          "https://www.cna.com.tw/news/aopl/202612100245.aspx"
         ]
       }
     ]
