@@ -1,162 +1,162 @@
 {
-  "last_updated": "2026-12-19T05:55:16.566015+00:00",
+  "last_updated": "2026-12-19T16:29:59.568012+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Iranian Anti-Ship Missile and Drone Strikes Hit Multiple Tankers in Strait of Hormuz and Persian Gulf",
-      "region": "Middle East",
+      "title": "Romanian Air Defense Intercepts and Strikes Commercial Cargo Ships in Black Sea Waters",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "IRQ",
-        "ARE"
+        "ROU",
+        "UKR",
+        "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The Islamic Revolutionary Guard Corps launched over 25 anti-ship cruise missiles and drone strikes across the Strait of Hormuz and regional waterways, targeting oil tankers near Iraq's Basra port, the UAE's Fujairah, and adjacent shipping lanes. The high-volume barrage set multiple commercial vessels ablaze, triggering a sharp spike in Brent crude futures to near $90 per barrel and marking an unprecedented single-day maritime escalation amid ongoing regional hostilities.",
+      "synthesis": "Romanian authorities reported that Russian drone strikes hit three commercial cargo vessels operating within Romanian territorial waters near the Sulina Canal. The attacks set two ships ablaze, left a Turkish captain missing, and injured a crewman, prompting the scrambling of Romanian F-16 fighter jets. This incident marks a severe escalation of maritime dangers directly adjacent to NATO territorial waters.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/42146",
-        "https://t.me/osint613/19063",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4vaku42al2e"
+        "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "https://t.me/DeepStateUA/24275",
+        "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "Ukrainian Drone and Missile Strikes Target Kerch Bridge Railway Span and Russian Infrastructure",
-      "region": "Eastern Europe",
+      "title": "Iraqi Government Forces Seize Strongholds and Dissolve Autonomous PMF Brigades",
+      "region": "Middle East",
       "countries": [
-        "UKR",
-        "RUS"
+        "IRQ",
+        "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces conducted a large-scale combined drone and Neptune missile strike targeting the strategic Kerch Bridge railway arch, resulting in temporary track damage and the suspension of rail traffic. Concurrently, Ukrainian strikes hit Russian energy and military infrastructure, including the Ilsky oil refinery in Krasnodar Krai and the Seshcha airbase, while Russian air defenses claimed the interception of hundreds of incoming unmanned aerial vehicles.",
+      "synthesis": "Iraqi security forces under Prime Minister Ali al-Zaidi seized control of key militia strongholds, including Jurf al-Sakhar, Akashat, and Al-Qaim, after dissolving three Popular Mobilization Forces brigades affiliated with Kataib Hezbollah. While Kataib Hezbollah leadership formally rejected the 72-hour disarmament ultimatum, central government forces moved in to remove militia flags and establish state authority over former autonomous enclaves.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n4wsiu42fs2z",
-        "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
-        "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z"
+        "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
+        "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "U.S. Congress Overrides Presidential Veto to Enact Epstein Files Transparency Act",
+      "title": "US Congress Overrides Presidential Veto on Epstein Transparency Act",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan majorities—including a 415-5 House vote and a 98-1 Senate vote—to override President Donald Trump's veto of the Epstein Files Transparency Act. The rare legislative override enacts the measure into law, mandating the public release of government investigative records despite executive objections.",
+      "synthesis": "In a rare bipartisan rebuke, both chambers of the U.S. Congress voted overwhelmingly to override President Donald Trump's veto of the Epstein Files Transparency Act. The legislation legally mandates the public disclosure of government files related to Jeffrey Epstein and establishes enforcement mechanisms permitting victims and state attorneys general to challenge executive withholdings.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
-        "https://t.me/geopolitics_prime/79318"
+        "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+        "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q"
       ]
     },
     {
       "rank": 4,
-      "title": "Japan Approves Major Overhaul of National Security and Defense Strategy",
+      "title": "Magnitude 7.4 Earthquake Strikes Off Hokkaido, Triggering Megaquake Advisories",
+      "region": "East Asia",
+      "countries": [
+        "JPN",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A powerful offshore earthquake initially registered at magnitude 7.2 to 7.4 struck off eastern Hokkaido near the Kuril Islands, shaking northeastern and eastern Japan. The Japan Meteorological Agency subsequently issued a week-long megaquake advisory across adjacent prefectures and municipalities, warning residents to remain vigilant for potentially catastrophic follow-up tremors.",
+      "source_urls": [
+        "https://t.me/BellumActaNews/179320",
+        "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Japan Approves Sweeping National Security Strategy Overhaul and Defense Expansion",
       "region": "East Asia",
       "countries": [
         "JPN",
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Tokyo's cabinet approved a comprehensive revision of its national security and defense strategy documents, officially designating China as its greatest strategic challenge. The updated policy increases its five-year defense budget significantly to 66.3 trillion yen, expands domestic drone and missile programs, lowers restrictions on defense equipment exports, and establishes a fiscal framework to study the acquisition of nuclear-powered submarines.",
+      "synthesis": "Tokyo's cabinet approved a comprehensive overhaul of its foundational national security strategy, officially designating China as its primary strategic challenge while surging its five-year defense budget to 66.3 trillion yen. The revised documents expand domestic drone manufacturing, lower barriers for defense equipment exports, and introduce formal assessments for acquiring nuclear-powered submarines.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
         "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-        "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
       ]
     },
     {
-      "rank": 5,
-      "title": "UN Security Council Approves Phased UNIFIL Peacekeeper Withdrawal from Lebanon",
+      "rank": 6,
+      "title": "UN Security Council Adopts Phased Drawdown for UNIFIL Peacekeepers in Lebanon",
       "region": "Middle East",
       "countries": [
         "LBN",
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The UN Security Council adopted a French-drafted resolution formally initiating a phased transition and drawdown for UNIFIL peacekeepers in southern Lebanon ahead of the mandate expiration. While Beirut cautiously accepted the measure to prevent an immediate security vacuum, officials and regional observers expressed alarm over the absence of a permanent ceasefire and ongoing cross-border friction with Israel.",
+      "synthesis": "The United Nations Security Council adopted a resolution outlining a phased transition and drawdown for the 48-year-old UNIFIL peacekeeping mission along the Lebanese-Israeli border. While the formal mandate expires at the end of the year, the compromise permits limited demining and monitoring functions to continue during a structured exit, though Beirut expressed alarm over the lack of a permanent ceasefire.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
         "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-        "https://t.me/osint613/19077"
+        "https://bsky.app/profile/apnews.com/post/3n4wlck5bn722"
       ]
     },
     {
-      "rank": 6,
-      "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
+      "rank": 7,
+      "title": "Ukrainian Drones Strike Kerch Bridge Railway Span and Russian Oil Refineries",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Ukrainian forces launched a combined assault utilizing hundreds of drones and missiles against the strategically vital Kerch Bridge, inflicting structural damage on the railway arch and temporarily suspending rail traffic. Concurrently, separate long-range drone strikes targeted the Ilsky oil refinery in Krasnodar Krai and the Rostvertol aviation plant in Rostov-on-Don, sustaining Kyiv's campaign against Russian transport and energy logistics.",
+      "source_urls": [
+        "https://t.me/militarysummary/33796",
+        "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+        "https://bsky.app/profile/noelreports.com/post/3n4wsiu42fs2z"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "US Administration Advances $7 Billion Arms Package to Israel Amid Escalating Operations",
+      "region": "Middle East",
+      "countries": [
+        "USA",
+        "ISR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. administration moved to bypass congressional review to expedite a nearly $7 billion arms transfer package to Israel, including heavy munitions, guided bombs, and air defense interceptors. The move occurred as the IDF initiated expansive ground sweeps across the West Bank and maintained intensive combat operations in Gaza and along northern borders.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+        "https://t.me/ClashReport/111131",
+        "https://www.cna.com.tw/news/aopl/202612190075.aspx"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Philippine Vice President Sara Duterte Impeached and Convicted",
       "region": "Southeast Asia",
       "countries": [
         "PHL"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The Philippine Senate, acting as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges of possessing unexplained wealth. The historic ruling officially removes her from office, marks the first impeachment conviction of a vice president in the country's history, and permanently bars her from holding public office or participating in the 2028 presidential race.",
+      "synthesis": "In a historic ruling, Philippine Vice President Sara Duterte was convicted and removed from office following legislative impeachment proceedings. The ruling permanently bars the prominent political leader from participating in the upcoming 2028 presidential race, significantly altering the nation's political landscape.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612170266.aspx",
-        "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "EU Imposes Record €1.9 Billion Fine on TikTok Under Digital Services Act",
-      "region": "Europe",
-      "countries": [
-        "BEL",
-        "DEU",
-        "FRA"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "The European Commission levied a record 1.9 billion euro ($2 billion) fine against TikTok for violating Digital Services Act regulations concerning minor protection and addictive algorithmic design, such as infinite scroll and autoplay. The regulatory action represents one of the largest penalties issued under the bloc's enhanced tech governance framework, prompting the platform to announce immediate legal challenges.",
-      "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612170347.aspx"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Magnitude 7.2 Earthquake Strikes Offshore Northern Japan with Weeklong Seismic Warnings",
-      "region": "East Asia",
-      "countries": [
-        "JPN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A powerful magnitude 7.2 earthquake struck off the coast of eastern Hokkaido and Shikotan near the Kuril Islands, registering an intensity of 5-upper in Betsukai. Japanese authorities issued a rare advisory across seven prefectures and 182 municipalities warning residents to remain vigilant for potential subsequent massive earthquakes over the coming week.",
-      "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612180347.aspx",
-        "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
-        "https://t.me/osint613/19105"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Germany Finalizes Major Defense Deals Including $7 Billion KNDS Stake and Patriot Contracts",
-      "region": "Western Europe",
-      "countries": [
-        "DEU",
-        "ISR"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "The German government finalized a $7 billion acquisition of a stake in European tank manufacturer KNDS and awarded RTX's Raytheon a $1.9 billion contract to produce modernized, highly mobile Patriot fire units informed by Ukrainian operational tactics. Concurrently, the Bundestag approved a $5 billion surface-to-surface missile agreement with Israel's Elbit Systems and Diehl Defence.",
-      "source_urls": [
-        "https://reut.rs/3W6KnwS",
-        "https://t.me/OSINTdefender/20990",
-        "https://t.me/OSINTdefender/20983"
+        "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
+        "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+        "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/"
       ]
     },
     {
       "rank": 10,
-      "title": "Deadly Coal Mine Explosion in India Claims at Least 42 Lives",
-      "region": "South Asia",
+      "title": "Vladimir Putin Signs Decree Increasing Russian Armed Forces End-Strength to 2.44 Million",
+      "region": "Eastern Europe",
       "countries": [
-        "IND"
+        "RUS"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "An underground explosion at a coal mine in eastern India resulted in at least 42 fatalities, with rescue teams exhausting hopes of locating additional survivors. The industrial disaster prompted immediate safety scrutiny across state-linked extraction sites and stands as one of the deadliest mining accidents in the region in recent years.",
+      "threat_level": "HIGH",
+      "synthesis": "Russian President Vladimir Putin signed an executive decree expanding the authorized personnel strength of the Russian Armed Forces to 2,443,830, including over 1.5 million active-duty service members. The expansion underscores Moscow's long-term commitment to sustaining high force levels amidst ongoing attrition on the Ukrainian front lines and escalating strategic posturing toward NATO.",
       "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o",
-        "https://www.cna.com.tw/news/aopl/202612170336.aspx",
-        "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
+        "https://t.me/militarysummary/33809",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wvqeinlx2c",
+        "https://t.me/geopolitics_prime/79319"
       ]
     }
   ],
