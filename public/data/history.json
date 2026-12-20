@@ -1,5 +1,181 @@
 [
   {
+    "timestamp": "2026-12-20T19:46:48.178641+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Ukrainian Precision Barrage Severely Damages Kerch Bridge Railway Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Ukrainian forces executed a coordinated, multi-wave missile and drone assault targeting the Kerch Strait Bridge, scoring over 20 impacts against the railway span and support piers. Satellite imagery and damage reports confirmed deformation along the railway arch, forcing Russian authorities to suspend rail transit connecting mainland Russia to occupied Crimea for demining and inspection. Concurrently, reciprocal Russian drone and missile strikes severed the road overpass at the Dnipro Hydroelectric Station (DniproGES) and damaged key bridges in Zaporizhzhia, significantly impacting river-crossing logistics.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
+          "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "https://t.me/DeepStateUA/24279",
+          "https://t.me/militarysummary/33849"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Escalating Maritime and Energy Strikes Hit Saudi, Iraqi, and Gulf Infrastructure",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM",
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Yemen's Houthi movement carried out drone and missile attacks against Saudi energy infrastructure, striking a Khazeen gas facility in Jeddah and targeting power installations in Jazan and Riyadh in retaliation for coalition strikes on Ras Isa port. In Iraq, unidentified drone strikes hit two commercial oil tankers berthed at the port of Basra, compounding maritime security alarms across the Persian Gulf. Concurrently, Iran's IRGC launched anti-ship missiles targeting tankers conducting ship-to-ship transfers east of the Strait of Hormuz, forcing several tanker operators to divert operations to western Indian ports.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79458",
+          "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n54clmjexi2l",
+          "https://t.me/AMK_Mapping/42208"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russian Drones Strike Commercial Cargo Vessels in Romanian Black Sea Waters",
+        "region": "Eastern Europe",
+        "countries": [
+          "ROU",
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Romanian President Nicusor Dan confirmed that Russian aerial drones struck three commercial cargo vessels operating inside or adjacent to Romanian territorial waters near the port of Sulina. The strikes set two vessels on fire, leaving one merchant ship captain missing and injuring crew members. Romanian Air Force F-16 fighter jets scrambled to intercept and shot down an intruding drone over the Black Sea, prompting sharp condemnation from European Council President Antonio Costa over escalating Russian kinetic activity near NATO borders.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612200002.aspx",
+          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Senior Iranian Aerospace and Nuclear Specialist Assassinated Near Tehran",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and technical director associated with Iran's Omid satellite and strategic technology sector, was assassinated alongside his driver in a targeted vehicle explosion. The bombing took place in Safadasht, located in Malard County west of Tehran, triggering an immediate security lockdown and state counterintelligence inquiry. Official and IRGC-affiliated media characterized the incident as an orchestrated assassination, intensifying concerns regarding foreign intelligence penetration and targeted operational strikes inside Iran.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+          "https://t.me/osint613/19143",
+          "https://bsky.app/profile/liveuamap.com/post/3n545yrfc7s2z",
+          "https://bsky.app/profile/reuters.com/post/3n543ly2hg32o"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US and Allied Intelligence Link Russian GRU to Lethal Serbian Munitions Plant Sabotage",
+        "region": "Europe",
+        "countries": [
+          "SRB",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "United States and allied intelligence agencies formally assessed that Russia's military intelligence directorate (GRU) orchestrated the December 12 sabotage explosion at Serbia's Prva Iskra-Namenska munitions plant. The catastrophic blast at the major European TNT and propellant production facility in Baric killed at least 16 people, injured over 1,800, and caused extensive industrial destruction. Serbian authorities announced plans to seek international investigative support as Western intelligence services warned of expanding Russian hybrid sabotage operations targeting European defense supply chains supplying Ukraine.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+          "https://cna.com.tw/news/aopl/202612200003.aspx",
+          "https://t.me/DeepStateUA/24276",
+          "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Violent Anti-Government Demonstrations and Riots Erupt Across Israel",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Violent protests and mass civil unrest paralyzed central Tel Aviv following public appeals by opposition leader Benjamin Netanyahu and right-wing political figures to bring down the newly formed government of Prime Minister Gadi Eisenkot. Demonstrators blockaded the Ayalon Highway and set police vehicles ablaze, resulting in injuries to at least 29 police officers and dozens of arrests. Eisenkot affirmed that the governing coalition will not yield to street unrest as his cabinet simultaneously grapples with internal military manpower shortages and contentious Haredi conscription exemption frameworks.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/geopolitics_prime/79411",
+          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+          "https://cna.com.tw/news/aopl/202612200017.aspx"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Mass Hezbollah Protests in Central Beirut Defy State Disarmament Directives",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tens of thousands of Hezbollah supporters rallied outside government headquarters in central Beirut, marking an acute political confrontation with the administration of Prime Minister Nawaf Salam. Hezbollah Secretary-General Naim Qassem delivered an address rejecting government initiatives to disband and disarm non-state armed factions, pledging defiance to the end. Subsequent street clashes, unrest, and localized gunfire across the Lebanese capital left at least one person dead and multiple others injured, severely destabilizing the country's fragile internal security balance.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/BellumActaNews/179351",
+          "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n54c2u77ue2o"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Cuba Accelerates Military Mobilization Amid Surging Tensions and US Force Posturing",
+        "region": "Latin America & Caribbean",
+        "countries": [
+          "CUB",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Cuban President Miguel Diaz-Canel placed armed forces on high alert, mobilized reservists, and redistributed arms across provincial defense zones under the 'Guerra de Todo el Pueblo' doctrine, warning that any foreign intervention would face total resistance. The mobilization follows an influx of US Marines and cargo flights to Guantanamo Bay, alongside hardline rhetoric from incoming US administration officials characterizing Havana as a failed state. Concurrently, Cuban UN diplomats expressed conditional openness to bilateral dialogue even as Washington imposed additional financial and energy sanctions against Havana.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+          "https://t.me/osint613/19129",
+          "https://t.me/geopolitics_prime/79410",
+          "https://cna.com.tw/news/aopl/202612200005.aspx"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Catastrophic Coal Mine Explosion in Eastern India Kills Over 50 Workers",
+        "region": "South Asia",
+        "countries": [
+          "IND"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The confirmed death toll from a massive explosion at a coal mine in eastern India reached 50, marking one of the nation's deadliest industrial extraction disasters in recent years. Rescue operations were severely impeded by rapid water inundation and elevated concentrations of toxic gases, prompting the deployment of Indian Army divers to assist recovery efforts. The catastrophe has prompted federal authorities to launch comprehensive safety audits and initiate regulatory reviews of private commercial extraction contracts across the mining sector.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612200069.aspx",
+          "https://www.cna.com.tw/news/aopl/202612190178.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n4zlozpuow2o",
+          "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Japan Enacts Revised Security Strategy with Record ¥66.3 Trillion Defense Budget",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "CHN",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The Japanese cabinet approved comprehensive revisions to three core national security strategy documents, expanding Tokyo's five-year defense expenditures to approximately 66.3 trillion yen. The overhaul prioritizes domestic drone capabilities, counterstrike systems, and loosened restrictions on defense equipment exports to reinforce regional deterrence. The strategic shift elicited sharp formal diplomatic protests from Beijing, which accused Japan of stoking regional militarism, while drawing public support and security reaffirmations from the United States.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+          "https://cna.com.tw/news/aopl/202612200008.aspx",
+          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+          "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-20T09:54:31.059619+00:00",
     "top_events": [
       {
@@ -4575,172 +4751,6 @@
           "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
           "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
           "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-12T11:58:52.107666+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Gadi Eisenkot Sworn In as Israeli Prime Minister, Ousting Netanyahu Coalition",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former IDF Chief of General Staff Gadi Eisenkot successfully formed a new governing coalition and was sworn in as Israel's 15th prime minister following a 58-50 vote of confidence in the Knesset, officially ending Benjamin Netanyahu's extended wartime governance. Netanyahu denounced the new minority administration as illegitimate and called on supporters to initiate mass street demonstrations across Tel Aviv. The incoming government immediately installed Avigdor Liberman as Defense Minister and initiated diplomatic outreach with Washington, even as incoming officials indicated skepticism toward immediate preemptive strikes against Iran.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-          "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "https://www.cna.com.tw/news/aopl/202612110026.aspx"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Massive Explosion Rips Through Prva Iskra Munitions Factory Near Belgrade",
-        "region": "Balkans",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A catastrophic explosion tore through the state-affiliated Prva Iskra defense and explosives manufacturing facility in Barič, roughly 18 miles southwest of Belgrade, injuring hundreds and prompting emergency town-wide evacuations. Serbian Defense Minister Bratislav Gašić confirmed that investigators have not ruled out foreign sabotage, noting heightened scrutiny over Serbian munitions supply lines delivering shells to Ukraine and Israel. Area medical facilities were placed on critical alert as search-and-rescue teams comb through heavily leveled production warehouses and structural debris.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4htay5fa22h",
-          "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-          "https://www.cna.com.tw/news/aopl/202612120097.aspx"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Russia Conducts Mass Strategic Missile Barrage Across Ukraine and Targets Civilian Bus in Zaporizhzhia",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian aerospace and strategic rocket forces launched an extensive multi-wave bombardment involving over 150 strike drones alongside Iskander-M ballistic, Kh-22/32 supersonic, and Zircon hypersonic missiles targeting electrical and transit infrastructure across Ukraine. Guided aerial bomb strikes critically crippled the Kherson Combined Heat and Power Plant, rendering the facility inoperable for the remainder of the winter. Concurrently, a targeted Russian strike on a municipal commuter bus in Zaporizhzhia killed at least 20 civilians and wounded 11 others, followed by double-tap drone attacks obstructing emergency first responders.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4hthabhvc2h",
-          "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j",
-          "https://t.me/war_monitor/48291"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Targeted Kyiv Car Bombing Assassinates Brigadier General Serhii Sirchenko",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A high-explosive device detonated beneath a vehicle near St. Sophia Square in central Kyiv, killing Ukrainian Brigadier General Serhii Sirchenko alongside two senior officers from Operational Command North and a drone directorate commander. Ukrainian prosecutors classified the blast as a state-sponsored terrorist attack directed by Russian intelligence services to disrupt senior military leadership. The Security Service of Ukraine (SBU) identified retired military officer Viktor Kopeikin, an individual holding a Russian passport acquired in occupied Crimea, as the prime operative who fled toward the Polish border prior to detonation.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-          "https://bsky.app/profile/noelreports.com/post/3n4hsubsx422h",
-          "https://t.me/ClashReport/109981"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Ukraine Executes Deep Precision Strikes on Russian Defense Industrial Plants",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian forces conducted a coordinated wave of long-range cruise missile and drone strikes against key facilities sustaining Russia's defense-industrial supply chain. In Oryol Oblast, precision strikes heavily degraded workshops at the Bolkhov Semiconductor Devices Plant, a critical supplier of diode arrays and microelectronics for Iskander and Kinzhal missile systems. Additional strikes ignited prolonged blazes at the Novatek gas processing facility at Ust-Luga and devastated the Atlant-Aero drone factory in Taganrog, where regional authorities confirmed 14 fatalities.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4fb25fthc2h",
-          "https://bsky.app/profile/noelreports.com/post/3n4dcd3jygs24",
-          "https://bsky.app/profile/noelreports.com/post/3n4fwqfve4k2d"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and 3,404-Prisoner Swap",
-        "region": "Eastern Europe",
-        "countries": [
-          "USA",
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "U.S. President Donald Trump convened high-level bilateral calls with Vladimir Putin and Volodymyr Zelensky, culminating in mutual diplomatic consent for temporary combat pauses spanning New Year (Dec 31–Jan 2) and Orthodox Christmas (Jan 6–8). The arrangement is anchored by a verified agreement to conduct a major exchange of 3,404 prisoners of war, dividing 1,702 personnel between each belligerent. Despite contentious calls regarding broader war-termination terms and front-line casualty figures, both sides affirmed procedural preparations for the upcoming truces.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-          "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d",
-          "https://t.me/ClashReport/109991"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Trump Administration Delivers Ultimatum Threatening Military Action Against Cuba",
-        "region": "Latin America & Caribbean",
-        "countries": [
-          "USA",
-          "CUB",
-          "TUR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Reports indicate the Trump administration drafted contingency directives evaluating direct military intervention in Cuba to compel the removal of the country's ruling executive leadership before the end of the year. Diplomatic channels reportedly presented Cuban President Miguel Díaz-Canel and Raúl Castro with an ultimatum offering political exile in Turkey as an alternative to imminent enforcement operations. The aggressive posturing follows persistent economic grid collapse across the island and parallels prior direct U.S. executive operations in the Caribbean basin.",
-        "source_urls": [
-          "https://t.me/ClashReport/110029",
-          "https://www.cna.com.tw/news/aopl/202612120096.aspx",
-          "https://t.me/BellumActaNews/179194"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Iran Issues Strait of Hormuz Commercial Shipping Ban Amid Domestic Grid Crises",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "USA",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Persian Gulf Strait Authority announced a 24-month ban barring any commercial vessels calling at Israeli ports from transiting the Strait of Hormuz starting January 1, 2027, as the IRGC launched anti-ship missiles and claimed seizures of U.S. REMUS 600 underwater drones. Concurrently, an ongoing U.S. naval blockade has reduced Iranian seaborne oil exports to near zero, exacerbating acute domestic natural gas and electricity shortfalls. The regime mandated nationwide Saturday closures and suspended university instruction across 25 provinces, triggering student protests at the University of Tehran.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-          "https://t.me/AMK_Mapping/41872",
-          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4ecs7zlln25"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Fatal Neo-Nazi Terror Attack at Milwaukee Islamic Center",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A 19-year-old extremist donning body armor emblazoned with a swastika executed an armed attack during a livestream outside the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old mosque volunteer. The perpetrator was engaged and neutralized on site by another armed individual before law enforcement tactical units secured the perimeter. Federal and local authorities initiated hate crime and domestic terrorism investigations following nationwide threats directed at Islamic community centers.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "https://www.cna.com.tw/news/aopl/202612120033.aspx",
-          "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Coordinated Cyber Offensives Paralyze US State Portals and Expose Global Passport Systems",
-        "region": "Global",
-        "countries": [
-          "USA",
-          "GBR",
-          "NGA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Maryland Governor Wes Moore declared a state of emergency after a widespread cyberattack forced state unemployment insurance and civic service portals offline, marking disruption across at least 17 U.S. states. Simultaneously, independent cybersecurity researchers exposed systemic flaws across government immigration and border management portals spanning six nations, including the UK and Nigeria. The vulnerability leaked millions of sensitive passport files and travel records belonging to international royalty, tech executives, and high-profile heads of state.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4glzaz27c2r",
-          "https://bsky.app/profile/reuters.com/post/3n4gttd5xub27",
-          "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
         ]
       }
     ]

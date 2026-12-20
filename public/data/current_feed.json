@@ -1,163 +1,175 @@
 {
-  "last_updated": "2026-12-20T09:54:31.059619+00:00",
+  "last_updated": "2026-12-20T19:46:48.178641+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Ukrainian Precision Missile and Drone Strike Targets Kerch Bridge Railway Span",
+      "title": "Ukrainian Precision Barrage Severely Damages Kerch Bridge Railway Infrastructure",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces launched a massive overnight drone and cruise missile assault—utilizing FP-5 'Flamingo' missiles and Neptune systems—against the Crimean Bridge, directly striking the railway arch and support pier. While Russian authorities and OSINT trackers confirmed that rail traffic was temporarily halted for demining and repairs, the heavily reinforced railway span remained standing without catastrophic structural failure. This operation is part of an ongoing multi-day campaign intended to sever critical Russian ground lines of communication into Crimea.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Ukrainian forces executed a coordinated, multi-wave missile and drone assault targeting the Kerch Strait Bridge, scoring over 20 impacts against the railway span and support piers. Satellite imagery and damage reports confirmed deformation along the railway arch, forcing Russian authorities to suspend rail transit connecting mainland Russia to occupied Crimea for demining and inspection. Concurrently, reciprocal Russian drone and missile strikes severed the road overpass at the Dnipro Hydroelectric Station (DniproGES) and damaged key bridges in Zaporizhzhia, significantly impacting river-crossing logistics.",
       "source_urls": [
-        "https://t.me/ClashReport/111214",
-        "https://bsky.app/profile/noelreports.com/post/3n53moxqkh22b",
-        "https://t.me/AMK_Mapping/42213"
+        "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
+        "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "https://t.me/DeepStateUA/24279",
+        "https://t.me/militarysummary/33849"
       ]
     },
     {
       "rank": 2,
-      "title": "US Intelligence Attributes Serbian Explosives Factory Sabotage to Russian GRU",
-      "region": "Europe",
+      "title": "Escalating Maritime and Energy Strikes Hit Saudi, Iraqi, and Gulf Infrastructure",
+      "region": "Middle East",
       "countries": [
-        "USA",
-        "RUS",
-        "SRB"
+        "SAU",
+        "YEM",
+        "IRQ",
+        "IRN"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the devastating December 12 explosions at Serbia's Prva Iskra – Namenska military production and TNT plant. The catastrophic blasts at the major European explosives manufacturing facility resulted in at least 16 fatalities and over 1,700 injuries. This finding highlights Moscow's expanding covert sabotage campaign targeting European defense manufacturing supplying Ukraine.",
+      "synthesis": "Yemen's Houthi movement carried out drone and missile attacks against Saudi energy infrastructure, striking a Khazeen gas facility in Jeddah and targeting power installations in Jazan and Riyadh in retaliation for coalition strikes on Ras Isa port. In Iraq, unidentified drone strikes hit two commercial oil tankers berthed at the port of Basra, compounding maritime security alarms across the Persian Gulf. Concurrently, Iran's IRGC launched anti-ship missiles targeting tankers conducting ship-to-ship transfers east of the Strait of Hormuz, forcing several tanker operators to divert operations to western Indian ports.",
       "source_urls": [
-        "https://t.me/militarysummary/33839",
-        "https://cna.com.tw/news/aopl/202612200003.aspx",
-        "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
+        "https://t.me/geopolitics_prime/79458",
+        "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n54clmjexi2l",
+        "https://t.me/AMK_Mapping/42208"
       ]
     },
     {
       "rank": 3,
-      "title": "Romanian F-16 Jets Intercept and Destroy Drone Strikeing Commercial Vessels in Territorial Waters",
+      "title": "Russian Drones Strike Commercial Cargo Vessels in Romanian Black Sea Waters",
       "region": "Eastern Europe",
       "countries": [
         "ROU",
         "RUS",
         "UKR"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Romanian Air Force F-16 fighter jets intercepted and shot down an unidentified drone over the Black Sea after multiple aerial incursions and strikes. Russian drone strikes targeted three commercial cargo ships operating within Romanian territorial waters near Sulina, setting two ablaze, injuring crew, and leaving a Turkish captain missing. European Council President António Costa condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
+      "threat_level": "HIGH",
+      "synthesis": "Romanian President Nicusor Dan confirmed that Russian aerial drones struck three commercial cargo vessels operating inside or adjacent to Romanian territorial waters near the port of Sulina. The strikes set two vessels on fire, leaving one merchant ship captain missing and injuring crew members. Romanian Air Force F-16 fighter jets scrambled to intercept and shot down an intruding drone over the Black Sea, prompting sharp condemnation from European Council President Antonio Costa over escalating Russian kinetic activity near NATO borders.",
       "source_urls": [
         "https://cna.com.tw/news/aopl/202612200002.aspx",
+        "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
         "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
         "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "US Senate Stalls Defense Authorization Bill Over Iran War Powers While Renewing FISA",
-      "region": "North America",
+      "title": "Senior Iranian Aerospace and Nuclear Specialist Assassinated Near Tehran",
+      "region": "Middle East",
       "countries": [
-        "USA"
+        "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The US Senate failed to pass the National Defense Authorization Act under cloture following a 56-42 vote, marking the first time in 65 years the primary defense policy legislation has stalled. The impasse stems from deep partisan disagreements over statutory restrictions on executive war powers regarding Iran. Concurrently, the Senate approved and forwarded a short-term renewal of the Foreign Intelligence Surveillance Act (FISA) to the president's desk.",
+      "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and technical director associated with Iran's Omid satellite and strategic technology sector, was assassinated alongside his driver in a targeted vehicle explosion. The bombing took place in Safadasht, located in Malard County west of Tehran, triggering an immediate security lockdown and state counterintelligence inquiry. Official and IRGC-affiliated media characterized the incident as an orchestrated assassination, intensifying concerns regarding foreign intelligence penetration and targeted operational strikes inside Iran.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
-        "https://bsky.app/profile/reuters.com/post/3n53ne3q4v42q"
+        "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+        "https://t.me/osint613/19143",
+        "https://bsky.app/profile/liveuamap.com/post/3n545yrfc7s2z",
+        "https://bsky.app/profile/reuters.com/post/3n543ly2hg32o"
       ]
     },
     {
       "rank": 5,
-      "title": "Violent Protests Erupt in Tel Aviv Against Eisenkot Coalition Government",
+      "title": "US and Allied Intelligence Link Russian GRU to Lethal Serbian Munitions Plant Sabotage",
+      "region": "Europe",
+      "countries": [
+        "SRB",
+        "RUS",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "United States and allied intelligence agencies formally assessed that Russia's military intelligence directorate (GRU) orchestrated the December 12 sabotage explosion at Serbia's Prva Iskra-Namenska munitions plant. The catastrophic blast at the major European TNT and propellant production facility in Baric killed at least 16 people, injured over 1,800, and caused extensive industrial destruction. Serbian authorities announced plans to seek international investigative support as Western intelligence services warned of expanding Russian hybrid sabotage operations targeting European defense supply chains supplying Ukraine.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+        "https://cna.com.tw/news/aopl/202612200003.aspx",
+        "https://t.me/DeepStateUA/24276",
+        "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Violent Anti-Government Demonstrations and Riots Erupt Across Israel",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Tens of thousands of demonstrators mobilized in Tel Aviv in violent protests organized by right-wing opposition figures against Prime Minister Gadi Eisenkot's newly formed governing coalition. Clashes with security forces left dozens of police officers injured, vehicles ablaze, former minister Itamar Ben-Gvir struck by a water cannon, and over 45 arrests. Former Prime Minister Benjamin Netanyahu called for sustained street resistance to bring down the administration.",
+      "synthesis": "Violent protests and mass civil unrest paralyzed central Tel Aviv following public appeals by opposition leader Benjamin Netanyahu and right-wing political figures to bring down the newly formed government of Prime Minister Gadi Eisenkot. Demonstrators blockaded the Ayalon Highway and set police vehicles ablaze, resulting in injuries to at least 29 police officers and dozens of arrests. Eisenkot affirmed that the governing coalition will not yield to street unrest as his cabinet simultaneously grapples with internal military manpower shortages and contentious Haredi conscription exemption frameworks.",
       "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "https://t.me/geopolitics_prime/79411",
         "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
         "https://cna.com.tw/news/aopl/202612200017.aspx"
       ]
     },
     {
-      "rank": 6,
-      "title": "Houthi Drone Strike Hits Jeddah Gas Facility as Regional Maritime and Energy Clashes Escalate",
+      "rank": 7,
+      "title": "Mass Hezbollah Protests in Central Beirut Defy State Disarmament Directives",
       "region": "Middle East",
       "countries": [
-        "SAU",
-        "YEM",
-        "IRN"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "An Ansarallah (Houthi) drone strike hit the Khazeen gas facility in Jeddah, Saudi Arabia, in retaliation for Saudi airstrikes on Ras Issa Port and Sanaa. Concurrently, the IRGC launched anti-ship cruise missiles targeting oil tankers near the Strait of Hormuz, causing explosions and fires. The escalating cross-border and maritime strikes prompted Iran to temporarily declare the Strait of Hormuz closed and heightened acute supply risks across regional energy corridors.",
-      "source_urls": [
-        "https://t.me/AMK_Mapping/42225",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n52wkdi5xg2v",
-        "https://t.me/AMK_Mapping/42208"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Japan Approves Revised National Security Strategy with 66.3 Trillion Yen Defense Budget Boost",
-      "region": "East Asia",
-      "countries": [
-        "JPN",
-        "CHN"
+        "LBN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Tokyo approved an overhaul of its national security and defense strategy documents, designating China as its greatest strategic challenge and expanding five-year defense outlays by 1.5 times to 66.3 trillion yen. The revised strategy lowers restrictions on defense equipment exports, accelerates domestic drone programs, and considers acquiring nuclear-powered submarines. Beijing lodged formal diplomatic protests, while the United States welcomed the enhanced security alignment.",
+      "synthesis": "Tens of thousands of Hezbollah supporters rallied outside government headquarters in central Beirut, marking an acute political confrontation with the administration of Prime Minister Nawaf Salam. Hezbollah Secretary-General Naim Qassem delivered an address rejecting government initiatives to disband and disarm non-state armed factions, pledging defiance to the end. Subsequent street clashes, unrest, and localized gunfire across the Lebanese capital left at least one person dead and multiple others injured, severely destabilizing the country's fragile internal security balance.",
       "source_urls": [
-        "https://cna.com.tw/news/aopl/202612200008.aspx",
-        "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
-        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
+        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/BellumActaNews/179351",
+        "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n54c2u77ue2o"
       ]
     },
     {
       "rank": 8,
-      "title": "Fatal Clashes Erupt in Bangladesh Between Security Forces and Ousted Prime Minister's Supporters",
-      "region": "South Asia",
+      "title": "Cuba Accelerates Military Mobilization Amid Surging Tensions and US Force Posturing",
+      "region": "Latin America & Caribbean",
       "countries": [
-        "BGD"
+        "CUB",
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Security forces opened fire on demonstrators blocking highways in central Bangladesh, leaving at least seven people dead and over 60 injured, predominantly from gunshot wounds. The violent unrest occurred as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile, sharply elevating domestic instability and public security vulnerabilities.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Cuban President Miguel Diaz-Canel placed armed forces on high alert, mobilized reservists, and redistributed arms across provincial defense zones under the 'Guerra de Todo el Pueblo' doctrine, warning that any foreign intervention would face total resistance. The mobilization follows an influx of US Marines and cargo flights to Guantanamo Bay, alongside hardline rhetoric from incoming US administration officials characterizing Havana as a failed state. Concurrently, Cuban UN diplomats expressed conditional openness to bilateral dialogue even as Washington imposed additional financial and energy sanctions against Havana.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
-        "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+        "https://t.me/osint613/19129",
+        "https://t.me/geopolitics_prime/79410",
+        "https://cna.com.tw/news/aopl/202612200005.aspx"
       ]
     },
     {
       "rank": 9,
-      "title": "US Administration Advances $7 Billion Arms Package to Israel Amid Congressional Pushback",
-      "region": "Middle East",
+      "title": "Catastrophic Coal Mine Explosion in Eastern India Kills Over 50 Workers",
+      "region": "South Asia",
       "countries": [
-        "USA",
-        "ISR",
-        "ARE"
+        "IND"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "The Trump administration advanced plans to transfer nearly $7 billion in weaponry to Israel and the UAE—comprising heavy bombs, guided munitions, and air defense interceptors—as part of a wider $7.8 billion allied arms package. Incoming House Speaker Hakeem Jeffries and leading congressional Democrats announced formal opposition, accusing the White House of bypassing congressional review during the holiday period.",
+      "threat_level": "MODERATE",
+      "synthesis": "The confirmed death toll from a massive explosion at a coal mine in eastern India reached 50, marking one of the nation's deadliest industrial extraction disasters in recent years. Rescue operations were severely impeded by rapid water inundation and elevated concentrations of toxic gases, prompting the deployment of Indian Army divers to assist recovery efforts. The catastrophe has prompted federal authorities to launch comprehensive safety audits and initiate regulatory reviews of private commercial extraction contracts across the mining sector.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/geopolitics_prime/79408",
-        "https://t.me/ClashReport/111131"
+        "https://www.cna.com.tw/news/aopl/202612200069.aspx",
+        "https://www.cna.com.tw/news/aopl/202612190178.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n4zlozpuow2o",
+        "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o"
       ]
     },
     {
       "rank": 10,
-      "title": "Iraqi Government Forces Seize Control of Kataib Hezbollah Strongholds Amid Disarmament Campaign",
-      "region": "Middle East",
+      "title": "Japan Enacts Revised Security Strategy with Record ¥66.3 Trillion Defense Budget",
+      "region": "East Asia",
       "countries": [
-        "IRQ",
-        "IRN"
+        "JPN",
+        "CHN",
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi security forces under Prime Minister Ali al-Zaidi entered and asserted government control over Jurf al-Sakhar, Al-Qaim, and Akashat, seizing weapons caches and dissolving three Popular Mobilization Forces brigades affiliated with Kataib Hezbollah. While leadership factions rejected the disarmament ultimatum and rallied armed demonstrations in Basra, state forces dismantled militia infrastructure in a direct effort to curb non-state armed autonomy.",
+      "threat_level": "ELEVATED",
+      "synthesis": "The Japanese cabinet approved comprehensive revisions to three core national security strategy documents, expanding Tokyo's five-year defense expenditures to approximately 66.3 trillion yen. The overhaul prioritizes domestic drone capabilities, counterstrike systems, and loosened restrictions on defense equipment exports to reinforce regional deterrence. The strategic shift elicited sharp formal diplomatic protests from Beijing, which accused Japan of stoking regional militarism, while drawing public support and security reaffirmations from the United States.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
-        "https://t.me/geopolitics_prime/79385"
+        "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+        "https://cna.com.tw/news/aopl/202612200008.aspx",
+        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
+        "https://www.bbc.co.uk/news/articles/c804w4evprzko"
       ]
     }
   ],
