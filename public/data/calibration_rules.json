@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T23:43:02.941088+00:00",
-  "rolling_brier_score": 0.3165,
-  "accuracy_percentage": 41.2,
-  "total_evaluated": 114,
+  "last_updated": "2026-12-20T09:54:31.059619+00:00",
+  "rolling_brier_score": 0.3078,
+  "accuracy_percentage": 42.5,
+  "total_evaluated": 120,
   "rules": [
     {
       "rule_id": "R-001",
@@ -213,13 +213,55 @@
       "rule": "Do not forecast immediate formal adjustments to war-risk insurance premiums, marine advisory notices, or Lloyd's/UKMTO classifications within 24-hour windows following regional maritime attacks; commercial underwriting bodies and advisory councils operate on deliberate risk-assessment cadences rather than instant kinetic reflexes.",
       "learned_from": "FC-20261218-117.",
       "active": true
+    },
+    {
+      "rule_id": "R-031",
+      "category": "Sustained Seasonal Infrastructure Campaigns on Multi-Week Horizons",
+      "rule": "Recognize that strategic aerial strike campaigns against critical infrastructure (such as seasonal energy grid and logistics bombardments) maintain high operational persistence across multi-week and monthly horizons; when seasonal vulnerabilities and sustained munitions stockpiles align, forecast continuing multi-wave strikes rather than premature operational termination.",
+      "learned_from": "FC-20261120-018.",
+      "active": true
+    },
+    {
+      "rule_id": "R-032",
+      "category": "Emerging Technology and Complex Regulatory Statutory Introductions",
+      "rule": "Do not forecast formal legislative introductions or statutory filings for complex regulatory regimes (such as domestic AI or cloud compute governance) on monthly horizons based solely on executive rhetoric or media discourse; require documented procedural milestones, such as published inter-ministerial white papers, official public draft consultations, or gazetted parliamentary bulletin schedules.",
+      "learned_from": "FC-20261120-023.",
+      "active": true
+    },
+    {
+      "rule_id": "R-033",
+      "category": "Intra-Coalition Rhetorical Dissent vs. Structural Defection Latency",
+      "rule": "Distinguish high-profile political dissent, maverick statements, and ideological rhetoric from imminent government collapse or formal parliamentary schisms; avoid projecting factional splits, formal defection ultimatums, or coalition withdrawals across 1-month horizons absent concrete institutional catalysts such as failed confidence motions, formal party caucus expulsions, or scheduled budget votes.",
+      "learned_from": "FC-20261120-024.",
+      "active": true
+    },
+    {
+      "rule_id": "R-034",
+      "category": "Asymmetric Maritime Choke-Point Enforcement and Kinetic Interdiction",
+      "rule": "Forecast rapid tactical execution of asymmetric maritime enforcement actions—including exclusion zone declarations, vessel boardings, and kinetic strikes against commercial shipping—on 24h horizons in contested choke points (such as the Strait of Hormuz) when elevated military alerts and explicit state warnings coincide with naval staging.",
+      "learned_from": "FC-20261219-121.",
+      "active": true
+    },
+    {
+      "rule_id": "R-035",
+      "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
+      "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
+      "learned_from": "FC-20261219-122.",
+      "active": true
+    },
+    {
+      "rule_id": "R-036",
+      "category": "Sovereign Perimeter Civil Defense Mobilization and Readiness Signaling",
+      "rule": "Anticipate that states facing proximate adversary military drills or naval demonstrations will activate visible civil defense readiness protocols—such as air-raid siren testing, public shelter checks, and localized drills near sensitive enclaves—within 24-hour windows as immediate, low-escalation deterrent signaling.",
+      "learned_from": "FC-20261219-123.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 89,
-      "accuracy_pct": 42.7,
-      "mean_brier": 0.322
+      "evaluated": 92,
+      "accuracy_pct": 44.6,
+      "mean_brier": 0.3132
     },
     "1-week": {
       "evaluated": 23,
@@ -227,9 +269,9 @@
       "mean_brier": 0.3045
     },
     "1-month": {
-      "evaluated": 2,
-      "accuracy_pct": 50.0,
-      "mean_brier": 0.2125
+      "evaluated": 5,
+      "accuracy_pct": 40.0,
+      "mean_brier": 0.2253
     }
   }
 }

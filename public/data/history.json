@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2026-12-20T09:54:31.059619+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Ukrainian Precision Missile and Drone Strike Targets Kerch Bridge Railway Span",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces launched a massive overnight drone and cruise missile assault—utilizing FP-5 'Flamingo' missiles and Neptune systems—against the Crimean Bridge, directly striking the railway arch and support pier. While Russian authorities and OSINT trackers confirmed that rail traffic was temporarily halted for demining and repairs, the heavily reinforced railway span remained standing without catastrophic structural failure. This operation is part of an ongoing multi-day campaign intended to sever critical Russian ground lines of communication into Crimea.",
+        "source_urls": [
+          "https://t.me/ClashReport/111214",
+          "https://bsky.app/profile/noelreports.com/post/3n53moxqkh22b",
+          "https://t.me/AMK_Mapping/42213"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "US Intelligence Attributes Serbian Explosives Factory Sabotage to Russian GRU",
+        "region": "Europe",
+        "countries": [
+          "USA",
+          "RUS",
+          "SRB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the devastating December 12 explosions at Serbia's Prva Iskra – Namenska military production and TNT plant. The catastrophic blasts at the major European explosives manufacturing facility resulted in at least 16 fatalities and over 1,700 injuries. This finding highlights Moscow's expanding covert sabotage campaign targeting European defense manufacturing supplying Ukraine.",
+        "source_urls": [
+          "https://t.me/militarysummary/33839",
+          "https://cna.com.tw/news/aopl/202612200003.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Romanian F-16 Jets Intercept and Destroy Drone Strikeing Commercial Vessels in Territorial Waters",
+        "region": "Eastern Europe",
+        "countries": [
+          "ROU",
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Romanian Air Force F-16 fighter jets intercepted and shot down an unidentified drone over the Black Sea after multiple aerial incursions and strikes. Russian drone strikes targeted three commercial cargo ships operating within Romanian territorial waters near Sulina, setting two ablaze, injuring crew, and leaving a Turkish captain missing. European Council President António Costa condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612200002.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US Senate Stalls Defense Authorization Bill Over Iran War Powers While Renewing FISA",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The US Senate failed to pass the National Defense Authorization Act under cloture following a 56-42 vote, marking the first time in 65 years the primary defense policy legislation has stalled. The impasse stems from deep partisan disagreements over statutory restrictions on executive war powers regarding Iran. Concurrently, the Senate approved and forwarded a short-term renewal of the Foreign Intelligence Surveillance Act (FISA) to the president's desk.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
+          "https://bsky.app/profile/reuters.com/post/3n53ne3q4v42q"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Violent Protests Erupt in Tel Aviv Against Eisenkot Coalition Government",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tens of thousands of demonstrators mobilized in Tel Aviv in violent protests organized by right-wing opposition figures against Prime Minister Gadi Eisenkot's newly formed governing coalition. Clashes with security forces left dozens of police officers injured, vehicles ablaze, former minister Itamar Ben-Gvir struck by a water cannon, and over 45 arrests. Former Prime Minister Benjamin Netanyahu called for sustained street resistance to bring down the administration.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79411",
+          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+          "https://cna.com.tw/news/aopl/202612200017.aspx"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Houthi Drone Strike Hits Jeddah Gas Facility as Regional Maritime and Energy Clashes Escalate",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM",
+          "IRN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "An Ansarallah (Houthi) drone strike hit the Khazeen gas facility in Jeddah, Saudi Arabia, in retaliation for Saudi airstrikes on Ras Issa Port and Sanaa. Concurrently, the IRGC launched anti-ship cruise missiles targeting oil tankers near the Strait of Hormuz, causing explosions and fires. The escalating cross-border and maritime strikes prompted Iran to temporarily declare the Strait of Hormuz closed and heightened acute supply risks across regional energy corridors.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42225",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n52wkdi5xg2v",
+          "https://t.me/AMK_Mapping/42208"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Japan Approves Revised National Security Strategy with 66.3 Trillion Yen Defense Budget Boost",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tokyo approved an overhaul of its national security and defense strategy documents, designating China as its greatest strategic challenge and expanding five-year defense outlays by 1.5 times to 66.3 trillion yen. The revised strategy lowers restrictions on defense equipment exports, accelerates domestic drone programs, and considers acquiring nuclear-powered submarines. Beijing lodged formal diplomatic protests, while the United States welcomed the enhanced security alignment.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612200008.aspx",
+          "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Fatal Clashes Erupt in Bangladesh Between Security Forces and Ousted Prime Minister's Supporters",
+        "region": "South Asia",
+        "countries": [
+          "BGD"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Security forces opened fire on demonstrators blocking highways in central Bangladesh, leaving at least seven people dead and over 60 injured, predominantly from gunshot wounds. The violent unrest occurred as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile, sharply elevating domestic instability and public security vulnerabilities.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
+          "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "US Administration Advances $7 Billion Arms Package to Israel Amid Congressional Pushback",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "ISR",
+          "ARE"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The Trump administration advanced plans to transfer nearly $7 billion in weaponry to Israel and the UAE—comprising heavy bombs, guided munitions, and air defense interceptors—as part of a wider $7.8 billion allied arms package. Incoming House Speaker Hakeem Jeffries and leading congressional Democrats announced formal opposition, accusing the White House of bypassing congressional review during the holiday period.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/geopolitics_prime/79408",
+          "https://t.me/ClashReport/111131"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Iraqi Government Forces Seize Control of Kataib Hezbollah Strongholds Amid Disarmament Campaign",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iraqi security forces under Prime Minister Ali al-Zaidi entered and asserted government control over Jurf al-Sakhar, Al-Qaim, and Akashat, seizing weapons caches and dissolving three Popular Mobilization Forces brigades affiliated with Kataib Hezbollah. While leadership factions rejected the disarmament ultimatum and rallied armed demonstrations in Basra, state forces dismantled militia infrastructure in a direct effort to curb non-state armed autonomy.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
+          "https://t.me/geopolitics_prime/79385"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-19T23:43:02.941088+00:00",
     "top_events": [
       {
@@ -4577,163 +4741,6 @@
           "https://bsky.app/profile/apnews.com/post/3n4glzaz27c2r",
           "https://bsky.app/profile/reuters.com/post/3n4gttd5xub27",
           "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-12T05:13:03.336085+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Gadi Eisenkot Unseats Benjamin Netanyahu, Sworn In as Israel's Prime Minister",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former military chief Gadi Eisenkot secured a Knesset majority to become Israel's new prime minister, ending Benjamin Netanyahu's prolonged tenure. The transition introduced a new security-heavy cabinet, prompting Netanyahu to call for large-scale opposition protests while international leaders engaged the incoming administration.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/",
-          "https://t.me/BellumActaNews/179158",
-          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "U.S. Congress Passes Stopgap Funding Bill to Avert Government Shutdown",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "The U.S. Senate and House approved a continuing resolution extending federal agency funding through March 19, successfully averting an imminent government shutdown. The legislation includes provisions for Department of Defense artificial intelligence and shipbuilding initiatives.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
-          "https://t.me/osint613/18716"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Massive Russian Combined Missile and Drone Barrage Targets Ukrainian Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched a massive combined aerial assault comprising over 150 drones and numerous ballistic and cruise missiles targeting Ukrainian energy grids, bridges, and transport infrastructure. Striking across multiple regions including Kyiv, Zaporizhzhia, and Dnipro, the attacks caused severe civilian casualties and infrastructure damage.",
-        "source_urls": [
-          "https://t.me/war_monitor/48291",
-          "https://bsky.app/profile/liveuamap.com/post/3n4f6dufznc2j",
-          "https://t.me/militarysummary/33588"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Targeted Car Bombing in Central Kyiv Kills Senior Ukrainian Military Officers",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A vehicle explosion in central Kyiv killed four individuals, including Ukrainian Brigadier General Serhiy Sirchenko and other senior military personnel. Ukrainian authorities classified the targeted blast as a Russian state-sponsored terrorist attack and opened a formal criminal investigation.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-          "https://t.me/ClashReport/109981",
-          "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Targeted Extremist Shooting at Milwaukee Islamic Center Leaves Two Dead",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A 19-year-old gunman wearing body armor adorned with a swastika opened fire during a livestream at an Islamic center in Milwaukee, Wisconsin, killing two people including the suspect. Local and federal law enforcement are investigating the assault as a racially and religiously motivated extremist attack.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612120012.aspx",
-          "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ga6wvb6j25"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "EU Lawmakers Agree on 'Military Schengen' Zone to Fast-Track Defense Transport",
-        "region": "Europe",
-        "countries": [],
-        "threat_level": "HIGH",
-        "synthesis": "European Union lawmakers and member states reached a provisional agreement to establish a military Schengen zone. The framework requires member states to approve cross-border military transport permits within five calendar days to enhance continental defense readiness against external threats.",
-        "source_urls": [
-          "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4cnwcemup2s",
-          "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "U.S. Air Force Restricts Platform One Software Following Chinese Code Discovery",
-        "region": "North America",
-        "countries": [
-          "USA",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Air Force restricted access to its flagship software delivery environment, Platform One, after security audits detected embedded Chinese-origin source code. Military officials initiated comprehensive supply-chain inspections to assess potential vulnerabilities in defense software networks.",
-        "source_urls": [
-          "https://t.me/osintdefender/20957",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4dgyowenb2x",
-          "https://bsky.app/profile/reuters.com/post/3n4dqwfwunc22"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Massive Explosion Destroys Serbian State Defense Facility in Barič",
-        "region": "Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A massive explosion occurred at an industrial facility belonging to the Serbian state-affiliated defense manufacturer Namenska Corporation in Barič, southwest of Belgrade. The blast caused widespread structural damage to the manufacturing site and nearby civilian residences.",
-        "source_urls": [
-          "https://t.me/BellumActaNews/179197",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4gzyavqsg2x"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Global Cyber Breach Exposes Passport Data of Millions Across Six Countries",
-        "region": "Global",
-        "countries": [
-          "GBR",
-          "NGA",
-          "SGP"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A sophisticated cybersecurity breach targeting international immigration and border management systems across six nations exposed passport records and visa data for millions of travelers, including prominent political figures and executives. Affected governments launched coordinated counterintelligence and forensic investigations.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612100362.aspx"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Japan Approves Five-Year, $410 Billion Defense Expansion Plan",
-        "region": "East Asia",
-        "countries": [
-          "JPN"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Japanese Prime Minister Sanae Takaichi unveiled a record five-year defense budget totaling ¥66.3 trillion ($410 billion), aiming to elevate national security expenditures to 3% of GDP by fiscal year 2031. The roadmap accelerates long-range missile arsenals, drone development, and regional deterrence capabilities.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m",
-          "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
-          "https://www.cna.com.tw/news/aopl/202612110283.aspx"
         ]
       }
     ]

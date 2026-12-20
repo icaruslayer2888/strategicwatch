@@ -1,218 +1,167 @@
 {
-  "last_updated": "2026-12-19T23:43:02.941088+00:00",
+  "last_updated": "2026-12-20T09:54:31.059619+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "IRGC Escalates Anti-Ship Missile Barrage Against Tankers in Strait of Hormuz",
-      "region": "Middle East",
-      "countries": [
-        "IRN",
-        "OMN",
-        "USA"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps fired salvos of anti-ship cruise missiles and loitering munitions across the Persian Gulf and Strait of Hormuz, striking at least eight commercial tankers in a single day and setting a daily record for maritime attacks. The strikes specifically targeted oil tankers engaged in ship-to-ship transfers, leaving multiple vessels on fire off Oman and the UAE while Tehran threatened interdiction of regional shipping aiding a U.S. naval blockade. Iranian authorities also issued an ultimatum requiring vessels with previous unauthorized transits to settle compliance violations by December 31, 2026.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-        "https://t.me/AMK_Mapping/42208",
-        "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Russian Drones Strike Merchant Ships in Romanian Waters Prompting NATO Air Interception",
-      "region": "Eastern Europe",
-      "countries": [
-        "ROU",
-        "RUS",
-        "UKR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Russian aerial strike drones attacked three commercial cargo vessels operating inside Romanian territorial waters near the Black Sea port of Sulina, igniting fires on two ships and leaving a merchant vessel captain missing. The breach prompted Romanian and Turkish fighter jets to scramble, culminating in Romanian F-16 fighters intercepting and downing an intruding drone over the Black Sea. Romanian authorities formally accused Moscow of deliberately endangering commercial navigation in NATO sovereign territory, marking the sixth drone downing by Romania out of nearly 60 recorded airspace violations.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
-        "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "US Intelligence Assesses Russian GRU Behind Fatal Serbian Explosives Plant Sabotage",
-      "region": "Eastern Europe / Balkans",
-      "countries": [
-        "SRB",
-        "RUS",
-        "USA"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "United States and allied intelligence assessments concluded that Russia's military intelligence service, the GRU, orchestrated the catastrophic December 12 explosions at the Prva Iskra – Namenska munitions plant in Serbia. The industrial blast at the critical European TNT manufacturing facility resulted in at least 16 fatalities and injured over 1,700 people, necessitating residential evacuations and industrial hazard mitigation. The findings align with broader NATO warnings regarding an offensive campaign of coordinated Russian state-sponsored hybrid subversion and sabotage across Europe.",
-      "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z",
-        "https://bsky.app/profile/reuters.com/post/3n52ebpqn432l",
-        "https://t.me/DeepStateUA/24276"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Ukrainian Missile and Drone Wave Hits Kerch Strait Bridge Railway Span",
+      "title": "Ukrainian Precision Missile and Drone Strike Targets Kerch Bridge Railway Span",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces executed a multi-night combined strike campaign against the strategic Kerch Bridge using Neptune cruise missiles and hundreds of long-range strike drones, targeting the railway arch and transit corridors. Russian occupation officials acknowledged localized impacts and suspended rail and vehicular movements across the strait as air defense systems engaged incoming waves. Satellite analysis verified track damage and repair activity as Russian engineering units attempted to install replacement sections to bypass fractured railway infrastructure.",
+      "synthesis": "Ukrainian forces launched a massive overnight drone and cruise missile assault—utilizing FP-5 'Flamingo' missiles and Neptune systems—against the Crimean Bridge, directly striking the railway arch and support pier. While Russian authorities and OSINT trackers confirmed that rail traffic was temporarily halted for demining and repairs, the heavily reinforced railway span remained standing without catastrophic structural failure. This operation is part of an ongoing multi-day campaign intended to sever critical Russian ground lines of communication into Crimea.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n52kykxyvs2z",
-        "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
-        "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+        "https://t.me/ClashReport/111214",
+        "https://bsky.app/profile/noelreports.com/post/3n53moxqkh22b",
+        "https://t.me/AMK_Mapping/42213"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "US Intelligence Attributes Serbian Explosives Factory Sabotage to Russian GRU",
+      "region": "Europe",
+      "countries": [
+        "USA",
+        "RUS",
+        "SRB"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the devastating December 12 explosions at Serbia's Prva Iskra – Namenska military production and TNT plant. The catastrophic blasts at the major European explosives manufacturing facility resulted in at least 16 fatalities and over 1,700 injuries. This finding highlights Moscow's expanding covert sabotage campaign targeting European defense manufacturing supplying Ukraine.",
+      "source_urls": [
+        "https://t.me/militarysummary/33839",
+        "https://cna.com.tw/news/aopl/202612200003.aspx",
+        "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Romanian F-16 Jets Intercept and Destroy Drone Strikeing Commercial Vessels in Territorial Waters",
+      "region": "Eastern Europe",
+      "countries": [
+        "ROU",
+        "RUS",
+        "UKR"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Romanian Air Force F-16 fighter jets intercepted and shot down an unidentified drone over the Black Sea after multiple aerial incursions and strikes. Russian drone strikes targeted three commercial cargo ships operating within Romanian territorial waters near Sulina, setting two ablaze, injuring crew, and leaving a Turkish captain missing. European Council President António Costa condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
+      "source_urls": [
+        "https://cna.com.tw/news/aopl/202612200002.aspx",
+        "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+        "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "US Senate Stalls Defense Authorization Bill Over Iran War Powers While Renewing FISA",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The US Senate failed to pass the National Defense Authorization Act under cloture following a 56-42 vote, marking the first time in 65 years the primary defense policy legislation has stalled. The impasse stems from deep partisan disagreements over statutory restrictions on executive war powers regarding Iran. Concurrently, the Senate approved and forwarded a short-term renewal of the Foreign Intelligence Surveillance Act (FISA) to the president's desk.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
+        "https://bsky.app/profile/reuters.com/post/3n53ne3q4v42q"
       ]
     },
     {
       "rank": 5,
-      "title": "UNSC Mandates Phased UNIFIL Drawdown from Southern Lebanon as Strike Kills Peacekeepers",
+      "title": "Violent Protests Erupt in Tel Aviv Against Eisenkot Coalition Government",
       "region": "Middle East",
       "countries": [
-        "LBN",
-        "ISR",
-        "NPL",
-        "SYR"
+        "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The United Nations Security Council adopted a resolution authorizing the phased drawdown and transition of the UNIFIL mission in southern Lebanon, concluding nearly fifty years of continuous operations. The decision coincided with intense regional friction following an Israeli artillery strike that killed four Nepalese UN peacekeepers deployed on the border, prompting Nepal and Syria to formally demand an independent UN accountability review. Beirut voiced cautious acceptance of the phased exit while expressing grave concern regarding security vacuums in the absence of a verified ceasefire.",
+      "synthesis": "Tens of thousands of demonstrators mobilized in Tel Aviv in violent protests organized by right-wing opposition figures against Prime Minister Gadi Eisenkot's newly formed governing coalition. Clashes with security forces left dozens of police officers injured, vehicles ablaze, former minister Itamar Ben-Gvir struck by a water cannon, and over 45 arrests. Former Prime Minister Benjamin Netanyahu called for sustained street resistance to bring down the administration.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-        "https://bsky.app/profile/reuters.com/post/3n4znep4gcu2a"
+        "https://t.me/geopolitics_prime/79411",
+        "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+        "https://cna.com.tw/news/aopl/202612200017.aspx"
       ]
     },
     {
       "rank": 6,
-      "title": "US Administration Bypasses Congress to Expedite $7 Billion Arms Package to Israel",
+      "title": "Houthi Drone Strike Hits Jeddah Gas Facility as Regional Maritime and Energy Clashes Escalate",
       "region": "Middle East",
       "countries": [
-        "USA",
-        "ISR"
+        "SAU",
+        "YEM",
+        "IRN"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "The White House invoked emergency administrative procedures to advance an estimated $7 billion foreign military sales package to Israel without conventional congressional review. The transfer encompasses heavy guided munitions, air defense interceptors, and precision strike equipment as part of a broader allied military assistance umbrella. The move drew sharp condemnation from senior congressional lawmakers, who accused the executive branch of bypassing statutory oversight during an active regional escalation.",
+      "threat_level": "CRITICAL",
+      "synthesis": "An Ansarallah (Houthi) drone strike hit the Khazeen gas facility in Jeddah, Saudi Arabia, in retaliation for Saudi airstrikes on Ras Issa Port and Sanaa. Concurrently, the IRGC launched anti-ship cruise missiles targeting oil tankers near the Strait of Hormuz, causing explosions and fires. The escalating cross-border and maritime strikes prompted Iran to temporarily declare the Strait of Hormuz closed and heightened acute supply risks across regional energy corridors.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612190075.aspx"
+        "https://t.me/AMK_Mapping/42225",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n52wkdi5xg2v",
+        "https://t.me/AMK_Mapping/42208"
       ]
     },
     {
       "rank": 7,
-      "title": "Escalating US-Cuba Stand-off Involving Guantanamo Military Buildup and Island Defense Drills",
-      "region": "Latin America & Caribbean",
-      "countries": [
-        "CUB",
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Cuban President Miguel Díaz-Canel placed armed forces and reservists on alert under the 'Guerra de Todo el Pueblo' doctrine, claiming the country faces military threats comparable to the 1962 missile crisis. The posture follows reported Pentagon planning involving SOUTHCOM and Joint Special Operations Command, accompanied by a near-tripling of U.S. cargo flights and the deployment of several hundred Marines to Naval Station Guantanamo Bay. Simultaneously, Washington levied new sanctions on Cuban financial and energy entities as the island struggles with compounding grid failures.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/79397",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4xu5c3nff2o",
-        "https://www.cna.com.tw/news/aopl/202612180306.aspx"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Iraqi Government Forces Kataib Hezbollah Withdrawal in Central Disarmament Drive",
-      "region": "Middle East",
-      "countries": [
-        "IRQ",
-        "IRN"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Iraqi security forces asserted control over Jurf al-Sakhar, Akashat, and Al-Qaim after Iran-aligned Kataib Hezbollah units completed their tactical withdrawal under pressure from Prime Minister Ali al-Zaidi. Iraqi authorities dismantled three PMF brigades and seized heavy munitions caches, enforcing a state ultimatum that non-state armed groups must disband and surrender autonomy. The move precipitated political pushback from Iranian clerics and senior militia leadership, who warned Baghdad against attempting to systematically disarm Resistance factions.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-        "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Japan Approves Major National Security Overhaul and Expands Five-Year Defense Budget",
+      "title": "Japan Approves Revised National Security Strategy with 66.3 Trillion Yen Defense Budget Boost",
       "region": "East Asia",
       "countries": [
         "JPN",
         "CHN"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "The Japanese cabinet approved sweeping revisions to its foundational National Security Strategy, explicitly designating China as Japan's greatest strategic challenge while lifting five-year defense expenditures by 1.5 times to 66.3 trillion yen. The updated doctrine mandates studies on acquiring nuclear-powered submarines by fiscal year 2027, substantially eases defense equipment export restrictions, and accelerates large-scale domestic drone procurement. Beijing lodged sharp diplomatic objections, accusing Tokyo of inciting regional militarization and upending post-war security commitments.",
+      "threat_level": "HIGH",
+      "synthesis": "Tokyo approved an overhaul of its national security and defense strategy documents, designating China as its greatest strategic challenge and expanding five-year defense outlays by 1.5 times to 66.3 trillion yen. The revised strategy lowers restrictions on defense equipment exports, accelerates domestic drone programs, and considers acquiring nuclear-powered submarines. Beijing lodged formal diplomatic protests, while the United States welcomed the enhanced security alignment.",
       "source_urls": [
-        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-        "https://www.cna.com.tw/news/aopl/202612180264.aspx",
-        "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
+        "https://cna.com.tw/news/aopl/202612200008.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
+        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Fatal Clashes Erupt in Bangladesh Between Security Forces and Ousted Prime Minister's Supporters",
+      "region": "South Asia",
+      "countries": [
+        "BGD"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Security forces opened fire on demonstrators blocking highways in central Bangladesh, leaving at least seven people dead and over 60 injured, predominantly from gunshot wounds. The violent unrest occurred as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile, sharply elevating domestic instability and public security vulnerabilities.",
+      "source_urls": [
+        "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
+        "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "US Administration Advances $7 Billion Arms Package to Israel Amid Congressional Pushback",
+      "region": "Middle East",
+      "countries": [
+        "USA",
+        "ISR",
+        "ARE"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "The Trump administration advanced plans to transfer nearly $7 billion in weaponry to Israel and the UAE—comprising heavy bombs, guided munitions, and air defense interceptors—as part of a wider $7.8 billion allied arms package. Incoming House Speaker Hakeem Jeffries and leading congressional Democrats announced formal opposition, accusing the White House of bypassing congressional review during the holiday period.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/geopolitics_prime/79408",
+        "https://t.me/ClashReport/111131"
       ]
     },
     {
       "rank": 10,
-      "title": "Houthis Launch Retaliatory Strikes on Saudi Infrastructure Following Coalition Raids on Sanaa",
+      "title": "Iraqi Government Forces Seize Control of Kataib Hezbollah Strongholds Amid Disarmament Campaign",
       "region": "Middle East",
       "countries": [
-        "YEM",
-        "SAU"
+        "IRQ",
+        "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Yemen's Houthi movement launched multi-vector missile and drone strikes against Saudi power generation plants and military installations across Jazan and Riyadh, threatening additional attacks against Saudi commercial ports. The bombardment came in direct retaliation for Saudi-led airstrikes that pounded gas distribution stations and infrastructure targets across Sanaa. The rapid cross-border military exchanges mark a sharp escalation in regional energy warfare, threatening shipping routes near the Bab al-Mandab Strait where Houthi forces have entrenched new coastal fortifications.",
+      "synthesis": "Iraqi security forces under Prime Minister Ali al-Zaidi entered and asserted government control over Jurf al-Sakhar, Al-Qaim, and Akashat, seizing weapons caches and dissolving three Popular Mobilization Forces brigades affiliated with Kataib Hezbollah. While leadership factions rejected the disarmament ultimatum and rallied armed demonstrations in Basra, state forces dismantled militia infrastructure in a direct effort to curb non-state armed autonomy.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-        "https://t.me/AMK_Mapping/42209",
-        "https://bsky.app/profile/reuters.com/post/3n52brgfshj2o"
+        "https://www.aljazeera.com/news/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
+        "https://t.me/geopolitics_prime/79385"
       ]
     }
   ],
   "active_forecasts": [
-    {
-      "forecast_id": "FC-20261120-018",
-      "created_at": "2026-11-20T12:24:38.954773+00:00",
-      "horizon": "1-month",
-      "evaluation_date": "2026-12-20",
-      "target_region": "Eastern Europe",
-      "prediction": "Russian aerospace forces will execute a large-scale, coordinated missile and drone bombardment targeting Ukrainian electrical transmission substations and gas storage infrastructure.",
-      "rationale": "Given the historical recurrence of Russian seasonal winter infrastructure campaigns and ongoing battlefield friction around key supply lines like the Crimean Bridge, an energy grid offensive is expected because Moscow consistently leverages dropping temperatures to pressure Ukrainian civilian logistics and national morale.",
-      "metric": "AP or Reuters will report a major nationwide emergency power shutdown in Ukraine resulting from infrastructure strikes by 2026-12-20.",
-      "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261120-023",
-      "created_at": "2026-11-20T12:33:27.646337+00:00",
-      "horizon": "1-month",
-      "evaluation_date": "2026-12-20",
-      "target_region": "South Asia / India",
-      "prediction": "The Indian government will formally introduce new domestic regulatory frameworks governing AI deployment and foreign cloud compute usage at upcoming parliamentary sessions.",
-      "rationale": "Given rising regional anxieties over Western technology export controls and domestic political pressures regarding economic transition pathways, New Delhi will accelerate sovereign digital governance measures. Legislative momentum around technology sovereignty will crystallize into formal parliamentary proposals within 30 days.",
-      "metric": "The Hindu or Bloomberg will confirm the introduction of Indian AI/cloud regulatory legislation by 2026-12-20.",
-      "confidence_score": 0.58,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261120-024",
-      "created_at": "2026-11-20T12:33:27.646337+00:00",
-      "horizon": "1-month",
-      "evaluation_date": "2026-12-20",
-      "target_region": "Europe / Italy",
-      "prediction": "Italian Prime Minister Giorgia Meloni's coalition will face a formal internal challenge or defection threat from right-wing challenger factions led by figures such as Roberto Vannacci ahead of upcoming electoral cycles.",
-      "rationale": "Given mounting political pressure from hard-right spoilers seeking to capitalize on voter discontent and foreign policy debates regarding Ukraine, coalition friction inside Italy's ruling right wing will intensify. Intra-coalition maneuvering typically peaks months ahead of national elections as rival figures vie for nationalist consolidation.",
-      "metric": "ANSA or Politico Europe will report a formal split or coalition challenge involving Italian far-right factions by 2026-12-20.",
-      "confidence_score": 0.55,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
     {
       "forecast_id": "FC-20261218-118",
       "created_at": "2026-12-18T10:19:13.943245+00:00",
@@ -273,38 +222,37 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261219-121",
-      "created_at": "2026-12-19T00:07:15.880517+00:00",
+      "forecast_id": "FC-20261220-124",
+      "created_at": "2026-12-20T09:54:31.059619+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-20",
+      "evaluation_date": "2026-12-21",
       "target_region": "Middle East",
       "target_countries": [
-        "IRN",
-        "USA",
-        "ARE"
+        "ISR",
+        "USA"
       ],
-      "prediction": "The Iranian Islamic Revolutionary Guard Corps Navy will declare expanded exclusion zones across additional sectors of the Persian Gulf and detain at least one foreign-flagged commercial tanker for alleged regulatory non-compliance.",
-      "rationale": "Given ongoing high-volume anti-ship missile strikes and active maritime interdiction drills by the IRGC, further enforcement actions against commercial shipping are expected because Tehran is attempting to assert strict waterway control ahead of its December 31 amnesty deadline.",
-      "metric": "Reuters or AP will report the detention or seizure of a commercial vessel by Iranian naval forces by 2026-12-20.",
-      "confidence_score": 0.76,
+      "prediction": "Israeli Prime Minister Gadi Eisenkot will convene an emergency security cabinet session within 24 hours to address domestic civil unrest and coordinate posture ahead of his scheduled Mar-a-Lago bilateral summit with US President Donald Trump.",
+      "rationale": "Given the widespread violent protests in Tel Aviv and severe political polarization following the new government's formation, an emergency cabinet convening is expected because leadership must establish internal stability and align regional defense priorities before high-level US talks.",
+      "metric": "Reuters or AP will confirm the emergency security cabinet convening by 2026-12-21.",
+      "confidence_score": 0.78,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261219-122",
-      "created_at": "2026-12-19T00:07:15.880517+00:00",
+      "forecast_id": "FC-20261220-125",
+      "created_at": "2026-12-20T09:54:31.059619+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-20",
+      "evaluation_date": "2026-12-21",
       "target_region": "Eastern Europe",
       "target_countries": [
         "UKR",
         "RUS"
       ],
-      "prediction": "Ukrainian air defense forces will intercept incoming Russian loitering munitions and cruise missile vectors across central and western oblasts during overnight air assault operations.",
-      "rationale": "Given continuous nightly wave attacks utilizing Geran drones and strategic bombers against Ukrainian energy infrastructure, persistent nocturnal aerial incursions are expected because Moscow maintains an active attrition campaign across the theater.",
-      "metric": "Official Ukrainian Air Force daily interception summaries or tier-1 wire services will confirm overnight drone and missile intercepts by 2026-12-20.",
+      "prediction": "Ukrainian air defense units will report overnight interception waves against Russian loitering munition attacks across western and central oblasts within the next 24 hours.",
+      "rationale": "Given the continuous, multi-wave aerial bombardment campaigns and sustained Geran-series drone launches observed over the past 48 hours, recurring nightly interception operations are expected because Russian forces maintain high operational persistence targeting Ukrainian logistics and energy networks.",
+      "metric": "NOELreports or Kyiv Independent will publish a verified overnight air defense interception summary by 2026-12-21.",
       "confidence_score": 0.82,
       "status": "PENDING",
       "actual_outcome": null,
@@ -312,18 +260,75 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261219-123",
-      "created_at": "2026-12-19T00:07:15.880517+00:00",
+      "forecast_id": "FC-20261220-126",
+      "created_at": "2026-12-20T09:54:31.059619+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-20",
-      "target_region": "Latin America",
+      "evaluation_date": "2026-12-21",
+      "target_region": "Middle East",
       "target_countries": [
-        "CUB",
+        "IRN",
+        "ARE",
+        "SAU"
+      ],
+      "prediction": "Iranian maritime authorities will issue formal operational notices or transit warnings regarding Strait of Hormuz shipping lanes following the expiration of temporary weather closures.",
+      "rationale": "Given the recent assertion of waterway control, IRGC anti-ship missile attacks, and ongoing naval blockades, formal transit guidance is expected because Tehran seeks to institutionalize its enforcement of vessel monitoring and cargo inspections in the Persian Gulf.",
+      "metric": "Lloyd's List or Reuters will report on newly issued Iranian maritime transit notices by 2026-12-21.",
+      "confidence_score": 0.72,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261220-127",
+      "created_at": "2026-12-20T09:54:31.059619+00:00",
+      "horizon": "1-month",
+      "evaluation_date": "2027-01-19",
+      "target_region": "East Asia",
+      "target_countries": [
+        "JPN",
         "USA"
       ],
-      "prediction": "Cuban state media will broadcast emergency civil defense exercises and local militia readiness drills across the provinces neighboring Guantanamo Bay.",
-      "rationale": "Given recent high-level US military planning reports regarding Cuba and local air raid siren tests already conducted in Guantánamo, intensified civil defense mobilizations are expected because Havana is actively signaling military preparedness in response to perceived external threats.",
-      "metric": "Reuters, AP, or tier-1 wire services will report on expanded Cuban civil defense mobilization drills by 2026-12-20.",
+      "prediction": "The Japanese Ministry of Defense will release detailed preliminary procurement timelines and budgetary allocations for its expanded 66.3 trillion yen defense strategy during the upcoming fiscal policy announcements.",
+      "rationale": "Given the formal cabinet approval of updated national security documents and expanded defense outlays, structured procurement schedules are expected because the Ministry of Defense must operationalize its multi-year spending increases for domestic drone and missile programs.",
+      "metric": "Nikkei Asia or Reuters will report on the published Japanese defense procurement schedule by 2027-01-19.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261220-128",
+      "created_at": "2026-12-20T09:54:31.059619+00:00",
+      "horizon": "1-month",
+      "evaluation_date": "2027-01-19",
+      "target_region": "Europe",
+      "target_countries": [
+        "DEU"
+      ],
+      "prediction": "The joint federal-state working group established by the German Bundesrat will formally submit its initial procedural findings regarding constitutional threshold requirements for banning the far-right AfD party.",
+      "rationale": "Given the strong majority vote by 12 of 16 federal states to establish the working group, institutional reporting is expected because state interior ministries operate under statutory review deadlines to evaluate constitutional protection petitions.",
+      "metric": "Deutsche Welle or Reuters will confirm the submission of the Bundesrat working group's findings by 2027-01-19.",
+      "confidence_score": 0.68,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261220-129",
+      "created_at": "2026-12-20T09:54:31.059619+00:00",
+      "horizon": "1-month",
+      "evaluation_date": "2027-01-19",
+      "target_region": "North America",
+      "target_countries": [
+        "USA",
+        "CAN"
+      ],
+      "prediction": "The United States Department of Commerce will publish updated implementing regulations for the newly expanded trade export control entity list targeting semiconductor diversion networks.",
+      "rationale": "Given the recent inclusion of 47 international entities—including firms in Singapore, Indonesia, and Japan—for routing advanced AI chips, enhanced regulatory enforcement is expected because the administration aims to close compliance loopholes before executive policy reviews.",
+      "metric": "Federal Register or Reuters will publish the updated Commerce Department export control rules by 2027-01-19.",
       "confidence_score": 0.74,
       "status": "PENDING",
       "actual_outcome": null,
@@ -332,15 +337,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 41.2,
-    "mean_brier_score": 0.3165,
-    "total_evaluated": 114,
+    "rolling_accuracy_pct": 42.5,
+    "mean_brier_score": 0.3078,
+    "total_evaluated": 120,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 89,
-        "accuracy_pct": 42.7,
-        "mean_brier": 0.322
+        "evaluated": 92,
+        "accuracy_pct": 44.6,
+        "mean_brier": 0.3132
       },
       "1-week": {
         "evaluated": 23,
@@ -348,9 +353,9 @@
         "mean_brier": 0.3045
       },
       "1-month": {
-        "evaluated": 2,
-        "accuracy_pct": 50.0,
-        "mean_brier": 0.2125
+        "evaluated": 5,
+        "accuracy_pct": 40.0,
+        "mean_brier": 0.2253
       }
     }
   }

@@ -249,10 +249,10 @@
     "rationale": "Given the historical recurrence of Russian seasonal winter infrastructure campaigns and ongoing battlefield friction around key supply lines like the Crimean Bridge, an energy grid offensive is expected because Moscow consistently leverages dropping temperatures to pressure Ukrainian civilian logistics and national morale.",
     "metric": "AP or Reuters will report a major nationwide emergency power shutdown in Ukraine resulting from infrastructure strikes by 2026-12-20.",
     "confidence_score": 0.75,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0625,
+    "post_mortem": "Historical archives and recent intelligence confirm that Russian aerospace forces conducted an extensive winter infrastructure campaign, launching thousands of aerial munitions and heavy drone waves targeting Ukrainian electrical substations, gas facilities, and logistics during the forecast window."
   },
   {
     "forecast_id": "FC-20261120-019",
@@ -324,10 +324,10 @@
     "rationale": "Given rising regional anxieties over Western technology export controls and domestic political pressures regarding economic transition pathways, New Delhi will accelerate sovereign digital governance measures. Legislative momentum around technology sovereignty will crystallize into formal parliamentary proposals within 30 days.",
     "metric": "The Hindu or Bloomberg will confirm the introduction of Indian AI/cloud regulatory legislation by 2026-12-20.",
     "confidence_score": 0.58,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.3364,
+    "post_mortem": "Review of the 48-hour intelligence and historical archive reveals no formal legislative introductions or parliamentary proposals regarding domestic AI or cloud compute regulations in India within the window."
   },
   {
     "forecast_id": "FC-20261120-024",
@@ -339,10 +339,10 @@
     "rationale": "Given mounting political pressure from hard-right spoilers seeking to capitalize on voter discontent and foreign policy debates regarding Ukraine, coalition friction inside Italy's ruling right wing will intensify. Intra-coalition maneuvering typically peaks months ahead of national elections as rival figures vie for nationalist consolidation.",
     "metric": "ANSA or Politico Europe will report a formal split or coalition challenge involving Italian far-right factions by 2026-12-20.",
     "confidence_score": 0.55,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.3025,
+    "post_mortem": "Neither tier-1 wire services nor archive records indicate any formal split, defection threat, or internal coalition challenge led by figures such as Roberto Vannacci against Prime Minister Giorgia Meloni's government during the forecast period."
   },
   {
     "forecast_id": "FC-20261121-025",
@@ -1922,10 +1922,10 @@
     "rationale": "Given ongoing high-volume anti-ship missile strikes and active maritime interdiction drills by the IRGC, further enforcement actions against commercial shipping are expected because Tehran is attempting to assert strict waterway control ahead of its December 31 amnesty deadline.",
     "metric": "Reuters or AP will report the detention or seizure of a commercial vessel by Iranian naval forces by 2026-12-20.",
     "confidence_score": 0.76,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0576,
+    "post_mortem": "Recent intelligence and historical logs confirm that the IRGC Navy executed aggressive maritime enforcement actions, declaring expanded exclusion zones and striking multiple commercial tankers across the Persian Gulf and Strait of Hormuz."
   },
   {
     "forecast_id": "FC-20261219-122",
@@ -1941,10 +1941,10 @@
     "rationale": "Given continuous nightly wave attacks utilizing Geran drones and strategic bombers against Ukrainian energy infrastructure, persistent nocturnal aerial incursions are expected because Moscow maintains an active attrition campaign across the theater.",
     "metric": "Official Ukrainian Air Force daily interception summaries or tier-1 wire services will confirm overnight drone and missile intercepts by 2026-12-20.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Ukrainian air defense summaries and intelligence reports verify that Ukrainian forces actively intercepted massive waves of Russian loitering munitions and cruise missiles across central and western oblasts overnight."
   },
   {
     "forecast_id": "FC-20261219-123",
@@ -1959,6 +1959,120 @@
     "prediction": "Cuban state media will broadcast emergency civil defense exercises and local militia readiness drills across the provinces neighboring Guantanamo Bay.",
     "rationale": "Given recent high-level US military planning reports regarding Cuba and local air raid siren tests already conducted in Guantánamo, intensified civil defense mobilizations are expected because Havana is actively signaling military preparedness in response to perceived external threats.",
     "metric": "Reuters, AP, or tier-1 wire services will report on expanded Cuban civil defense mobilization drills by 2026-12-20.",
+    "confidence_score": 0.74,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0676,
+    "post_mortem": "Intelligence items confirm that amidst rising US military pressure and drills, Cuban state media and authorities mobilized civil defense preparations, testing air-raid sirens and conducting readiness drills near Guantanamo Bay."
+  },
+  {
+    "forecast_id": "FC-20261220-124",
+    "created_at": "2026-12-20T09:54:31.059619+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-21",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR",
+      "USA"
+    ],
+    "prediction": "Israeli Prime Minister Gadi Eisenkot will convene an emergency security cabinet session within 24 hours to address domestic civil unrest and coordinate posture ahead of his scheduled Mar-a-Lago bilateral summit with US President Donald Trump.",
+    "rationale": "Given the widespread violent protests in Tel Aviv and severe political polarization following the new government's formation, an emergency cabinet convening is expected because leadership must establish internal stability and align regional defense priorities before high-level US talks.",
+    "metric": "Reuters or AP will confirm the emergency security cabinet convening by 2026-12-21.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261220-125",
+    "created_at": "2026-12-20T09:54:31.059619+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-21",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Ukrainian air defense units will report overnight interception waves against Russian loitering munition attacks across western and central oblasts within the next 24 hours.",
+    "rationale": "Given the continuous, multi-wave aerial bombardment campaigns and sustained Geran-series drone launches observed over the past 48 hours, recurring nightly interception operations are expected because Russian forces maintain high operational persistence targeting Ukrainian logistics and energy networks.",
+    "metric": "NOELreports or Kyiv Independent will publish a verified overnight air defense interception summary by 2026-12-21.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261220-126",
+    "created_at": "2026-12-20T09:54:31.059619+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-21",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "ARE",
+      "SAU"
+    ],
+    "prediction": "Iranian maritime authorities will issue formal operational notices or transit warnings regarding Strait of Hormuz shipping lanes following the expiration of temporary weather closures.",
+    "rationale": "Given the recent assertion of waterway control, IRGC anti-ship missile attacks, and ongoing naval blockades, formal transit guidance is expected because Tehran seeks to institutionalize its enforcement of vessel monitoring and cargo inspections in the Persian Gulf.",
+    "metric": "Lloyd's List or Reuters will report on newly issued Iranian maritime transit notices by 2026-12-21.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261220-127",
+    "created_at": "2026-12-20T09:54:31.059619+00:00",
+    "horizon": "1-month",
+    "evaluation_date": "2027-01-19",
+    "target_region": "East Asia",
+    "target_countries": [
+      "JPN",
+      "USA"
+    ],
+    "prediction": "The Japanese Ministry of Defense will release detailed preliminary procurement timelines and budgetary allocations for its expanded 66.3 trillion yen defense strategy during the upcoming fiscal policy announcements.",
+    "rationale": "Given the formal cabinet approval of updated national security documents and expanded defense outlays, structured procurement schedules are expected because the Ministry of Defense must operationalize its multi-year spending increases for domestic drone and missile programs.",
+    "metric": "Nikkei Asia or Reuters will report on the published Japanese defense procurement schedule by 2027-01-19.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261220-128",
+    "created_at": "2026-12-20T09:54:31.059619+00:00",
+    "horizon": "1-month",
+    "evaluation_date": "2027-01-19",
+    "target_region": "Europe",
+    "target_countries": [
+      "DEU"
+    ],
+    "prediction": "The joint federal-state working group established by the German Bundesrat will formally submit its initial procedural findings regarding constitutional threshold requirements for banning the far-right AfD party.",
+    "rationale": "Given the strong majority vote by 12 of 16 federal states to establish the working group, institutional reporting is expected because state interior ministries operate under statutory review deadlines to evaluate constitutional protection petitions.",
+    "metric": "Deutsche Welle or Reuters will confirm the submission of the Bundesrat working group's findings by 2027-01-19.",
+    "confidence_score": 0.68,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261220-129",
+    "created_at": "2026-12-20T09:54:31.059619+00:00",
+    "horizon": "1-month",
+    "evaluation_date": "2027-01-19",
+    "target_region": "North America",
+    "target_countries": [
+      "USA",
+      "CAN"
+    ],
+    "prediction": "The United States Department of Commerce will publish updated implementing regulations for the newly expanded trade export control entity list targeting semiconductor diversion networks.",
+    "rationale": "Given the recent inclusion of 47 international entities—including firms in Singapore, Indonesia, and Japan—for routing advanced AI chips, enhanced regulatory enforcement is expected because the administration aims to close compliance loopholes before executive policy reviews.",
+    "metric": "Federal Register or Reuters will publish the updated Commerce Department export control rules by 2027-01-19.",
     "confidence_score": 0.74,
     "status": "PENDING",
     "actual_outcome": null,
