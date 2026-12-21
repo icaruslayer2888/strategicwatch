@@ -1,5 +1,168 @@
 [
   {
+    "timestamp": "2026-12-21T03:55:06.000074+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Strait of Hormuz Tanker Attacks and Port Closures Escalate Regional Energy Crisis",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "SAU",
+          "IRQ"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple oil tankers and cargo ships have been struck by missiles and drones in the Persian Gulf and Strait of Hormuz, causing fires and severe supply disruptions. Iran's IRGC claimed multiple anti-ship missile strikes targeting commercial shipping while closing government offices nationwide due to acute natural gas shortages. Simultaneously, Houthi forces launched drone and missile strikes targeting critical Saudi energy infrastructure in Jeddah and Jazan, prompting retaliatory coalition strikes on Sanaa.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42245",
+          "https://t.me/AMK_Mapping/42243",
+          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n553m5ucmm25"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Ukrainian Cruise Missile and Drone Strikes Sever Kerch Strait Bridge Railway",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Ukrainian forces launched successive multi-wave drone and FP-5 Flamingo cruise missile strikes against the Kerch Strait bridge linking Russia to occupied Crimea. The heavy bombardments severely damaged the railway arch and span, leading to a complete shutdown of rail traffic and interrupting vital Russian logistical supply lines.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
+          "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
+          "https://t.me/DeepStateUA/24279",
+          "https://t.me/osint613/19128"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "US Senate Blocks Historic $1.15T Defense Bill Over Iran War Powers Impasse",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act after a 56-42 cloture vote, threatening to break a 65-year streak of consecutive annual defense policy enactments. The legislative deadlock stems from sharp bipartisan disagreements over statutory restrictions on executive war powers regarding Iran.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
+          "https://t.me/geoprime/79454"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Mass Hezbollah Protests in Beirut Turn Deadly Amid Escalating Government Standoff",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Over 150,000 Hezbollah supporters flooded central Beirut to protest government efforts to disband armed groups and resist disarmament. Street disturbances and gunfire following the rally left one person dead and multiple injured, prompting Lebanese Prime Minister Nawaf Salam to issue urgent appeals for national calm.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/21/hezbollah-rally-beirut/",
+          "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "https://t.me/BellumActaNews/179351"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US Intelligence Links Russian GRU to Deadly Serbian Explosives Factory Sabotage",
+        "region": "Eastern Europe",
+        "countries": [
+          "SRB",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the December 12 explosions at Serbia's Prva Iskra munitions plant. The catastrophic blasts at the major TNT manufacturing facility resulted in at least 16 fatalities and over 1,800 injuries, intensifying scrutiny on Russian hybrid sabotage across Europe.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+          "https://bsky.app/profile/reuters.com/post/3n52ebpqn432l",
+          "https://t.me/DeepStateUA/24276"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "US Senate Passes Advanced AI Chip Export Control Legislation",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The US Senate unanimously approved bipartisan export control legislation to restrict advanced artificial intelligence semiconductor shipments to foreign adversaries. The legislative push was accelerated by growing national security scrutiny surrounding unauthorized technology transfers and compliance controversies involving major tech firms.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
+          "https://www.cna.com.tw/news/aopl/202612210002.aspx"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Assassination of Iranian Space Scientist Hossein Shahrabi Farahani Near Tehran",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and Omid satellite project director, was killed alongside his driver in a targeted car bombing in Safadasht, west of Tehran. Iranian state media characterized the incident as an assassination operation amidst rising regional covert warfare.",
+        "source_urls": [
+          "https://t.me/osint613/19143",
+          "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Romanian F-16s Intercept and Shoot Down Drone Over Black Sea After Maritime Strikes",
+        "region": "Eastern Europe",
+        "countries": [
+          "ROU",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Romanian F-16 fighter jets intercepted and shot down a drone over the Black Sea after multiple commercial cargo vessels were struck by Russian drones within Romanian territorial waters. Romanian and European officials condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612200002.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Violent Anti-Government Protests Erupt in Tel Aviv Against Eisenkot Coalition",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tens of thousands of demonstrators blocked Tel Aviv's Ayalon highway and clashed with security forces in widespread protests against Prime Minister Gadi Eisenkot's newly formed government. The unrest left dozens injured and police vehicles ablaze following calls by former leaders to mobilize against the administration.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify",
+          "https://t.me/geopolitics_prime/79411",
+          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Deadly Clashes in Bangladesh Leave Seven Dead Amid Ousted PM Hasina Return Threat",
+        "region": "South Asia",
+        "countries": [
+          "BGD"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Security forces in central Bangladesh opened fire on demonstrators blocking highways, leaving at least seven people dead and over 60 injured predominantly with gunshot wounds. The violent unrest erupted as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
+          "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-20T19:46:48.178641+00:00",
     "top_events": [
       {
@@ -4588,169 +4751,6 @@
         "source_urls": [
           "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
           "https://t.me/geopolitics_prime/78998"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-12T18:00:43.633512+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Gadi Eisenkot Unseats Benjamin Netanyahu to Become Israeli Prime Minister",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former IDF Chief of Staff Gadi Eisenkot has been sworn in as Israel's 15th Prime Minister after securing a 58-50 Knesset confidence vote to unseat longtime leader Benjamin Netanyahu. Eisenkot's incoming broad coalition ended Netanyahu's wartime government, prompting Netanyahu to denounce the transition as illegitimate and call for mass street demonstrations. In initial executive actions, Eisenkot convened his first cabinet meeting and indicated that current intelligence did not warrant an immediate strike against Iran. The transition has triggered immediate diplomatic realignments, including the resignation of Ambassador to the U.S. Yechiel Leiter and the nomination of Ron Prosor.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-          "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-          "https://www.japantimes.co.jp/news/2026/12/11/world/politics/eisenkot-unseats-netanyahu/"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Catastrophic Explosions at Serbian Prva Iskra Defense Munitions Facility",
-        "region": "Southeast Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A series of massive industrial explosions ripped through the Prva Iskra defense-affiliated munitions and explosives plant in Barič, southwest of Belgrade. The blasts killed at least 11 workers, injured hundreds more, flattened multiple facility buildings, and forced local civilian evacuations. Belgrade-area hospitals were placed on emergency footing, with neighboring European states offering burn and trauma medical aid. Serbian Defense Minister Bratislav Gašić confirmed that authorities have launched an investigation that explicitly does not rule out foreign sabotage, given the plant's production role in munitions transfers to Western allies.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-          "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
-          "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Targeted Car Bombing in Central Kyiv Kills Brigadier General Sirchenko",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A vehicle explosion near Sophia Square in central Kyiv killed Ukrainian Brigadier General Serhii Sirchenko, deputy commander of Operational Command North, alongside two senior military officers and another individual. Ukrainian prosecutors and the Security Service of Ukraine (SBU) designated the incident a state-sponsored terrorist assassination and initiated criminal proceedings. Investigators subsequently identified retired officer Viktor Kopeikin, who holds a Russian passport acquired in occupied Crimea, as the prime suspect who fled toward Poland immediately prior to detonation. The strike represents one of the most high-profile assassinations of senior Ukrainian military leadership in the capital since the start of the conflict.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-          "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-          "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Massive Russian Air Barrages Sever Strategic Ukrainian Energy and Transit Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian strategic aviation and naval assets conducted consecutive waves of combined missile and drone assaults striking critical Ukrainian electrical substations, hydro facilities, and Dnipro River crossings. Multiple guided bomb strikes against the Kherson Combined Heat and Power Plant completely disabled the site for the winter season, compelling municipal authorities to issue evacuation advisories. In Zaporizhzhia, a deliberate Russian strike on a municipal commuter bus killed at least 27 civilians, with subsequent drone waves impeding rescue operations. In response, Ukrainian long-range strike units targeted key Russian defense microelectronics and fuel facilities, including the OKB-Planeta plant in Veliky Novgorod and the Novatek terminal at Ust-Luga.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4i755yvtl2u",
-          "https://bsky.app/profile/apnews.com/post/3n4fqxebhjw2x",
-          "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Trump Mediates Tentative Russia-Ukraine Holiday Ceasefire and Major POW Swap",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Diplomatic telephone consultations brokered by U.S. President Donald Trump resulted in tentative agreements between Moscow and Kyiv for short holiday truces over the New Year and Orthodox Christmas periods. The framework includes a reciprocal exchange of 3,404 prisoners of war, with 1,702 personnel to be repatriated by each side. Trump held contentious 50-minute calls with Ukrainian President Volodymyr Zelensky regarding military loss assessments and defense supplies, while also securing an agreement from Vladimir Putin to release a detained Russian state journalist. Despite high-level political concurrence, frontline units express intense skepticism that combat operations will halt along the line of contact.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
-          "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-          "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Persian Gulf Maritime Escalation: Hormuz Mine Strike and Iranian Transit Bans",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ISR",
-          "USA",
-          "OMN"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Tensions in Persian Gulf maritime corridors escalated sharply after a crude supertanker carrying over two million barrels was abandoned after striking a naval mine in the Strait of Hormuz. In parallel, Iran's maritime authorities issued a formal decree barring any commercial vessels calling at Israeli ports on or after January 1, 2027, from transiting the strait for a 24-month period. The move follows intensifying economic strain inside Iran, where an aggressive U.S. naval enforcement campaign in the Arabian Sea has halted seaborne crude exports and exacerbated nationwide domestic fuel and power crises. The IRGC additionally claimed the capture of a third U.S. Navy REMUS 600 autonomous underwater drone.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/79058",
-          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-          "https://www.cna.com.tw/news/aopl/202612110009.aspx"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Belgian Prime Minister Bart De Wever Resigns Over Budget Deficit Impasse",
-        "region": "Western Europe",
-        "countries": [
-          "BEL"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "Belgian Prime Minister Bart De Wever tendered his formal resignation to King Philippe after protracted five-party coalition negotiations over the national austerity budget collapsed. The breakdown followed weeks of irreconcilable disputes regarding fiscal consolidation targets required under tightened European Union budget deficit rules. The Belgian monarch accepted the resignation and instructed the De Wever cabinet to handle executive governance in a caretaker capacity. The failure plunges Belgium into renewed political and fiscal instability, delaying sovereign policy decisions until new coalition formulas can be negotiated.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4i3r465ec2v",
-          "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
-          "https://t.me/ClashReport/110047"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Fatal Targeted Extremist Shooting at Milwaukee Islamic Center",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A 19-year-old gunman wearing body armor bearing a Nazi swastika attacked worshippers at the Islamic Dawah Center in Milwaukee, Wisconsin, fatally shooting a 21-year-old volunteer. The assailant was subsequently neutralized and killed on site by an armed individual before police could take him into custody. Federal and local law enforcement classified the incident as a premeditated, racially and religiously motivated domestic extremist attack and opened parallel hate crime probes. The shooting follows a documented surge in Islamophobic threats and emailed harassment directed against Muslim institutions nationwide over recent weeks.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-          "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
-          "https://bsky.app/profile/reuters.com/post/3n4gj7nibjz2k"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Catalan Separatist Leader Carles Puigdemont Returns to Spain from Exile",
-        "region": "Europe",
-        "countries": [
-          "ESP"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "Former Catalan regional president Carles Puigdemont arrived in Barcelona, ending nine years of self-imposed exile in Belgium following a Supreme Court determination applying Spain's contested amnesty law. Puigdemont declared his intention to revitalize the Catalan independence movement amidst shifting parliamentary arithmetic in Madrid. His physical return represents a major legal and political stress test for Spanish judicial institutions and tests the stability of the fragile ruling national coalition government. Separatist factions organized welcome rallies across Catalonia as conservative opposition parties denounced the amnesty enforcement.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
-          "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
-          "https://bsky.app/profile/reuters.com/post/3n4hf65ynu326"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Massive Global Border Database Vulnerability Exposes Passport Data of World Leaders",
-        "region": "Global",
-        "countries": [
-          "GBR",
-          "NGA",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Cybersecurity researchers uncovered critical systemic vulnerabilities across the immigration and electronic visa portals of six nations, exposing millions of international passport and border-movement records. Published leaks included confidential travel profiles, personal identifiers, and visa application data belonging to prominent global figures, heads of state, and technology executives. Affected governments, including the United Kingdom and Nigeria, initiated coordinated multi-agency investigations to remediate exposed APIs and deploy artificial intelligence countermeasures. The incident highlights profound structural weaknesses in third-party public-sector border management infrastructure globally.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
-          "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-          "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak"
         ]
       }
     ]

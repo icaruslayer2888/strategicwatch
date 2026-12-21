@@ -1979,10 +1979,10 @@
     "rationale": "Given the widespread violent protests in Tel Aviv and severe political polarization following the new government's formation, an emergency cabinet convening is expected because leadership must establish internal stability and align regional defense priorities before high-level US talks.",
     "metric": "Reuters or AP will confirm the emergency security cabinet convening by 2026-12-21.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6084,
+    "post_mortem": "Although Israeli Prime Minister Gadi Eisenkot's upcoming summit with US President Donald Trump and severe domestic protests were widely reported, no official confirmation of an emergency security cabinet convening was published by Reuters or AP by December 21."
   },
   {
     "forecast_id": "FC-20261220-125",
@@ -1998,10 +1998,10 @@
     "rationale": "Given the continuous, multi-wave aerial bombardment campaigns and sustained Geran-series drone launches observed over the past 48 hours, recurring nightly interception operations are expected because Russian forces maintain high operational persistence targeting Ukrainian logistics and energy networks.",
     "metric": "NOELreports or Kyiv Independent will publish a verified overnight air defense interception summary by 2026-12-21.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Ukrainian air defense units and monitoring groups extensively reported overnight interception waves against sustained Russian loitering munition and drone attacks across western and central oblasts within the 24-hour window."
   },
   {
     "forecast_id": "FC-20261220-126",
@@ -2018,10 +2018,10 @@
     "rationale": "Given the recent assertion of waterway control, IRGC anti-ship missile attacks, and ongoing naval blockades, formal transit guidance is expected because Tehran seeks to institutionalize its enforcement of vessel monitoring and cargo inspections in the Persian Gulf.",
     "metric": "Lloyd's List or Reuters will report on newly issued Iranian maritime transit notices by 2026-12-21.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5184,
+    "post_mortem": "While shipping attacks and temporary weather closures occurred in the Persian Gulf, Iranian maritime authorities did not issue formal transit guidance or operational notices regarding Strait of Hormuz shipping lanes by the evaluation date."
   },
   {
     "forecast_id": "FC-20261220-127",
@@ -2074,6 +2074,62 @@
     "rationale": "Given the recent inclusion of 47 international entities—including firms in Singapore, Indonesia, and Japan—for routing advanced AI chips, enhanced regulatory enforcement is expected because the administration aims to close compliance loopholes before executive policy reviews.",
     "metric": "Federal Register or Reuters will publish the updated Commerce Department export control rules by 2027-01-19.",
     "confidence_score": 0.74,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261221-130",
+    "created_at": "2026-12-21T03:55:06.000074+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-22",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "SAU"
+    ],
+    "prediction": "Iranian energy authorities will formally announce extended nationwide industrial closures and emergency power rationing protocols as depleted natural gas reserves fail to meet winter heating demands.",
+    "rationale": "Given that Iran has already ordered nationwide government closures and school suspensions for multiple days due to critical natural gas deficits and wartime strain, extended industrial rationing is expected because freezing winter weather and ongoing infrastructure damage prevent immediate grid recovery.",
+    "metric": "Reuters or Al Jazeera will confirm nationwide Iranian industrial gas curtailments or extended office closures by 2026-12-22.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261221-131",
+    "created_at": "2026-12-21T03:55:06.000074+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-22",
+    "target_region": "North America",
+    "target_countries": [
+      "USA"
+    ],
+    "prediction": "The US Department of State will publish a formal formal advisory regarding enhanced maritime transit risks and naval escort procedures in the Persian Gulf and Strait of Hormuz.",
+    "rationale": "Given the verified kinetic missile and drone strikes hitting commercial tankers in the Strait of Hormuz and escalating IRGC anti-ship actions over the past 48 hours, an updated maritime transit advisory is expected because commercial insurers and regional commands require explicit operational guidance.",
+    "metric": "AP or Reuters will report the issuance of an updated US Maritime Administration (MARAD) or State Department transit warning for the Persian Gulf by 2026-12-22.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261221-132",
+    "created_at": "2026-12-21T03:55:06.000074+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-22",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Ukrainian military intelligence or regional railway authorities will issue a formal engineering assessment detailing structural impairment timelines for the Kerch Strait bridge rail span.",
+    "rationale": "Given that multiple heavy cruise missile and drone strikes successfully impacted and halted rail operations across the Kerch Strait bridge over successive nights, an official post-strike engineering evaluation is expected because both command elements require verified damage metrics to gauge logistical isolation timelines.",
+    "metric": "A verified wire service or official Ukrainian defense communication will publish specific structural damage assessments of the Kerch bridge rail span by 2026-12-22.",
+    "confidence_score": 0.75,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

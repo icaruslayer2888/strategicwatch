@@ -1,175 +1,162 @@
 {
-  "last_updated": "2026-12-20T19:46:48.178641+00:00",
+  "last_updated": "2026-12-21T03:55:06.000074+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Ukrainian Precision Barrage Severely Damages Kerch Bridge Railway Infrastructure",
+      "title": "Strait of Hormuz Tanker Attacks and Port Closures Escalate Regional Energy Crisis",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "SAU",
+        "IRQ"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Multiple oil tankers and cargo ships have been struck by missiles and drones in the Persian Gulf and Strait of Hormuz, causing fires and severe supply disruptions. Iran's IRGC claimed multiple anti-ship missile strikes targeting commercial shipping while closing government offices nationwide due to acute natural gas shortages. Simultaneously, Houthi forces launched drone and missile strikes targeting critical Saudi energy infrastructure in Jeddah and Jazan, prompting retaliatory coalition strikes on Sanaa.",
+      "source_urls": [
+        "https://t.me/AMK_Mapping/42245",
+        "https://t.me/AMK_Mapping/42243",
+        "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n553m5ucmm25"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Ukrainian Cruise Missile and Drone Strikes Sever Kerch Strait Bridge Railway",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian forces executed a coordinated, multi-wave missile and drone assault targeting the Kerch Strait Bridge, scoring over 20 impacts against the railway span and support piers. Satellite imagery and damage reports confirmed deformation along the railway arch, forcing Russian authorities to suspend rail transit connecting mainland Russia to occupied Crimea for demining and inspection. Concurrently, reciprocal Russian drone and missile strikes severed the road overpass at the Dnipro Hydroelectric Station (DniproGES) and damaged key bridges in Zaporizhzhia, significantly impacting river-crossing logistics.",
+      "synthesis": "Ukrainian forces launched successive multi-wave drone and FP-5 Flamingo cruise missile strikes against the Kerch Strait bridge linking Russia to occupied Crimea. The heavy bombardments severely damaged the railway arch and span, leading to a complete shutdown of rail traffic and interrupting vital Russian logistical supply lines.",
       "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
         "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
-        "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "https://t.me/DeepStateUA/24279",
-        "https://t.me/militarysummary/33849"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Escalating Maritime and Energy Strikes Hit Saudi, Iraqi, and Gulf Infrastructure",
-      "region": "Middle East",
-      "countries": [
-        "SAU",
-        "YEM",
-        "IRQ",
-        "IRN"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Yemen's Houthi movement carried out drone and missile attacks against Saudi energy infrastructure, striking a Khazeen gas facility in Jeddah and targeting power installations in Jazan and Riyadh in retaliation for coalition strikes on Ras Isa port. In Iraq, unidentified drone strikes hit two commercial oil tankers berthed at the port of Basra, compounding maritime security alarms across the Persian Gulf. Concurrently, Iran's IRGC launched anti-ship missiles targeting tankers conducting ship-to-ship transfers east of the Strait of Hormuz, forcing several tanker operators to divert operations to western Indian ports.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/79458",
-        "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n54clmjexi2l",
-        "https://t.me/AMK_Mapping/42208"
+        "https://t.me/osint613/19128"
       ]
     },
     {
       "rank": 3,
-      "title": "Russian Drones Strike Commercial Cargo Vessels in Romanian Black Sea Waters",
-      "region": "Eastern Europe",
+      "title": "US Senate Blocks Historic $1.15T Defense Bill Over Iran War Powers Impasse",
+      "region": "North America",
       "countries": [
-        "ROU",
-        "RUS",
-        "UKR"
+        "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Romanian President Nicusor Dan confirmed that Russian aerial drones struck three commercial cargo vessels operating inside or adjacent to Romanian territorial waters near the port of Sulina. The strikes set two vessels on fire, leaving one merchant ship captain missing and injuring crew members. Romanian Air Force F-16 fighter jets scrambled to intercept and shot down an intruding drone over the Black Sea, prompting sharp condemnation from European Council President Antonio Costa over escalating Russian kinetic activity near NATO borders.",
+      "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act after a 56-42 cloture vote, threatening to break a 65-year streak of consecutive annual defense policy enactments. The legislative deadlock stems from sharp bipartisan disagreements over statutory restrictions on executive war powers regarding Iran.",
       "source_urls": [
-        "https://cna.com.tw/news/aopl/202612200002.aspx",
-        "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
-        "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
+        "https://t.me/geoprime/79454"
       ]
     },
     {
       "rank": 4,
-      "title": "Senior Iranian Aerospace and Nuclear Specialist Assassinated Near Tehran",
-      "region": "Middle East",
-      "countries": [
-        "IRN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and technical director associated with Iran's Omid satellite and strategic technology sector, was assassinated alongside his driver in a targeted vehicle explosion. The bombing took place in Safadasht, located in Malard County west of Tehran, triggering an immediate security lockdown and state counterintelligence inquiry. Official and IRGC-affiliated media characterized the incident as an orchestrated assassination, intensifying concerns regarding foreign intelligence penetration and targeted operational strikes inside Iran.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-        "https://t.me/osint613/19143",
-        "https://bsky.app/profile/liveuamap.com/post/3n545yrfc7s2z",
-        "https://bsky.app/profile/reuters.com/post/3n543ly2hg32o"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "US and Allied Intelligence Link Russian GRU to Lethal Serbian Munitions Plant Sabotage",
-      "region": "Europe",
-      "countries": [
-        "SRB",
-        "RUS",
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "United States and allied intelligence agencies formally assessed that Russia's military intelligence directorate (GRU) orchestrated the December 12 sabotage explosion at Serbia's Prva Iskra-Namenska munitions plant. The catastrophic blast at the major European TNT and propellant production facility in Baric killed at least 16 people, injured over 1,800, and caused extensive industrial destruction. Serbian authorities announced plans to seek international investigative support as Western intelligence services warned of expanding Russian hybrid sabotage operations targeting European defense supply chains supplying Ukraine.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
-        "https://cna.com.tw/news/aopl/202612200003.aspx",
-        "https://t.me/DeepStateUA/24276",
-        "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Violent Anti-Government Demonstrations and Riots Erupt Across Israel",
-      "region": "Middle East",
-      "countries": [
-        "ISR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Violent protests and mass civil unrest paralyzed central Tel Aviv following public appeals by opposition leader Benjamin Netanyahu and right-wing political figures to bring down the newly formed government of Prime Minister Gadi Eisenkot. Demonstrators blockaded the Ayalon Highway and set police vehicles ablaze, resulting in injuries to at least 29 police officers and dozens of arrests. Eisenkot affirmed that the governing coalition will not yield to street unrest as his cabinet simultaneously grapples with internal military manpower shortages and contentious Haredi conscription exemption frameworks.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/geopolitics_prime/79411",
-        "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-        "https://cna.com.tw/news/aopl/202612200017.aspx"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Mass Hezbollah Protests in Central Beirut Defy State Disarmament Directives",
+      "title": "Mass Hezbollah Protests in Beirut Turn Deadly Amid Escalating Government Standoff",
       "region": "Middle East",
       "countries": [
         "LBN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Tens of thousands of Hezbollah supporters rallied outside government headquarters in central Beirut, marking an acute political confrontation with the administration of Prime Minister Nawaf Salam. Hezbollah Secretary-General Naim Qassem delivered an address rejecting government initiatives to disband and disarm non-state armed factions, pledging defiance to the end. Subsequent street clashes, unrest, and localized gunfire across the Lebanese capital left at least one person dead and multiple others injured, severely destabilizing the country's fragile internal security balance.",
+      "synthesis": "Over 150,000 Hezbollah supporters flooded central Beirut to protest government efforts to disband armed groups and resist disarmament. Street disturbances and gunfire following the rally left one person dead and multiple injured, prompting Lebanese Prime Minister Nawaf Salam to issue urgent appeals for national calm.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/BellumActaNews/179351",
-        "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n54c2u77ue2o"
+        "https://www.japantimes.co.jp/news/2026/12/21/hezbollah-rally-beirut/",
+        "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "https://t.me/BellumActaNews/179351"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "US Intelligence Links Russian GRU to Deadly Serbian Explosives Factory Sabotage",
+      "region": "Eastern Europe",
+      "countries": [
+        "SRB",
+        "RUS",
+        "USA"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the December 12 explosions at Serbia's Prva Iskra munitions plant. The catastrophic blasts at the major TNT manufacturing facility resulted in at least 16 fatalities and over 1,800 injuries, intensifying scrutiny on Russian hybrid sabotage across Europe.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+        "https://bsky.app/profile/reuters.com/post/3n52ebpqn432l",
+        "https://t.me/DeepStateUA/24276"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "US Senate Passes Advanced AI Chip Export Control Legislation",
+      "region": "North America",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The US Senate unanimously approved bipartisan export control legislation to restrict advanced artificial intelligence semiconductor shipments to foreign adversaries. The legislative push was accelerated by growing national security scrutiny surrounding unauthorized technology transfers and compliance controversies involving major tech firms.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
+        "https://www.cna.com.tw/news/aopl/202612210002.aspx"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Assassination of Iranian Space Scientist Hossein Shahrabi Farahani Near Tehran",
+      "region": "Middle East",
+      "countries": [
+        "IRN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and Omid satellite project director, was killed alongside his driver in a targeted car bombing in Safadasht, west of Tehran. Iranian state media characterized the incident as an assassination operation amidst rising regional covert warfare.",
+      "source_urls": [
+        "https://t.me/osint613/19143",
+        "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
       ]
     },
     {
       "rank": 8,
-      "title": "Cuba Accelerates Military Mobilization Amid Surging Tensions and US Force Posturing",
-      "region": "Latin America & Caribbean",
+      "title": "Romanian F-16s Intercept and Shoot Down Drone Over Black Sea After Maritime Strikes",
+      "region": "Eastern Europe",
       "countries": [
-        "CUB",
-        "USA"
+        "ROU",
+        "RUS"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Cuban President Miguel Diaz-Canel placed armed forces on high alert, mobilized reservists, and redistributed arms across provincial defense zones under the 'Guerra de Todo el Pueblo' doctrine, warning that any foreign intervention would face total resistance. The mobilization follows an influx of US Marines and cargo flights to Guantanamo Bay, alongside hardline rhetoric from incoming US administration officials characterizing Havana as a failed state. Concurrently, Cuban UN diplomats expressed conditional openness to bilateral dialogue even as Washington imposed additional financial and energy sanctions against Havana.",
+      "threat_level": "HIGH",
+      "synthesis": "Romanian F-16 fighter jets intercepted and shot down a drone over the Black Sea after multiple commercial cargo vessels were struck by Russian drones within Romanian territorial waters. Romanian and European officials condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-        "https://t.me/osint613/19129",
-        "https://t.me/geopolitics_prime/79410",
-        "https://cna.com.tw/news/aopl/202612200005.aspx"
+        "https://cna.com.tw/news/aopl/202612200002.aspx",
+        "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+        "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 9,
-      "title": "Catastrophic Coal Mine Explosion in Eastern India Kills Over 50 Workers",
-      "region": "South Asia",
+      "title": "Violent Anti-Government Protests Erupt in Tel Aviv Against Eisenkot Coalition",
+      "region": "Middle East",
       "countries": [
-        "IND"
+        "ISR"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "The confirmed death toll from a massive explosion at a coal mine in eastern India reached 50, marking one of the nation's deadliest industrial extraction disasters in recent years. Rescue operations were severely impeded by rapid water inundation and elevated concentrations of toxic gases, prompting the deployment of Indian Army divers to assist recovery efforts. The catastrophe has prompted federal authorities to launch comprehensive safety audits and initiate regulatory reviews of private commercial extraction contracts across the mining sector.",
+      "threat_level": "HIGH",
+      "synthesis": "Tens of thousands of demonstrators blocked Tel Aviv's Ayalon highway and clashed with security forces in widespread protests against Prime Minister Gadi Eisenkot's newly formed government. The unrest left dozens injured and police vehicles ablaze following calls by former leaders to mobilize against the administration.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612200069.aspx",
-        "https://www.cna.com.tw/news/aopl/202612190178.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n4zlozpuow2o",
-        "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify",
+        "https://t.me/geopolitics_prime/79411",
+        "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
       ]
     },
     {
       "rank": 10,
-      "title": "Japan Enacts Revised Security Strategy with Record ¥66.3 Trillion Defense Budget",
-      "region": "East Asia",
+      "title": "Deadly Clashes in Bangladesh Leave Seven Dead Amid Ousted PM Hasina Return Threat",
+      "region": "South Asia",
       "countries": [
-        "JPN",
-        "CHN",
-        "USA"
+        "BGD"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "The Japanese cabinet approved comprehensive revisions to three core national security strategy documents, expanding Tokyo's five-year defense expenditures to approximately 66.3 trillion yen. The overhaul prioritizes domestic drone capabilities, counterstrike systems, and loosened restrictions on defense equipment exports to reinforce regional deterrence. The strategic shift elicited sharp formal diplomatic protests from Beijing, which accused Japan of stoking regional militarism, while drawing public support and security reaffirmations from the United States.",
+      "threat_level": "HIGH",
+      "synthesis": "Security forces in central Bangladesh opened fire on demonstrators blocking highways, leaving at least seven people dead and over 60 injured predominantly with gunshot wounds. The violent unrest erupted as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
-        "https://cna.com.tw/news/aopl/202612200008.aspx",
-        "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-        "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+        "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
+        "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
       ]
     }
   ],
@@ -234,64 +221,6 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261220-124",
-      "created_at": "2026-12-20T09:54:31.059619+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-21",
-      "target_region": "Middle East",
-      "target_countries": [
-        "ISR",
-        "USA"
-      ],
-      "prediction": "Israeli Prime Minister Gadi Eisenkot will convene an emergency security cabinet session within 24 hours to address domestic civil unrest and coordinate posture ahead of his scheduled Mar-a-Lago bilateral summit with US President Donald Trump.",
-      "rationale": "Given the widespread violent protests in Tel Aviv and severe political polarization following the new government's formation, an emergency cabinet convening is expected because leadership must establish internal stability and align regional defense priorities before high-level US talks.",
-      "metric": "Reuters or AP will confirm the emergency security cabinet convening by 2026-12-21.",
-      "confidence_score": 0.78,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261220-125",
-      "created_at": "2026-12-20T09:54:31.059619+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-21",
-      "target_region": "Eastern Europe",
-      "target_countries": [
-        "UKR",
-        "RUS"
-      ],
-      "prediction": "Ukrainian air defense units will report overnight interception waves against Russian loitering munition attacks across western and central oblasts within the next 24 hours.",
-      "rationale": "Given the continuous, multi-wave aerial bombardment campaigns and sustained Geran-series drone launches observed over the past 48 hours, recurring nightly interception operations are expected because Russian forces maintain high operational persistence targeting Ukrainian logistics and energy networks.",
-      "metric": "NOELreports or Kyiv Independent will publish a verified overnight air defense interception summary by 2026-12-21.",
-      "confidence_score": 0.82,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261220-126",
-      "created_at": "2026-12-20T09:54:31.059619+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-21",
-      "target_region": "Middle East",
-      "target_countries": [
-        "IRN",
-        "ARE",
-        "SAU"
-      ],
-      "prediction": "Iranian maritime authorities will issue formal operational notices or transit warnings regarding Strait of Hormuz shipping lanes following the expiration of temporary weather closures.",
-      "rationale": "Given the recent assertion of waterway control, IRGC anti-ship missile attacks, and ongoing naval blockades, formal transit guidance is expected because Tehran seeks to institutionalize its enforcement of vessel monitoring and cargo inspections in the Persian Gulf.",
-      "metric": "Lloyd's List or Reuters will report on newly issued Iranian maritime transit notices by 2026-12-21.",
-      "confidence_score": 0.72,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
       "forecast_id": "FC-20261220-127",
       "created_at": "2026-12-20T09:54:31.059619+00:00",
       "horizon": "1-month",
@@ -346,18 +275,74 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261221-130",
+      "created_at": "2026-12-21T03:55:06.000074+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-22",
+      "target_region": "Middle East",
+      "target_countries": [
+        "IRN",
+        "SAU"
+      ],
+      "prediction": "Iranian energy authorities will formally announce extended nationwide industrial closures and emergency power rationing protocols as depleted natural gas reserves fail to meet winter heating demands.",
+      "rationale": "Given that Iran has already ordered nationwide government closures and school suspensions for multiple days due to critical natural gas deficits and wartime strain, extended industrial rationing is expected because freezing winter weather and ongoing infrastructure damage prevent immediate grid recovery.",
+      "metric": "Reuters or Al Jazeera will confirm nationwide Iranian industrial gas curtailments or extended office closures by 2026-12-22.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261221-131",
+      "created_at": "2026-12-21T03:55:06.000074+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-22",
+      "target_region": "North America",
+      "target_countries": [
+        "USA"
+      ],
+      "prediction": "The US Department of State will publish a formal formal advisory regarding enhanced maritime transit risks and naval escort procedures in the Persian Gulf and Strait of Hormuz.",
+      "rationale": "Given the verified kinetic missile and drone strikes hitting commercial tankers in the Strait of Hormuz and escalating IRGC anti-ship actions over the past 48 hours, an updated maritime transit advisory is expected because commercial insurers and regional commands require explicit operational guidance.",
+      "metric": "AP or Reuters will report the issuance of an updated US Maritime Administration (MARAD) or State Department transit warning for the Persian Gulf by 2026-12-22.",
+      "confidence_score": 0.78,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261221-132",
+      "created_at": "2026-12-21T03:55:06.000074+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-22",
+      "target_region": "Eastern Europe",
+      "target_countries": [
+        "UKR",
+        "RUS"
+      ],
+      "prediction": "Ukrainian military intelligence or regional railway authorities will issue a formal engineering assessment detailing structural impairment timelines for the Kerch Strait bridge rail span.",
+      "rationale": "Given that multiple heavy cruise missile and drone strikes successfully impacted and halted rail operations across the Kerch Strait bridge over successive nights, an official post-strike engineering evaluation is expected because both command elements require verified damage metrics to gauge logistical isolation timelines.",
+      "metric": "A verified wire service or official Ukrainian defense communication will publish specific structural damage assessments of the Kerch bridge rail span by 2026-12-22.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.5,
-    "mean_brier_score": 0.3078,
-    "total_evaluated": 120,
+    "rolling_accuracy_pct": 42.3,
+    "mean_brier_score": 0.3098,
+    "total_evaluated": 123,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 92,
-        "accuracy_pct": 44.6,
-        "mean_brier": 0.3132
+        "evaluated": 95,
+        "accuracy_pct": 44.2,
+        "mean_brier": 0.3155
       },
       "1-week": {
         "evaluated": 23,

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-20T19:46:48.178641+00:00",
-  "rolling_brier_score": 0.3078,
-  "accuracy_percentage": 42.5,
-  "total_evaluated": 120,
+  "last_updated": "2026-12-21T03:55:06.000074+00:00",
+  "rolling_brier_score": 0.3098,
+  "accuracy_percentage": 42.3,
+  "total_evaluated": 123,
   "rules": [
     {
       "rule_id": "R-001",
@@ -246,7 +246,7 @@
       "rule_id": "R-035",
       "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
       "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
-      "learned_from": "FC-20261219-122.",
+      "learned_from": "FC-20261219-122 and FC-20261220-125.",
       "active": true
     },
     {
@@ -255,13 +255,27 @@
       "rule": "Anticipate that states facing proximate adversary military drills or naval demonstrations will activate visible civil defense readiness protocols—such as air-raid siren testing, public shelter checks, and localized drills near sensitive enclaves—within 24-hour windows as immediate, low-escalation deterrent signaling.",
       "learned_from": "FC-20261219-123.",
       "active": true
+    },
+    {
+      "rule_id": "R-037",
+      "category": "High-Level Diplomatic Summit Intent vs. Institutional Security Convening Execution",
+      "rule": "Do not treat anticipated high-level diplomatic meetings or intense domestic political unrest as sufficient grounds to forecast formal, unscheduled emergency security cabinet convenings within 24-48 hours; crisis meetings require institutionalized administrative mandates and formal interagency clearance rather than speculative summit signaling.",
+      "learned_from": "FC-20261220-124.",
+      "active": true
+    },
+    {
+      "rule_id": "R-038",
+      "category": "Tactical Maritime Kinetic Action vs. Formal Transit Advisory Issuance Latency",
+      "rule": "Distinguish active regional kinetic maritime incidents or adverse weather from official state regulatory actions; do not forecast formal transit restrictions or operational routing notices by regional maritime authorities (such as Iranian bodies in the Strait of Hormuz) on 24h horizons based solely on tactical harassment or environmental closures.",
+      "learned_from": "FC-20261220-126.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 92,
-      "accuracy_pct": 44.6,
-      "mean_brier": 0.3132
+      "evaluated": 95,
+      "accuracy_pct": 44.2,
+      "mean_brier": 0.3155
     },
     "1-week": {
       "evaluated": 23,
