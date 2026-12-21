@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2026-12-21T20:47:03.531207+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Ukrainian Precision Strikes Sever Kerch Strait Bridge Railway Span",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Ukrainian forces launched successive multi-wave drone and cruise missile attacks utilizing FP-5 Flamingo missiles against the Kerch Strait Bridge. The strikes inflicted severe structural damage on the railway arch and support structures, resulting in a complete halt to rail traffic and forcing alternative ferry operations.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n56s4kzjrc2i",
+          "https://t.me/militarysummary/33865",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
+          "https://t.me/DeepStateUA/24279"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "US Senate Passes Advanced Semiconductor Export Controls Following Compliance Review",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "CHN",
+          "SGP"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Senate unanimously passed bipartisan legislation enforcing stricter export controls on advanced artificial intelligence chips and manufacturing equipment. The legislative action follows investigative findings regarding unauthorized transshipments and regulatory loopholes involving foreign entities.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n575x4cuht2f",
+          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Targeted Strike in Southern Iraq Kills Pro-Iranian Militia Commander and Iranian Nationals",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A suspected U.S. drone strike targeted a vehicle along the Baghdad-Basra highway in Iraq's Dhi Qar province, killing four individuals. The casualties included Abu Salah al-Halafi, a commander in an umbrella group of pro-Iranian militias, alongside two Iranian nationals.",
+        "source_urls": [
+          "https://t.me/osint613/19227",
+          "https://t.me/BellumActaNews/179375",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n572u4mziz25"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Strait of Hormuz Tanker Attacks and Maritime Disruption Escalate",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "ARE",
+          "SAU",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple commercial oil tankers and cargo vessels suffered explosions and fires after striking naval mines or encountering projectile attacks in the Persian Gulf and Strait of Hormuz. Iranian authorities concurrently asserted temporary restrictions while officials in Tehran remained defiant against mounting economic pressure.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79472",
+          "https://t.me/AMK_Mapping/42245",
+          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US Defense Authorization Bill Fails in Senate Over Iran War Powers Standoff",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Senate failed to pass the $1.15 trillion annual defense authorization act amid sharp partisan disputes over statutory restrictions on executive war powers regarding Iran. The impasse threatens to break a decades-long streak of consecutive annual defense policy enactments.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-64-year-streak",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Malaysia's Governing Coalition Fractures Following Barisan Nasional Withdrawal",
+        "region": "Southeast Asia",
+        "countries": [
+          "MYS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Malaysia's political stability faced acute strain after the Barisan Nasional coalition announced its withdrawal of support from Prime Minister Anwar Ibrahim's unity government. The move triggered ministerial resignations and forced a major cabinet reshuffle.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612210095.aspx",
+          "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612210288.aspx"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Massive Protests and Unrest Erupt in Tel Aviv Following Government Formation",
+        "region": "Middle East",
+        "countries": [
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tens of thousands of demonstrators blocked major highways and clashed with security forces in Tel Aviv in widespread protests organized against Prime Minister Gadi Eisenkot's newly formed governing coalition. The unrest resulted in dozens of injuries and arrests.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+          "https://t.me/geopolitics_prime/79411"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Poland's Security Agency Foils Russian GRU-Ordered Sabotage Plot",
+        "region": "Eastern Europe",
+        "countries": [
+          "POL",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Poland's Internal Security Agency arrested four Polish nationals on espionage charges for executing a Russian military intelligence (GRU) plot to commit arson targeting military aid warehouses intended for Ukraine.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i",
+          "https://t.me/AMK_Mapping/42278",
+          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Hezbollah Supporters Clash with Security Forces in Central Beirut",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tens of thousands of Hezbollah supporters staged mass demonstrations in central Beirut protesting government disarmament demands. Subsequent unrest and gunfire near government headquarters resulted in fatalities and heightened sectarian tensions.",
+        "source_urls": [
+          "https://t.me/osint613/19233",
+          "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+          "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "China Confirms Three MERS-CoV Cases and Formally Notifies WHO",
+        "region": "East Asia",
+        "countries": [
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Chinese health authorities confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one fatality, and formally notified the World Health Organization, prompting heightened regional biosurveillance.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
+          "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T11:30:42.843691+00:00",
     "top_events": [
       {
@@ -4587,180 +4751,6 @@
           "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
           "https://www.cna.com.tw/news/aopl/202612130078.aspx",
           "https://bsky.app/profile/reuters.com/post/3n4gc46z32c23"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-13T06:57:39.406578+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Catastrophic Explosions at Serbian Defense and Munitions Facility",
-        "region": "Southeastern Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A series of massive explosions tore through the Prva Iskra explosives and munitions manufacturing complex in Barič, near Belgrade, resulting in at least 11 deaths and injuring over 1,700 people. The disaster prompted town-wide evacuations, three days of national mourning, and intense state-led investigations regarding potential sabotage amid scrutiny over regional munitions exports. Concurrently, other Serbian defense sites experienced minor incidents, heightening security alerts across the nation's defense sector.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612130005.aspx",
-          "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k",
-          "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Intensified Russian Strategic Missile and Drone Campaign Across Ukraine",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched a massive multi-axis aerial assault across Ukraine utilizing hundreds of strike drones, Kh-22/32 cruise missiles, and newly deployed Geran-5K jet-powered attack drones with terminal guidance. The strikes heavily targeted critical energy infrastructure, including the Zaporizhzhia Hydroelectric Power Plant and substations in Zhytomyr and Kyiv, while separate strikes on a municipal bus in Zaporizhzhia resulted in dozens of civilian casualties.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41942",
-          "https://t.me/AMK_Mapping/41931",
-          "https://t.me/militarysummary/33649",
-          "https://bsky.app/profile/noelreports.com/post/3n4ik5gdah22h"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Gadi Eisenkot Assumes Office as Israeli Prime Minister Amid Mass Unrest",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Gadi Eisenkot was officially sworn in as Israel's new prime minister, heading a security-focused cabinet that includes Defense Minister Avigdor Liberman. The leadership transition immediately triggered massive right-wing protests and street clashes across Tel Aviv organized by former Prime Minister Benjamin Netanyahu's supporters, while the new administration initiated security handoff reviews and diplomatic adjustments.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/79095",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4ivh3lqf62i",
-          "https://t.me/osint613/18742",
-          "https://www.aljazeera.com/news/2026/12/11/gadi-eisenkot-assumes-office-as-israeli-prime-minister-ending-netanyahu-era"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "IRGC Escalates Anti-Ship Operations and Missile Barrages in Strait of Hormuz",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ARE",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Iran's Islamic Revolutionary Guard Corps intensified maritime hostilities by launching extensive anti-ship cruise missile barrages targeting commercial and military vessels in the Strait of Hormuz over a multi-hour period. In parallel, Tehran enacted a strict 24-month transit ban for vessels calling at Israeli ports, rejected U.S.-mediated pause proposals, and engaged in active naval confrontation with regional and allied shipping.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41934",
-          "https://t.me/osint613/18737",
-          "https://t.me/geopolitics_prime/79058",
-          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Trump Brokers Tentative Holiday Ceasefires and Prisoner Swaps Between Russia and Ukraine",
-        "region": "Eastern Europe",
-        "countries": [
-          "USA",
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "U.S. President Donald Trump announced that Moscow and Kyiv agreed to a series of temporary holiday ceasefires across late December and early January, alongside a finalized 3,404-person prisoner exchange following direct high-level phone discussions. Concurrently, the diplomatic outreach was marked by contentious exchanges between Washington and Kyiv regarding immediate peace negotiations and defense materiel deliveries.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
-          "https://bsky.app/profile/noelreports.com/post/3n4ija2tx2k2h",
-          "https://t.me/militarysummary/33621",
-          "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Massive Protests Sweep Germany Following AfD Securing Regional State Premier",
-        "region": "Europe",
-        "countries": [
-          "DEU"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Approximately 130,000 demonstrators rallied across 16 German state capitals following the far-right Alternative for Germany (AfD) party securing executive state-level power in Saxony-Anhalt for the first time since the Nazi era. Protesters demanded constitutional court ban proceedings against the party, while AfD leadership doubled down on hardline deportation and social policy agendas.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612130022.aspx",
-          "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain",
-          "https://t.me/ClashReport/109998"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Global Cyber Breach Exposes Sensitive Immigration and Passport Data of World Leaders",
-        "region": "Global",
-        "countries": [
-          "GBR",
-          "NGA",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A significant cybersecurity exploit compromising online border management systems across six nations exposed millions of sensitive passport files, visa applications, and personal records. Prominent global figures, high-ranking political leaders, and tech executives were impacted, prompting immediate investigative responses and emergency defensive measures by affected governments.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/",
-          "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak",
-          "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "https://www.cna.com.tw/news/aopl/202612110279.aspx"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Targeted Fatal Shooting at Milwaukee Islamic Center Sparks National Outrage",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A heavily armed 19-year-old suspect wearing body armor adorned with a swastika carried out a targeted shooting during midday prayers at the Islamic Dawah Center in Milwaukee, Wisconsin. The attack resulted in fatalities and injuries before the gunman was neutralized on site, prompting widespread national condemnation and civil rights inquiries into rising extremist violence.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612130078.aspx",
-          "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate",
-          "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "https://t.me/osint613/18717"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Japan Approves Record Multi-Year Defense Budget and Capability Expansion",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tokyo officially approved a massive multi-year defense spending blueprint allocating roughly $411 billion to expand long-term military capabilities, missile arsenals, and strike assets over the next five years. The record expansion aligns with strategic goals to raise national security expenditures toward 3% of GDP in response to escalating regional deterrence pressures from China and North Korea.",
-        "source_urls": [
-          "https://t.me/DeepStateUA/24206",
-          "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
-          "https://www.cna.com.tw/news/aopl/202612110283.aspx",
-          "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Targeted Car Bombing in Central Kyiv Assasinates Senior Ukrainian Military Commanders",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A targeted car bomb explosion in central Kyiv near Sophia Square resulted in multiple fatalities, including Ukrainian Brigadier General Serhiy Sirchenko and two senior military officers from Operational Command North. Ukrainian intelligence and prosecutors designated the attack as a Russian state-sponsored assassination aimed at decapitating military leadership.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-          "https://t.me/ClashReport/109981",
-          "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v",
-          "https://t.me/militarysummary/33603"
         ]
       }
     ]
