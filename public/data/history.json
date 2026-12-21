@@ -1,5 +1,166 @@
 [
   {
+    "timestamp": "2026-12-21T11:30:42.843691+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Senate Passes Advanced Semiconductor Export Controls and Supply Chain Tracking Legislation",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "TWN",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The US Senate unanimously approved bipartisan legislation enforcing stricter export controls on advanced artificial intelligence chips and mandating rigorous supply chain tracking. The legislative push follows intense congressional scrutiny and compliance controversies involving major semiconductor firms like Nvidia. Beijing immediately warned that it will take reciprocal measures if the restrictions are enacted into law.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
+          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Strait of Hormuz Tanker Attacks and Active Iranian Maritime Interdictions Escalate Regional Energy Crisis",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "ARE",
+          "SAU"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple commercial oil tankers and cargo vessels sustained severe damage from strikes, mines, and missile attacks in the Strait of Hormuz and Persian Gulf. The Islamic Revolutionary Guard Corps launched heavy anti-ship missile barrages, while Tehran briefly declared the waterway closed. The maritime escalation has driven Brent crude prices past $90 a barrel and forced tanker operators to shift ship-to-ship transfers to western Indian ports.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+          "https://t.me/geopolitics_prime/79472",
+          "https://t.me/AMK_Mapping/42208"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Ukrainian Precision Strike Campaign Severely Disrupts Kerch Strait Bridge Rail Traffic",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces launched successive waves of drone and cruise missile strikes, including FP-5 Flamingo munitions, directly impacting the railway arch and support structures of the Kerch Strait Bridge. The strikes forced a complete shutdown of rail operations and compelled Russian authorities to shift passenger transport to ferries. The disruption severely degrades vital Russian military logistics into occupied Crimea.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n56fqladob2n",
+          "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
+          "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US Intelligence Links Russian GRU to Deadly Sabotage Explosion at Serbian Munitions Plant",
+        "region": "Eastern Europe / Balkans",
+        "countries": [
+          "USA",
+          "RUS",
+          "SRB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "US and allied intelligence assessments concluded that the Russian military intelligence service (GRU) orchestrated the December 12 explosion at Serbia's Prva Iskra munitions facility. The blast at the major explosives plant killed 16 people and wounded over 1,800. The attribution heightens international scrutiny regarding aggressive Russian covert sabotage operations targeting European defense manufacturing.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+          "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z",
+          "https://cna.com.tw/news/aopl/202612200003.aspx"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Malaysia's Unity Government Fractures as Key Coalition Partner Withdraws Support",
+        "region": "Southeast Asia",
+        "countries": [
+          "MYS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Prime Minister Anwar Ibrahim's unity government was severely destabilized after the Barisan Nasional coalition, led by Ahmad Zahid Hamidi, officially withdrew its support and pulled all cabinet ministers from office. The abrupt fracture threatens federal stability and raises the immediate risk of a major cabinet reshuffle or snap parliamentary elections.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n55xocusqz2d",
+          "https://www.cna.com.tw/news/aopl/202612210095.aspx",
+          "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Mass Hezbollah Protests and Armed Clashes Spark Severe Political Turmoil in Beirut",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tens of thousands of Hezbollah supporters flooded central Beirut to protest government efforts to disarm armed groups, leading to violent street clashes and gunfire that left at least one person dead and several injured. Prime Minister Nawaf Salam issued an urgent appeal for national unity to prevent wider sectarian escalation as Hezbollah leaders vowed strict resistance.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612210005.aspx",
+          "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "US Senate Blocks Annual Defense Policy Bill in Historic 65-Year Impasse",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act (NDAA) following a 56-42 procedural vote. The deadlock marks the fourth defeat of the package and threatens to break a 65-year consecutive annual passage streak, driven by partisan disagreements over executive war powers regarding Iran and military spending allocations.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
+          "https://www.cna.com.tw/news/aopl/202612200157.aspx"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Romanian Air Force Intercepts and Downs Drone Over Black Sea After Airspace Violation",
+        "region": "Eastern Europe",
+        "countries": [
+          "ROU",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Romanian F-16 fighter jets intercepted and shot down an unidentified drone over the Black Sea after it breached Romanian territorial airspace. Romanian President Nicușor Dan and European officials directly condemned the intrusion and accompanying attacks on commercial shipping in NATO territorial waters as a dangerous escalation.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612200002.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
+          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Targeted Car Bomb Assassination Kills Senior Iranian Space Scientist Near Tehran",
+        "region": "Middle East",
+        "countries": [
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and project director for national satellite programs, was assassinated alongside his driver in a targeted vehicle explosion in Safadasht, west of Tehran. Iranian authorities launched an official investigation, attributing the sophisticated strike to suspected foreign operatives.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+          "https://t.me/osint613/19143",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Serbian Authorities Arrest Former Prime Minister and Officials on Corruption Charges",
+        "region": "Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Former Serbian Prime Minister Milos Vucevic and eight other senior officials were arrested on corruption allegations following a student movement's election victory over the long-ruling administration. The high-profile arrests signal a major political realignment and anti-corruption crackdown within Serbia's governance structure.",
+        "source_urls": [
+          "https://bsky.app/profile/apnews.com/post/3n56gr5kyw62k"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-21T03:55:06.000074+00:00",
     "top_events": [
       {
@@ -4600,157 +4761,6 @@
           "https://t.me/ClashReport/109981",
           "https://bsky.app/profile/apnews.com/post/3n4fjh6ttxx2v",
           "https://t.me/militarysummary/33603"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-13T00:00:36.563816+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "US Congress Passes Stopgap Spending Bill Averting Federal Government Shutdown",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "The U.S. Senate approved a short-term continuing resolution extending federal agency funding through March 19, which President Trump subsequently signed into law. The legislative action successfully averts an imminent Christmas government shutdown and defers key fiscal showdowns until the newly sworn-in Congress assumes power in early 2027.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Gadi Eisenkot Takes Office as Israeli Prime Minister, Ending Netanyahu Era",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former military chief Gadi Eisenkot has officially assumed office as Israel's prime minister, successfully ousting long-serving leader Benjamin Netanyahu following a Knesset confidence vote. The political transition introduces a security-heavy cabinet and prompts immediate right-wing civil unrest in Tel Aviv alongside incoming foreign policy recalibrations.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612110048.aspx"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Catastrophic Explosions Rock Prva Iskra Munitions Factory in Serbia",
-        "region": "Southeastern Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A series of massive, high-intensity explosions tore through the Prva Iskra Namenska explosives and munitions manufacturing complex in Barič near Belgrade, resulting in at least 11 deaths and injuring over 1,700 people. Serbian authorities and international investigators have initiated emergency evacuations and are actively investigating potential sabotage amidst high-stakes European defense exports.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612120184.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4id2722ts2k"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Trump Mediates Tentative Holiday Ceasefire and Prisoner Exchange Framework Between Russia and Ukraine",
-        "region": "Eastern Europe",
-        "countries": [
-          "USA",
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Following contentious direct phone discussions mediated by Donald Trump, Russian and Ukrainian leadership have reportedly signaled support for temporary holiday ceasefires across late December and early January. Concurrently, bilateral negotiators announced a finalized 3,404-person prisoner-of-war exchange, even as heavy kinetic targeting persists across the frontlines.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
-          "https://bsky.app/profile/noelreports.com/post/3n4g2bejmv22d"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Deadly Russian Missile and Drone Strikes Hit Ukrainian Urban Transport and Critical Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched heavy combined missile and drone barrages across multiple Ukrainian regions, including targeted strikes on passenger transit minibuses in Zaporizhzhia that killed at least 25 civilians. Concurrently, aerial bombardment critically incapacitated the Kherson thermal power plant and struck bridge crossings along the Dnipro River.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612120178.aspx",
-          "https://bsky.app/profile/noelreports.com/post/3n4hs7wvj4c2h"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Targeted Terrorist Car Bombing in Central Kyiv Kills Senior Ukrainian Military Commanders",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "A vehicle bomb detonated near Sophia Square in central Kyiv, resulting in multiple fatalities including Brigadier General Serhiy Sirchenko, deputy commander of Operational Command North, and senior unmanned systems officials. Ukrainian prosecutors and the SBU have formally classified the incident as a Russian state-sponsored assassination.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4foblneuc2a",
-          "https://t.me/ClashReport/109981"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Japan Unveils Massive Five-Year Defense Budget Expansion",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Japanese government formally approved a record multi-year defense spending roadmap totaling approximately $410 to $411 billion over five years to scale up long-term strike capabilities and deterrence postures. The historic expenditure surge responds directly to growing regional security threats and sustained strategic pressure from Washington.",
-        "source_urls": [
-          "https://t.me/DeepStateUA/24206",
-          "https://bsky.app/profile/reuters.com/post/3n4ftgcdej42m"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Targeted Extremist Shooting at Milwaukee Islamic Center Leaves Multiple Casualties",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A 19-year-old gunman wearing body armor adorned with a swastika carried out a targeted mass shooting at the Islamic Dawah Center in Milwaukee, Wisconsin, killing two individuals before being neutralized on site. Federal and local law enforcement have launched coordinated hate crime and domestic terrorism investigations.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "https://t.me/osint613/18717"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Global Immigration Systems Data Breach Exposes Passport Records of World Leaders",
-        "region": "Global",
-        "countries": [
-          "GBR",
-          "FRA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A major cybersecurity breach compromising online border management systems across six nations exposed millions of sensitive passport files and visa applications. High-profile international figures, including members of British royalty, French President Emmanuel Macron, and tech executives, were compromised, triggering multi-agency investigations.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612110279.aspx"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Iran Imposes Strict Strait of Hormuz Transit Ban on Vessels Calling at Israeli Ports",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Persian Gulf Strait Authority and Iranian military leadership enacted a formal 24-month ban barring any commercial vessel that calls at Israeli ports from transiting the strategic Strait of Hormuz. The measure sharply escalates maritime choke-point risks and regional economic tensions.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-          "https://t.me/geopolitics_prime/78998"
         ]
       }
     ]

@@ -1,129 +1,128 @@
 {
-  "last_updated": "2026-12-21T03:55:06.000074+00:00",
+  "last_updated": "2026-12-21T11:30:42.843691+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Strait of Hormuz Tanker Attacks and Port Closures Escalate Regional Energy Crisis",
-      "region": "Middle East",
+      "title": "US Senate Passes Advanced Semiconductor Export Controls and Supply Chain Tracking Legislation",
+      "region": "North America / East Asia",
       "countries": [
-        "IRN",
-        "SAU",
-        "IRQ"
+        "USA",
+        "TWN",
+        "CHN"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Multiple oil tankers and cargo ships have been struck by missiles and drones in the Persian Gulf and Strait of Hormuz, causing fires and severe supply disruptions. Iran's IRGC claimed multiple anti-ship missile strikes targeting commercial shipping while closing government offices nationwide due to acute natural gas shortages. Simultaneously, Houthi forces launched drone and missile strikes targeting critical Saudi energy infrastructure in Jeddah and Jazan, prompting retaliatory coalition strikes on Sanaa.",
+      "threat_level": "HIGH",
+      "synthesis": "The US Senate unanimously approved bipartisan legislation enforcing stricter export controls on advanced artificial intelligence chips and mandating rigorous supply chain tracking. The legislative push follows intense congressional scrutiny and compliance controversies involving major semiconductor firms like Nvidia. Beijing immediately warned that it will take reciprocal measures if the restrictions are enacted into law.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/42245",
-        "https://t.me/AMK_Mapping/42243",
-        "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n553m5ucmm25"
+        "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
+        "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 2,
-      "title": "Ukrainian Cruise Missile and Drone Strikes Sever Kerch Strait Bridge Railway",
+      "title": "Strait of Hormuz Tanker Attacks and Active Iranian Maritime Interdictions Escalate Regional Energy Crisis",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "ARE",
+        "SAU"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Multiple commercial oil tankers and cargo vessels sustained severe damage from strikes, mines, and missile attacks in the Strait of Hormuz and Persian Gulf. The Islamic Revolutionary Guard Corps launched heavy anti-ship missile barrages, while Tehran briefly declared the waterway closed. The maritime escalation has driven Brent crude prices past $90 a barrel and forced tanker operators to shift ship-to-ship transfers to western Indian ports.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+        "https://t.me/geopolitics_prime/79472",
+        "https://t.me/AMK_Mapping/42208"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Ukrainian Precision Strike Campaign Severely Disrupts Kerch Strait Bridge Rail Traffic",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Ukrainian forces launched successive multi-wave drone and FP-5 Flamingo cruise missile strikes against the Kerch Strait bridge linking Russia to occupied Crimea. The heavy bombardments severely damaged the railway arch and span, leading to a complete shutdown of rail traffic and interrupting vital Russian logistical supply lines.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
-        "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
-        "https://t.me/DeepStateUA/24279",
-        "https://t.me/osint613/19128"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "US Senate Blocks Historic $1.15T Defense Bill Over Iran War Powers Impasse",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
       "threat_level": "HIGH",
-      "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act after a 56-42 cloture vote, threatening to break a 65-year streak of consecutive annual defense policy enactments. The legislative deadlock stems from sharp bipartisan disagreements over statutory restrictions on executive war powers regarding Iran.",
+      "synthesis": "Ukrainian forces launched successive waves of drone and cruise missile strikes, including FP-5 Flamingo munitions, directly impacting the railway arch and support structures of the Kerch Strait Bridge. The strikes forced a complete shutdown of rail operations and compelled Russian authorities to shift passenger transport to ferries. The disruption severely degrades vital Russian military logistics into occupied Crimea.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
-        "https://t.me/geoprime/79454"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n56fqladob2n",
+        "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
+        "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Mass Hezbollah Protests in Beirut Turn Deadly Amid Escalating Government Standoff",
+      "title": "US Intelligence Links Russian GRU to Deadly Sabotage Explosion at Serbian Munitions Plant",
+      "region": "Eastern Europe / Balkans",
+      "countries": [
+        "USA",
+        "RUS",
+        "SRB"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "US and allied intelligence assessments concluded that the Russian military intelligence service (GRU) orchestrated the December 12 explosion at Serbia's Prva Iskra munitions facility. The blast at the major explosives plant killed 16 people and wounded over 1,800. The attribution heightens international scrutiny regarding aggressive Russian covert sabotage operations targeting European defense manufacturing.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
+        "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z",
+        "https://cna.com.tw/news/aopl/202612200003.aspx"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Malaysia's Unity Government Fractures as Key Coalition Partner Withdraws Support",
+      "region": "Southeast Asia",
+      "countries": [
+        "MYS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Prime Minister Anwar Ibrahim's unity government was severely destabilized after the Barisan Nasional coalition, led by Ahmad Zahid Hamidi, officially withdrew its support and pulled all cabinet ministers from office. The abrupt fracture threatens federal stability and raises the immediate risk of a major cabinet reshuffle or snap parliamentary elections.",
+      "source_urls": [
+        "https://bsky.app/profile/apnews.com/post/3n55xocusqz2d",
+        "https://www.cna.com.tw/news/aopl/202612210095.aspx",
+        "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Mass Hezbollah Protests and Armed Clashes Spark Severe Political Turmoil in Beirut",
       "region": "Middle East",
       "countries": [
         "LBN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Over 150,000 Hezbollah supporters flooded central Beirut to protest government efforts to disband armed groups and resist disarmament. Street disturbances and gunfire following the rally left one person dead and multiple injured, prompting Lebanese Prime Minister Nawaf Salam to issue urgent appeals for national calm.",
+      "synthesis": "Tens of thousands of Hezbollah supporters flooded central Beirut to protest government efforts to disarm armed groups, leading to violent street clashes and gunfire that left at least one person dead and several injured. Prime Minister Nawaf Salam issued an urgent appeal for national unity to prevent wider sectarian escalation as Hezbollah leaders vowed strict resistance.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/21/hezbollah-rally-beirut/",
-        "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-        "https://t.me/BellumActaNews/179351"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "US Intelligence Links Russian GRU to Deadly Serbian Explosives Factory Sabotage",
-      "region": "Eastern Europe",
-      "countries": [
-        "SRB",
-        "RUS",
-        "USA"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the December 12 explosions at Serbia's Prva Iskra munitions plant. The catastrophic blasts at the major TNT manufacturing facility resulted in at least 16 fatalities and over 1,800 injuries, intensifying scrutiny on Russian hybrid sabotage across Europe.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
-        "https://bsky.app/profile/reuters.com/post/3n52ebpqn432l",
-        "https://t.me/DeepStateUA/24276"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "US Senate Passes Advanced AI Chip Export Control Legislation",
-      "region": "North America",
-      "countries": [
-        "USA",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The US Senate unanimously approved bipartisan export control legislation to restrict advanced artificial intelligence semiconductor shipments to foreign adversaries. The legislative push was accelerated by growing national security scrutiny surrounding unauthorized technology transfers and compliance controversies involving major tech firms.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
-        "https://www.cna.com.tw/news/aopl/202612210002.aspx"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612210005.aspx",
+        "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 7,
-      "title": "Assassination of Iranian Space Scientist Hossein Shahrabi Farahani Near Tehran",
-      "region": "Middle East",
+      "title": "US Senate Blocks Annual Defense Policy Bill in Historic 65-Year Impasse",
+      "region": "North America",
       "countries": [
-        "IRN"
+        "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and Omid satellite project director, was killed alongside his driver in a targeted car bombing in Safadasht, west of Tehran. Iranian state media characterized the incident as an assassination operation amidst rising regional covert warfare.",
+      "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act (NDAA) following a 56-42 procedural vote. The deadlock marks the fourth defeat of the package and threatens to break a 65-year consecutive annual passage streak, driven by partisan disagreements over executive war powers regarding Iran and military spending allocations.",
       "source_urls": [
-        "https://t.me/osint613/19143",
-        "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
+        "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
+        "https://www.cna.com.tw/news/aopl/202612200157.aspx"
       ]
     },
     {
       "rank": 8,
-      "title": "Romanian F-16s Intercept and Shoot Down Drone Over Black Sea After Maritime Strikes",
+      "title": "Romanian Air Force Intercepts and Downs Drone Over Black Sea After Airspace Violation",
       "region": "Eastern Europe",
       "countries": [
         "ROU",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Romanian F-16 fighter jets intercepted and shot down a drone over the Black Sea after multiple commercial cargo vessels were struck by Russian drones within Romanian territorial waters. Romanian and European officials condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
+      "synthesis": "Romanian F-16 fighter jets intercepted and shot down an unidentified drone over the Black Sea after it breached Romanian territorial airspace. Romanian President Nicușor Dan and European officials directly condemned the intrusion and accompanying attacks on commercial shipping in NATO territorial waters as a dangerous escalation.",
       "source_urls": [
         "https://cna.com.tw/news/aopl/202612200002.aspx",
         "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
@@ -132,31 +131,30 @@
     },
     {
       "rank": 9,
-      "title": "Violent Anti-Government Protests Erupt in Tel Aviv Against Eisenkot Coalition",
+      "title": "Targeted Car Bomb Assassination Kills Senior Iranian Space Scientist Near Tehran",
       "region": "Middle East",
       "countries": [
-        "ISR"
+        "IRN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Tens of thousands of demonstrators blocked Tel Aviv's Ayalon highway and clashed with security forces in widespread protests against Prime Minister Gadi Eisenkot's newly formed government. The unrest left dozens injured and police vehicles ablaze following calls by former leaders to mobilize against the administration.",
+      "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and project director for national satellite programs, was assassinated alongside his driver in a targeted vehicle explosion in Safadasht, west of Tehran. Iranian authorities launched an official investigation, attributing the sophisticated strike to suspected foreign operatives.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify",
-        "https://t.me/geopolitics_prime/79411",
-        "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+        "https://t.me/osint613/19143",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
       ]
     },
     {
       "rank": 10,
-      "title": "Deadly Clashes in Bangladesh Leave Seven Dead Amid Ousted PM Hasina Return Threat",
-      "region": "South Asia",
+      "title": "Serbian Authorities Arrest Former Prime Minister and Officials on Corruption Charges",
+      "region": "Europe",
       "countries": [
-        "BGD"
+        "SRB"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Security forces in central Bangladesh opened fire on demonstrators blocking highways, leaving at least seven people dead and over 60 injured predominantly with gunshot wounds. The violent unrest erupted as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile.",
+      "synthesis": "Former Serbian Prime Minister Milos Vucevic and eight other senior officials were arrested on corruption allegations following a student movement's election victory over the long-ruling administration. The high-profile arrests signal a major political realignment and anti-corruption crackdown within Serbia's governance structure.",
       "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
-        "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+        "https://bsky.app/profile/apnews.com/post/3n56gr5kyw62k"
       ]
     }
   ],
