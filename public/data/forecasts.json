@@ -2134,5 +2134,62 @@
     "actual_outcome": 0,
     "brier_score": 0.5625,
     "post_mortem": "Although satellite imagery and open-source intelligence monitored structural deformation of the Kerch Bridge rail arch following December 20 strikes, Ukrainian military intelligence and railway authorities did not publish a formal engineering assessment detailing structural impairment timelines. Reporting remained limited to OSINT observations and coverage of specialized drone warhead testing."
+  },
+  {
+    "forecast_id": "FC-20261222-133",
+    "created_at": "2026-12-22T17:22:57.647552+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-23",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "USA",
+      "KWT"
+    ],
+    "prediction": "The United States Central Command will announce retaliatory kinetic strikes against IRGC-affiliated command nodes and missile launch infrastructure in response to the ballistic missile attack on Ali Al-Salem Air Base in Kuwait.",
+    "rationale": "Given the direct Iranian IRGC ballistic missile strike on a U.S. military installation in Kuwait, a U.S. kinetic military response is expected because standing force-protection directives and strategic deterrence requirements mandate immediate punitive action against state-sponsored attacks on American service members.",
+    "metric": "Reuters or AP will confirm U.S. retaliatory strikes against Iranian-linked targets by 2026-12-24.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261222-134",
+    "created_at": "2026-12-22T17:22:57.647552+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-23",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The Russian Aerospace Forces will execute a large-scale, multi-vector retaliatory missile and loitering munition strike package targeting Ukrainian energy generation and transmission substations across central and western oblasts.",
+    "rationale": "Given the successful Ukrainian combat deployment of the FP-7 ballistic missile and sustained disabling strikes against the Kerch Strait Bridge, a heavy Russian aerial retaliation is expected because Moscow routinely leverages massive missile salvos to punish strategic infrastructure milestones.",
+    "metric": "War Monitor or local Ukrainian operational command updates will report a national air-raid alert involving strategic bomber takeoffs and cruise missile launches by 2026-12-23.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261222-135",
+    "created_at": "2026-12-22T17:22:57.647552+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-23",
+    "target_region": "Southeast Asia",
+    "target_countries": [
+      "MYS"
+    ],
+    "prediction": "Malaysian Prime Minister Anwar Ibrahim will convene an emergency cabinet session and issue a formal public statement regarding the reconfiguration of the ruling federal coalition following Barisan Nasional's withdrawal.",
+    "rationale": "Given the sudden Barisan Nasional coalition defection and resignation of cabinet ministers, an urgent executive response is expected because Prime Minister Anwar Ibrahim must consolidate remaining parliamentary factions and address governance continuity within 24 hours.",
+    "metric": "CNA or Reuters will report on Anwar Ibrahim's emergency cabinet address or coalition consolidation measures by 2026-12-23.",
+    "confidence_score": 0.79,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
   }
 ]
