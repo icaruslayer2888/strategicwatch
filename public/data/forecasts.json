@@ -2093,10 +2093,10 @@
     "rationale": "Given that Iran has already ordered nationwide government closures and school suspensions for multiple days due to critical natural gas deficits and wartime strain, extended industrial rationing is expected because freezing winter weather and ongoing infrastructure damage prevent immediate grid recovery.",
     "metric": "Reuters or Al Jazeera will confirm nationwide Iranian industrial gas curtailments or extended office closures by 2026-12-22.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6724,
+    "post_mortem": "While Iran previously ordered a one-day shutdown of government offices for December 22 due to gas shortages, no new formal announcements of extended nationwide industrial closures or emergency rationing protocols were reported by Reuters or Al Jazeera during the evaluation window. Energy reporting during this period focused primarily on regional oil flows and maritime strikes rather than domestic industrial rationing directives."
   },
   {
     "forecast_id": "FC-20261221-131",
@@ -2111,10 +2111,10 @@
     "rationale": "Given the verified kinetic missile and drone strikes hitting commercial tankers in the Strait of Hormuz and escalating IRGC anti-ship actions over the past 48 hours, an updated maritime transit advisory is expected because commercial insurers and regional commands require explicit operational guidance.",
     "metric": "AP or Reuters will report the issuance of an updated US Maritime Administration (MARAD) or State Department transit warning for the Persian Gulf by 2026-12-22.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6084,
+    "post_mortem": "Despite ongoing maritime incidents and missile strikes against commercial vessels in the Persian Gulf and Strait of Hormuz, neither AP nor Reuters reported an updated maritime transit advisory or escort procedure release from MARAD or the State Department by December 22. Official U.S. announcements during the timeframe remained focused on defense nominations, congressional war powers, and sanctions."
   },
   {
     "forecast_id": "FC-20261221-132",
@@ -2130,9 +2130,9 @@
     "rationale": "Given that multiple heavy cruise missile and drone strikes successfully impacted and halted rail operations across the Kerch Strait bridge over successive nights, an official post-strike engineering evaluation is expected because both command elements require verified damage metrics to gauge logistical isolation timelines.",
     "metric": "A verified wire service or official Ukrainian defense communication will publish specific structural damage assessments of the Kerch bridge rail span by 2026-12-22.",
     "confidence_score": 0.75,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5625,
+    "post_mortem": "Although satellite imagery and open-source intelligence monitored structural deformation of the Kerch Bridge rail arch following December 20 strikes, Ukrainian military intelligence and railway authorities did not publish a formal engineering assessment detailing structural impairment timelines. Reporting remained limited to OSINT observations and coverage of specialized drone warhead testing."
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:47:03.531207+00:00",
+  "last_updated": "2026-12-22T02:32:56.325216+00:00",
   "top_events": [
     {
       "rank": 1,
@@ -276,74 +276,18 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261221-130",
-      "created_at": "2026-12-21T03:55:06.000074+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-22",
-      "target_region": "Middle East",
-      "target_countries": [
-        "IRN",
-        "SAU"
-      ],
-      "prediction": "Iranian energy authorities will formally announce extended nationwide industrial closures and emergency power rationing protocols as depleted natural gas reserves fail to meet winter heating demands.",
-      "rationale": "Given that Iran has already ordered nationwide government closures and school suspensions for multiple days due to critical natural gas deficits and wartime strain, extended industrial rationing is expected because freezing winter weather and ongoing infrastructure damage prevent immediate grid recovery.",
-      "metric": "Reuters or Al Jazeera will confirm nationwide Iranian industrial gas curtailments or extended office closures by 2026-12-22.",
-      "confidence_score": 0.82,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261221-131",
-      "created_at": "2026-12-21T03:55:06.000074+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-22",
-      "target_region": "North America",
-      "target_countries": [
-        "USA"
-      ],
-      "prediction": "The US Department of State will publish a formal formal advisory regarding enhanced maritime transit risks and naval escort procedures in the Persian Gulf and Strait of Hormuz.",
-      "rationale": "Given the verified kinetic missile and drone strikes hitting commercial tankers in the Strait of Hormuz and escalating IRGC anti-ship actions over the past 48 hours, an updated maritime transit advisory is expected because commercial insurers and regional commands require explicit operational guidance.",
-      "metric": "AP or Reuters will report the issuance of an updated US Maritime Administration (MARAD) or State Department transit warning for the Persian Gulf by 2026-12-22.",
-      "confidence_score": 0.78,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261221-132",
-      "created_at": "2026-12-21T03:55:06.000074+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-22",
-      "target_region": "Eastern Europe",
-      "target_countries": [
-        "UKR",
-        "RUS"
-      ],
-      "prediction": "Ukrainian military intelligence or regional railway authorities will issue a formal engineering assessment detailing structural impairment timelines for the Kerch Strait bridge rail span.",
-      "rationale": "Given that multiple heavy cruise missile and drone strikes successfully impacted and halted rail operations across the Kerch Strait bridge over successive nights, an official post-strike engineering evaluation is expected because both command elements require verified damage metrics to gauge logistical isolation timelines.",
-      "metric": "A verified wire service or official Ukrainian defense communication will publish specific structural damage assessments of the Kerch bridge rail span by 2026-12-22.",
-      "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.3,
-    "mean_brier_score": 0.3098,
-    "total_evaluated": 123,
+    "rolling_accuracy_pct": 41.3,
+    "mean_brier_score": 0.317,
+    "total_evaluated": 126,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 95,
-        "accuracy_pct": 44.2,
-        "mean_brier": 0.3155
+        "evaluated": 98,
+        "accuracy_pct": 42.9,
+        "mean_brier": 0.3246
       },
       "1-week": {
         "evaluated": 23,

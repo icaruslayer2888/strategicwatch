@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21T20:47:03.531207+00:00",
-  "rolling_brier_score": 0.3098,
-  "accuracy_percentage": 42.3,
-  "total_evaluated": 123,
+  "last_updated": "2026-12-22T02:32:56.325216+00:00",
+  "rolling_brier_score": 0.317,
+  "accuracy_percentage": 41.3,
+  "total_evaluated": 126,
   "rules": [
     {
       "rule_id": "R-001",
@@ -63,8 +63,8 @@
     {
       "rule_id": "R-009",
       "category": "Critical Infrastructure Damage Assessment & Official Reporting Lag",
-      "rule": "Do not forecast official state or municipal release of structural safety certifications, post-strike repair status reports, or technical damage assessments within 24-48 hours of strategic infrastructure impacts; agencies prioritize remediation and security clearances over public transparency.",
-      "learned_from": "FC-20261209-087.",
+      "rule": "Do not forecast official state, military intelligence, or municipal transport authority releases of structural damage assessments, railway/roadway engineering reports, or repair timeline certifications within 24-48 hours of strategic infrastructure strikes; even when OSINT or commercial satellite imagery confirms physical deformation, operational agencies prioritize security clearance, remediation, and operational security over public technical disclosures.",
+      "learned_from": "FC-20261209-087 and FC-20261221-132.",
       "active": true
     },
     {
@@ -265,17 +265,24 @@
     },
     {
       "rule_id": "R-038",
-      "category": "Tactical Maritime Kinetic Action vs. Formal Transit Advisory Issuance Latency",
-      "rule": "Distinguish active regional kinetic maritime incidents or adverse weather from official state regulatory actions; do not forecast formal transit restrictions or operational routing notices by regional maritime authorities (such as Iranian bodies in the Strait of Hormuz) on 24h horizons based solely on tactical harassment or environmental closures.",
-      "learned_from": "FC-20261220-126.",
+      "category": "Tactical Maritime Kinetic Action vs. Official Flag-State and Regional Transit Advisory Latency",
+      "rule": "Distinguish active regional kinetic maritime incidents or missile strikes against commercial vessels from official transit regulatory updates; do not forecast updated maritime transit advisories, naval escort procedures, or formal routing restrictions from flag-state or coastal authorities (such as MARAD, the U.S. State Department, or regional littoral entities) on 24h horizons following tactical strikes, as interagency legal review and macro political agendas routinely crowd out immediate technical maritime notice updates.",
+      "learned_from": "FC-20261220-126 and FC-20261221-131.",
+      "active": true
+    },
+    {
+      "rule_id": "R-039",
+      "category": "Localized Civic Closures vs. Extended Macro-Industrial Rationing Decrees",
+      "rule": "Do not extrapolate temporary or single-day public office closures into formal nationwide industrial rationing mandates, emergency factory shutdowns, or sweeping energy curtailment decrees on 24h horizons; macroeconomic rationing requires formal inter-ministerial regulatory clearance and gazetted decrees that lag municipal triage.",
+      "learned_from": "FC-20261221-130.",
       "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 95,
-      "accuracy_pct": 44.2,
-      "mean_brier": 0.3155
+      "evaluated": 98,
+      "accuracy_pct": 42.9,
+      "mean_brier": 0.3246
     },
     "1-week": {
       "evaluated": 23,

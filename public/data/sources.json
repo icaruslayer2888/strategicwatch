@@ -22,9 +22,9 @@
     "name": "Institute for the Study of War",
     "url": "https://bsky.app/profile/thestudyofwar.bsky.social/rss",
     "category": "Conflict Analysis",
-    "last_polled": "2026-12-21T20:47:03.531207+00:00",
+    "last_polled": "2026-12-22T02:32:56.325216+00:00",
     "status": "OK",
-    "article_count": 3
+    "article_count": 2
   },
   {
     "id": "fp",
@@ -76,9 +76,9 @@
     "name": "USNI News",
     "url": "https://news.usni.org/feed",
     "category": "Naval & Maritime",
-    "last_polled": "2026-12-21T20:47:03.531207+00:00",
+    "last_polled": "2026-12-22T02:32:56.325216+00:00",
     "status": "OK",
-    "article_count": 2
+    "article_count": 3
   },
   {
     "id": "breakdef",
@@ -130,7 +130,7 @@
     "name": "BBC World",
     "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "category": "World News",
-    "last_polled": "2026-12-21T20:47:03.531207+00:00",
+    "last_polled": "2026-12-22T02:32:56.325216+00:00",
     "status": "OK",
     "article_count": 34
   },
@@ -184,7 +184,7 @@
     "name": "GeoConfirmed (Bluesky)",
     "url": "https://bsky.app/profile/geoconfirmed.org/rss",
     "category": "Geolocation OSINT",
-    "last_polled": "2026-12-21T20:47:03.531207+00:00",
+    "last_polled": "2026-12-22T02:32:56.325216+00:00",
     "status": "OK",
     "article_count": 0
   },
@@ -238,9 +238,9 @@
     "name": "OSINT613 (Telegram)",
     "url": "https://t.me/s/osint613",
     "category": "Middle East / Maritime",
-    "last_polled": "2026-12-21T20:47:03.531207+00:00",
+    "last_polled": "2026-12-22T02:32:56.325216+00:00",
     "status": "OK",
-    "article_count": 20
+    "article_count": 19
   },
   {
     "id": "tg_amkmapping",
@@ -292,7 +292,7 @@
     "name": "BBC World — Asia",
     "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
     "category": "Asia-Pacific",
-    "last_polled": "2026-12-21T20:47:03.531207+00:00",
+    "last_polled": "2026-12-22T02:32:56.325216+00:00",
     "status": "OK",
     "article_count": 6
   },
