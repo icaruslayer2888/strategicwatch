@@ -1,9 +1,25 @@
 {
-  "last_updated": "2026-12-23T11:09:28.648992+00:00",
+  "last_updated": "2026-12-23T18:38:48.394423+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "IRGC Missile and Drone Strike on US Patriot Battery at Kuwait Air Base",
+      "title": "Massive Combined Russian Missile and Drone Barrage Strikes Kyiv and Ukrainian Infrastructure",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Russia launched a massive combined air assault involving over 300 missiles and drones targeting critical energy, water, and heating infrastructure across Kyiv, Zaporizhzhia, and Odesa. The strikes severely damaged bridges and sub-stations, knocking out power to over 330,000 residents in Kyiv and causing multiple civilian casualties. Ukrainian air defenses intercepted over 200 drones and dozens of cruise and ballistic missiles during the raids.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n5dx5oycys2h",
+        "https://t.me/osint613/19388",
+        "https://t.me/militarysummary/33924"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "IRGC Claims Missile Strike on U.S. Patriot System at Kuwait's Ali Al-Salem Air Base",
       "region": "Middle East",
       "countries": [
         "IRN",
@@ -11,155 +27,137 @@
         "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps launched ground-to-ground missiles and drones targeting a Patriot air defense installation at Kuwait's Ali Al-Salem Air Base, triggering nationwide air raid sirens. Tehran stated the strike was retaliation for an alleged US airspace violation and failed incursion in the Jask region. Kuwait strongly condemned the attack as the strike significantly escalates regional hostilities involving Gulf states and U.S. military assets. Simultaneously, U.S. and allied forces remain on heightened alert across the Arabian Gulf theater.",
+      "synthesis": "Iran's Islamic Revolutionary Guard Corps fired ground-to-ground missiles targeting a Patriot air defense installation at Kuwait's Ali Al-Salem Air Base, triggering nationwide sirens and strong condemnations from Kuwaiti authorities. Tehran stated the strike was retaliation for alleged U.S. aggression and airspace violations near Jask. The attack sharply escalates regional military friction involving Gulf host nations and U.S. assets.",
       "source_urls": [
         "https://t.me/geoprime/79550",
-        "https://aljazeera.com/news/2026/12/22/irans-irgc-says-its-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ot2vn5f2w"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Massive Russian Missile and Drone Barrage Strikes Kyiv and Ukrainian Critical Infrastructure",
-      "region": "Eastern Europe",
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a massive combined air assault involving Kh-101 cruise missiles, Zircon hypersonic missiles, and drones targeting Kyiv, Odesa, and Zaporizhzhia on the eve of a planned Christmas ceasefire. The strikes knocked out power to hundreds of thousands of residents in Kyiv and severely damaged energy and transport infrastructure, including the Vyshhorod hydroelectric power plant and Dnipro River bridges. Ukrainian air defenses intercepted dozens of incoming munitions, while air raid alerts persisted across multiple regions.",
-      "source_urls": [
-        "https://t.me/AMK_Mapping/42387",
-        "https://aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-        "https://t.me/militarysummary/33907"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ot2vn5f2w",
+        "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-init-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "U.S. and Israeli Leaders Meet at Mar-a-Lago to Discuss Iran Strategy and Regional Security",
-      "region": "Middle East",
+      "title": "U.S. President Trump Meets Israeli Prime Minister Gadi Eisenkot in Florida",
+      "region": "Middle East / North America",
       "countries": [
-        "USA",
-        "ISR"
+        "ISR",
+        "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "US President Donald Trump held his first formal bilateral meeting with Israel's new Prime Minister Gadi Eisenkot in Florida to discuss regional security, Gaza disarmament, and Iran policy. Trump stated there are no immediate plans for further military action against Iran, while former Israeli Prime Minister Benjamin Netanyahu separately urged immediate strikes. The summit highlighted shifting bilateral coordination amid intense regional tension and active wartime governance in Israel.",
+      "synthesis": "Israeli Prime Minister Gadi Eisenkot held his first formal bilateral meeting with U.S. President Donald Trump in Mar-a-Lago to discuss regional security, Iran strategy, and Hamas disarmament. Trump stated there are no immediate plans for new military action against Iran while expressing support for Israeli enforcement of Hamas disarmament. Concurrently, ousted PM Benjamin Netanyahu and Israeli officials debated past strike plans.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "https://aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-        "https://cna.com.tw/news/aopl/202612230037.aspx"
+        "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+        "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
+        "https://www.cna.com.tw/news/aopl/202612220298.aspx"
       ]
     },
     {
       "rank": 4,
-      "title": "U.S. Drone Strike Kills Iranian and Militia Commanders in Iraq",
-      "region": "Middle East",
-      "countries": [
-        "USA",
-        "IRQ",
-        "IRN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A targeted U.S. drone strike on a vehicle along the Baghdad-Basra highway in Iraq's Dhi Qar province killed four people, including an Iraqi militia commander and two Iranian Revolutionary Guard Corps intelligence personnel. Iran's IRGC strongly condemned the killings and vowed a decisive and severe response against the United States. Baghdad condemned the strike as a violation of sovereignty while stepping up domestic pressure on pro-Iranian militias.",
-      "source_urls": [
-        "https://aljazeera.com/news/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-        "https://longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n56wewlpnk2o"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Ukraine Successfully Deploys Domestically Developed FP-7 Ballistic Missile in Combat",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian President Volodymyr Zelenskyy confirmed that Ukraine successfully deployed its domestically developed FP-7 ballistic missile in combat for the first time, striking a fortified Russian bunker and military target in occupied territories. The successful strike has prompted a transition to serial production of the missile. Concurrently, Ukrainian forces continued targeted strikes on critical logistics bridges in Zaporizhzhia and Belgorod to disrupt Russian supply lines.",
-      "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5dfgmen7k2h",
-        "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
-        "https://cna.com.tw/news/aopl/202612230004.aspx"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Hezbollah Supporters Stage Anti-Government Protests and Roadblocks Across Lebanon",
-      "region": "Middle East",
-      "countries": [
-        "LBN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Hezbollah supporters escalated anti-government demonstrations across Lebanon, setting fire to a Christmas tree in Beirut's Martyrs' Square, burning olive trees, and blocking major roadways including routes to Beirut International Airport. Prime Minister Nawaf Salam condemned the riots and road closures, stating they will not restore occupied land. The unrest underscores mounting domestic political friction as the Lebanese state pursues policies confronting Hezbollah's influence.",
-      "source_urls": [
-        "https://aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-        "https://t.me/osint613/19353",
-        "https://bsky.app/profile/reuters.com/post/3n5d66vrvcw2l"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "U.S. Congress Passes Sweeping Semiconductor Export Control Legislation",
-      "region": "Global",
+      "title": "U.S. Congress Passes Strict AI and Semiconductor Export Control Legislation",
+      "region": "Global / North America",
       "countries": [
         "USA",
         "CHN",
         "JPN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The U.S. Senate and House passed a stringent semiconductor export control bill designed to restrict adversary nations, notably China, from acquiring advanced AI chips and manufacturing equipment. The sweeping legislation drew criticism from international allies like Japan and the European Union over potential infringements on sovereign trade and supply chains. Beijing warned that it is preparing retaliatory measures, including potential rare earth export restrictions.",
+      "synthesis": "The U.S. Senate and House passed stringent semiconductor export control legislation aimed at restricting China's access to advanced AI chips and manufacturing equipment, while extending controls to Chinese subsidiaries abroad. The legislation sparked friction with allies like Japan and the EU over sovereignty and trade impacts, prompting Beijing to weigh sweeping rare earth export curbs in retaliation.",
       "source_urls": [
-        "https://cna.com.tw/news/aopl/202612220084.aspx",
+        "https://www.cna.com.tw/news/aopl/202612220084.aspx",
         "https://bsky.app/profile/reuters.com/post/3n5ddivnsrj2q",
-        "https://t.me/geopolitics_prime/79579"
+        "https://bsky.app/profile/reuters.com/post/3n5cgq65ofb2p"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Attacks and Maritime Incidents Halt Crude Exports from Iraq's Basra Ports",
+      "region": "Middle East",
+      "countries": [
+        "IRQ"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Iraq was forced to halt oil exports through Basra ports following a series of maritime attacks targeting commercial oil tankers near its coastline and southern export hubs. The disruptions heavily impact regional energy supply security and prompted the Iraqi government to launch urgent investigations and diplomatic consultations.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n5e4wknz372h",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22",
+        "https://t.me/osint613/19390"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Hezbollah Supporters Stage Major Protests and Paralyze Transit in Beirut",
+      "region": "Middle East",
+      "countries": [
+        "LBN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Pro-Hezbollah demonstrations and roadblocks entered their fourth week in Lebanon, causing severe transit disruption, blocking access to Beirut's international airport, and resulting in vandalism that included burning a Christmas tree in Martyrs' Square. Prime Minister Nawaf Salam condemned the unrest, emphasizing that the roadblocks will not restore sovereign territory.",
+      "source_urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5dcqbtbj22j",
+        "https://t.me/osint613/19353"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Ukraine Confirms First Successful Combat Deployments of Domestic FP-7 Ballistic Missile",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "President Volodymyr Zelenskyy announced that Ukraine has successfully deployed its newly developed domestic FP-7 ballistic missile in combat against fortified Russian targets and command posts. The successful milestone has prompted Ukrainian defense manufacturers to transition the system to serial manufacturing.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n5dzyhw3gs2h",
+        "https://bsky.app/profile/noelreports.com/post/3n5dfgmen7k2h",
+        "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence"
       ]
     },
     {
       "rank": 8,
-      "title": "Pakistani Military Airstrikes in Eastern Afghanistan Result in Casualties",
-      "region": "South Asia",
+      "title": "Finnish Fighter Jets Shoot Down Explosives-Laden Drone Crossing Eastern Border",
+      "region": "Europe",
       "countries": [
-        "PAK",
-        "AFG"
+        "FIN",
+        "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Pakistani military aircraft launched cross-border airstrikes targeting sites in Afghanistan's Paktika province, resulting in the deaths of 19 members of armed groups and civilians, predominantly women and children according to the Taliban government. The strike deepens cross-border tensions between Islamabad and the Afghan administration over militant safe havens along the border.",
+      "synthesis": "Finnish F/A-18 Hornet fighters tracked and shot down an unauthorized unmanned aerial vehicle carrying explosives after it crossed the eastern border from Russia into Finnish airspace. Authorities established temporary no-fly zones over central Finland as defense forces and investigators secured the crash site.",
       "source_urls": [
-        "https://aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-        "https://aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n5cquykdpc2t"
+        "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5di44ormc2o",
+        "https://t.me/BellumActaNews/179420"
       ]
     },
     {
       "rank": 9,
-      "title": "U.S. Approves $12 Billion Ballistic Warning System Sale to Saudi Arabia",
+      "title": "Japan Approves Major Revisions to National Security Strategies and Defense Industrial Base",
+      "region": "East Asia",
+      "countries": [
+        "JPN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Japan's Cabinet approved major revisions to its national security and defense strategies alongside a new defense industrial base strategy targeting an eighteen-fold increase in defense exports by mid-2035. Concurrently, the government announced large-scale civilian evacuation exercises in Okinawa and the Yaeyama islands premised on regional conflict escalation.",
+      "source_urls": [
+        "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+        "https://www.cna.com.tw/news/aopl/202612230358.aspx",
+        "https://t.me/geoprime/79551"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "U.S. Approves $12 Billion Ballistic Missile Warning System Sale to Saudi Arabia",
       "region": "Middle East",
       "countries": [
         "USA",
         "SAU"
       ],
       "threat_level": "ELEVATED",
-      "synthesis": "The U.S. State Department formally notified Congress of its approval for a major $12 billion foreign military sale to Saudi Arabia, featuring advanced ballistic missile early warning satellites and secure communications equipment. The defense package aims to enhance Riyadh's regional air and missile defense architecture against persistent Houthi and Iranian projectile capabilities.",
+      "synthesis": "The U.S. State Department notified Congress and approved a $12 billion foreign military sale of advanced ballistic missile early warning satellites and secure communications equipment to Saudi Arabia. The defense package aims to reinforce Riyadh's regional air defense integration against Iranian and Houthi missile capabilities.",
       "source_urls": [
-        "https://aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
         "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57tzthtiz2c"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "SpaceX Successfully Executes Starship Flight 16 and Full Tower Recovery",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "LOW",
-      "synthesis": "SpaceX successfully conducted Starship Flight 16 from Starbase, Texas, achieving a historic double catch by recovering both the Super Heavy booster and the orbital spacecraft using the Mechazilla launch tower arms. The flawless test milestone marks a major leap forward in fully reusable orbital launch vehicle technology.",
-      "source_urls": [
-        "https://t.me/BellumActaNews/179410",
-        "https://bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/osint613/19243"
       ]
     }
   ],
