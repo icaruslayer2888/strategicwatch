@@ -1,5 +1,171 @@
 [
   {
+    "timestamp": "2026-12-23T11:09:28.648992+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "IRGC Missile and Drone Strike on US Patriot Battery at Kuwait Air Base",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "KWT",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Iran's Islamic Revolutionary Guard Corps launched ground-to-ground missiles and drones targeting a Patriot air defense installation at Kuwait's Ali Al-Salem Air Base, triggering nationwide air raid sirens. Tehran stated the strike was retaliation for an alleged US airspace violation and failed incursion in the Jask region. Kuwait strongly condemned the attack as the strike significantly escalates regional hostilities involving Gulf states and U.S. military assets. Simultaneously, U.S. and allied forces remain on heightened alert across the Arabian Gulf theater.",
+        "source_urls": [
+          "https://t.me/geoprime/79550",
+          "https://aljazeera.com/news/2026/12/22/irans-irgc-says-its-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ot2vn5f2w"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Russian Missile and Drone Barrage Strikes Kyiv and Ukrainian Critical Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a massive combined air assault involving Kh-101 cruise missiles, Zircon hypersonic missiles, and drones targeting Kyiv, Odesa, and Zaporizhzhia on the eve of a planned Christmas ceasefire. The strikes knocked out power to hundreds of thousands of residents in Kyiv and severely damaged energy and transport infrastructure, including the Vyshhorod hydroelectric power plant and Dnipro River bridges. Ukrainian air defenses intercepted dozens of incoming munitions, while air raid alerts persisted across multiple regions.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42387",
+          "https://aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "https://t.me/militarysummary/33907"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "U.S. and Israeli Leaders Meet at Mar-a-Lago to Discuss Iran Strategy and Regional Security",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "ISR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "US President Donald Trump held his first formal bilateral meeting with Israel's new Prime Minister Gadi Eisenkot in Florida to discuss regional security, Gaza disarmament, and Iran policy. Trump stated there are no immediate plans for further military action against Iran, while former Israeli Prime Minister Benjamin Netanyahu separately urged immediate strikes. The summit highlighted shifting bilateral coordination amid intense regional tension and active wartime governance in Israel.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "https://aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "https://cna.com.tw/news/aopl/202612230037.aspx"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "U.S. Drone Strike Kills Iranian and Militia Commanders in Iraq",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A targeted U.S. drone strike on a vehicle along the Baghdad-Basra highway in Iraq's Dhi Qar province killed four people, including an Iraqi militia commander and two Iranian Revolutionary Guard Corps intelligence personnel. Iran's IRGC strongly condemned the killings and vowed a decisive and severe response against the United States. Baghdad condemned the strike as a violation of sovereignty while stepping up domestic pressure on pro-Iranian militias.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "https://longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n56wewlpnk2o"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Ukraine Successfully Deploys Domestically Developed FP-7 Ballistic Missile in Combat",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian President Volodymyr Zelenskyy confirmed that Ukraine successfully deployed its domestically developed FP-7 ballistic missile in combat for the first time, striking a fortified Russian bunker and military target in occupied territories. The successful strike has prompted a transition to serial production of the missile. Concurrently, Ukrainian forces continued targeted strikes on critical logistics bridges in Zaporizhzhia and Belgorod to disrupt Russian supply lines.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5dfgmen7k2h",
+          "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+          "https://cna.com.tw/news/aopl/202612230004.aspx"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Hezbollah Supporters Stage Anti-Government Protests and Roadblocks Across Lebanon",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Hezbollah supporters escalated anti-government demonstrations across Lebanon, setting fire to a Christmas tree in Beirut's Martyrs' Square, burning olive trees, and blocking major roadways including routes to Beirut International Airport. Prime Minister Nawaf Salam condemned the riots and road closures, stating they will not restore occupied land. The unrest underscores mounting domestic political friction as the Lebanese state pursues policies confronting Hezbollah's influence.",
+        "source_urls": [
+          "https://aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+          "https://t.me/osint613/19353",
+          "https://bsky.app/profile/reuters.com/post/3n5d66vrvcw2l"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "U.S. Congress Passes Sweeping Semiconductor Export Control Legislation",
+        "region": "Global",
+        "countries": [
+          "USA",
+          "CHN",
+          "JPN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Senate and House passed a stringent semiconductor export control bill designed to restrict adversary nations, notably China, from acquiring advanced AI chips and manufacturing equipment. The sweeping legislation drew criticism from international allies like Japan and the European Union over potential infringements on sovereign trade and supply chains. Beijing warned that it is preparing retaliatory measures, including potential rare earth export restrictions.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612220084.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5ddivnsrj2q",
+          "https://t.me/geopolitics_prime/79579"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Pakistani Military Airstrikes in Eastern Afghanistan Result in Casualties",
+        "region": "South Asia",
+        "countries": [
+          "PAK",
+          "AFG"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Pakistani military aircraft launched cross-border airstrikes targeting sites in Afghanistan's Paktika province, resulting in the deaths of 19 members of armed groups and civilians, predominantly women and children according to the Taliban government. The strike deepens cross-border tensions between Islamabad and the Afghan administration over militant safe havens along the border.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+          "https://aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5cquykdpc2t"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "U.S. Approves $12 Billion Ballistic Warning System Sale to Saudi Arabia",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "SAU"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The U.S. State Department formally notified Congress of its approval for a major $12 billion foreign military sale to Saudi Arabia, featuring advanced ballistic missile early warning satellites and secure communications equipment. The defense package aims to enhance Riyadh's regional air and missile defense architecture against persistent Houthi and Iranian projectile capabilities.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57tzthtiz2c"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "SpaceX Successfully Executes Starship Flight 16 and Full Tower Recovery",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "LOW",
+        "synthesis": "SpaceX successfully conducted Starship Flight 16 from Starbase, Texas, achieving a historic double catch by recovering both the Super Heavy booster and the orbital spacecraft using the Mechazilla launch tower arms. The flawless test milestone marks a major leap forward in fully reusable orbital launch vehicle technology.",
+        "source_urls": [
+          "https://t.me/BellumActaNews/179410",
+          "https://bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/osint613/19243"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T03:03:54.230610+00:00",
     "top_events": [
       {
@@ -4564,162 +4730,6 @@
           "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
           "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/",
           "https://bsky.app/profile/apnews.com/post/3n4iy3rbsz625"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-14T12:31:05.649641+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "World Leaders Arrive in Miami for G20 Summit Featuring Trump, Xi, and Remote Putin",
-        "region": "North America",
-        "countries": [
-          "USA",
-          "CHN",
-          "RUS"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Heads of state and government, including Chinese President Xi Jinping and Russian Foreign Minister Sergey Lavrov, arrived in Miami, Florida, for the G20 Leaders' Summit hosted by U.S. President Donald Trump. Russian President Vladimir Putin is scheduled to address attendees remotely via video link. Key agenda items center on potential U.S.-China trade truces, ongoing geopolitical conflicts in Ukraine and the Middle East, and emerging AI cybersecurity risks.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4mw2l4a6h25",
-          "https://www.cna.com.tw/news/aopl/202612140113.aspx",
-          "https://t.me/ClashReport/110167"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Catastrophic Munitions Factory Explosions Kill 14 in Barič, Serbia",
-        "region": "Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A series of massive explosions at the Prva Iskra Baric explosives manufacturing facility near Belgrade killed at least 14 people, injured over 1,700, and forced the evacuation of surrounding areas. Seismologists recorded multiple rapid detonations, and state authorities have initiated three days of national mourning while investigating potential foreign sabotage amid ongoing regional arms supply tensions.",
-        "source_urls": [
-          "https://t.me/OSINTdefender/20968",
-          "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "IRGC Launches Ballistic Missiles and Drones Targeting U.S. Facilities in Kuwait",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "KWT",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Iran's Islamic Revolutionary Guard Corps launched ballistic missiles and Shahed-136 drones targeting a U.S. radio and drone communications hub at Ali Al-Salem Air Base in Kuwait. The strike prompted severe diplomatic condemnation and active air defense engagement by Kuwaiti military forces as regional kinetic escalations intensify.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
-          "https://t.me/AMK_Mapping/41974",
-          "https://t.me/osint613/18792"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Magnitude 5.8 Earthquake Kills 61 in China's Gansu Province",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A magnitude 5.8 earthquake struck northwestern China's Gansu province and neighboring Ningxia, killing at least 61 people and injuring over 100 others. Emergency search and rescue operations are actively working through freezing weather conditions to reach survivors trapped beneath collapsed structures.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/apnews.com/post/3n4m7vzi7bn2h",
-          "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Pakistan Confirms Acquisition of Chinese J-35 Stealth Fighters",
-        "region": "South Asia",
-        "countries": [
-          "PAK",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Pakistani Defense Minister Khawaja Asif officially confirmed plans to procure Chinese fifth-generation J-35 stealth fighters. The future operationalization of these platforms will introduce advanced stealth capabilities to the South Asian theater, outpacing regional competitors.",
-        "source_urls": [
-          "https://t.me/ClashReport/110246"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "UK Prime Minister Blames Russian FSB for June Energy Infrastructure Cyberattack",
-        "region": "Europe",
-        "countries": [
-          "GBR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "UK Prime Minister Andy Burnham publicly attributed a June cyberattack on Britain's energy infrastructure to a cyber espionage unit belonging to Russia's FSB. The attribution marks the first official confirmation of a state-sponsored Russian cyber assault directly targeting UK critical energy systems.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612140187.aspx",
-          "https://bsky.app/profile/apnews.com/post/3n4mfrc3p6o2h"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "New Israeli Government Authorizes October 7 State Commission of Inquiry",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot authorized a formal state commission of inquiry to investigate the intelligence and military failures surrounding the October 7, 2023 attacks. Concurrently, the administration faced massive right-wing protests and street blockades led by political opposition.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "https://t.me/osint613/18804",
-          "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Ukrainian Forces Encircle Russian Troops in Kolisnykivka and Recapture Lozova",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian forces recaptured the village of Lozova along the Borova axis, successfully encircling remaining Russian formations in Kolisnykivka east of the Oskil River. Ukrainian counteroffensives have liberated roughly 150 km² in the Borova direction over the past two months.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/41980"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Explosion at West Bengal Coal Mine Traps Over 50 Workers",
-        "region": "South Asia",
-        "countries": [
-          "IND"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "An explosion at an underground coal mine in India's West Bengal state killed at least two miners and left approximately 53 workers trapped underground. High methane concentrations and compromised ventilation systems are severely hampering ongoing rescue operations.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4mjgofnq426",
-          "https://www.cna.com.tw/news/aopl/202612140168.aspx"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Canada and India Conclude Major Free Trade and Defense Agreement",
-        "region": "Asia-Pacific",
-        "countries": [
-          "CAN",
-          "IND"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi successfully concluded negotiations on a comprehensive bilateral free trade and defense agreement. The pact eliminates or reduces tariffs on over 95% of bilateral trade, signaling a formal and robust diplomatic reset following years of friction.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-          "https://www.japantimes.co.jp/news/2026/12/13/world/politics/carney-modi-trade-defense-canada-india/"
         ]
       }
     ]
