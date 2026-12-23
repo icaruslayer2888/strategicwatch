@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-22T17:22:57.647552+00:00",
-  "rolling_brier_score": 0.317,
-  "accuracy_percentage": 41.3,
-  "total_evaluated": 126,
+  "last_updated": "2026-12-23T03:03:54.230610+00:00",
+  "rolling_brier_score": 0.3154,
+  "accuracy_percentage": 41.9,
+  "total_evaluated": 129,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation & Theater Escalation Lag",
       "rule": "Avoid forecasting follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement unless explicit operational mobilization or official warnings are already underway; battle damage assessments and political clearance enforce pauses.",
-      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, FC-20261124-036, and FC-20261207-080.",
+      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, FC-20261124-036, FC-20261207-080, and FC-20261222-133.",
       "active": true
     },
     {
@@ -246,7 +246,7 @@
       "rule_id": "R-035",
       "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
       "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
-      "learned_from": "FC-20261219-122 and FC-20261220-125.",
+      "learned_from": "FC-20261219-122, FC-20261220-125, and FC-20261222-134.",
       "active": true
     },
     {
@@ -276,13 +276,20 @@
       "rule": "Do not extrapolate temporary or single-day public office closures into formal nationwide industrial rationing mandates, emergency factory shutdowns, or sweeping energy curtailment decrees on 24h horizons; macroeconomic rationing requires formal inter-ministerial regulatory clearance and gazetted decrees that lag municipal triage.",
       "learned_from": "FC-20261221-130.",
       "active": true
+    },
+    {
+      "rule_id": "R-040",
+      "category": "Coalition Schisms and Executive Emergency Crisis Management",
+      "rule": "When a major junior coalition partner abruptly withdraws from a federal government, incumbent executives rapidly execute institutional crisis management steps—including emergency cabinet convenings, leadership consultations, and immediate administrative cabinet reshuffles—to stabilize governance; forecast these initial executive consolidation steps with high confidence on 24h horizons.",
+      "learned_from": "FC-20261222-135.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 98,
-      "accuracy_pct": 42.9,
-      "mean_brier": 0.3246
+      "evaluated": 101,
+      "accuracy_pct": 43.6,
+      "mean_brier": 0.3224
     },
     "1-week": {
       "evaluated": 23,

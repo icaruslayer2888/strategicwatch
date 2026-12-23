@@ -1,163 +1,166 @@
 {
-  "last_updated": "2026-12-22T17:22:57.647552+00:00",
+  "last_updated": "2026-12-23T03:03:54.230610+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "IRGC Ballistic Missile Attack on U.S. Patriot Installation in Kuwait",
-      "region": "Middle East",
+      "title": "Russian Mass Hypersonic and Cruise Missile Barrage on Kyiv and Odesa Energy Grid",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "KWT",
-        "USA"
+        "UKR",
+        "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Iran's Islamic Revolutionary Guard Corps fired ground-to-ground ballistic missiles targeting a Patriot air defense installation at Kuwait's Ali Al-Salem Air Base, triggering nationwide sirens and severe regional alarm. Tehran stated the strike was retaliation for an alleged U.S. airspace violation and failed incursion near Iran's Jask region. Kuwaiti authorities and international observers strongly condemned the attack as a major escalation involving Gulf states and U.S. military assets. The strike coincides with a surge in regional maritime and aerial friction across the Persian Gulf and Strait of Hormuz.",
+      "synthesis": "Russian forces launched a massive aerial bombardment targeting Kyiv with at least 31 missiles, including Zircon hypersonic and Kh-22 cruise missiles that hit the Kyiv Hydroelectric Power Plant, CHP-5, and waste facilities. Concurrently, Oniks missiles struck Odesa port infrastructure and vessels, while strategic bombers executed follow-on Kh-101 cruise missile strikes. The attacks caused widespread critical infrastructure damage and casualties ahead of anticipated holiday ceasefires.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ot2vn5f2w",
-        "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-its-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-        "https://t.me/geoprime/79550"
+        "https://t.me/AMK_Mapping/42337",
+        "https://t.me/war_monitor/48438",
+        "https://bsky.app/profile/noelreports.com/post/3n5c4c37eks26"
       ]
     },
     {
       "rank": 2,
-      "title": "U.S. Congress Passes Strict Semiconductor and AI Export Control Legislation",
-      "region": "Global",
+      "title": "Ansarallah Strikes Strategic Saudi Energy and Military Facilities in Deep-Range Missile Assault",
+      "region": "Middle East",
       "countries": [
-        "USA",
-        "CHN",
-        "TWN"
+        "YEM",
+        "SAU"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. Senate and House passed comprehensive export-control legislation designed to restrict China and foreign subsidiaries from acquiring advanced artificial intelligence chips and semiconductor manufacturing equipment. The legislative push was fueled by hearings involving Nvidia and closed loopholes regarding foreign cloud compute access. Beijing strongly condemned the measures and warned of retaliatory countermeasures, including potential rare earth export restrictions, while European officials expressed concern over extraterritorial economic impacts.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Ansarallah forces executed deep-range ballistic missile and drone strikes hitting the Sadara Petrochemical Plant in Al Jubail over 1,200 km away, causing significant structural damage. Additional attacks targeted an Aramco facility in Riyadh, the Othmaniya gas plant, the port of Jazan, and military infrastructure. The coordinated assault underscores severely escalating regional maritime and energy transit security risks.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612220084.aspx",
-        "https://bsky.app/profile/apnews.com/post/3n57jintue622",
-        "https://bsky.app/profile/reuters.com/post/3n54ste3nwc2o"
+        "https://t.me/AMK_Mapping/42343",
+        "https://t.me/osint613/19265",
+        "https://bsky.app/profile/reuters.com/post/3n56amf6uyi2f"
       ]
     },
     {
       "rank": 3,
-      "title": "Ukrainian Armed Forces Conduct First Combat Strike with Domestic FP-7 Ballistic Missile",
+      "title": "IRGC Vows Retaliation After Four Iranians Killed in Iraq Strike",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "IRQ",
+        "USA"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "The Iranian Islamic Revolutionary Guard Corps vowed a decisive and severe response against the United States after a targeted drone strike on the Baghdad-Basra highway in Iraq's Dhi Qar province killed four people, including three Iranian nationals and an Iraqi militia commander. The strike and subsequent threats sharply escalate bilateral kinetic friction and risks to regional US assets.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+        "https://t.me/BellumActaNews/179406",
+        "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "US Congress Passes Strict Chip Control Legislation and Global Trade Retaliation",
+      "region": "Global",
+      "countries": [
+        "USA",
+        "CHN",
+        "JPN",
+        "TWN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The U.S. Senate and House passed comprehensive legislation tightening export controls on advanced AI chips and manufacturing equipment to curb foreign adversary access, including overseas subsidiaries of Chinese tech giants. The bill drew sharp criticism and threats of retaliatory countermeasures from Beijing, the European Union, and Japan over sovereignty and semiconductor supply chain stability.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n5cgq65ofb2p",
+        "https://www.cna.com.tw/news/aopl/202612220084.aspx",
+        "https://www.cna.com.tw/news/aopl/202612220198.aspx"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Ukraine Successfully Deploys Domestically Developed FP-7 Ballistic Missile",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian President Volodymyr Zelenskyy confirmed the first successful combat deployment of the domestically developed FP-7 ballistic missile against a Russian military base in occupied Kherson Oblast. The strike occurred alongside ongoing Ukrainian drone and missile operations that disabled the railway section of the Kerch Strait Bridge and targeted logistics hubs. The milestone highlights Ukraine's expanding indigenous long-range strike capabilities amid intensive Russian aerial bombardment of critical infrastructure.",
+      "synthesis": "President Volodymyr Zelenskyy announced the first fully successful combat deployment of Ukraine's domestically manufactured FP-7 ballistic missile, which struck a Russian military target and command post in occupied territory. This milestone coincides with ongoing Ukrainian drone and missile strikes targeting the Kerch Bridge railway arch and logistics nodes.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5axzbsqrk2n",
+        "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
         "https://t.me/ClashReport/111402",
         "https://bsky.app/profile/noelreports.com/post/3n57jfictj22i"
       ]
     },
     {
-      "rank": 4,
-      "title": "Assassination of Iranian Chemical Weapons Project Leader West of Tehran",
+      "rank": 6,
+      "title": "US Approves $12 Billion Ballistic Warning System Sale to Saudi Arabia",
       "region": "Middle East",
       "countries": [
-        "IRN",
-        "ISR"
+        "USA",
+        "SAU"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Reza Shahrabi Farahani, head of Iran's chemical weapons project and leader of Peyman Pajhoh Sina Chemical Industries, was assassinated in a car bomb explosion west of Tehran. Iranian authorities and intelligence sources blamed the targeted killing on foreign operators, vowing severe retaliation. The assassination coincides with heightened domestic political turmoil in Israel and intense diplomatic coordination between Israeli and U.S. leadership regarding regional security.",
+      "threat_level": "ELEVATED",
+      "synthesis": "The U.S. State Department notified Congress of a major $12 billion foreign military sale to Saudi Arabia, providing advanced ballistic missile warning satellites and secure communications equipment. The defense package aims to integrate regional air defenses across the Gulf against Iranian and proxy missile capabilities.",
       "source_urls": [
-        "https://t.me/osint613/19255",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57xwfiiwh2y",
-        "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+        "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57tzthtiz2c"
       ]
     },
     {
-      "rank": 5,
-      "title": "Malaysia's Unity Government Fractures as Barisan Nasional Withdraws Support",
+      "rank": 7,
+      "title": "Polish Security Agency Arrests Four Nationals for Russian GRU Sabotage Plots",
+      "region": "Europe",
+      "countries": [
+        "POL",
+        "RUS",
+        "SRB"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Poland's Internal Security Agency arrested four Polish nationals executing a Russian GRU-directed sabotage campaign involving arson attacks against logistics warehouses storing aid for Ukraine in Gdańsk. Concurrently, European investigators are probing ties between Russian military intelligence and a fatal munitions factory explosion in Serbia that killed 20 people.",
+      "source_urls": [
+        "https://bsky.app/profile/csis.org/post/3n5bx3iglhj26",
+        "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+        "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Trump Meets Israeli PM Eisenkot at Mar-a-Lago to Coordinate Iran and Gaza Strategy",
+      "region": "Middle East / United States",
+      "countries": [
+        "USA",
+        "ISR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "In his first overseas visit as prime minister, Israel's Gadi Eisenkot met with U.S. President Donald Trump in Florida to discuss regional security, Iran, and Gaza disarming efforts via the Board of Peace. Trump stated there are no immediate plans for offensive military action against Iran and expressed that Israel no longer requires U.S. financial aid, while former PM Netanyahu publicly criticized halted strike plans.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+        "https://t.me/geopolitics_prime/79571",
+        "https://www.cna.com.tw/news/aopl/202612220298.aspx"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Malaysia Governing Coalition Fractures as Barisan Nasional Withdraws Support",
       "region": "Southeast Asia",
       "countries": [
         "MYS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Malaysia's political stability faced acute crisis after the Barisan Nasional coalition, led by Ahmad Zahid Hamidi, officially withdrew its support for Prime Minister Anwar Ibrahim's unity government and pulled all cabinet ministers. The sudden fracture forced a cabinet reshuffle, with Anwar stepping in as interior minister and appointing Defense Minister Khaled Nordin as deputy prime minister, while threatening federal stability and governance.",
+      "synthesis": "Prime Minister Anwar Ibrahim's unity government faced severe instability after the Barisan Nasional coalition formally withdrew its support and pulled all cabinet ministers. The political crisis triggered an emergency cabinet reshuffle, with the Prime Minister assuming interim responsibilities amid heightened political friction in Kuala Lumpur.",
       "source_urls": [
         "https://www.cna.com.tw/news/aopl/202612220251.aspx",
-        "https://www.cna.com.tw/news/aopl/202612210095.aspx",
-        "https://www.cna.com.tw/news/aopl/202612210288.aspx"
+        "https://www.cna.com.tw/news/aopl/202612210288.aspx",
+        "https://www.cna.com.tw/news/aopl/202612210095.aspx"
       ]
     },
     {
-      "rank": 6,
-      "title": "Poland Detains Four Suspected of Russian GRU Sabotage and Arson Plots",
-      "region": "Europe",
-      "countries": [
-        "POL",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Poland's Internal Security Agency thwarted a series of coordinated sabotage operations, detaining four Polish nationals linked to Russian GRU-directed arson plots targeting military aid warehouses and logistical hubs in Gdańsk. European investigators and Eurojust officials noted the attacks fit an expanding pattern of Russian hybrid warfare and subversion across European territory, while Moscow categorically dismissed involvement.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-        "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i",
-        "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Strait of Hormuz and Fujairah Anchorage Commercial Tanker Strikes and Fires",
-      "region": "Middle East",
-      "countries": [
-        "ARE",
-        "IRN",
-        "SAU"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Multiple commercial oil and LNG tankers—including vessels near the Fujairah anchorage, Khor Fakkan, and the Strait of Hormuz—sustained damage and caught fire following missile and mine incidents. Iranian authorities and regional groups asserted strict enforcement of maritime restrictions amid escalating U.S. blockades and naval standoffs. The incidents drove a sharp rise in Brent crude prices and triggered urgent marine risk warnings.",
-      "source_urls": [
-        "https://t.me/osint613/19301",
-        "https://t.me/geoprime/79546",
-        "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "US Senate Rejects $1.15 Trillion National Defense Authorization Act in Historic Impasse",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. Senate failed to pass the $1.15 trillion annual defense policy bill amid intense partisan friction and Democratic opposition over executive war powers concerning Iran. The deadlock marks the fourth consecutive defeat for the legislation this month, threatening to break a 65-year streak of annual defense policy enactments and stalling critical military funding and procurement authorizations.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "China Confirms MERS-CoV Cases and Notifies World Health Organization",
+      "rank": 10,
+      "title": "WHO Confirms MERS-CoV Cases in Northwest China and Initiates Biosurveillance",
       "region": "East Asia",
       "countries": [
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Chinese health authorities confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one fatality, in northwest China's Urumqi region and formally notified the World Health Organization. While international health bodies advised against implementing travel restrictions at this stage, regional biosurveillance and epidemiological monitoring were significantly heightened.",
+      "synthesis": "China's health authorities confirmed three cases of Middle East Respiratory Syndrome coronavirus (MERS-CoV)—including one fatality—in Urumqi and formally notified the World Health Organization. While health agencies have not recommended international travel restrictions, the unusual cluster has triggered heightened epidemiological monitoring.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
         "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Israeli Prime Minister Eisenkot Travels to Florida for High-Level Bilateral Talks with Trump",
-      "region": "Middle East",
-      "countries": [
-        "ISR",
-        "USA"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Newly installed Israeli Prime Minister Gadi Eisenkot arrived in Florida for his first formal bilateral meeting with U.S. President Donald Trump. Discussions are centered heavily on strategic coordination regarding Iran's nuclear program and regional security architecture, following intense domestic controversies in Israel over halted military strike plans and governance disputes with former PM Benjamin Netanyahu.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ufhwa6h2o"
       ]
     }
   ],
@@ -278,57 +281,58 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261222-133",
-      "created_at": "2026-12-22T17:22:57.647552+00:00",
+      "forecast_id": "FC-20261223-136",
+      "created_at": "2026-12-23T03:03:54.230610+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-23",
+      "evaluation_date": "2026-12-24",
       "target_region": "Middle East",
       "target_countries": [
         "IRN",
-        "USA",
-        "KWT"
+        "IRQ",
+        "USA"
       ],
-      "prediction": "The United States Central Command will announce retaliatory kinetic strikes against IRGC-affiliated command nodes and missile launch infrastructure in response to the ballistic missile attack on Ali Al-Salem Air Base in Kuwait.",
-      "rationale": "Given the direct Iranian IRGC ballistic missile strike on a U.S. military installation in Kuwait, a U.S. kinetic military response is expected because standing force-protection directives and strategic deterrence requirements mandate immediate punitive action against state-sponsored attacks on American service members.",
-      "metric": "Reuters or AP will confirm U.S. retaliatory strikes against Iranian-linked targets by 2026-12-24.",
-      "confidence_score": 0.82,
+      "prediction": "The Islamic Revolutionary Guard Corps will officially announce retaliatory asymmetric operations or regional missile readiness drills targeting US regional infrastructure following the recent killings of Iranian nationals in Iraq.",
+      "rationale": "Given the explicit public vows of severe revenge issued by the IRGC following the targeted drone strike in Dhi Qar, Iraq, formal military posture statements and retaliatory operational directives will emerge within 24 hours as military command channels clear.",
+      "metric": "Reuters or Al Jazeera will confirm an official IRGC statement or announcement of retaliatory military measures by 2026-12-24.",
+      "confidence_score": 0.76,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261222-134",
-      "created_at": "2026-12-22T17:22:57.647552+00:00",
+      "forecast_id": "FC-20261223-137",
+      "created_at": "2026-12-23T03:03:54.230610+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-23",
+      "evaluation_date": "2026-12-24",
       "target_region": "Eastern Europe",
       "target_countries": [
         "UKR",
         "RUS"
       ],
-      "prediction": "The Russian Aerospace Forces will execute a large-scale, multi-vector retaliatory missile and loitering munition strike package targeting Ukrainian energy generation and transmission substations across central and western oblasts.",
-      "rationale": "Given the successful Ukrainian combat deployment of the FP-7 ballistic missile and sustained disabling strikes against the Kerch Strait Bridge, a heavy Russian aerial retaliation is expected because Moscow routinely leverages massive missile salvos to punish strategic infrastructure milestones.",
-      "metric": "War Monitor or local Ukrainian operational command updates will report a national air-raid alert involving strategic bomber takeoffs and cruise missile launches by 2026-12-23.",
-      "confidence_score": 0.84,
+      "prediction": "Ukrainian military intelligence and local operational commands will release preliminary damage assessments and engineering evaluations regarding the Dnipro River and Crimean bridge infrastructure strikes.",
+      "rationale": "Given the intensive multi-wave missile and drone strikes conducted against the Henichesk and Kryukov bridges over the past 48 hours, operational commands will provide tactical post-strike progress reports to validate logistics interdiction targets.",
+      "metric": "An official update or verified briefing from Ukrainian general staff or ISW monitoring reporting on bridge strike status will be published by 2026-12-24.",
+      "confidence_score": 0.72,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261222-135",
-      "created_at": "2026-12-22T17:22:57.647552+00:00",
+      "forecast_id": "FC-20261223-138",
+      "created_at": "2026-12-23T03:03:54.230610+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-23",
-      "target_region": "Southeast Asia",
+      "evaluation_date": "2026-12-24",
+      "target_region": "East Asia",
       "target_countries": [
-        "MYS"
+        "CHN",
+        "USA"
       ],
-      "prediction": "Malaysian Prime Minister Anwar Ibrahim will convene an emergency cabinet session and issue a formal public statement regarding the reconfiguration of the ruling federal coalition following Barisan Nasional's withdrawal.",
-      "rationale": "Given the sudden Barisan Nasional coalition defection and resignation of cabinet ministers, an urgent executive response is expected because Prime Minister Anwar Ibrahim must consolidate remaining parliamentary factions and address governance continuity within 24 hours.",
-      "metric": "CNA or Reuters will report on Anwar Ibrahim's emergency cabinet address or coalition consolidation measures by 2026-12-23.",
-      "confidence_score": 0.79,
+      "prediction": "China's Ministry of Commerce will issue a formal diplomatic protest and statement outlining preliminary retaliatory trade or mineral export controls in response to newly enacted US semiconductor legislation.",
+      "rationale": "Given the immediate legislative passage of strict U.S. chip export curbs and prior warnings from Beijing instructing domestic chipmakers to prepare countermeasures, formal interagency ministerial protests will clear bureaucratic channels within 24 hours.",
+      "metric": "AP or Reuters will report an official Chinese Ministry of Commerce response condemning the US chip bill by 2026-12-24.",
+      "confidence_score": 0.78,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -336,15 +340,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 41.3,
-    "mean_brier_score": 0.317,
-    "total_evaluated": 126,
+    "rolling_accuracy_pct": 41.9,
+    "mean_brier_score": 0.3154,
+    "total_evaluated": 129,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 98,
-        "accuracy_pct": 42.9,
-        "mean_brier": 0.3246
+        "evaluated": 101,
+        "accuracy_pct": 43.6,
+        "mean_brier": 0.3224
       },
       "1-week": {
         "evaluated": 23,

@@ -2150,10 +2150,10 @@
     "rationale": "Given the direct Iranian IRGC ballistic missile strike on a U.S. military installation in Kuwait, a U.S. kinetic military response is expected because standing force-protection directives and strategic deterrence requirements mandate immediate punitive action against state-sponsored attacks on American service members.",
     "metric": "Reuters or AP will confirm U.S. retaliatory strikes against Iranian-linked targets by 2026-12-24.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6724,
+    "post_mortem": "Although the IRGC launched a ballistic missile strike against Ali Al-Salem Air Base in Kuwait, U.S. Central Command did not announce retaliatory kinetic strikes against Iranian targets within the 24-hour evaluation window, with President Trump stating there were no immediate plans for military action against Iran."
   },
   {
     "forecast_id": "FC-20261222-134",
@@ -2169,10 +2169,10 @@
     "rationale": "Given the successful Ukrainian combat deployment of the FP-7 ballistic missile and sustained disabling strikes against the Kerch Strait Bridge, a heavy Russian aerial retaliation is expected because Moscow routinely leverages massive missile salvos to punish strategic infrastructure milestones.",
     "metric": "War Monitor or local Ukrainian operational command updates will report a national air-raid alert involving strategic bomber takeoffs and cruise missile launches by 2026-12-23.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0256,
+    "post_mortem": "Following Ukrainian strategic strikes and the deployment of the FP-7 missile, Russian Aerospace Forces executed a large-scale missile barrage targeting Kyiv, Odesa, and critical energy substations, as confirmed by national air-raid alerts and operational tracking."
   },
   {
     "forecast_id": "FC-20261222-135",
@@ -2187,6 +2187,64 @@
     "rationale": "Given the sudden Barisan Nasional coalition defection and resignation of cabinet ministers, an urgent executive response is expected because Prime Minister Anwar Ibrahim must consolidate remaining parliamentary factions and address governance continuity within 24 hours.",
     "metric": "CNA or Reuters will report on Anwar Ibrahim's emergency cabinet address or coalition consolidation measures by 2026-12-23.",
     "confidence_score": 0.79,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0441,
+    "post_mortem": "Following Barisan Nasional's withdrawal from the federal coalition, Prime Minister Anwar Ibrahim convened an emergency cabinet response, paused cabinet decisions, and executed a cabinet reshuffle to consolidate governance continuity."
+  },
+  {
+    "forecast_id": "FC-20261223-136",
+    "created_at": "2026-12-23T03:03:54.230610+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-24",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "IRQ",
+      "USA"
+    ],
+    "prediction": "The Islamic Revolutionary Guard Corps will officially announce retaliatory asymmetric operations or regional missile readiness drills targeting US regional infrastructure following the recent killings of Iranian nationals in Iraq.",
+    "rationale": "Given the explicit public vows of severe revenge issued by the IRGC following the targeted drone strike in Dhi Qar, Iraq, formal military posture statements and retaliatory operational directives will emerge within 24 hours as military command channels clear.",
+    "metric": "Reuters or Al Jazeera will confirm an official IRGC statement or announcement of retaliatory military measures by 2026-12-24.",
+    "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261223-137",
+    "created_at": "2026-12-23T03:03:54.230610+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-24",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Ukrainian military intelligence and local operational commands will release preliminary damage assessments and engineering evaluations regarding the Dnipro River and Crimean bridge infrastructure strikes.",
+    "rationale": "Given the intensive multi-wave missile and drone strikes conducted against the Henichesk and Kryukov bridges over the past 48 hours, operational commands will provide tactical post-strike progress reports to validate logistics interdiction targets.",
+    "metric": "An official update or verified briefing from Ukrainian general staff or ISW monitoring reporting on bridge strike status will be published by 2026-12-24.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261223-138",
+    "created_at": "2026-12-23T03:03:54.230610+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-24",
+    "target_region": "East Asia",
+    "target_countries": [
+      "CHN",
+      "USA"
+    ],
+    "prediction": "China's Ministry of Commerce will issue a formal diplomatic protest and statement outlining preliminary retaliatory trade or mineral export controls in response to newly enacted US semiconductor legislation.",
+    "rationale": "Given the immediate legislative passage of strict U.S. chip export curbs and prior warnings from Beijing instructing domestic chipmakers to prepare countermeasures, formal interagency ministerial protests will clear bureaucratic channels within 24 hours.",
+    "metric": "AP or Reuters will report an official Chinese Ministry of Commerce response condemning the US chip bill by 2026-12-24.",
+    "confidence_score": 0.78,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
