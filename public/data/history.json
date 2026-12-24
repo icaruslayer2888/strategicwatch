@@ -1,5 +1,173 @@
 [
   {
+    "timestamp": "2026-12-24T04:50:49.293273+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "IRGC Anti-Ship Missile and Sea Mine Attacks Stagger Gulf Tanker Transit",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "IRQ",
+          "SAU",
+          "KWT"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Iranian Islamic Revolutionary Guard Corps (IRGC) executed a series of anti-ship missile strikes and deployed sea mines across the Strait of Hormuz and Iraqi territorial waters, leaving multiple commercial oil tankers ablaze and forcing the suspension of crude exports through primary Basra ports. The escalation prompted air defense alerts across Gulf states, including successful Saudi interceptions of Houthi drones targeting Riyadh and energy infrastructure. Concurrently, regional maritime security deteriorated further following unconfirmed Iranian claims of striking U.S. Patriot installations in Kuwait.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42431",
+          "https://t.me/AMK_Mapping/42425",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22",
+          "https://t.me/osint613/19351"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Russian Aerial Bombardment Precedes Ukraine Holiday Ceasefire",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR",
+          "BLR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russia launched a massive combined air assault involving over 300 missiles and drones targeting critical energy, heating, and bridge infrastructure in Kyiv, Zaporizhzhia, and Odesa, killing at least 20 people and leaving hundreds of thousands without power. Ukrainian Foreign Minister Andrii Sybiha condemned Minsk after cruise missiles entered Belarusian airspace during the strikes. Hours after the barrage, a 48-hour Christmas ceasefire went into effect across frontlines, though scattered violations and ongoing drone activity were immediately reported.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5el37nqfg22",
+          "https://bsky.app/profile/noelreports.com/post/3n5ef3fagu22h",
+          "https://t.me/AMK_Mapping/42417",
+          "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "US and China Agree to Six-Month Trade Truce Extension Amid Semiconductor Conflict",
+        "region": "Global / East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Washington and Beijing agreed to extend their bilateral trade truce by six months through July 10, 2027, temporarily pausing reciprocal tariff escalations following discussions on the G20 sidelines. The diplomatic pause comes as the U.S. Congress advances sweeping legislation restricting advanced AI semiconductor and manufacturing equipment exports. In retaliation, Beijing signaled it is weighing comprehensive export controls and potential total bans on rare earth elements.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612240051.aspx",
+          "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5dyhoquou2j"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Finnish Air Force Shoots Down Inbound Explosive Drone in Historic Engagement",
+        "region": "Northern Europe",
+        "countries": [
+          "FIN",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A Finnish Air Force F/A-18 Hornet intercepted and shot down an unauthorized unmanned aerial vehicle carrying explosives after it violated Finnish airspace near Pyhajarvi after crossing from Russia. The defensive action marked Finland's first wartime air-to-air engagement since 1940, prompting the establishment of temporary no-fly zones and reinforcing Nordic integrated air defense measures.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
+          "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ejcjdtrc2b"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US and Israeli Leadership Discuss Regional Strategy and Syria Posture at Mar-a-Lago",
+        "region": "Middle East",
+        "countries": [
+          "USA",
+          "ISR",
+          "SYR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Israeli Prime Minister Gadi Eisenkot met with U.S. President Donald Trump in Florida during his first overseas trip, securing U.S. backing for potential military action against Hamas should disarmament fail. The leaders discussed regional strategy regarding Iran, revival of chemical weapons prevention groups, and placing a potential Israeli military withdrawal from Syria on the negotiating table.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
+          "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+          "https://t.me/osint613/19341"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Pentagon Advances Contingency Plans for Cuba and Deploys Marines to Guantanamo",
+        "region": "Latin America & Caribbean",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Department of Defense is actively drafting operational military plans and conducting amphibious training exercises near Guantanamo Bay, alongside deploying hundreds of Marines. The escalation follows cryptic administration threats regarding potential strikes on foreign-supplied drone assets in Cuba, drawing bipartisan congressional scrutiny and warnings from Moscow.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5eqxk43dz26",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ej4my45i2v",
+          "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "SpaceX Admits to Throttling Starlink Speeds Amid Unauthorized Ukrainian Drone Integration",
+        "region": "Eastern Europe / Global",
+        "countries": [
+          "USA",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "SpaceX officially confirmed it implemented bandwidth restrictions and speed caps on Starlink and Starshield terminals in Ukraine to prevent unauthorized combat integration into long-range uncrewed aerial vehicles. While SpaceX subsequently lifted speed caps for authorized Ukrainian military service units outside Russian-held zones, the public dispute drew intense defense commentary regarding commercial satellite control in active conflict.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
+          "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+          "https://t.me/osint613/19396"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Japan Approves Major Defense Strategy Revisions and Industrial Base Overhaul",
+        "region": "East Asia",
+        "countries": [
+          "JPN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Japan's Cabinet approved comprehensive revisions to its national security and defense strategies alongside a newly introduced Defense Industrial Base Strategy, accelerating long-term force posture overhauls. Concurrently, Tokyo announced large-scale resident evacuation drills in Okinawa and the Yaeyama islands slated for January, formulated under the explicit contingency of regional conflict surrounding Taiwan.",
+        "source_urls": [
+          "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+          "https://www.cna.com.tw/news/aopl/202612230358.aspx"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Ukraine Announces First Successful Combat Deployments of Domestic FP-7 Ballistic Missile",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian President Volodymyr Zelenskyy announced that Ukrainian forces successfully deployed their domestically developed FP-7 ballistic missile in combat for the first time, striking a fortified Russian bunker and military target. The milestone success has prompted Ukrainian defense manufacturers to accelerate serial production of the system alongside longer-range ballistic variants.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5dfgmen7k2h",
+          "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+          "https://t.me/militarysummary/33880"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Hezbollah Supporters Stage Disruptive Anti-Government Protests and Roadblocks Across Lebanon",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Pro-Hezbollah demonstrations and coordinated roadblocks entered their fourth week across Lebanon, severely paralyzing transit, blocking access to Beirut International Airport, and culminating in vandals torching a prominent Christmas tree in Martyrs' Square. The escalation occurs amid intense political friction over state authority, disarmament policies, and UNIFIL's ongoing withdrawal from southern Lebanon.",
+        "source_urls": [
+          "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+          "https://reuters.com"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-23T18:38:48.394423+00:00",
     "top_events": [
       {
@@ -4547,178 +4715,6 @@
         "synthesis": "Senegalese President Bassirou Diomaye Faye bypassed the national legislature via executive decree to enact the 2027 state budget. The decisive maneuver was undertaken to satisfy structural requirements and secure a critical $2.2 billion financial bailout package from the International Monetary Fund (IMF).",
         "source_urls": [
           "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-15T01:15:43.780446+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Iranian Forces Expand Maritime Mine Warfare and Asymmetric Strikes Across Strait of Hormuz",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "OMN",
-          "ARE",
-          "KWT",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Iranian military authorities and the IRGC confirmed that between four and eight commercial oil tankers caught fire after striking naval mines in restricted channels across the Strait of Hormuz over a 48-hour period. Iranian Supreme National Security Council Secretary Mohsen Rezaei threatened strikes against any regional territory or facility utilized for U.S. operations and presented seven written demands to Washington as prerequisites for lifting the blockade. Concurrently, the IRGC claimed missile and drone strikes against a U.S. communications and drone command installation at Ali Al-Salem Air Base in Kuwait, prompting Kuwaiti air defenses to engage hostile aerial targets.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-          "https://t.me/osint613/18859",
-          "https://bsky.app/profile/reuters.com/post/3n4mzw6476y2n",
-          "https://t.me/AMK_Mapping/41974"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Catastrophic Explosion at Serbian Defense Facility Kills 14 and Disrupts Munitions Supply",
-        "region": "Eastern Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A massive industrial blast and secondary detonations devastated the Prva Iskra chemical and munitions manufacturing facility in Barič near Belgrade, killing 14 people and injuring more than 1,700 others. The catastrophic incident forced the emergency evacuation of the adjacent civilian population and triggered immediate nationwide security hardening around critical military infrastructure. Authorities opened formal criminal investigations into potential industrial sabotage, noting the facility served as a primary producer of military explosives supplying artillery shell components to European manufacturers supporting Ukraine.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-          "https://t.me/OSINTdefender/20968",
-          "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-          "https://t.me/militarysummary/33688"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "G20 Summit Convenes in Miami Yielding Major Bilateral Trade Agreements",
-        "region": "North America",
-        "countries": [
-          "USA",
-          "IND",
-          "CAN",
-          "CHN"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "World leaders convened in Florida for the G20 Leaders' Summit hosted by U.S. President Donald Trump, marked by high-level bilateral summits, virtual participation by Russian President Vladimir Putin, and the exclusion of Ukrainian leadership. On the sidelines, the United States and India finalized a landmark $500 billion trade pact committing New Delhi to purchase U.S. goods over five years, following a parallel bilateral trade agreement concluded between India and Canada. Multilateral sessions focused heavily on artificial intelligence governance, tariff frictions, and trans-Pacific energy trade frameworks.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/business/2026/12/15/trump-trade-india-500-billion/",
-          "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612140287.aspx",
-          "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Severe Escalation in Yemen Marked by Taiz Ground Offensive and Heavy Air Raids",
-        "region": "Middle East",
-        "countries": [
-          "YEM",
-          "SAU"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Houthi forces launched a multi-axis ground offensive against the besieged southwestern city of Taiz, sparking the heaviest regional fighting observed since 2015 and inflicting extensive civilian casualties. In response, Saudi-led coalition aircraft carried out dozens of airstrikes on Houthi strongpoints, including positions on Sofitel Hill, mountain staging nodes, and detention infrastructure in Saada that reportedly killed dozens of detainees. Meanwhile, coalition air defenses intercepted a Houthi attack drone targeting Riyadh, following claimed strikes against Saudi Arabia's East-West pipeline infrastructure.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-          "https://bsky.app/profile/reuters.com/post/3n4nsacijav2a",
-          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n4lcnfawfr2g"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Russia Declares Holiday Truces in Ukraine Amid Sustained Frontline Combat and Grid Strikes",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Russian Ministry of Defence announced three unilateral holiday ceasefires spanning Catholic Christmas, New Year, and Orthodox Christmas, which Ukrainian leadership affirmed conditionally alongside scheduled multi-stage prisoner-of-war exchanges. Despite the diplomatic signaling, high-intensity combat persisted unabated as Ukrainian forces repelled mechanized Russian assaults near Pokrovsk and encircled Russian units in Kolisnykivka. Simultaneously, Russian forces launched consecutive waves of Geran jet-drones and guided UMPB glide bombs targeting high-voltage substations in Dnipropetrovsk, Zaporizhzhia, and Odesa.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/noelreports.com/post/3n4nrwma2222i",
-          "https://bsky.app/profile/noelreports.com/post/3n4o22ebyt22i",
-          "https://t.me/militarysummary/33690"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Israeli Cabinet Authorizes State October 7 Commission Amid Street Protests and Diplomatic Resets",
-        "region": "Middle East",
-        "countries": [
-          "ISR",
-          "MAR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Israeli cabinet under Prime Minister Gadi Eisenkot unanimously authorized the establishment of an independent state commission of inquiry into the institutional, intelligence, and military failures surrounding the October 7 attacks. The decision sparked violent protests and highway blockades in Tel Aviv organized by right-wing factions aligned with former Prime Minister Benjamin Netanyahu, who publicly disputed the government's legitimacy. Concurrently, Foreign Minister Yair Lapid initiated diplomatic resets with Europe and deepened ties with Morocco, which formally upgraded its diplomatic presence by appointing its first ambassador to Israel.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-          "https://www.japantimes.co.jp/news/2026/12/14/world/politics/netanyahu-rightwing-protest-tel-aviv/",
-          "https://t.me/osint613/18873",
-          "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Widespread AI-Powered Cyber Infiltration Wave Targets Western Critical Infrastructure",
-        "region": "Global",
-        "countries": [
-          "USA",
-          "GBR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Coordinated cyber intrusions utilizing advanced generative AI tools compromised nearly 80 federal, state, and municipal agencies in the United States, including networks belonging to NASA and the Department of Energy via unpatched web software vulnerabilities. The U.S. Social Security Administration severed data links with state-level unemployment insurance systems to prevent secondary data exposure. Concurrently, British Prime Minister Andy Burnham formally attributed a destructive summer breach against the United Kingdom's national energy sector to the Russian FSB's specialized cyber warfare units and announced targeted retaliatory sanctions.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612130133.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4n3d2usui2b",
-          "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-          "https://t.me/geopolitics_prime/79174"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Magnitude 5.8 Earthquake Strikes Northwest China Causing Multiple Fatalities",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A shallow magnitude 5.8 earthquake struck China's northwestern Gansu province and the adjacent Ningxia region, killing at least 61 people and injuring more than 116 others. The tremor collapsed or damaged thousands of residential structures across rural mountainous districts, trapping dozens of inhabitants. Emergency civil defense teams, military responders, and medical personnel mobilized large-scale search-and-rescue operations under severe sub-zero winter temperatures.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c6p9d30727jro?",
-          "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
-          "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Federal Court Dismisses Justice Department Classified Leak Prosecution Against James Comey",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "A U.S. federal district judge dismissed criminal classified leak charges brought by the Department of Justice against former FBI Director James Comey, ruling that the prosecution had exceeded statutory limitation windows. The dismissal handed a significant procedural setback to administration efforts aimed at legally prosecuting political and institutional adversaries. Federal prosecutors indicated they are reviewing options for potential appellate filings or refiling tailored counts.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/15/world/politics/judge-doj-leak-fbi-comey/",
-          "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n4ntcrylpt2q"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Venezuela Announces Expansive Presidential Pardon Releasing Political Detainees",
-        "region": "Latin America",
-        "countries": [
-          "VEN"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "Venezuelan interim leader Delcy Rodriguez promulgated an expansive presidential pardon decree, granting amnesty to dozens of imprisoned political detainees and civil activists across the country. The broad executive measure followed sustained backchannel diplomatic negotiations and warnings of tightened economic sanctions from the United States and international rights coalitions. The pardon comes amid severe domestic grid instability and economic strain that has prompted emergency state deployments of floating power generators.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
-          "https://bsky.app/profile/reuters.com/post/3n4n6fecgzq26"
         ]
       }
     ]

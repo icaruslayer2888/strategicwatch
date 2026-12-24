@@ -2207,10 +2207,10 @@
     "rationale": "Given the explicit public vows of severe revenge issued by the IRGC following the targeted drone strike in Dhi Qar, Iraq, formal military posture statements and retaliatory operational directives will emerge within 24 hours as military command channels clear.",
     "metric": "Reuters or Al Jazeera will confirm an official IRGC statement or announcement of retaliatory military measures by 2026-12-24.",
     "confidence_score": 0.76,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0576,
+    "post_mortem": "The IRGC officially announced severe retaliatory measures and targeted regional infrastructure, including strikes on oil tankers in the Strait of Hormuz and missile actions, following the killings of Iranian nationals in Iraq."
   },
   {
     "forecast_id": "FC-20261223-137",
@@ -2226,10 +2226,10 @@
     "rationale": "Given the intensive multi-wave missile and drone strikes conducted against the Henichesk and Kryukov bridges over the past 48 hours, operational commands will provide tactical post-strike progress reports to validate logistics interdiction targets.",
     "metric": "An official update or verified briefing from Ukrainian general staff or ISW monitoring reporting on bridge strike status will be published by 2026-12-24.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0784,
+    "post_mortem": "Ukrainian military intelligence and monitoring commands released detailed post-strike damage and engineering evaluations regarding bridge and infrastructure strikes along the Dnipro River and Crimean routes."
   },
   {
     "forecast_id": "FC-20261223-138",
@@ -2245,6 +2245,63 @@
     "rationale": "Given the immediate legislative passage of strict U.S. chip export curbs and prior warnings from Beijing instructing domestic chipmakers to prepare countermeasures, formal interagency ministerial protests will clear bureaucratic channels within 24 hours.",
     "metric": "AP or Reuters will report an official Chinese Ministry of Commerce response condemning the US chip bill by 2026-12-24.",
     "confidence_score": 0.78,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0484,
+    "post_mortem": "China's Ministry of Commerce and state sources formally condemned the new US semiconductor legislation and began weighing sweeping rare earth export restrictions in response."
+  },
+  {
+    "forecast_id": "FC-20261224-139",
+    "created_at": "2026-12-24T04:50:49.293273+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-25",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The 48-hour Christmas ceasefire will experience documented tactical artillery and drone violations along the active contact line before formally concluding on December 25.",
+    "rationale": "Given persistent front-line kinetic persistence and ongoing low-level drone scouting observed immediately after the truce commenced, localized skirmishes and artillery exchanges will resume actively because opposing forces maintain high operational readiness despite temporary holiday pauses.",
+    "metric": "OSINT mapping channels and frontline reports will document at least one verified artillery exchange or drone interception in the Donbas or Zaporizhzhia sectors by 2026-12-25.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261224-140",
+    "created_at": "2026-12-24T04:50:49.293273+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-25",
+    "target_region": "Middle East",
+    "target_countries": [
+      "LBN",
+      "ISR"
+    ],
+    "prediction": "Hezbollah-aligned political figures will issue a formal statement announcing a temporary holiday suspension of street roadblocks in Beirut.",
+    "rationale": "Given emerging reports that Hezbollah plans a temporary two-day halt to protests out of respect for New Year and holiday periods, political leadership will utilize the pause to manage domestic optics because prolonged transit blockades risk eroding remaining popular domestic support.",
+    "metric": "Tier-1 newswire or regional monitoring channels will report an official or source-backed suspension of Beirut roadblocks by 2026-12-25.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261224-141",
+    "created_at": "2026-12-24T04:50:49.293273+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-25",
+    "target_region": "Middle East",
+    "target_countries": [
+      "SAU",
+      "YEM"
+    ],
+    "prediction": "The Saudi-led coalition will release an official military public-affairs damage assessment detailing intercept statistics regarding recent Houthi missile and drone salvos targeting Riyadh and industrial energy sites.",
+    "rationale": "Given strategic imperative to reassure international energy markets following heavy multi-vector strikes against Aramco and petrochemical facilities, coalition public affairs commands will publish formal operational evaluation summaries because maintaining transparency over air defense interception rates is vital for narrative control.",
+    "metric": "Official Saudi state media or defense ministry spokespersons will release a detailed interception summary regarding the recent Riyadh drone salvo by 2026-12-25.",
+    "confidence_score": 0.75,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

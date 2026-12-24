@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23T18:38:48.394423+00:00",
-  "rolling_brier_score": 0.3154,
-  "accuracy_percentage": 41.9,
-  "total_evaluated": 129,
+  "last_updated": "2026-12-24T04:50:49.293273+00:00",
+  "rolling_brier_score": 0.3096,
+  "accuracy_percentage": 43.2,
+  "total_evaluated": 132,
   "rules": [
     {
       "rule_id": "R-001",
@@ -62,9 +62,9 @@
     },
     {
       "rule_id": "R-009",
-      "category": "Critical Infrastructure Damage Assessment & Official Reporting Lag",
-      "rule": "Do not forecast official state, military intelligence, or municipal transport authority releases of structural damage assessments, railway/roadway engineering reports, or repair timeline certifications within 24-48 hours of strategic infrastructure strikes; even when OSINT or commercial satellite imagery confirms physical deformation, operational agencies prioritize security clearance, remediation, and operational security over public technical disclosures.",
-      "learned_from": "FC-20261209-087 and FC-20261221-132.",
+      "category": "Critical Infrastructure Damage Assessment & Official Reporting Latency",
+      "rule": "While initial damage assessments often face severe operational security delays, military intelligence and engineering commands reliably release official evaluation summaries within 24-48 hours when strategic supply routes or critical bridges are targeted and public narrative control is prioritized; do not discount formal post-strike disclosures when operational urgency requires public attribution.",
+      "learned_from": "FC-20261209-087, FC-20261221-132, and FC-20261223-137.",
       "active": true
     },
     {
@@ -239,7 +239,7 @@
       "rule_id": "R-034",
       "category": "Asymmetric Maritime Choke-Point Enforcement and Kinetic Interdiction",
       "rule": "Forecast rapid tactical execution of asymmetric maritime enforcement actions—including exclusion zone declarations, vessel boardings, and kinetic strikes against commercial shipping—on 24h horizons in contested choke points (such as the Strait of Hormuz) when elevated military alerts and explicit state warnings coincide with naval staging.",
-      "learned_from": "FC-20261219-121.",
+      "learned_from": "FC-20261219-121 and FC-20261223-136.",
       "active": true
     },
     {
@@ -283,13 +283,20 @@
       "rule": "When a major junior coalition partner abruptly withdraws from a federal government, incumbent executives rapidly execute institutional crisis management steps—including emergency cabinet convenings, leadership consultations, and immediate administrative cabinet reshuffles—to stabilize governance; forecast these initial executive consolidation steps with high confidence on 24h horizons.",
       "learned_from": "FC-20261222-135.",
       "active": true
+    },
+    {
+      "rule_id": "R-041",
+      "category": "Immediate Retaliatory Economic and Trade Countermeasure Announcements",
+      "rule": "Major economic powers and trade ministries facing direct legislative or regulatory actions from strategic adversaries frequently issue rapid, formal condemnations and announce preliminary retaliatory economic countermeasures (such as export restriction reviews or commodity controls) within 24-48 hours of legislative passage.",
+      "learned_from": "FC-20261223-138.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 101,
-      "accuracy_pct": 43.6,
-      "mean_brier": 0.3224
+      "evaluated": 104,
+      "accuracy_pct": 45.2,
+      "mean_brier": 0.3148
     },
     "1-week": {
       "evaluated": 23,
