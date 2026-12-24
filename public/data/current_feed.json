@@ -1,167 +1,171 @@
 {
-  "last_updated": "2026-12-24T04:50:49.293273+00:00",
+  "last_updated": "2026-12-24T12:06:53.966979+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "IRGC Anti-Ship Missile and Sea Mine Attacks Stagger Gulf Tanker Transit",
-      "region": "Middle East",
+      "title": "Russia-Ukraine 48-Hour Christmas Ceasefire Begins Amid Frontline Skirmishes and Heavy Pre-Truce Strikes",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "IRQ",
-        "SAU",
-        "KWT"
+        "RUS",
+        "UKR"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The Iranian Islamic Revolutionary Guard Corps (IRGC) executed a series of anti-ship missile strikes and deployed sea mines across the Strait of Hormuz and Iraqi territorial waters, leaving multiple commercial oil tankers ablaze and forcing the suspension of crude exports through primary Basra ports. The escalation prompted air defense alerts across Gulf states, including successful Saudi interceptions of Houthi drones targeting Riyadh and energy infrastructure. Concurrently, regional maritime security deteriorated further following unconfirmed Iranian claims of striking U.S. Patriot installations in Kuwait.",
+      "synthesis": "A 48-hour Christmas ceasefire between Russia and Ukraine officially took effect following massive pre-truce Russian missile and drone barrages targeting Kyiv and critical energy grid infrastructure, including hydroelectric plants. Despite the formal holiday pause, localized violations and active FPV drone exchanges have been reported across active contact sectors such as Zaporizhzhia and Orikhiv. Concurrently, SpaceX acknowledged restricting Starlink bandwidth to limit unauthorized military drone operations by Ukrainian forces.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/42431",
-        "https://t.me/AMK_Mapping/42425",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22",
-        "https://t.me/osint613/19351"
+        "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+        "https://t.me/AMK_Mapping/42417",
+        "https://bsky.app/profile/noelreports.com/post/3n5fxzpg2mk2x",
+        "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/"
       ]
     },
     {
       "rank": 2,
-      "title": "Massive Russian Aerial Bombardment Precedes Ukraine Holiday Ceasefire",
-      "region": "Eastern Europe",
+      "title": "Escalating Maritime Conflict in the Persian Gulf and Strait of Hormuz",
+      "region": "Middle East",
       "countries": [
-        "RUS",
-        "UKR",
-        "BLR"
+        "IRN",
+        "OMN",
+        "USA",
+        "IRQ"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russia launched a massive combined air assault involving over 300 missiles and drones targeting critical energy, heating, and bridge infrastructure in Kyiv, Zaporizhzhia, and Odesa, killing at least 20 people and leaving hundreds of thousands without power. Ukrainian Foreign Minister Andrii Sybiha condemned Minsk after cruise missiles entered Belarusian airspace during the strikes. Hours after the barrage, a 48-hour Christmas ceasefire went into effect across frontlines, though scattered violations and ongoing drone activity were immediately reported.",
+      "synthesis": "Maritime security in the Persian Gulf and Strait of Hormuz severely deteriorated as the Iranian Islamic Revolutionary Guard Corps (IRGC) engaged in active anti-ship missile strikes and naval interdiction. Multiple commercial tankers, including the tanker Al Tarf and support vessels off Oman and Basra, were struck by projectiles or reported mine blasts, resulting in crew casualties and disrupted Iraqi crude exports. Meanwhile, Tehran claimed the destruction and capture of multiple American unmanned surface and aerial drones.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5el37nqfg22",
-        "https://bsky.app/profile/noelreports.com/post/3n5ef3fagu22h",
-        "https://t.me/AMK_Mapping/42417",
-        "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+        "https://t.me/osint613/19428",
+        "https://t.me/AMK_Mapping/42450",
+        "https://t.me/geopolitics_prime/79623",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22"
       ]
     },
     {
       "rank": 3,
-      "title": "US and China Agree to Six-Month Trade Truce Extension Amid Semiconductor Conflict",
-      "region": "Global / East Asia",
+      "title": "U.S. and Israel Coordinate Strategy as Prime Minister Eisenkot Meets Trump in Florida",
+      "region": "Middle East",
+      "countries": [
+        "ISR",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Newly installed Israeli Prime Minister Gadi Eisenkot held his first bilateral summit with U.S. President Donald Trump at Mar-a-Lago, focusing on joint regional strategy regarding Iran, Hamas disarmament, and Gaza's 'Board of Peace' deployment timeline. Trump stated that Israel no longer expects financial aid from Washington and expressed openness to diplomatic dialogue regarding Syria, while former officials expressed concern over potential shifts in the Syrian buffer zone.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+        "https://t.me/OSINTdefender/21007",
+        "https://t.me/geopolitics_prime/79571",
+        "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "U.S. and China Agree to Six-Month Trade Truce Extension Amid Escalating Chip and Mineral Friction",
+      "region": "East Asia / Global",
       "countries": [
         "USA",
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Washington and Beijing agreed to extend their bilateral trade truce by six months through July 10, 2027, temporarily pausing reciprocal tariff escalations following discussions on the G20 sidelines. The diplomatic pause comes as the U.S. Congress advances sweeping legislation restricting advanced AI semiconductor and manufacturing equipment exports. In retaliation, Beijing signaled it is weighing comprehensive export controls and potential total bans on rare earth elements.",
+      "synthesis": "Washington and Beijing agreed to a six-month extension of their bilateral trade truce through July 10, 2027, temporarily pausing reciprocal tariff escalations. However, geoeconomic tensions remain acute as Beijing actively considers sweeping export bans on rare earths and chipmaking equipment in retaliation against new U.S. restrictions on advanced AI semiconductors.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612240051.aspx",
         "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5dyhoquou2j"
+        "https://bsky.app/profile/reuters.com/post/3n5g22oymu22d",
+        "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
+        "https://www.cna.com.tw/news/aopl/202612240051.aspx"
       ]
     },
     {
-      "rank": 4,
-      "title": "Finnish Air Force Shoots Down Inbound Explosive Drone in Historic Engagement",
+      "rank": 5,
+      "title": "Finnish Air Force Shoots Down Unauthorized Inbound Drone Over Sovereign Airspace",
       "region": "Northern Europe",
       "countries": [
         "FIN",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A Finnish Air Force F/A-18 Hornet intercepted and shot down an unauthorized unmanned aerial vehicle carrying explosives after it violated Finnish airspace near Pyhajarvi after crossing from Russia. The defensive action marked Finland's first wartime air-to-air engagement since 1940, prompting the establishment of temporary no-fly zones and reinforcing Nordic integrated air defense measures.",
+      "synthesis": "In an unprecedented defensive action marking Finland's first air-to-air engagement since World War II, a Finnish Air Force F/A-18 Hornet intercepted and shot down an explosives-laden unmanned aerial vehicle that violated Finnish airspace after crossing from Russia. Authorities established multiple no-fly zones over central Finland as security forces secured the wreckage.",
       "source_urls": [
         "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
         "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ejcjdtrc2b"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "US and Israeli Leadership Discuss Regional Strategy and Syria Posture at Mar-a-Lago",
-      "region": "Middle East",
-      "countries": [
-        "USA",
-        "ISR",
-        "SYR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Israeli Prime Minister Gadi Eisenkot met with U.S. President Donald Trump in Florida during his first overseas trip, securing U.S. backing for potential military action against Hamas should disarmament fail. The leaders discussed regional strategy regarding Iran, revival of chemical weapons prevention groups, and placing a potential Israeli military withdrawal from Syria on the negotiating table.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
-        "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-        "https://t.me/osint613/19341"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5di44ormc2o"
       ]
     },
     {
       "rank": 6,
-      "title": "Pentagon Advances Contingency Plans for Cuba and Deploys Marines to Guantanamo",
+      "title": "Houthi Forces Launch Deep-Range Missile and Drone Attacks Targeting Saudi Energy Infrastructure",
+      "region": "Middle East",
+      "countries": [
+        "YEM",
+        "SAU"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Ansarallah (Houthi) forces executed a series of long-range ballistic missile and drone strikes targeting strategic Saudi energy and industrial infrastructure, including the Sadara Petrochemical Plant in Al Jubail, the Riyadh oil refinery, Power Plant No. 10, and facilities in Yanbu and Jazan. Saudi-led coalition air defenses successfully intercepted several incoming aerial threats.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/79618",
+        "https://t.me/AMK_Mapping/42425",
+        "https://t.me/AMK_Mapping/4243",
+        "https://t.me/osint613/19397"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "U.S. Defense Contingency Planning and Force Posture Shifts Regarding Cuba",
       "region": "Latin America & Caribbean",
       "countries": [
         "USA",
         "CUB"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The U.S. Department of Defense is actively drafting operational military plans and conducting amphibious training exercises near Guantanamo Bay, alongside deploying hundreds of Marines. The escalation follows cryptic administration threats regarding potential strikes on foreign-supplied drone assets in Cuba, drawing bipartisan congressional scrutiny and warnings from Moscow.",
+      "synthesis": "The U.S. Department of Defense is advancing military contingency plans and deploying hundreds of Marines and Special Operations forces to Guantánamo Bay amid tightened economic sanctions and warnings from Washington regarding potential weapons production in Cuba. Russian and regional officials condemned the U.S. military posture, while congressional lawmakers expressed bipartisan concern.",
       "source_urls": [
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5eqxk43dz26",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ej4my45i2v",
-        "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "SpaceX Admits to Throttling Starlink Speeds Amid Unauthorized Ukrainian Drone Integration",
-      "region": "Eastern Europe / Global",
-      "countries": [
-        "USA",
-        "UKR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "SpaceX officially confirmed it implemented bandwidth restrictions and speed caps on Starlink and Starshield terminals in Ukraine to prevent unauthorized combat integration into long-range uncrewed aerial vehicles. While SpaceX subsequently lifted speed caps for authorized Ukrainian military service units outside Russian-held zones, the public dispute drew intense defense commentary regarding commercial satellite control in active conflict.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
-        "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-        "https://t.me/osint613/19396"
+        "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5foeyjv7n2j"
       ]
     },
     {
       "rank": 8,
-      "title": "Japan Approves Major Defense Strategy Revisions and Industrial Base Overhaul",
-      "region": "East Asia",
+      "title": "Mass Casualty Suicide Bombing at Funeral Ceremony in Northwestern Pakistan",
+      "region": "South Asia",
       "countries": [
-        "JPN"
+        "PAK"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Japan's Cabinet approved comprehensive revisions to its national security and defense strategies alongside a newly introduced Defense Industrial Base Strategy, accelerating long-term force posture overhauls. Concurrently, Tokyo announced large-scale resident evacuation drills in Okinawa and the Yaeyama islands slated for January, formulated under the explicit contingency of regional conflict surrounding Taiwan.",
+      "threat_level": "CRITICAL",
+      "synthesis": "A suicide bomber detonated an explosive device at a crowded funeral ceremony in Qambar Khel, Khyber Pakhtunkhwa province, killing at least 27 people and wounding dozens more. The deadly attack underscores worsening internal security and militancy challenges across northwestern Pakistan, compounded by recent cross-border kinetic friction with Afghanistan.",
       "source_urls": [
-        "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
-        "https://www.cna.com.tw/news/aopl/202612230358.aspx"
+        "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n5frq5fneu2p",
+        "https://www.cna.com.tw/news/aopl/202612240217.aspx"
       ]
     },
     {
       "rank": 9,
-      "title": "Ukraine Announces First Successful Combat Deployments of Domestic FP-7 Ballistic Missile",
-      "region": "Eastern Europe",
+      "title": "Turkiye Initiates Transfer of Russian S-400 Systems to Rejoin U.S. Defense Programs",
+      "region": "Middle East / Europe",
       "countries": [
-        "UKR",
-        "RUS"
+        "TUR",
+        "RUS",
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian President Volodymyr Zelenskyy announced that Ukrainian forces successfully deployed their domestically developed FP-7 ballistic missile in combat for the first time, striking a fortified Russian bunker and military target. The milestone success has prompted Ukrainian defense manufacturers to accelerate serial production of the system alongside longer-range ballistic variants.",
+      "threat_level": "MODERATE",
+      "synthesis": "The Turkish National Defense Ministry announced it has initiated the administrative and physical transfer process to relinquish ownership of Russian-made S-400 air defense systems. The maneuver is aimed at clearing legal hurdles under CAATSA sanctions, enabling Ankara's return to the F-35 fighter program, and facilitating collaborative defense manufacturing with the United States.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5dfgmen7k2h",
-        "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
-        "https://t.me/militarysummary/33880"
+        "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ftb2txv42g",
+        "https://t.me/osint613/19431"
       ]
     },
     {
       "rank": 10,
-      "title": "Hezbollah Supporters Stage Disruptive Anti-Government Protests and Roadblocks Across Lebanon",
+      "title": "Turmoil and Protests Escalate Across Lebanon Amid Hezbollah Anti-Disarmament Unrest",
       "region": "Middle East",
       "countries": [
         "LBN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Pro-Hezbollah demonstrations and coordinated roadblocks entered their fourth week across Lebanon, severely paralyzing transit, blocking access to Beirut International Airport, and culminating in vandals torching a prominent Christmas tree in Martyrs' Square. The escalation occurs amid intense political friction over state authority, disarmament policies, and UNIFIL's ongoing withdrawal from southern Lebanon.",
+      "synthesis": "Pro-Hezbollah demonstrations and anti-government unrest paralyzed central Beirut and arterial highways, resulting in road closures, burning tires, and the vandalization of landmarks including a central Christmas tree. Prime Minister Nawaf Salam condemned the disruptions, while international actors such as France urged Hezbollah's disarmament alongside an Israeli withdrawal from southern Lebanon.",
       "source_urls": [
         "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-        "https://reuters.com"
+        "https://t.me/osint613/19353",
+        "https://t.me/ClashReport/111562",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5dcqbtbj22j"
       ]
     }
   ],
