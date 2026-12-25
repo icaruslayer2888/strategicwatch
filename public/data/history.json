@@ -1,5 +1,178 @@
 [
   {
+    "timestamp": "2026-12-25T11:56:02.930894+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Finland Intercepts Russian Kh-101 Cruise Missile in First Peacetime Air Defense Shootdown",
+        "region": "Northern Europe",
+        "countries": [
+          "FIN",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Finnish President Alexander Stubb confirmed that an F/A-18 Hornet fighter intercepted and shot down an armed Russian Kh-101 cruise missile in Finnish airspace near Pihtipudas and Pyhäjärvi. The missile had reportedly tracked through Finnish airspace for approximately 30 minutes after crossing the eastern border from Russia. Officials assessed that the warhead-equipped weapon likely strayed off its operational flight path rather than constituting a deliberate strike on Finland. The incident marks the Finnish Air Force's first kinetic air-to-air shootdown over national territory since the end of World War II.",
+        "source_urls": [
+          "https://t.me/war_monitor/48506",
+          "https://bsky.app/profile/reuters.com/post/3n5ihixuaj72p",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5igm2myco27"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Commercial Tankers Attacked and Struck by Mines in Escalating Hormuz and Gulf Maritime Crisis",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "IRQ",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The commercial tanker Al Tarf caught fire off Sohar Port in Omani waters following a suspected IRGC anti-ship missile attack, leaving one crew member dead and four injured. Regional maritime security channels reported multiple commercial vessels striking naval mines near the eastern Strait of Hormuz, while Iraq confirmed oil exports were disrupted after repeated drone and projectile strikes on tankers near Basra. Iran's Foreign Ministry stated that reopening Hormuz is contingent on the complete cessation of U.S. military operations in the region. U.S. Central Command rejected Iranian assertions regarding widespread mine detonations while Gulf air defense alerts remained elevated across Kuwait, Bahrain, and Saudi Arabia.",
+        "source_urls": [
+          "https://t.me/osint613/19493",
+          "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Fragile Christmas Ceasefire Takes Effect in Ukraine Following Devastating Russian Bombardment",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A temporary 48-hour Christmas ceasefire monitored by U.S. European Command took effect between Russian and Ukrainian forces along the active front line. The truce was preceded by a massive Russian aerial barrage comprising over 300 missiles and drones targeting energy infrastructure, residential areas, and bridges across Kyiv and Zaporizhzhia, killing at least 20 civilians. Despite quiet sectors in some regions, Ukraine's General Staff reported hundreds of truce breaches, including lethal FPV drone strikes in Kramatorsk, Zaporizhzhia, and Slovyansk. Concurrently, Russia and Ukraine completed a pre-truce repatriation involving the return of 251 fallen Ukrainian service members in exchange for 22 Russian soldiers.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ifsxkazy22",
+          "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
+          "https://bsky.app/profile/noelreports.com/post/3n5ef3fagu22h"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "US and China Prolong Trade Truce Amid Approaching AI Chip Legislation and Rare Earth Threats",
+        "region": "East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Washington and Beijing agreed to a formal six-month extension of their bilateral trade truce, maintaining tariff stability through July 10, 2027. Despite the diplomatic accommodation, President Donald Trump announced intent to sign the Export Controls Modernization Act of 2026, which severely restricts Chinese access to advanced artificial intelligence semiconductors. In response, Beijing signaled that it is considering sweeping export curbs and a possible total embargo on rare earth minerals. The escalating tech controls have spurred market volatility across global semiconductor equipment and critical mineral supply chains.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5gjqx5po32c",
+          "https://bsky.app/profile/reuters.com/post/3n5g22oymu22d"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Turkey Initiates Transfer of Russian S-400 SAM Systems to Indonesia to Clear F-35 Return",
+        "region": "Middle East",
+        "countries": [
+          "TUR",
+          "IDN",
+          "USA",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Turkey's Ministry of National Defense confirmed it has officially initiated the process of relinquishing ownership of its Russian-origin S-400 air defense missile systems. Diplomatic and defense sources verified that Ankara is arranging the transfer of the batteries to Indonesia. The strategic divestment is engineered to lift existing U.S. CAATSA sanctions that have blocked Turkey from the F-35 Joint Strike Fighter program since 2019. The move clears the path for bilateral negotiations with Washington regarding fifth-generation fighter procurement and joint naval shipbuilding projects.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n5gvipyalh2s",
+          "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ftb2txv42g"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Sudanese Military Clashes with RSF Incursion Crossing from Ethiopian Territory",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Sudanese Armed Forces (SAF) engaged units of the Rapid Support Forces (RSF) after paramilitary combatants crossed the international frontier from Ethiopian staging grounds near Shaybeet. A Sudanese Bayraktar Akıncı combat drone successfully targeted and destroyed an RSF-operated FK-2000 air defense platform during the border clash. Ethiopian Prime Minister Abiy Ahmed issued a formal warning directing RSF elements to withdraw from the frontier zone amid accusations of cross-border staging. The skirmishes underscore growing geopolitical friction and regionalization risks surrounding Sudan's civil war.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5i3ih47vg2q",
+          "https://t.me/ClashReport/111795"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "US Accelerates Military Staging Near Cuba as Diplomatic Pressure Mounts",
+        "region": "Caribbean",
+        "countries": [
+          "USA",
+          "CUB",
+          "TTO"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "President Donald Trump and Defense Secretary Pete Hegseth revealed that the Pentagon is actively preparing and refining operational strike and contingency options regarding Cuba, including demanding complete demilitarization. U.S. warships USS Minneapolis-Saint Paul and USS Hershel 'Woody' Williams deployed to international waters north of Cuba alongside exercises conducted around Naval Station Guantanamo Bay. Cuban President Miguel Díaz-Canel placed armed forces on high defense alert while condemning U.S. intervention threats. Concurrently, Trinidad and Tobago severed diplomatic ties and recalled its mission from Havana under heightened U.S. economic and regional pressure.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5hgcypezd2v",
+          "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5gnyv7dwi2o"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Suicide Bombing Kills 27 at Pakistan Funeral Amid Resurgent Cross-Border Conflict",
+        "region": "South Asia",
+        "countries": [
+          "PAK",
+          "AFG"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "A suicide bomber detonated an explosive vest at a funeral gathering in Qambar Khel village within Pakistan's Khyber Pakhtunkhwa province, killing at least 27 people and wounding dozens. The attack represents one of the deadliest sectarian and militant strikes in the northwest region in recent months. The mass-casualty incident follows consecutive rounds of retaliatory cross-border airstrikes between the Pakistani military and Afghan Taliban forces. Islamabad continues to accuse Afghanistan-based elements of harboring insurgent factions destabilizing the border region.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+          "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Japan Approves Historic ¥151.7 Trillion Budget Featuring 50% Surge in Defense Allocations",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The Japanese Cabinet under Prime Minister Sanae Takaichi approved a record draft budget of ¥151.66 trillion ($935 billion) for FY2027, featuring a historic defense increase of nearly 50% to ¥13.39 trillion ($82.7 billion). The blueprint accelerates Tokyo's long-term defense posture overhaul, funding advanced missile strike capabilities, counter-UAS systems, and domestic defense industrial modernization. Concurrently, Japan agreed to a 51% hike in host-nation financial support for stationed U.S. forces, committing ¥1.66 trillion ($10.25 billion) over five years. The spending program aligns with revised national defense guidelines focusing on regional deterrence against China and Russia.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5iftlrxfz2e",
+          "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+          "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Catastrophic Floods and Landslides Claim Over 180 Lives Across Central Africa and South America",
+        "region": "Central Africa",
+        "countries": [
+          "COD",
+          "PER",
+          "BOL"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Torrential flash flooding overwhelmed Kinshasa, the capital of the Democratic Republic of the Congo, killing at least 115 people through building collapses, electrocutions, and drownings while impacting over 5,600 households. In South America, extreme precipitation associated with an intense El Niño weather cycle triggered extensive mudslides across the Andean region. Peruvian emergency officials confirmed the landslide death toll climbed to 64 following a second massive slide in two weeks, alongside dozens of trapped miners rescued in Bolivia. The dual humanitarian disasters have overwhelmed municipal disaster management infrastructure across both continents.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5gup43ihv2f",
+          "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-25T04:36:21.019103+00:00",
     "top_events": [
       {
@@ -4569,171 +4742,6 @@
           "https://bsky.app/profile/apnews.com/post/3n4pj3takfv2a",
           "https://bsky.app/profile/apnews.com/post/3n4rl7m36fs2j",
           "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-16T04:37:33.014371+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Ukraine and Russia Execute Major 1,000-POW Exchange via Belarus",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS",
-          "BLR",
-          "USA",
-          "ARE"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukraine and Russia carried out a major reciprocal prisoner-of-war exchange mediated by the United States and the United Arab Emirates, trading 500 personnel each on the first day along the Ukrainian-Belarusian border. The exchange marks the opening stage of a broader transfer framework negotiated in Abu Dhabi. Concurrently, Ukrainian President Volodymyr Zelenskyy publicly expressed openness to stepping down and not seeking reelection if it facilitates a lasting, guaranteed end to the war.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/16/world/politics/ukraine-russia-500-pow-prisoner-exchange/",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Iran Claims Hormuz Tanker Mine Strikes and Mobilizes Counter-Blockade Measures",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "USA",
-          "OMN",
-          "QAT",
-          "KWT"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "The Islamic Revolutionary Guard Corps claimed multiple commercial oil and LNG tankers sustained heavy mine impacts and fire in the Strait of Hormuz, including an incident involving a Nakilat-operated Qatari gas carrier off Khasab, Oman. Supreme National Security Council Secretary Mohsen Rezaei stated Iran is actively executing operations to break the U.S. naval blockade and threatened strikes against any regional facility used for operations against Iran. The escalation follows an Iranian ballistic missile and drone strike targeting a U.S. communications installation at Ali Al-Salem Air Base in Kuwait.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Russian Ballistic Missile and Drone Salvo Hits Kyiv, Dnipro, and Zaporizhzhia",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched a coordinated ballistic barrage using Iskander-M and modified S-400 missiles targeting Kyiv, Dnipro, and Pavlohrad, killing at least seven civilians and wounding twelve in Kyiv's Obolonskyi district. The barrage struck critical logistics, educational structures, and transportation infrastructure following consecutive days of Geran jet-drone attacks across Zaporizhzhia and Rivne. The strikes unfolded despite unilateral Moscow announcements outlining tentative holiday ceasefires for late December.",
-        "source_urls": [
-          "https://t.me/war_monitor/48352",
-          "https://t.me/militarysummary/33719"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "G20 Summit Concludes in Florida Highlighting Western Rift on Russia and Trade",
-        "region": "North America / Global",
-        "countries": [
-          "USA",
-          "RUS",
-          "UKR",
-          "DEU",
-          "FRA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The G20 Leaders' Summit concluded at Trump National Doral Miami, marked by sharp diplomatic divisions over peace negotiations for Ukraine and trade policies. U.S. President Donald Trump publicly criticized Ukrainian leadership for resisting territorial compromises and proposed wartime elections, drawing direct pushback from German Chancellor Friedrich Merz and French President Emmanuel Macron. Russian President Vladimir Putin addressed the leaders virtually to deny that Moscow's actions constitute an invasion, while Foreign Minister Sergey Lavrov engaged in contentious exchanges with European counterparts.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
-          "https://www.japantimes.co.jp/news/2026/12/15/world/politics/g20-putin-defense/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "United States Concludes Major Bilateral Trade Pacts with India and Vietnam",
-        "region": "Global / Indo-Pacific",
-        "countries": [
-          "USA",
-          "IND",
-          "VNM"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "On the sidelines of the G20 summit, U.S. President Donald Trump finalized separate bilateral trade agreements with Indian Prime Minister Narendra Modi and Vietnamese General Secretary Tô Lâm. The U.S.-India accord outlines Indian commitments to purchase approximately $500 billion in American goods over five years alongside reciprocal tariff eliminations on industrial products. Simultaneously, Vietnam reached a broad tariff-reduction agreement covering almost all U.S. export categories to de-escalate trade frictions.",
-        "source_urls": [
-          "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-          "https://thediplomat.com/2026/12/us-vietnam-conclude-trade-agreement-on-sidelines-of-g20-summit/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Canada, Brazil, and Mexico Form Counter-Tariff Economic Cooperation Pact",
-        "region": "Americas",
-        "countries": [
-          "CAN",
-          "BRA",
-          "MEX",
-          "USA"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "Following trilateral discussions at the G20 summit, Brazil, Canada, and Mexico agreed to establish a coordinated economic cooperation framework to counter the pressure of sweeping U.S. tariff measures. The initiative aims to deepen trade diversification, cross-border critical mineral supply chains, and mutual investments. Mexican President Claudia Sheinbaum subsequently clarified that the pact is intended to insulate domestic manufacturing rather than establish an adversarial posture against the United States.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/16/world/politics/canada-brazil-mexico-ties-g20/",
-          "https://reut.rs/3VvDnth"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Colombia Severs Diplomatic Relations with Cuba and Nicaragua, Expelling Envoys",
-        "region": "Latin America",
-        "countries": [
-          "COL",
-          "CUB",
-          "NIC"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Colombian President Abelardo de la Espriella ordered the complete rupture of diplomatic ties with Cuba and Nicaragua, condemning their governments as authoritarian regimes. Diplomatic personnel were ordered to evacuate the country within an expedited 24-hour departure deadline, with the Cuban envoy specifically given until 6:00 PM on December 15. The diplomatic rupture coincides with escalating internal violence in Colombia, including a bombing in Cauca that injured over 50 people at a concert.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4prfhp6zl2d"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Israel Approves Independent State Inquiry Into October 7 Failures",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "The Israeli cabinet under Prime Minister Gadi Eisenkot voted unanimously to authorize the establishment of an independent state commission of inquiry into the institutional, intelligence, and operational failures surrounding the October 7, 2023 Hamas attacks. Eisenkot also reiterated an operational timetable aiming to dismantle or neutralize Hamas military capacities within 18 months. The decision prompted political backlash and calls for mass street protests from opposition leader Benjamin Netanyahu and right-wing figures.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Explosion in West Bengal Coal Mine Traps Over 50 Indian Workers",
-        "region": "South Asia",
-        "countries": [
-          "IND"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "An underground explosion at an Eastern Coalfields mine in India's West Bengal state killed at least two workers and trapped roughly 50 miners underground. Multi-agency search and rescue efforts entered their second day under critical strain due to severe methane and carbon monoxide gas accumulations and damaged shaft ventilation infrastructure. Emergency personnel deployed specialized extraction equipment while medical units established triage sites at the surface.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Deadly 5.8-Magnitude Earthquake Strikes China's Freezing Gansu Province",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "A magnitude 5.8 earthquake struck northwestern China's Gansu province, killing at least 62 people, injuring over 140, and displacing more than 7,000 residents into temporary shelters. Rescue operations have been severely complicated by a regional cold wave that plunged temperatures well below freezing, threatening hypothermia among trapped and displaced civilians. The Ministry of Emergency Management deployed tents, heaters, and emergency provisions as search teams combed collapsed masonry structures.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
-          "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
         ]
       }
     ]
