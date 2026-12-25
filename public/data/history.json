@@ -1,5 +1,174 @@
 [
   {
+    "timestamp": "2026-12-25T04:36:21.019103+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Massive Russian Air and Missile Strike Precedes 48-Hour Christmas Truce in Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "BLR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russia launched a massive coordinated attack involving over 300 ballistic missiles, cruise missiles, and drones targeting Ukrainian energy, water, and heating infrastructure across 13 regions, including Kyiv and Zaporizhzhia. The barrage preceded a 48-hour Christmas ceasefire brokered under EUCOM monitoring, though both sides have traded accusations of thousands of ceasefire violations. Meanwhile, Ukrainian Foreign Minister Andrii Sybiha reported that Russian missiles transited Belarusian airspace during the assault.",
+        "source_urls": [
+          "https://t.me/militarysummary/33931",
+          "https://t.me/AMK_Mapping/42467",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5el37nqfg22"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Commercial Tankers Strike Sea Mines and Suffer Attacks in Strait of Hormuz and Gulf of Oman",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "IRQ",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple commercial oil tankers and support vessels caught fire after striking naval mines or sustaining missile impacts in the eastern Strait of Hormuz and off the coast of Oman. The incidents disrupted crude flows and forced Iraq to halt oil exports through its Basra ports after 11 attacks occurred in Iraqi territorial waters over a six-day period. Iran's IRGC claimed that dozens of unauthorized vessels struck mines for ignoring maritime directives, while the U.S. dismissed Iranian allegations regarding mine strikes as false.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79637",
+          "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "U.S. Threatens Military Action Against Cuba While Pentagon Refines Operational Options",
+        "region": "Caribbean",
+        "countries": [
+          "CUB",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. President Donald Trump and Defense Secretary Pete Hegseth issued severe warnings to Cuba, demanding total demilitarization and stating that a decision regarding potential military or covert action will be made within weeks. The Pentagon has advanced contingency planning and deployed naval assets, including warships and Marines near Guantanamo Bay. Cuban President Miguel Díaz-Canel directed armed forces to ramp up defense preparations in response.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79649",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6obogfj2v",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5eqxk43dz26"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "U.S. and China Extend Bilateral Trade Truce as Trump Prepares AI Chip Restrictions",
+        "region": "Global / East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Washington and Beijing agreed to a six-month extension of their bilateral trade truce through July 10, 2027, following talks between Presidents Trump and Xi Jinping. Concurrently, President Trump announced he will sign comprehensive legislation implementing stringent export controls on advanced AI chips and semiconductor manufacturing equipment destined for China. In response, Beijing is weighing sweeping rare earth export bans and countermeasures.",
+        "source_urls": [
+          "https://cna.com.tw/news/aopl/202612250011.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5grn5ihvc2t",
+          "https://bsky.app/profile/apnews.com/post/3n5gjqx5po32c"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Turkey Initiates Transfer of Russian S-400 Systems to Indonesia to Clear Path for F-35s",
+        "region": "Middle East / Southeast Asia",
+        "countries": [
+          "TUR",
+          "IDN",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Turkey's National Defense Ministry announced it has begun relinquishing ownership of its Russian-made S-400 surface-to-air missile systems, with reports identifying Indonesia as the recipient. The divestment aims to clear statutory CAATSA hurdles and negotiate Ankara's reentry into the U.S. F-35 fighter jet program alongside prospective naval shipbuilding accords.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n5gvipyalh2s",
+          "https://aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ftb2txv42g"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Catastrophic Flash Floods Strike Kinshasa, Leaving Over 115 Dead",
+        "region": "Central Africa",
+        "countries": [
+          "COD"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Torrential rains and rapid urbanisation triggered severe flash floods and building collapses in Kinshasa, the capital of the Democratic Republic of the Congo. The disaster resulted in at least 115 deaths from drowning and electrocutions, overwhelming local emergency services and displacing thousands of households.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "https://bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5gmkhv5zj2o"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Pakistani Airstrikes in Afghanistan's Paktika Province Result in Multiple Fatalities",
+        "region": "South Asia",
+        "countries": [
+          "PAK",
+          "AFG"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Pakistan military conducted cross-border airstrikes targeting suspected militant positions in Afghanistan's Paktika and Khyber Pakhtunkhwa provinces following recent attacks on security forces and economic projects. The strikes resulted in dozens of deaths, prompting retaliatory cross-border actions and sharp condemnation from the Taliban government over civilian casualties.",
+        "source_urls": [
+          "https://longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php",
+          "https://cna.com.tw/news/aopl/202612240325.aspx",
+          "https://cna.com.tw/news/aopl/202612230304.aspx"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "U.S. Precision Strike Targets Kata'ib Hezbollah Milita in Jurf al-Sakhar, Iraq",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "USA",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A suspected U.S. drone strike destroyed vehicles in Jurf al-Sakhar, Iraq, killing multiple members of the Iran-aligned Kata'ib Hezbollah militia and Popular Mobilization Forces. The kinetic action occurred amid heightened regional friction, reported disablement of Iraqi radar networks, and ongoing Iranian threats against regional transit and infrastructure.",
+        "source_urls": [
+          "https://aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+          "https://t.me/osint613/19467",
+          "https://t.me/geopolitics_prime/79593"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Finnish Fighter Jet Shoots Down Unidentified Armed Drone Violating Airspace",
+        "region": "Northern Europe",
+        "countries": [
+          "FIN",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A Finnish Air Force F/A-18 Hornet intercepted and shot down an unauthorized unmanned aerial object carrying explosives after it crossed the border from Russia into Finnish airspace near Pyhäjärvi. The engagement marked Finland's first air-to-air combat action since World War II, prompting immediate security investigations and temporary no-fly zones.",
+        "source_urls": [
+          "https://japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
+          "https://twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5di44ormc2o"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Hezbollah Temporarily Suspends Protests in Lebanon Following Sectarian Riots",
+        "region": "Middle East",
+        "countries": [
+          "LNK"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Hezbollah announced a temporary pause in its multi-week street protest and roadblock campaign following violent riots in Beirut that targeted non-Shia communities, blocked airport access, and involved the burning of Christmas trees in Martyrs' Square. The unrest drew sharp condemnations from Prime Minister Nawaf Salam and warnings from regional intermediaries.",
+        "source_urls": [
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5h4ae2yef2o",
+          "https://aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+          "https://aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-24T19:23:24.322513+00:00",
     "top_events": [
       {
@@ -4565,174 +4734,6 @@
         "source_urls": [
           "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
           "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-15T22:11:17.703682+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "US and India Sign Massive $500 Billion Trade Agreement",
-        "region": "North America / South Asia",
-        "countries": [
-          "USA",
-          "IND"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "President Donald Trump and Indian Prime Minister Narendra Modi signed a landmark bilateral trade pact worth at least $500 billion covering aircraft, energy, and technology sectors at the G20 summit in Florida. Under the agreement, India has agreed to eliminate all tariffs on American industrial goods and commit substantial purchasing power toward US products. The deal marks a major milestone in resolving previous bilateral tariff disputes and realigning commercial ties.",
-        "source_urls": [
-          "https://t.me/ClashReport/110641",
-          "https://t.me/DeepStateUA/24225",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Russia and Ukraine Conduct Massive 500-for-500 Prisoner Exchange",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS",
-          "BLR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Russia and Ukraine commenced the largest prisoner-of-war exchange of the conflict to date, with initial batches involving 500 detainees from each side transported through Belarus. The massive transfer was facilitated with mediation from the United Arab Emirates and the United States. This exchange coincides with announced plans for holiday ceasefires across the front line.",
-        "source_urls": [
-          "https://t.me/DeepStateUA/24230",
-          "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
-          "https://bsky.app/profile/noelreports.com/post/3n4prnsb2x22y"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Strait of Hormuz Tanker Blasts and Iranian US Drone Recovery Claims",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "OMN",
-          "USA",
-          "QAT"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "The IRGC Navy reported that multiple commercial oil and LNG tankers suffered explosions and fires after striking naval mines in the eastern Strait of Hormuz near Oman's Khasab port. Concurrently, Iranian military officials asserted they have seized intact advanced US maritime hardware, including autonomous surface and underwater vehicles, while warning that U.S. security guarantees cannot ensure safe commercial passage.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/79223",
-          "https://t.me/geopolitics_prime/79209",
-          "https://t.me/osint613/18904"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "G20 Summit Convenes in Florida Amid Sharp Geopolitical Clashes",
-        "region": "North America / Global",
-        "countries": [
-          "USA",
-          "RUS",
-          "CHN",
-          "BRA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "World leaders gathered for the G20 Leaders' Summit hosted by US President Donald Trump in Florida, which featured intense diplomatic friction over the war in Ukraine and trade policies. Russian President Vladimir Putin addressed the summit virtually, denying the invasion of Ukraine and drawing sharp condemnation from European leaders like German Chancellor Friedrich Merz. Simultaneously, Brazil, Canada, and Mexico established a joint cooperation format to counter protectionist U.S. trade pressures.",
-        "source_urls": [
-          "https://t.me/ClashReport/110581",
-          "https://t.me/DeepStateUA/24238",
-          "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Deadly Earthquake Strikes Northwest China's Gansu Province",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A powerful magnitude 5.8 earthquake struck China's northwestern Gansu province and neighboring regions, killing at least 61 people and injuring over 140 others. The disaster forced more than 7,000 residents into emergency tents and temporary shelters. Rescue operations have been severely hampered by sub-zero winter temperatures and severe cold waves.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold",
-          "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/society/earthquake-deaths-china-northwest/",
-          "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Trump Clears F-35 and F-16 Sales to Turkey Following S-400 Agreement",
-        "region": "Middle East / Europe",
-        "countries": [
-          "USA",
-          "TUR"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "U.S. President Donald Trump announced that Turkey's long-delayed acquisitions of F-35 and F-16 fighter jets are cleared to proceed. The breakthrough follows an understanding where Ankara reportedly moves to transfer or dispose of its Russian S-400 air defense missile systems. The decision marks a significant recalibration of U.S.-Turkey defense industrial relations.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to",
-          "https://t.me/osint613/18936",
-          "https://t.me/ClashReport/110449"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Over 50 Miners Trapped Following Underground Explosion in West Bengal",
-        "region": "South Asia",
-        "countries": [
-          "IND"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Emergency search and rescue operations continued for over 36 hours following a powerful underground explosion at an Eastern Coalfields mine in India's West Bengal state. The blast killed at least two miners and left over 50 workers trapped underground. Relief efforts have faced extreme hurdles due to high methane concentrations, toxic gas accumulation, and deep shaft depths.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine",
-          "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
-          "https://bsky.app/profile/apnews.com/post/3n4mjgofnq426"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua, Expels Envoys",
-        "region": "Latin America",
-        "countries": [
-          "COL",
-          "CUB",
-          "NIC"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Colombian President Abelardo de la Espriella formally severed diplomatic relations with Cuba and Nicaragua, designating their governments as communist authoritarian regimes. Colombian authorities ordered all diplomatic staff and envoys from both nations to depart the country within shortened 24-hour deadlines. The rupture follows escalating domestic security incidents and regional political friction.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4prfhp6zl2d",
-          "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
-          "https://t.me/BellumActaNews/179260"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Israel's New Eisenkot Government Pivots Iran Strategy and Launches State Inquiry",
-        "region": "Middle East",
-        "countries": [
-          "ISR",
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Israel's newly formed government coalition under Prime Minister Gadi Eisenkot has convened its first security cabinet sessions, formally dropping regime change in Iran as a primary strategic goal in favor of neutralizing nuclear and proxy threats. Simultaneously, the cabinet unanimously approved the establishment of a formal state commission of inquiry to investigate the intelligence and military failures surrounding the October 7 attacks.",
-        "source_urls": [
-          "https://t.me/osint613/18949",
-          "https://t.me/osint613/18943",
-          "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "AI-Driven Cyberattack Wave Compromises Dozens of U.S. Federal Agencies",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Sophisticated AI-assisted hackers exploited a critical Microsoft Internet Information Services (IIS) software weakness to infiltrate approximately 80 federal, state, and local U.S. government agencies, including NASA and the Department of Energy. Cybersecurity authorities warned that generative AI tools are increasingly enabling threat actors to execute automated intrusions and discover zero-day vulnerabilities against critical infrastructure.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612150158",
-          "https://t.me/geopolitics_prime/79174",
-          "https://bsky.app/profile/reuters.com/post/3n4n3d2usui2b"
         ]
       }
     ]

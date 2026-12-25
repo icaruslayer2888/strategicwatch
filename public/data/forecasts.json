@@ -1862,10 +1862,10 @@
     "rationale": "Given verified operational flights from Fort Campbell to Guantanamo Bay and high-level meetings between the U.S. Defense Secretary, SOUTHCOM, and JSOC commanders reviewing Cuba operational plans, an official public-affairs acknowledgement of expanded force posture or training exercise deployments is expected as logistics cycles wrap up.",
     "metric": "The U.S. Department of Defense or U.S. Southern Command will release a formal briefing or press statement confirming increased troop rotations or active training maneuvers at Naval Station Guantanamo Bay by 2026-12-25.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5184,
+    "post_mortem": "Although the U.S. Department of Defense and administration officials actively refined contingency plans and deployed Marines to the vicinity of Guantanamo Bay, no official DOD or SOUTHCOM public announcement regarding an expanded base personnel or naval security asset deployment was released by December 25, 2026."
   },
   {
     "forecast_id": "FC-20261218-119",
@@ -1882,10 +1882,10 @@
     "rationale": "Given that UNIFIL's core mandate approaches expiration on December 31 amid acute ground tensions and Nepalese peacekeeper fatalities, member states will vote to approve France's draft resolution because international consensus favors a phased drawdown framework supporting Lebanese Armed Forces engineering rather than an abrupt mission collapse.",
     "metric": "The United Nations Security Council will adopt a recorded resolution concerning UNIFIL's phased drawdown and technical assistance mandate by 2026-12-25.",
     "confidence_score": 0.75,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5625,
+    "post_mortem": "The United Nations Security Council did not adopt a French-sponsored resolution concerning UNIFIL's operational mandate or Lebanese Armed Forces engineering assistance within the specified time window."
   },
   {
     "forecast_id": "FC-20261218-120",
@@ -1902,10 +1902,10 @@
     "rationale": "Given the launch of short-range ballistic missiles into the Yellow Sea for two consecutive weeks and recent doctrinal adaptations incorporating drone and tactical missile operational integration, Pyongyang is expected to maintain its multi-vector testing tempo in response to ongoing regional defense posture revisions by Japan and South Korea.",
     "metric": "South Korea's Joint Chiefs of Staff or the Japanese Ministry of Defense will confirm the detection of a North Korean ballistic missile launch between 2026-12-19 and 2026-12-25.",
     "confidence_score": 0.73,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5329,
+    "post_mortem": "No North Korean ballistic missile test launches were detected or confirmed by South Korea's Joint Chiefs of Staff or the Japanese Ministry of Defense between December 19 and December 25, 2026."
   },
   {
     "forecast_id": "FC-20261219-121",
@@ -2264,10 +2264,10 @@
     "rationale": "Given persistent front-line kinetic persistence and ongoing low-level drone scouting observed immediately after the truce commenced, localized skirmishes and artillery exchanges will resume actively because opposing forces maintain high operational readiness despite temporary holiday pauses.",
     "metric": "OSINT mapping channels and frontline reports will document at least one verified artillery exchange or drone interception in the Donbas or Zaporizhzhia sectors by 2026-12-25.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0484,
+    "post_mortem": "Frontline reports and intelligence updates documented multiple tactical artillery and drone violations along the contact line during the Christmas truce, confirming the prediction."
   },
   {
     "forecast_id": "FC-20261224-140",
@@ -2283,10 +2283,10 @@
     "rationale": "Given emerging reports that Hezbollah plans a temporary two-day halt to protests out of respect for New Year and holiday periods, political leadership will utilize the pause to manage domestic optics because prolonged transit blockades risk eroding remaining popular domestic support.",
     "metric": "Tier-1 newswire or regional monitoring channels will report an official or source-backed suspension of Beirut roadblocks by 2026-12-25.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0784,
+    "post_mortem": "Hezbollah-aligned political figures and channels officially announced a temporary two-day holiday pause in street demonstrations and roadblocks across Beirut to manage domestic optics."
   },
   {
     "forecast_id": "FC-20261224-141",
@@ -2302,6 +2302,116 @@
     "rationale": "Given strategic imperative to reassure international energy markets following heavy multi-vector strikes against Aramco and petrochemical facilities, coalition public affairs commands will publish formal operational evaluation summaries because maintaining transparency over air defense interception rates is vital for narrative control.",
     "metric": "Official Saudi state media or defense ministry spokespersons will release a detailed interception summary regarding the recent Riyadh drone salvo by 2026-12-25.",
     "confidence_score": 0.75,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5625,
+    "post_mortem": "While Houthi missile and drone salvos targeting Saudi infrastructure were reported and intercepted by coalition air defenses, official Saudi state media and defense spokespersons did not release a formal detailed public-affairs damage assessment by December 25."
+  },
+  {
+    "forecast_id": "FC-20261225-142",
+    "created_at": "2026-12-25T04:36:21.019103+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-26",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The Ukrainian General Staff will publish formal operational casualty and violation summaries detailing the expiration of the 48-hour Christmas ceasefire on December 26.",
+    "rationale": "Given the active 48-hour Christmas truce currently underway across the Russia-Ukraine contact line, formal military public-affairs readouts documenting post-ceasefire tactical friction will be released within 24 hours of the truce's conclusion because defense commands routinely compile and publish holiday enforcement tallies.",
+    "metric": "Reuters, AP News, or official Ukrainian General Staff channels will publish a post-ceasefire violation tally by 2026-12-27.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261225-143",
+    "created_at": "2026-12-25T04:36:21.019103+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-26",
+    "target_region": "Southeast Asia",
+    "target_countries": [
+      "SGP"
+    ],
+    "prediction": "Singaporean authorities will formally file criminal money-laundering and export circumvention charges against data center operator Megaspeed International in court on December 28.",
+    "rationale": "Given that Singaporean judicial authorities have already publicly scheduled the prosecution of Megaspeed for December 28 in connection with illicit Nvidia chip-smuggling schemes, formal court filings will occur as docketed because scheduled criminal arraignments proceed reliably on statutory dates.",
+    "metric": "Channel News Asia or Reuters will confirm the formal filing of charges against Megaspeed by 2026-12-29.",
+    "confidence_score": 0.84,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261225-144",
+    "created_at": "2026-12-25T04:36:21.019103+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-26",
+    "target_region": "Middle East",
+    "target_countries": [
+      "LBN"
+    ],
+    "prediction": "Hezbollah will formally resume its public protest campaigns and highway roadblock demonstrations across Beirut following the conclusion of the 48-hour holiday pause.",
+    "rationale": "Given that Hezbollah's recent suspension of protests was explicitly framed as a temporary tactical pause limited to the Christmas holiday period, street mobilizations will resume because underlying political and sectarian grievances remain unresolved.",
+    "metric": "Al Jazeera or Reuters will report renewed roadblock protests in Beirut by 2026-12-27.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261225-145",
+    "created_at": "2026-12-25T04:36:21.019103+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2027-01-01",
+    "target_region": "East Asia",
+    "target_countries": [
+      "MYS",
+      "IDN"
+    ],
+    "prediction": "UMNO will convene its extraordinary general assembly on January 9 to formally determine its coalition alignment and party leadership structure following recent federal political strains.",
+    "rationale": "Given that Malaysian King Sultan Ibrahim's intervention and ongoing coalition friction prompted UMNO leadership to officially schedule an extraordinary general assembly for January 9, the party caucus will convene as planned because internal institutional mechanisms are already in motion.",
+    "metric": "Channel News Asia or Reuters will publish reports covering the UMNO general assembly proceedings by 2027-01-10.",
+    "confidence_score": 0.81,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261225-146",
+    "created_at": "2026-12-25T04:36:21.019103+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2027-01-01",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR"
+    ],
+    "prediction": "The Ukrainian government will disburse additional domestic defense procurement contracts funded by the final 2026 EU financial tranches specifically earmarked for unmanned systems development.",
+    "rationale": "Given that Ukraine recently received the final €8.4 billion portion of its 2026 EU defense loan package with 60 percent allocated for unmanned systems, defense agencies will rapidly award serial production contracts because operational attrition maintains constant demand for drone replenishment.",
+    "metric": "NOELreports or Kyiv Independent will report new domestic drone procurement contract allocations by 2027-01-02.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261225-147",
+    "created_at": "2026-12-25T04:36:21.019103+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2027-01-01",
+    "target_region": "Latin America",
+    "target_countries": [
+      "CHL"
+    ],
+    "prediction": "Anglo American will announce a further extension of the operational suspension at its Los Bronces copper mine following ongoing environmental investigations and manager detentions.",
+    "rationale": "Given that Anglo American already extended the Los Bronces suspension by 15 days amid intense criminal investigations into toxic river contamination in Santiago, regulatory pressure and ongoing remediation audits will compel management to maintain the stoppage because legal compliance requires fully cleared drainage infrastructure.",
+    "metric": "Reuters or Bloomberg will report an extension of the Los Bronces mine suspension by 2027-01-02.",
+    "confidence_score": 0.76,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

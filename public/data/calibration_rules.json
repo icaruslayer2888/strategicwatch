@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T19:23:24.322513+00:00",
-  "rolling_brier_score": 0.3096,
-  "accuracy_percentage": 43.2,
-  "total_evaluated": 132,
+  "last_updated": "2026-12-25T04:36:21.019103+00:00",
+  "rolling_brier_score": 0.3129,
+  "accuracy_percentage": 42.8,
+  "total_evaluated": 138,
   "rules": [
     {
       "rule_id": "R-001",
@@ -63,8 +63,8 @@
     {
       "rule_id": "R-009",
       "category": "Critical Infrastructure Damage Assessment & Official Reporting Latency",
-      "rule": "While initial damage assessments often face severe operational security delays, military intelligence and engineering commands reliably release official evaluation summaries within 24-48 hours when strategic supply routes or critical bridges are targeted and public narrative control is prioritized; do not discount formal post-strike disclosures when operational urgency requires public attribution.",
-      "learned_from": "FC-20261209-087, FC-20261221-132, and FC-20261223-137.",
+      "rule": "While initial damage assessments often face severe operational security delays, military intelligence and engineering commands reliably release official evaluation summaries within 24-48 hours when strategic supply routes or critical bridges are targeted and public narrative control is prioritized; however, do not assume formal public-affairs damage readouts will accompany every intercepted kinetic strike or strategic missile salvo, as operational secrecy and protracted damage evaluation frequently delay detailed disclosures.",
+      "learned_from": "FC-20261209-087, FC-20261221-132, FC-20261223-137, and FC-20261224-141.",
       "active": true
     },
     {
@@ -133,8 +133,8 @@
     {
       "rule_id": "R-019",
       "category": "Active Frontline Persistence Despite Diplomatic Signaling",
-      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods or tentative ceasefire discussions; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting diplomatic talks to induce immediate tactical halts.",
-      "learned_from": "FC-20261214-105.",
+      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods, tentative ceasefires, or holiday truces; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting formal or informal truce announcements to halt tactical clashes.",
+      "learned_from": "FC-20261214-105 and FC-20261224-139.",
       "active": true
     },
     {
@@ -190,14 +190,14 @@
       "rule_id": "R-027",
       "category": "Multilateral Mandate Expirations vs. Contentious Re-Scoping and Drawdowns",
       "rule": "Impending statutory or calendar expirations for multilateral peacekeeping mandates (such as UNSC mandates) do not ensure straightforward renewals; avoid forecasting routine extensions on 24-48h horizons when member-state negotiations diverge toward alternative structural drafts, phased drawdowns, or contested mandate redefinitions.",
-      "learned_from": "FC-20261217-114.",
+      "learned_from": "FC-20261217-114 and FC-20261218-119.",
       "active": true
     },
     {
       "rule_id": "R-028",
       "category": "Strategic Weapons Testing Cadence Under Regional Geopolitical Pressure",
-      "rule": "Anticipate that strategic missile tests and multi-vector launch demonstrations by contested regional actors reliably occur across 1-week horizons during windows of heightened diplomatic posturing or regional joint exercises; do not mistake rhetorical pauses for operational stand-downs when launch site activity and geopolitical signals align.",
-      "learned_from": "FC-20261211-094.",
+      "rule": "Anticipate that strategic missile tests and multi-vector launch demonstrations by contested regional actors do not automatically occur on tight 1-week horizons solely due to ongoing regional friction or posturing; distinguish sustained rhetorical escalation from confirmed operational launch-site preparations.",
+      "learned_from": "FC-20261211-094 and FC-20261218-120.",
       "active": true
     },
     {
@@ -290,18 +290,32 @@
       "rule": "Major economic powers and trade ministries facing direct legislative or regulatory actions from strategic adversaries frequently issue rapid, formal condemnations and announce preliminary retaliatory economic countermeasures (such as export restriction reviews or commodity controls) within 24-48 hours of legislative passage.",
       "learned_from": "FC-20261223-138.",
       "active": true
+    },
+    {
+      "rule_id": "R-042",
+      "category": "Strategic Contingency Planning vs. Formal Base Personnel & Asset Surge Announcements",
+      "rule": "Do not forecast formal Department of Defense or regional combatant command public announcements regarding expanded base personnel deployments or strategic asset surges (such as Marine deployments to naval stations) on 1-week horizons based solely on active contingency planning, internal posture reviews, or preliminary force-readiness adjustments.",
+      "learned_from": "FC-20261218-118.",
+      "active": true
+    },
+    {
+      "rule_id": "R-043",
+      "category": "Tactical Holiday De-Escalation vs. Sustained Street Protest Termination",
+      "rule": "Political and factional movements often announce temporary, short-duration tactical pauses or holiday freezes in street demonstrations, roadblocks, or public agitations to manage domestic optics and public relations, making short-horizon (24-48h) forecasts of localized protest suspensions highly reliable when backed by factional statements.",
+      "learned_from": "FC-20261224-140.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 104,
-      "accuracy_pct": 45.2,
-      "mean_brier": 0.3148
+      "evaluated": 107,
+      "accuracy_pct": 45.8,
+      "mean_brier": 0.3124
     },
     "1-week": {
-      "evaluated": 23,
-      "accuracy_pct": 34.8,
-      "mean_brier": 0.3045
+      "evaluated": 26,
+      "accuracy_pct": 30.8,
+      "mean_brier": 0.3314
     },
     "1-month": {
       "evaluated": 5,
