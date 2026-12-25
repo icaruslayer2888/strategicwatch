@@ -1,25 +1,61 @@
 {
-  "last_updated": "2026-12-25T11:56:02.930894+00:00",
+  "last_updated": "2026-12-25T18:22:10.631109+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Finland Intercepts Russian Kh-101 Cruise Missile in First Peacetime Air Defense Shootdown",
+      "title": "Finland Shoots Down Intruding Russian Kh-101 Cruise Missile in National Airspace",
       "region": "Northern Europe",
       "countries": [
         "FIN",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Finnish President Alexander Stubb confirmed that an F/A-18 Hornet fighter intercepted and shot down an armed Russian Kh-101 cruise missile in Finnish airspace near Pihtipudas and Pyhäjärvi. The missile had reportedly tracked through Finnish airspace for approximately 30 minutes after crossing the eastern border from Russia. Officials assessed that the warhead-equipped weapon likely strayed off its operational flight path rather than constituting a deliberate strike on Finland. The incident marks the Finnish Air Force's first kinetic air-to-air shootdown over national territory since the end of World War II.",
+      "synthesis": "Finnish President Alexander Stubb confirmed that an F/A-18 Hornet fighter intercepted and shot down an armed Russian Kh-101 cruise missile near Pyhäjärvi after it tracked through Finnish airspace for roughly 30 minutes. This marks Finland's first peacetime shootdown of an inbound missile over its territory. Western intelligence and Finnish officials assessed that the warhead-equipped missile likely strayed off course rather than serving as a deliberate strike.",
       "source_urls": [
         "https://t.me/war_monitor/48506",
+        "https://t.me/DeepStateUA/24324",
+        "https://bsky.app/profile/noelreports.com/post/3n5iihy5d6c2x",
         "https://bsky.app/profile/reuters.com/post/3n5ihixuaj72p",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5igm2myco27"
+        "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
       ]
     },
     {
       "rank": 2,
-      "title": "Commercial Tankers Attacked and Struck by Mines in Escalating Hormuz and Gulf Maritime Crisis",
+      "title": "Massive Russian Aerial Bombardment Precedes Ukraine Holiday Ceasefire",
+      "region": "Eastern Europe",
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Russian forces launched a massive aerial strike package comprising 36 ballistic missiles, 40 cruise missiles, and 240 drones targeting Kyiv and critical energy infrastructure across 13 regions. The assault damaged bridges in Kyiv and the Kyiv hydroelectric plant while killing at least 20 people hours before a scheduled 48-hour Christmas ceasefire went into effect. Despite the newly enacted holiday truce monitored by U.S. and regional mechanisms, both sides traded accusations of thousands of ceasefire violations.",
+      "source_urls": [
+        "https://t.me/militarysummary/33931",
+        "https://bsky.app/profile/noelreports.com/post/3n5ef3fagu22h",
+        "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+        "https://t.me/AMK_Mapping/42467"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "US and China Agree to Six-Month Trade Truce Extension and AI Chip Controls",
+      "region": "Asia-Pacific",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Washington and Beijing agreed to prolong their bilateral trade truce for an additional six months through July 10, 2027. Concurrently, President Donald Trump confirmed plans to sign comprehensive legislation overhauling semiconductor export controls to restrict China's access to advanced artificial intelligence hardware, risking retaliatory rare earth export bans and trade countermeasures from Beijing.",
+      "source_urls": [
+        "https://t.me/osint613/19487",
+        "https://bsky.app/profile/apnews.com/post/3n5gjqx5po32c",
+        "https://bsky.app/profile/reuters.com/post/3n5grn5ihvc2t",
+        "https://www.cna.com.tw/news/aopl/202612250051.aspx"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Iran-Linked Anti-Ship Mine and Missile Strikes Escalate Gulf Maritime Crisis",
       "region": "Middle East",
       "countries": [
         "IRN",
@@ -28,145 +64,112 @@
         "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The commercial tanker Al Tarf caught fire off Sohar Port in Omani waters following a suspected IRGC anti-ship missile attack, leaving one crew member dead and four injured. Regional maritime security channels reported multiple commercial vessels striking naval mines near the eastern Strait of Hormuz, while Iraq confirmed oil exports were disrupted after repeated drone and projectile strikes on tankers near Basra. Iran's Foreign Ministry stated that reopening Hormuz is contingent on the complete cessation of U.S. military operations in the region. U.S. Central Command rejected Iranian assertions regarding widespread mine detonations while Gulf air defense alerts remained elevated across Kuwait, Bahrain, and Saudi Arabia.",
+      "synthesis": "Commercial tanker AL TARF caught fire off Oman's Sohar Port after being struck by a projectile, leaving crew casualties and prompting severe regional shipping disruptions. Iranian naval authorities and the IRGC asserted that multiple unauthorized vessels struck naval mines in the eastern Strait of Hormuz for ignoring maritime directives, while the U.S. dismissed Iranian allegations as false amid ongoing drone and missile interceptions across the Persian Gulf.",
       "source_urls": [
         "https://t.me/osint613/19493",
-        "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5e4kcqwxb22"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Fragile Christmas Ceasefire Takes Effect in Ukraine Following Devastating Russian Bombardment",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A temporary 48-hour Christmas ceasefire monitored by U.S. European Command took effect between Russian and Ukrainian forces along the active front line. The truce was preceded by a massive Russian aerial barrage comprising over 300 missiles and drones targeting energy infrastructure, residential areas, and bridges across Kyiv and Zaporizhzhia, killing at least 20 civilians. Despite quiet sectors in some regions, Ukraine's General Staff reported hundreds of truce breaches, including lethal FPV drone strikes in Kramatorsk, Zaporizhzhia, and Slovyansk. Concurrently, Russia and Ukraine completed a pre-truce repatriation involving the return of 251 fallen Ukrainian service members in exchange for 22 Russian soldiers.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ifsxkazy22",
-        "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
-        "https://bsky.app/profile/noelreports.com/post/3n5ef3fagu22h"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "US and China Prolong Trade Truce Amid Approaching AI Chip Legislation and Rare Earth Threats",
-      "region": "East Asia",
-      "countries": [
-        "USA",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Washington and Beijing agreed to a formal six-month extension of their bilateral trade truce, maintaining tariff stability through July 10, 2027. Despite the diplomatic accommodation, President Donald Trump announced intent to sign the Export Controls Modernization Act of 2026, which severely restricts Chinese access to advanced artificial intelligence semiconductors. In response, Beijing signaled that it is considering sweeping export curbs and a possible total embargo on rare earth minerals. The escalating tech controls have spurred market volatility across global semiconductor equipment and critical mineral supply chains.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n5gjqx5po32c",
-        "https://bsky.app/profile/reuters.com/post/3n5g22oymu22d"
+        "https://t.me/geopolitics_prime/79637",
+        "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+        "https://t.me/osint613/19428"
       ]
     },
     {
       "rank": 5,
-      "title": "Turkey Initiates Transfer of Russian S-400 SAM Systems to Indonesia to Clear F-35 Return",
-      "region": "Middle East",
-      "countries": [
-        "TUR",
-        "IDN",
-        "USA",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Turkey's Ministry of National Defense confirmed it has officially initiated the process of relinquishing ownership of its Russian-origin S-400 air defense missile systems. Diplomatic and defense sources verified that Ankara is arranging the transfer of the batteries to Indonesia. The strategic divestment is engineered to lift existing U.S. CAATSA sanctions that have blocked Turkey from the F-35 Joint Strike Fighter program since 2019. The move clears the path for bilateral negotiations with Washington regarding fifth-generation fighter procurement and joint naval shipbuilding projects.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n5gvipyalh2s",
-        "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ftb2txv42g"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Sudanese Military Clashes with RSF Incursion Crossing from Ethiopian Territory",
-      "region": "East Africa",
-      "countries": [
-        "SDN",
-        "ETH"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "The Sudanese Armed Forces (SAF) engaged units of the Rapid Support Forces (RSF) after paramilitary combatants crossed the international frontier from Ethiopian staging grounds near Shaybeet. A Sudanese Bayraktar Akıncı combat drone successfully targeted and destroyed an RSF-operated FK-2000 air defense platform during the border clash. Ethiopian Prime Minister Abiy Ahmed issued a formal warning directing RSF elements to withdraw from the frontier zone amid accusations of cross-border staging. The skirmishes underscore growing geopolitical friction and regionalization risks surrounding Sudan's civil war.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n5i3ih47vg2q",
-        "https://t.me/ClashReport/111795"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "US Accelerates Military Staging Near Cuba as Diplomatic Pressure Mounts",
-      "region": "Caribbean",
-      "countries": [
-        "USA",
-        "CUB",
-        "TTO"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "President Donald Trump and Defense Secretary Pete Hegseth revealed that the Pentagon is actively preparing and refining operational strike and contingency options regarding Cuba, including demanding complete demilitarization. U.S. warships USS Minneapolis-Saint Paul and USS Hershel 'Woody' Williams deployed to international waters north of Cuba alongside exercises conducted around Naval Station Guantanamo Bay. Cuban President Miguel Díaz-Canel placed armed forces on high defense alert while condemning U.S. intervention threats. Concurrently, Trinidad and Tobago severed diplomatic ties and recalled its mission from Havana under heightened U.S. economic and regional pressure.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5hgcypezd2v",
-        "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5gnyv7dwi2o"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Suicide Bombing Kills 27 at Pakistan Funeral Amid Resurgent Cross-Border Conflict",
-      "region": "South Asia",
-      "countries": [
-        "PAK",
-        "AFG"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "A suicide bomber detonated an explosive vest at a funeral gathering in Qambar Khel village within Pakistan's Khyber Pakhtunkhwa province, killing at least 27 people and wounding dozens. The attack represents one of the deadliest sectarian and militant strikes in the northwest region in recent months. The mass-casualty incident follows consecutive rounds of retaliatory cross-border airstrikes between the Pakistani military and Afghan Taliban forces. Islamabad continues to accuse Afghanistan-based elements of harboring insurgent factions destabilizing the border region.",
-      "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612240325.aspx",
-        "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-        "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Japan Approves Historic ¥151.7 Trillion Budget Featuring 50% Surge in Defense Allocations",
+      "title": "Japan Approves Record Fiscal 2027 Defense Spending and Host-Nation Support",
       "region": "East Asia",
       "countries": [
         "JPN",
         "USA"
       ],
       "threat_level": "ELEVATED",
-      "synthesis": "The Japanese Cabinet under Prime Minister Sanae Takaichi approved a record draft budget of ¥151.66 trillion ($935 billion) for FY2027, featuring a historic defense increase of nearly 50% to ¥13.39 trillion ($82.7 billion). The blueprint accelerates Tokyo's long-term defense posture overhaul, funding advanced missile strike capabilities, counter-UAS systems, and domestic defense industrial modernization. Concurrently, Japan agreed to a 51% hike in host-nation financial support for stationed U.S. forces, committing ¥1.66 trillion ($10.25 billion) over five years. The spending program aligns with revised national defense guidelines focusing on regional deterrence against China and Russia.",
+      "synthesis": "Japan's cabinet approved a record fiscal 2027 draft budget featuring a defense spending surge of nearly 50% to 13.39 trillion yen ($82.7 billion). Additionally, Tokyo agreed to increase its host-nation financial support for stationed U.S. military personnel by over 50% to approximately 1.66 trillion yen ($10.3 billion) over a five-year period to solidify the bilateral defense posture amid rising regional security pressures.",
       "source_urls": [
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5iftlrxfz2e",
-        "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-        "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy"
+        "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+        "https://t.me/geopolitics_prime/79655",
+        "https://www.cna.com.tw/news/aopl/202612250109.aspx"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "US Prepares Military Options Against Cuba and Deploys Marines to Guantanamo",
+      "region": "Caribbean",
+      "countries": [
+        "CUB",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump labeled Cuba a weakened nation and stated he will decide within weeks whether to initiate military action to force political change and demilitarization. The Pentagon advanced operational contingency plans and deployed Marine units near Naval Station Guantanamo Bay, prompting Havana to ramp up defense preparations and draw international calls for calm.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5hgcypezd2v",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5eqxk43dz26",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5foeyjv7n2j",
+        "https://t.me/geopolitics_prime/79630"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Turkey Initiates S-400 Transfer to Clear Path for F-35 Program Return",
+      "region": "Middle East",
+      "countries": [
+        "TUR",
+        "IDN",
+        "RUS",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Turkey's National Defense Ministry announced it has begun relinquishing ownership of its Russian-made S-400 air defense systems—reportedly transferring them to Indonesia—in order to lift U.S. CAATSA sanctions, resolve diplomatic hurdles, and secure Ankara's reentry into the F-35 fighter jet procurement program.",
+      "source_urls": [
+        "https://t.me/osint613/19485",
+        "https://bsky.app/profile/reuters.com/post/3n5gvipyalh2s",
+        "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ftb2txv42g"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Catastrophic Urban Flash Floods Leave Over 115 Dead in Kinshasa",
+      "region": "Central Africa",
+      "countries": [
+        "COD"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Torrential rains and rapid urbanisation triggered severe flash flooding in Kinshasa, the capital of the Democratic Republic of the Congo, leaving at least 115 people dead from drowning, electrocutions, and building collapses. The disaster severely overwhelmed local emergency response services and destroyed critical urban infrastructure.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+        "https://bsky.app/profile/apnews.com/post/3n5hc34jxiq2t",
+        "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+        "https://bsky.app/profile/reuters.com/post/3n5gmkhv5zj2o"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Suicide Bombing at Northwest Pakistan Funeral Kills Dozens",
+      "region": "South Asia",
+      "countries": [
+        "PAK"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "A suicide bomber detonated an explosive vest at a crowded funeral ceremony in Qambar Khel village, Khyber Pakhtunkhwa province, killing at least 27 people and wounding scores more. The attack occurred amid rising cross-border friction and insurgent violence in Pakistan's northwestern frontier regions.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+        "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+        "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
       ]
     },
     {
       "rank": 10,
-      "title": "Catastrophic Floods and Landslides Claim Over 180 Lives Across Central Africa and South America",
-      "region": "Central Africa",
+      "title": "Houthi Forces Capture Jabal Arous High Ground Overlooking Taiz City",
+      "region": "Middle East",
       "countries": [
-        "COD",
-        "PER",
-        "BOL"
+        "YEM"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Torrential flash flooding overwhelmed Kinshasa, the capital of the Democratic Republic of the Congo, killing at least 115 people through building collapses, electrocutions, and drownings while impacting over 5,600 households. In South America, extreme precipitation associated with an intense El Niño weather cycle triggered extensive mudslides across the Andean region. Peruvian emergency officials confirmed the landslide death toll climbed to 64 following a second massive slide in two weeks, alongside dozens of trapped miners rescued in Bolivia. The dual humanitarian disasters have overwhelmed municipal disaster management infrastructure across both continents.",
+      "synthesis": "Houthi Ansarallah forces captured Jabal Arous and adjacent strategic positions in the Jabal Sabr range, securing the highest vantage point overlooking Yemen's besieged city of Taiz. The tactical advance tightened the siege on the provincial capital amid ongoing separate Houthi missile and drone strike campaigns targeting Saudi energy infrastructure.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n5gup43ihv2f",
-        "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6saepps26",
+        "https://t.me/AMK_Mapping/42471",
+        "https://t.me/geopolitics_prime/79634",
+        "https://t.me/AMK_Mapping/42425"
       ]
     }
   ],
