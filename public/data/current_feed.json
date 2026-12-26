@@ -1,41 +1,26 @@
 {
-  "last_updated": "2026-12-26T11:26:17.484556+00:00",
+  "last_updated": "2026-12-26T17:17:52.361853+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Russian Missile Barrage and Critical Infrastructure Strikes Following Expiration of Christmas Truce",
+      "title": "Russian Missile and Drone Barrage Cripples Kyiv Infrastructure Following Expired Ceasefire",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Following the expiration of the 48-hour Christmas ceasefire, Russian forces resumed extensive missile, drone, and glide-bomb campaigns targeting Ukrainian infrastructure. Strikes hit Kyiv's Darnytska TPP-4 energy facility and Black Sea cargo vessels, severing heating to thousands of buildings and causing widespread blackouts. Both belligerents reported thousands of truce violations during the holiday pause before intensive kinetic engagements resumed.",
+      "synthesis": "Following the expiration of the 48-hour Christmas truce on December 25, Russian forces resumed intensive aerial bombardments across Ukraine utilizing ballistic, cruise, and hypersonic missiles alongside long-range drones. In Kyiv, strikes directly impacted the Darnytsia Combined Heat and Power Plant (CHP-4), disrupting water distribution across the capital's left bank and severing centralized heating to nearly 3,000 apartment complexes. Concurrently, Russian Geran-series drones attacked commercial maritime vessels operating near Chornomorsk port in Odesa Oblast, while long-range Ukrainian strike drones targeted industrial sites in Perm, Russia.",
       "source_urls": [
+        "https://t.me/militarysummary/33974",
         "https://t.me/militarysummary/33972",
-        "https://t.me/geopolitics_prime/79704",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku67mg7r22",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jptfoha22e"
       ]
     },
     {
       "rank": 2,
-      "title": "Finland Intercepts and Downs Armed Russian Kh-101 Cruise Missile in National Airspace",
-      "region": "Northern Europe",
-      "countries": [
-        "FIN",
-        "RUS"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "The Finnish Air Force scrambled F/A-18 Hornets and successfully intercepted and destroyed an armed Russian Kh-101 cruise missile that violated Finnish airspace near Pyhäjärvi. Finnish President Alexander Stubb and military officials confirmed the missile tracked through national airspace for roughly 30 minutes before interception near a weapons depot, marking Finland's first peacetime shootdown of an inbound missile.",
-      "source_urls": [
-        "https://t.me/OSINTdefender/21010",
-        "https://t.me/war_monitor/48506",
-        "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Escalating US-Cuba Tensions and Naval Posturing Near Guantanamo Bay",
+      "title": "U.S. Escalates Military Posture Near Cuba with Naval Assets and Aerial Tanker Surges",
       "region": "Caribbean / North America",
       "countries": [
         "USA",
@@ -43,125 +28,149 @@
         "TTO"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The U.S. Navy surged special operations and naval assets near Cuba, including the deployment of the expeditionary sea base USS Hershel 'Woody' Williams carrying 160th SOAR helicopters alongside USSOUTHCOM amphibious exercises. President Trump declined to rule out regime change and warned Havana to demilitarize, prompting Trinidad and Tobago to withdraw its diplomatic personnel from Cuba amid heightened regional friction.",
+      "synthesis": "Washington significantly ramped up military posturing in the Caribbean Basin, deploying the expeditionary sea base USS Hershel 'Woody' Williams with 160th SOAR helicopters alongside naval maneuvers near Guantanamo Bay. At least 16 U.S. Air Force refueling tankers (KC-135s and KC-46As) and HC-130J search-and-rescue aircraft were repositioned to Florida airfields, coinciding with FAA mandatory offshore rerouting of commercial air traffic off Miami. In response, Havana mobilized defensive emplacements and rejected foreign exile discussions, while Trinidad and Tobago downgraded ties and withdrew diplomatic staff from Cuba citing mounting risks of direct military confrontation.",
       "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5li3oln372g",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5lfyqjs462i",
+        "https://t.me/ClashReport/111888",
         "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-        "https://t.me/geopolitics_prime/79695",
         "https://bsky.app/profile/apnews.com/post/3n5jp6z7ujv26"
       ]
     },
     {
-      "rank": 4,
-      "title": "Boko Haram Ambush Kills 56 Chadian Soldiers in Lake Chad Basin",
-      "region": "Central Africa",
-      "countries": [
-        "TCD",
-        "NGA",
-        "NER"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "A major assault by Boko Haram militants against a Chadian military patrol near the Niger border resulted in the deaths of 56 soldiers and wounded 145 others, with security forces reporting around 200 militants also killed. The deadly ambush highlights a wide resurgence of jihadist violence and insurgent activity affecting the Lake Chad basin.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "https://www.cna.com.tw/news/aopl/202612260081.aspx"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Strait of Hormuz Tanker Incidents and Iranian Regional Escalation Warnings",
+      "rank": 3,
+      "title": "Strait of Hormuz Tanker Interdictions and Drone Strikes Escalate Gulf Maritime Crisis",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "OMN",
         "IRQ",
-        "KWT"
+        "OMN"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Multiple commercial oil tankers caught fire in the eastern Strait of Hormuz after allegedly striking naval mines following Iranian transit warnings. Concurrently, regional militia groups claimed drone attacks targeting U.S. installations in Kuwait, while the IRGC warned that renewed U.S.-Israeli strikes could halt millions of barrels of regional energy output and targeted AI infrastructure.",
+      "synthesis": "Maritime security deteriorated sharply across the Persian Gulf and the Gulf of Oman following repeated attacks on commercial tankers by naval mines, anti-ship missiles, and one-way attack drones. The commercial vessel Al Tarf caught fire after a strike off Oman's Sohar port, while multiple vessels reportedly struck mines in the Strait of Hormuz after IRGC operational warnings. Iraqi officials dispatched an emergency delegation to Tehran following 13 drone strikes that hit tankers berthed near Basra between December 15 and 23, inflicting over $700 million in commercial losses.",
       "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ll5gw4j32j",
         "https://t.me/geopolitics_prime/79680",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jexe5f7y22",
-        "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+        "https://t.me/osint613/19493",
+        "https://t.me/geopolitics_prime/79637"
       ]
     },
     {
-      "rank": 6,
-      "title": "Catastrophic Urban Flooding and Mudslides Kill Over 115 in Kinshasa",
-      "region": "Central Africa",
-      "countries": [
-        "COD"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Severe torrential rains triggered catastrophic flash floods and mudslides across the Democratic Republic of the Congo's capital, Kinshasa, leaving at least 115 people dead and thousands displaced. The disaster overwhelmed local emergency infrastructure, causing widespread structural collapses and power outages.",
-      "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612260005.aspx",
-        "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n5hc34jxiq2t"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Japan Approves Historic FY2027 Defense Budget and Host-Nation Support Increase",
-      "region": "East Asia",
-      "countries": [
-        "JPN",
-        "USA"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Japan's Cabinet approved a record ¥151.66 trillion budget for fiscal 2027, featuring a historic defense spending surge of nearly 50% to 13.39 trillion yen ($82.8 billion) prioritizing autonomous drones and air defense. Additionally, Tokyo agreed to boost its five-year host-nation support for stationed U.S. military forces by over 50% to ¥1.66 trillion ($10.3 billion).",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jcfdezhk26",
-        "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202612250109.aspx"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Sudan Accuses Ethiopia of 'Declaration of War' Amid Border Clashes with RSF",
+      "rank": 4,
+      "title": "Sudan Accuses Ethiopia of 'Declaration of War' as Border Clashes Involving RSF Intensify",
       "region": "East Africa",
       "countries": [
         "SDN",
         "ETH"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The Sudanese Armed Forces accused Ethiopia of direct aggression and a declaration of war after Rapid Support Forces (RSF) reportedly crossed the border from Ethiopian territory, prompting intense armed clashes and drone strikes. Addis Ababa rejected the accusations, calling instead for a ceasefire as Khartoum appealed for emergency Arab League and African Union intervention.",
+      "synthesis": "The Sudanese government formally accused Ethiopia of an act of aggression tantamount to a declaration of war, alleging Addis Ababa is actively facilitating cross-border combat operations by the Rapid Support Forces (RSF). Sudanese Armed Forces engaged RSF units near the border around Shaybeet, utilizing Turkish-built combat drones to neutralize an RSF FK-2000 air defense battery. Ethiopia's Prime Minister Abiy Ahmed publicly dismissed allegations of direct involvement and warned RSF paramilitaries to stay off Ethiopian soil, even as Khartoum petitioned the African Union and the Arab League for emergency convening.",
       "source_urls": [
         "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+        "https://bsky.app/profile/reuters.com/post/3n5knn27slr2f",
         "https://t.me/geopolitics_prime/79678",
-        "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+        "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Boko Haram Ambush Kills 56 Chadian Soldiers in Lake Chad Basin",
+      "region": "Central Africa",
+      "countries": [
+        "TCD",
+        "NER"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A large-scale cross-border raid carried out by Boko Haram insurgents against a Chadian military patrol near the Nigerien border resulted in the deaths of 56 Chadian soldiers and wounded 145 others. Chadian military forces engaged the militants in protracted close-quarters combat, reporting that approximately 200 attackers were neutralized before surviving elements retreated across the frontier into Niger. The ambush represents one of the deadliest single-engagement casualty tolls sustained by Chadian security forces in recent years.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5liggebju22",
+        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Finland Shoots Down Russian Kh-101 Cruise Missile in Peacetime Airspace Violation",
+      "region": "Northern Europe",
+      "countries": [
+        "FIN",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Finnish Air Force intercepted and shot down an armed Russian Kh-101 cruise missile that entered sovereign Finnish airspace and flew for roughly 30 minutes on a heading toward an ammunition storage depot near Haapajärvi. President Alexander Stubb confirmed the intercept by an F/A-18 Hornet, marking Finland's first peacetime shootdown of an intruding foreign missile. While Helsinki assessed the missile had likely drifted off course during Russian strikes on Ukraine, Finnish and Russian border authorities scheduled an in-person meeting to formally address the violation.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5let7abti27",
+        "https://t.me/OSINTdefender/21010",
+        "https://bsky.app/profile/noelreports.com/post/3n5j2gqfj3s2x",
+        "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Iraqi Forces on Highest Alert Following Kata'ib Hezbollah Threats and Strike Retaliation",
+      "region": "Middle East",
+      "countries": [
+        "IRQ",
+        "KWT",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Iraqi Prime Minister Ali al-Zaidi ordered security forces onto maximum alert and reinforced Baghdad's Green Zone after Iran-aligned militia Kata'ib Hezbollah issued direct threats against the U.S. Embassy and state-affiliated commercial assets. The confrontation escalated following suspected U.S. MQ-9 drone strikes against militia convoys in Jurf al-Sakhar and Iraqi state arrests of 10 militia commanders as part of a campaign to disarm non-state actors. Concurrently, Kata'ib Hezbollah claimed cross-border drone strikes targeting Kuwait, prompting Kuwaiti air defense interceptions and formal protests under UN Article 51.",
+      "source_urls": [
+        "https://t.me/ClashReport/111893",
+        "https://bsky.app/profile/reuters.com/post/3n5lbzs4a5m2f",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5l2e7xjjs2k",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jexe5f7y22"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Houthi Missile Debris Kills Two in Riyadh as Taiz Offensive Breaches Strategic Defenses",
+      "region": "Middle East",
+      "countries": [
+        "SAU",
+        "YEM"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Debris from an intercepted Houthi ballistic missile targeting the Riyadh metropolitan area killed two civilians and injured 24 others, marking the first conflict-related fatalities recorded in the Saudi capital since October. Simultaneously, Houthi forces achieved substantial tactical gains on the ground in southwestern Yemen, capturing the strategic Cairo Fortress and the peak of Jabal Arous overlooking Taiz. The territorial breakthrough prompted heavy retaliatory Saudi airstrikes and artillery barrages around Taiz and the Red Sea fuel terminal at Ras Isa.",
+      "source_urls": [
+        "https://bsky.app/profile/reuters.com/post/3n5lf44wse42s",
+        "https://t.me/geopolitics_prime/79684",
+        "https://t.me/geopolitics_prime/79682",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6saepps26"
       ]
     },
     {
       "rank": 9,
-      "title": "Thousands Protest in Bangladesh Ahead of Ousted Prime Minister Sheikh Hasina's Planned Return",
-      "region": "South Asia",
+      "title": "South Korea Commences Detailed Design and Construction Phase for Nuclear Submarines",
+      "region": "East Asia",
       "countries": [
-        "BGD",
-        "IND"
+        "KOR",
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "An estimated 15,000 supporters of ousted Prime Minister Sheikh Hasina rallied, clashed with security forces, and blocked highways across Bangladesh as interim authorities heightened border security. Hasina announced plans to return from exile in India despite facing an outstanding death sentence for crimes against humanity, elevating fears of severe domestic unrest.",
+      "threat_level": "ELEVATED",
+      "synthesis": "South Korean President Lee Jae-myung officially announced that Seoul has initiated the detailed design and construction phase of its domestic nuclear-powered attack submarine program. The strategic naval initiative aims to expand South Korea's maritime deterrence capabilities amid elevated regional tensions in the Indo-Pacific. While structural naval design work has started, South Korea is actively conducting high-level negotiations with Washington to secure enriched uranium fuel supplies required for the submarine reactors under existing bilateral nuclear cooperation pacts.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-        "https://www.cna.com.tw/news/aopl/202612260058.aspx",
-        "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku7d224p27",
+        "https://www.cna.com.tw/news/aopl/202612260063.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+        "https://bsky.app/profile/reuters.com/post/3n5kbmtxxmg2o"
       ]
     },
     {
       "rank": 10,
-      "title": "Houthis Capture Strategic Cairo Fortress and Al-Arus Mountain Overlooking Taiz",
+      "title": "Pro-Hezbollah Blockades and Clashes Paralyze Access to Beirut International Airport",
       "region": "Middle East",
       "countries": [
-        "YEM",
-        "SAU"
+        "LBN"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Yemeni Houthi forces captured the strategic Cairo Fortress and Jabal Arous in the Jabal Sabr range, securing the highest vantage points overlooking the besieged city of Taiz. The tactical advance compromised Saudi-backed coalition defensive lines and tightened the siege on the urban center amid ongoing airstrikes.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Hezbollah supporters launched extensive street protests and physical blockades along primary arterial transit routes leading to Beirut's Rafic Hariri International Airport, forcing travelers to bypass obstacles on foot. The disruptions included stone-throwing, debris barriers, and intermittent gunfire near the Khaldeh Bridge, alongside clashes with Lebanese internal security forces near government headquarters. The agitation followed an overnight cyber breach that defaced the airport's official website with Hezbollah insignia, escalating civil and political friction in the Lebanese capital.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/79684",
-        "https://t.me/geopolitics_prime/79682",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6saepps26"
+        "https://bsky.app/profile/reuters.com/post/3n5llkox46a23",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5l2wguqm42o",
+        "https://t.me/BellumActaNews/179443",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
       ]
     }
   ],

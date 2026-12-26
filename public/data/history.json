@@ -1,5 +1,182 @@
 [
   {
+    "timestamp": "2026-12-26T17:17:52.361853+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Russian Missile and Drone Barrage Cripples Kyiv Infrastructure Following Expired Ceasefire",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Following the expiration of the 48-hour Christmas truce on December 25, Russian forces resumed intensive aerial bombardments across Ukraine utilizing ballistic, cruise, and hypersonic missiles alongside long-range drones. In Kyiv, strikes directly impacted the Darnytsia Combined Heat and Power Plant (CHP-4), disrupting water distribution across the capital's left bank and severing centralized heating to nearly 3,000 apartment complexes. Concurrently, Russian Geran-series drones attacked commercial maritime vessels operating near Chornomorsk port in Odesa Oblast, while long-range Ukrainian strike drones targeted industrial sites in Perm, Russia.",
+        "source_urls": [
+          "https://t.me/militarysummary/33974",
+          "https://t.me/militarysummary/33972",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku67mg7r22",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jptfoha22e"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "U.S. Escalates Military Posture Near Cuba with Naval Assets and Aerial Tanker Surges",
+        "region": "Caribbean / North America",
+        "countries": [
+          "USA",
+          "CUB",
+          "TTO"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Washington significantly ramped up military posturing in the Caribbean Basin, deploying the expeditionary sea base USS Hershel 'Woody' Williams with 160th SOAR helicopters alongside naval maneuvers near Guantanamo Bay. At least 16 U.S. Air Force refueling tankers (KC-135s and KC-46As) and HC-130J search-and-rescue aircraft were repositioned to Florida airfields, coinciding with FAA mandatory offshore rerouting of commercial air traffic off Miami. In response, Havana mobilized defensive emplacements and rejected foreign exile discussions, while Trinidad and Tobago downgraded ties and withdrew diplomatic staff from Cuba citing mounting risks of direct military confrontation.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5li3oln372g",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5lfyqjs462i",
+          "https://t.me/ClashReport/111888",
+          "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+          "https://bsky.app/profile/apnews.com/post/3n5jp6z7ujv26"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Strait of Hormuz Tanker Interdictions and Drone Strikes Escalate Gulf Maritime Crisis",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "IRQ",
+          "OMN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Maritime security deteriorated sharply across the Persian Gulf and the Gulf of Oman following repeated attacks on commercial tankers by naval mines, anti-ship missiles, and one-way attack drones. The commercial vessel Al Tarf caught fire after a strike off Oman's Sohar port, while multiple vessels reportedly struck mines in the Strait of Hormuz after IRGC operational warnings. Iraqi officials dispatched an emergency delegation to Tehran following 13 drone strikes that hit tankers berthed near Basra between December 15 and 23, inflicting over $700 million in commercial losses.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ll5gw4j32j",
+          "https://t.me/geopolitics_prime/79680",
+          "https://t.me/osint613/19493",
+          "https://t.me/geopolitics_prime/79637"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Sudan Accuses Ethiopia of 'Declaration of War' as Border Clashes Involving RSF Intensify",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The Sudanese government formally accused Ethiopia of an act of aggression tantamount to a declaration of war, alleging Addis Ababa is actively facilitating cross-border combat operations by the Rapid Support Forces (RSF). Sudanese Armed Forces engaged RSF units near the border around Shaybeet, utilizing Turkish-built combat drones to neutralize an RSF FK-2000 air defense battery. Ethiopia's Prime Minister Abiy Ahmed publicly dismissed allegations of direct involvement and warned RSF paramilitaries to stay off Ethiopian soil, even as Khartoum petitioned the African Union and the Arab League for emergency convening.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+          "https://bsky.app/profile/reuters.com/post/3n5knn27slr2f",
+          "https://t.me/geopolitics_prime/79678",
+          "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Boko Haram Ambush Kills 56 Chadian Soldiers in Lake Chad Basin",
+        "region": "Central Africa",
+        "countries": [
+          "TCD",
+          "NER"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A large-scale cross-border raid carried out by Boko Haram insurgents against a Chadian military patrol near the Nigerien border resulted in the deaths of 56 Chadian soldiers and wounded 145 others. Chadian military forces engaged the militants in protracted close-quarters combat, reporting that approximately 200 attackers were neutralized before surviving elements retreated across the frontier into Niger. The ambush represents one of the deadliest single-engagement casualty tolls sustained by Chadian security forces in recent years.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5liggebju22",
+          "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+          "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Finland Shoots Down Russian Kh-101 Cruise Missile in Peacetime Airspace Violation",
+        "region": "Northern Europe",
+        "countries": [
+          "FIN",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Finnish Air Force intercepted and shot down an armed Russian Kh-101 cruise missile that entered sovereign Finnish airspace and flew for roughly 30 minutes on a heading toward an ammunition storage depot near Haapajärvi. President Alexander Stubb confirmed the intercept by an F/A-18 Hornet, marking Finland's first peacetime shootdown of an intruding foreign missile. While Helsinki assessed the missile had likely drifted off course during Russian strikes on Ukraine, Finnish and Russian border authorities scheduled an in-person meeting to formally address the violation.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5let7abti27",
+          "https://t.me/OSINTdefender/21010",
+          "https://bsky.app/profile/noelreports.com/post/3n5j2gqfj3s2x",
+          "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Iraqi Forces on Highest Alert Following Kata'ib Hezbollah Threats and Strike Retaliation",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "KWT",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iraqi Prime Minister Ali al-Zaidi ordered security forces onto maximum alert and reinforced Baghdad's Green Zone after Iran-aligned militia Kata'ib Hezbollah issued direct threats against the U.S. Embassy and state-affiliated commercial assets. The confrontation escalated following suspected U.S. MQ-9 drone strikes against militia convoys in Jurf al-Sakhar and Iraqi state arrests of 10 militia commanders as part of a campaign to disarm non-state actors. Concurrently, Kata'ib Hezbollah claimed cross-border drone strikes targeting Kuwait, prompting Kuwaiti air defense interceptions and formal protests under UN Article 51.",
+        "source_urls": [
+          "https://t.me/ClashReport/111893",
+          "https://bsky.app/profile/reuters.com/post/3n5lbzs4a5m2f",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5l2e7xjjs2k",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jexe5f7y22"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Houthi Missile Debris Kills Two in Riyadh as Taiz Offensive Breaches Strategic Defenses",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Debris from an intercepted Houthi ballistic missile targeting the Riyadh metropolitan area killed two civilians and injured 24 others, marking the first conflict-related fatalities recorded in the Saudi capital since October. Simultaneously, Houthi forces achieved substantial tactical gains on the ground in southwestern Yemen, capturing the strategic Cairo Fortress and the peak of Jabal Arous overlooking Taiz. The territorial breakthrough prompted heavy retaliatory Saudi airstrikes and artillery barrages around Taiz and the Red Sea fuel terminal at Ras Isa.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n5lf44wse42s",
+          "https://t.me/geopolitics_prime/79684",
+          "https://t.me/geopolitics_prime/79682",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6saepps26"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "South Korea Commences Detailed Design and Construction Phase for Nuclear Submarines",
+        "region": "East Asia",
+        "countries": [
+          "KOR",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "South Korean President Lee Jae-myung officially announced that Seoul has initiated the detailed design and construction phase of its domestic nuclear-powered attack submarine program. The strategic naval initiative aims to expand South Korea's maritime deterrence capabilities amid elevated regional tensions in the Indo-Pacific. While structural naval design work has started, South Korea is actively conducting high-level negotiations with Washington to secure enriched uranium fuel supplies required for the submarine reactors under existing bilateral nuclear cooperation pacts.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku7d224p27",
+          "https://www.cna.com.tw/news/aopl/202612260063.aspx",
+          "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+          "https://bsky.app/profile/reuters.com/post/3n5kbmtxxmg2o"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Pro-Hezbollah Blockades and Clashes Paralyze Access to Beirut International Airport",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Hezbollah supporters launched extensive street protests and physical blockades along primary arterial transit routes leading to Beirut's Rafic Hariri International Airport, forcing travelers to bypass obstacles on foot. The disruptions included stone-throwing, debris barriers, and intermittent gunfire near the Khaldeh Bridge, alongside clashes with Lebanese internal security forces near government headquarters. The agitation followed an overnight cyber breach that defaced the airport's official website with Hezbollah insignia, escalating civil and political friction in the Lebanese capital.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n5llkox46a23",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5l2wguqm42o",
+          "https://t.me/BellumActaNews/179443",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-26T11:26:17.484556+00:00",
     "top_events": [
       {
@@ -4537,173 +4714,6 @@
           "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f",
           "https://bsky.app/profile/apnews.com/post/3n4u73c5hs22k",
           "https://bsky.app/profile/reuters.com/post/3n4uq2yqgkk24"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-17T04:36:32.066992+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Russia and Ukraine Execute Massive Multi-Day Prisoner Swap",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR",
-          "BLR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Russia and Ukraine completed a massive, multi-day prisoner exchange at the Belarusian border involving over 3,400 military personnel in total. The unprecedented transfer was facilitated by U.S. diplomatic mediation, with senior American envoys observing the proceedings. The humanitarian breakthrough unfolded amidst ongoing heavy front-line combat and strategic air strikes.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
-          "https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/",
-          "https://www.cna.com.tw/news/aopl/202612160327.aspx"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "US and India Sign Landmark $500 Billion Interim Trade Agreement",
-        "region": "South Asia / North America",
-        "countries": [
-          "USA",
-          "IND"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "On the sidelines of the G20 summit in Florida, the United States and India finalized a major interim bilateral trade agreement valued at over $500 billion. Under the pact, India committed to eliminating tariffs on American industrial goods and purchasing extensive U.S. energy and technology products.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/",
-          "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Israeli Artillery Strike Accidentally Hits UN Facility in Southern Syria",
-        "region": "Middle East",
-        "countries": [
-          "ISR",
-          "SYR",
-          "NPL"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "An errant Israeli artillery shell struck a United Nations outpost near Mount Hermon in southern Syria, resulting in the deaths of multiple Nepalese peacekeepers and numerous injuries. The Israeli military expressed regret, confirmed the strike was unintentional, and launched an immediate probe.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612170024.aspx",
-          "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
-          "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "US Department of Justice Emergency System Breached in AI Hacking Campaign",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "AI-driven hackers exploited Microsoft system vulnerabilities to breach the U.S. Department of Justice emergency notification system and approximately 80 other federal, state, and local government agencies. The widespread cyber campaign triggered emergency investigations and temporary system shutdowns across multiple departments.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612170043.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4syhvffo72f",
-          "https://www.cna.com.tw/news/aopl/202612150158.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Iranian Maritime Threats Escalate With Oil Tanker Attacks and Blockade Rhetoric",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "IRQ",
-          "SAU"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tensions in the Persian Gulf and Strait of Hormuz intensified as Iranian forces and proxies targeted multiple commercial oil tankers in Iraqi and Saudi waters with missile and mine strikes. Meanwhile, Iranian leadership announced active operational measures to break the U.S. naval blockade.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n4syzmqrqz2q",
-          "https://t.me/AMK_Mapping/42061",
-          "https://t.me/geopolitics_prime/79209"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "EU and India Formally Sign Landmark Free Trade Agreement",
-        "region": "Europe / South Asia",
-        "countries": [
-          "BEL",
-          "IND",
-          "FRA"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "The European Union and India formally signed a comprehensive free trade agreement in Brussels covering a combined market of two billion people. The pact eliminates or significantly reduces tariffs on 96.6% of EU goods exported to India.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612170016.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Iraqi Prime Minister Cracks Down on Iran-Backed Kataib Hezbollah Militias",
-        "region": "Middle East",
-        "countries": [
-          "IRQ",
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iraqi Prime Minister Ali al-Zaidi ordered the dissolution of three Popular Mobilization Forces brigades linked to Kataib Hezbollah following a standoff over the strategic Jurf al-Sakhar stronghold. Iraqi security forces subsequently sealed entrances to the base with concrete barriers.",
-        "source_urls": [
-          "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php",
-          "https://t.me/AMK_Mapping/42050",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4rjcvjfqf2o"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "US Congress Passes 'Porcupine Act' to Streamline Taiwan Arms Sales",
-        "region": "East Asia",
-        "countries": [
-          "USA",
-          "TWN"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "The U.S. House of Representatives passed the 'Porcupine Act' to significantly strengthen Taiwan's defense capabilities by accelerating and streamlining arms sales processes. The legislation has been sent to President Trump for final signature.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aipl/202612170029.aspx"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "G20 Summit Closes in Miami Amid Deep Transatlantic Divides Over Ukraine",
-        "region": "Global",
-        "countries": [
-          "USA",
-          "RUS",
-          "UKR",
-          "DEU"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The G20 summit concluded in Florida with sharp divisions between the U.S. administration and European leaders over Russia policy and peace negotiations. President Trump criticized Ukrainian leadership and defended direct diplomatic engagement with Moscow, drawing pushback from European counterparts.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4s2jh2fdp2a",
-          "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
-          "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Ukrainian Long-Range Strikes Hit Perm Powder Plant Deep Inside Russia",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian forces successfully launched FP-5 Flamingo cruise missiles over 1,600 kilometers into Russian territory, striking the Perm Powder Plant in a deep rear attack. The strikes damaged a boiler house and disrupted critical propellant and gunpowder manufacturing amidst severe winter conditions.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n4ry5pka2c2x",
-          "https://bsky.app/profile/noelreports.com/post/3n4rk5z5rfc2x",
-          "https://t.me/AMK_Mapping/42040"
         ]
       }
     ]
