@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25T18:22:10.631109+00:00",
-  "rolling_brier_score": 0.3129,
-  "accuracy_percentage": 42.8,
-  "total_evaluated": 138,
+  "last_updated": "2026-12-26T04:33:16.860892+00:00",
+  "rolling_brier_score": 0.3157,
+  "accuracy_percentage": 42.6,
+  "total_evaluated": 141,
   "rules": [
     {
       "rule_id": "R-001",
@@ -22,7 +22,7 @@
       "rule_id": "R-003",
       "category": "Legislative Scheduling, Statutory, and Regulatory Docket Latency",
       "rule": "Only forecast legislative floor votes, statutory filings, or defense nominee confirmations on 24-48h horizons when a scheduled parliamentary calendar item or official docket date is already confirmed; account for weekend recesses and coalition negotiations.",
-      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, FC-20261207-079, FC-20261209-085/086, and FC-20261210-088/089/090.",
+      "learned_from": "FC-20261122-028, FC-20261125-037, FC-20261127-043, FC-20261127-044, FC-20261127-045, FC-20261203-064, FC-20261204-067, FC-20261205-073, FC-20261207-079, FC-20261209-085/086, FC-20261210-088/089/090, and FC-20261225-143.",
       "active": true
     },
     {
@@ -134,7 +134,7 @@
       "rule_id": "R-019",
       "category": "Active Frontline Persistence Despite Diplomatic Signaling",
       "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods, tentative ceasefires, or holiday truces; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting formal or informal truce announcements to halt tactical clashes.",
-      "learned_from": "FC-20261214-105 and FC-20261224-139.",
+      "learned_from": "FC-20261214-105, FC-20261224-139, and FC-20261225-142.",
       "active": true
     },
     {
@@ -301,16 +301,16 @@
     {
       "rule_id": "R-043",
       "category": "Tactical Holiday De-Escalation vs. Sustained Street Protest Termination",
-      "rule": "Political and factional movements often announce temporary, short-duration tactical pauses or holiday freezes in street demonstrations, roadblocks, or public agitations to manage domestic optics and public relations, making short-horizon (24-48h) forecasts of localized protest suspensions highly reliable when backed by factional statements.",
-      "learned_from": "FC-20261224-140.",
+      "rule": "Political and factional movements often announce temporary, short-duration tactical pauses or holiday freezes in street demonstrations, roadblocks, or public agitations to manage domestic optics and public relations, making short-horizon (24-48h) forecasts of localized protest suspensions highly reliable when backed by factional statements; however, do not assume these temporary holiday pauses translate to permanent terminations of civil unrest.",
+      "learned_from": "FC-20261224-140 and FC-20261225-144.",
       "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 107,
-      "accuracy_pct": 45.8,
-      "mean_brier": 0.3124
+      "evaluated": 110,
+      "accuracy_pct": 45.5,
+      "mean_brier": 0.3162
     },
     "1-week": {
       "evaluated": 26,

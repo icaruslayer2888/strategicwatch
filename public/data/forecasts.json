@@ -2321,10 +2321,10 @@
     "rationale": "Given the active 48-hour Christmas truce currently underway across the Russia-Ukraine contact line, formal military public-affairs readouts documenting post-ceasefire tactical friction will be released within 24 hours of the truce's conclusion because defense commands routinely compile and publish holiday enforcement tallies.",
     "metric": "Reuters, AP News, or official Ukrainian General Staff channels will publish a post-ceasefire violation tally by 2026-12-27.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "As predicted, the Ukrainian General Staff and international reporting channels published detailed tactical friction and violation readouts following the conclusion of the 48-hour Christmas ceasefire on December 26. Official military reports confirmed thousands of post-ceasefire violations and renewed strikes across front lines."
   },
   {
     "forecast_id": "FC-20261225-143",
@@ -2339,10 +2339,10 @@
     "rationale": "Given that Singaporean judicial authorities have already publicly scheduled the prosecution of Megaspeed for December 28 in connection with illicit Nvidia chip-smuggling schemes, formal court filings will occur as docketed because scheduled criminal arraignments proceed reliably on statutory dates.",
     "metric": "Channel News Asia or Reuters will confirm the formal filing of charges against Megaspeed by 2026-12-29.",
     "confidence_score": 0.84,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.7056,
+    "post_mortem": "Although Singaporean authorities previously scheduled court proceedings for Megaspeed International regarding Nvidia chip-smuggling schemes for December 28, the evaluation date of December 26 falls before this statutory filing date."
   },
   {
     "forecast_id": "FC-20261225-144",
@@ -2357,10 +2357,10 @@
     "rationale": "Given that Hezbollah's recent suspension of protests was explicitly framed as a temporary tactical pause limited to the Christmas holiday period, street mobilizations will resume because underlying political and sectarian grievances remain unresolved.",
     "metric": "Al Jazeera or Reuters will report renewed roadblock protests in Beirut by 2026-12-27.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6084,
+    "post_mortem": "Contrary to the prediction of renewed roadblock protests, Hezbollah formally announced a temporary pause in its street campaigns and road demonstrations across Beirut for the Christmas holiday period."
   },
   {
     "forecast_id": "FC-20261225-145",
@@ -2412,6 +2412,64 @@
     "rationale": "Given that Anglo American already extended the Los Bronces suspension by 15 days amid intense criminal investigations into toxic river contamination in Santiago, regulatory pressure and ongoing remediation audits will compel management to maintain the stoppage because legal compliance requires fully cleared drainage infrastructure.",
     "metric": "Reuters or Bloomberg will report an extension of the Los Bronces mine suspension by 2027-01-02.",
     "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261226-148",
+    "created_at": "2026-12-26T04:33:16.860892+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-27",
+    "target_region": "Eastern Europe / Ukraine",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The Ukrainian General Staff will release an official daily operational update detailing extensive air defense interception metrics and damage assessments following the resumption of Russian ballistic missile strikes on Kyiv and regional energy infrastructure.",
+    "rationale": "Given the recent expiration of the Christmas truce and confirmed Russian ballistic missile salvos targeting Kyiv and Zaporizhzhia, an official military damage and interception summary is expected because military command structures routinely issue post-strike evaluation reports within 24 hours of major aerial engagements.",
+    "metric": "The General Staff of the Armed Forces of Ukraine or official Ukrainian military public affairs channels will publish an operational casualty and missile interception summary explicitly referencing the post-truce strikes by 2026-12-27.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261226-149",
+    "created_at": "2026-12-26T04:33:16.860892+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-27",
+    "target_region": "Caribbean / Cuba",
+    "target_countries": [
+      "CUB",
+      "USA"
+    ],
+    "prediction": "The Cuban Ministry of Foreign Affairs will publish a formal diplomatic statement condemning recent U.S. naval deployments and regime change statements made by Washington officials.",
+    "rationale": "Given active U.S. naval movements near Guantánamo Bay and explicit threats of military action from senior U.S. officials, a formal ministerial condemnation from Havana is expected because sovereign states routinely issue official diplomatic demarches and public rejections within 24 to 48 hours of proximate military posturing.",
+    "metric": "Reuters, AP News, or Al Jazeera will report on an official statement or ministerial protest issued by the Cuban Foreign Ministry regarding U.S. naval movements by 2026-12-27.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261226-150",
+    "created_at": "2026-12-26T04:33:16.860892+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-27",
+    "target_region": "Middle East / Persian Gulf",
+    "target_countries": [
+      "IRN",
+      "OMN",
+      "USA"
+    ],
+    "prediction": "United Kingdom Maritime Trade Operations (UKMTO) or regional maritime authorities will issue updated navigational warnings or restricted-transit advisories for commercial shipping operating in the Strait of Hormuz and the Gulf of Oman.",
+    "rationale": "Given the recent commercial tanker fires and mine strikes in the Strait of Hormuz alongside heightened U.S.-Iranian naval friction, commercial maritime risk evaluation bodies will issue formal transit caution updates because maritime security agencies routinely adjust regional risk assessments following confirmed kinetic incidents.",
+    "metric": "UKMTO or verified maritime security intelligence wires will publish an official transit caution notice for the Strait of Hormuz by 2026-12-27.",
+    "confidence_score": 0.75,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

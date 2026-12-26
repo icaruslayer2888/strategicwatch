@@ -1,175 +1,166 @@
 {
-  "last_updated": "2026-12-25T18:22:10.631109+00:00",
+  "last_updated": "2026-12-26T04:33:16.860892+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Finland Shoots Down Intruding Russian Kh-101 Cruise Missile in National Airspace",
+      "title": "Finland Intercepts and Shoots Down Intruding Russian Kh-101 Cruise Missile",
       "region": "Northern Europe",
       "countries": [
         "FIN",
         "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Finnish President Alexander Stubb confirmed that an F/A-18 Hornet fighter intercepted and shot down an armed Russian Kh-101 cruise missile near Pyhäjärvi after it tracked through Finnish airspace for roughly 30 minutes. This marks Finland's first peacetime shootdown of an inbound missile over its territory. Western intelligence and Finnish officials assessed that the warhead-equipped missile likely strayed off course rather than serving as a deliberate strike.",
+      "synthesis": "Finnish F/A-18 Hornets intercepted and shot down an armed Russian Kh-101 cruise missile that traversed Finnish airspace for approximately 30 minutes on a trajectory toward the Haapajärvi weapons depot. President Alexander Stubb confirmed the peacetime shootdown, noting the missile likely strayed unintentionally rather than serving as a targeted strike. NATO and EU leadership swiftly condemned the airspace violation, while Helsinki summoned the Russian ambassador and received offers of combat-proven air defense support from Ukraine.",
       "source_urls": [
-        "https://t.me/war_monitor/48506",
-        "https://t.me/DeepStateUA/24324",
-        "https://bsky.app/profile/noelreports.com/post/3n5iihy5d6c2x",
-        "https://bsky.app/profile/reuters.com/post/3n5ihixuaj72p",
-        "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii"
+        "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5igm2myco27",
+        "https://t.me/war_monitor/48506"
       ]
     },
     {
       "rank": 2,
-      "title": "Massive Russian Aerial Bombardment Precedes Ukraine Holiday Ceasefire",
+      "title": "Expiration of Christmas Truce Triggers Immediate Resumption of Strikes on Kyiv and Frontlines",
       "region": "Eastern Europe",
       "countries": [
-        "RUS",
-        "UKR"
+        "UKR",
+        "RUS"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a massive aerial strike package comprising 36 ballistic missiles, 40 cruise missiles, and 240 drones targeting Kyiv and critical energy infrastructure across 13 regions. The assault damaged bridges in Kyiv and the Kyiv hydroelectric plant while killing at least 20 people hours before a scheduled 48-hour Christmas ceasefire went into effect. Despite the newly enacted holiday truce monitored by U.S. and regional mechanisms, both sides traded accusations of thousands of ceasefire violations.",
+      "synthesis": "The 48-hour Christmas ceasefire between Russia and Ukraine officially concluded, instantly ending a brief period of reduced engagements and sparking an immediate resumption of high-intensity long-range strikes. Russian forces launched multiple waves of ballistic missiles, including Zircon hypersonic weapons, targeting energy infrastructure in Kyiv, Zaporizhzhia, and Kramatorsk. Both belligerents reported thousands of truce breaches during the holiday window, alongside prisoner and remains exchanges.",
       "source_urls": [
-        "https://t.me/militarysummary/33931",
-        "https://bsky.app/profile/noelreports.com/post/3n5ef3fagu22h",
-        "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
-        "https://t.me/AMK_Mapping/42467"
+        "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+        "https://bsky.app/profile/noelreports.com/post/3n5jne5o7ks2x",
+        "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
       ]
     },
     {
       "rank": 3,
-      "title": "US and China Agree to Six-Month Trade Truce Extension and AI Chip Controls",
-      "region": "Asia-Pacific",
+      "title": "US Military Postures Naval and Air Assets Near Cuba Amid Escalating Regime Change Rhetoric",
+      "region": "Caribbean / Latin America",
       "countries": [
         "USA",
-        "CHN"
+        "CUB",
+        "TTO"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Washington and Beijing agreed to prolong their bilateral trade truce for an additional six months through July 10, 2027. Concurrently, President Donald Trump confirmed plans to sign comprehensive legislation overhauling semiconductor export controls to restrict China's access to advanced artificial intelligence hardware, risking retaliatory rare earth export bans and trade countermeasures from Beijing.",
+      "synthesis": "U.S. President Donald Trump and Defense Secretary Pete Hegseth ratcheted up pressure on Havana, declaring Cuba a failed state and refusing to rule out military intervention or demilitarization operations. The U.S. Navy deployed vessels including the USS Hershel 'Woody' Williams and USS Minneapolis-Saint Paul carrying 160th SOAR helicopters near Guantánamo Bay. In response, Trinidad and Tobago withdrew its diplomatic personnel from Havana, and Cuban authorities intensified domestic defense preparations.",
       "source_urls": [
-        "https://t.me/osint613/19487",
-        "https://bsky.app/profile/apnews.com/post/3n5gjqx5po32c",
-        "https://bsky.app/profile/reuters.com/post/3n5grn5ihvc2t",
-        "https://www.cna.com.tw/news/aopl/202612250051.aspx"
+        "https://japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+        "https://bsky.app/profile/apnews.com/post/3n5jp6z7ujv26",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5hgcypezd2v"
       ]
     },
     {
       "rank": 4,
-      "title": "Iran-Linked Anti-Ship Mine and Missile Strikes Escalate Gulf Maritime Crisis",
+      "title": "Strait of Hormuz Tanker Fires and Iranian Threats to Gulf AI Infrastructure",
       "region": "Middle East",
       "countries": [
         "IRN",
         "OMN",
-        "IRQ",
+        "KWT",
         "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Commercial tanker AL TARF caught fire off Oman's Sohar Port after being struck by a projectile, leaving crew casualties and prompting severe regional shipping disruptions. Iranian naval authorities and the IRGC asserted that multiple unauthorized vessels struck naval mines in the eastern Strait of Hormuz for ignoring maritime directives, while the U.S. dismissed Iranian allegations as false amid ongoing drone and missile interceptions across the Persian Gulf.",
+      "synthesis": "Multiple commercial oil tankers caught fire and suffered casualties in the Strait of Hormuz and off the Omani coast after allegedly striking naval mines or receiving direct projectile strikes. Concurrently, Iranian officials warned that Tehran has added U.S.-linked artificial intelligence and energy infrastructure across Gulf nations to its target list if military hostilities resume, while Kuwait intercepted cross-border attack drones launched from Iraqi territory.",
       "source_urls": [
-        "https://t.me/osint613/19493",
-        "https://t.me/geopolitics_prime/79637",
-        "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-        "https://t.me/osint613/19428"
+        "https://t.me/geopolitics_prime/79680",
+        "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
       ]
     },
     {
       "rank": 5,
-      "title": "Japan Approves Record Fiscal 2027 Defense Spending and Host-Nation Support",
+      "title": "Catastrophic Urban Flooding and Mudslides Kill Over 115 in Kinshasa",
+      "region": "Central Africa",
+      "countries": [
+        "COD"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Severe torrential rains triggered catastrophic flash floods and structural mudslides across the Democratic Republic of the Congo's capital, Kinshasa. The disaster resulted in at least 115 fatalities due to building collapses, drowning, and electrocutions, overwhelming local emergency services and affecting thousands of households as rescue operations continue.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612260005.aspx",
+        "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n5hc34jxiq2t"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Japan Approves Record $82.8 Billion FY2027 Defense Budget and Host-Nation Spending Surge",
       "region": "East Asia",
       "countries": [
         "JPN",
         "USA"
       ],
       "threat_level": "ELEVATED",
-      "synthesis": "Japan's cabinet approved a record fiscal 2027 draft budget featuring a defense spending surge of nearly 50% to 13.39 trillion yen ($82.7 billion). Additionally, Tokyo agreed to increase its host-nation financial support for stationed U.S. military personnel by over 50% to approximately 1.66 trillion yen ($10.3 billion) over a five-year period to solidify the bilateral defense posture amid rising regional security pressures.",
+      "synthesis": "Prime Minister Sanae Takaichi's cabinet approved a record ¥151.7 trillion national budget for fiscal 2027, featuring a historic 48% surge in defense spending to 13.39 trillion yen ($82.8 billion). The funds prioritize autonomous drone investments, advanced air defense, F-35 procurements, and a 51% increase in host-nation support spending for stationed U.S. forces.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5iftlrxfz2e",
-        "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
-        "https://t.me/geopolitics_prime/79655",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jcfdezhk26",
+        "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
         "https://www.cna.com.tw/news/aopl/202612250109.aspx"
       ]
     },
     {
-      "rank": 6,
-      "title": "US Prepares Military Options Against Cuba and Deploys Marines to Guantanamo",
-      "region": "Caribbean",
-      "countries": [
-        "CUB",
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump labeled Cuba a weakened nation and stated he will decide within weeks whether to initiate military action to force political change and demilitarization. The Pentagon advanced operational contingency plans and deployed Marine units near Naval Station Guantanamo Bay, prompting Havana to ramp up defense preparations and draw international calls for calm.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5hgcypezd2v",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5eqxk43dz26",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5foeyjv7n2j",
-        "https://t.me/geopolitics_prime/79630"
-      ]
-    },
-    {
       "rank": 7,
-      "title": "Turkey Initiates S-400 Transfer to Clear Path for F-35 Program Return",
-      "region": "Middle East",
+      "title": "Türkiye Initiates Transfer of Russian S-400 Systems to Unlock F-35 Reentry",
+      "region": "Middle East / Eurasia",
       "countries": [
         "TUR",
         "IDN",
         "RUS",
         "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Turkey's National Defense Ministry announced it has begun relinquishing ownership of its Russian-made S-400 air defense systems—reportedly transferring them to Indonesia—in order to lift U.S. CAATSA sanctions, resolve diplomatic hurdles, and secure Ankara's reentry into the F-35 fighter jet procurement program.",
+      "threat_level": "ELEVATED",
+      "synthesis": "Turkey's National Defense Ministry commenced the physical process of transferring its Russian-origin S-400 air defense system components to an Indonesia-bound vessel. The divestment is designed to clear CAATSA statutory hurdles, lift U.S. sanctions, and negotiate Ankara's reentry into the F-35 fighter jet acquisition program.",
       "source_urls": [
-        "https://t.me/osint613/19485",
+        "https://t.me/ClashReport/111838",
         "https://bsky.app/profile/reuters.com/post/3n5gvipyalh2s",
-        "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ftb2txv42g"
       ]
     },
     {
       "rank": 8,
-      "title": "Catastrophic Urban Flash Floods Leave Over 115 Dead in Kinshasa",
-      "region": "Central Africa",
+      "title": "Houthi Forces Capture Strategic Cairo Fortress and High Ground Overlooking Taiz",
+      "region": "Middle East",
       "countries": [
-        "COD"
+        "YEM",
+        "SAU"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Torrential rains and rapid urbanisation triggered severe flash flooding in Kinshasa, the capital of the Democratic Republic of the Congo, leaving at least 115 people dead from drowning, electrocutions, and building collapses. The disaster severely overwhelmed local emergency response services and destroyed critical urban infrastructure.",
+      "synthesis": "Yemeni Houthi forces successfully captured the strategic Cairo Fortress (Jabal Arous) overlooking Taiz, shattering the defensive lines of Saudi-backed coalition forces and tightening their siege on the city. Concurrently, Saudi coalition forces conducted heavy artillery shelling and airstrikes on Houthi advancements and fuel port infrastructure in Ras Isa.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
-        "https://bsky.app/profile/apnews.com/post/3n5hc34jxiq2t",
-        "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
-        "https://bsky.app/profile/reuters.com/post/3n5gmkhv5zj2o"
+        "https://t.me/geopolitics_prime/79684",
+        "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6saepps26"
       ]
     },
     {
       "rank": 9,
-      "title": "Suicide Bombing at Northwest Pakistan Funeral Kills Dozens",
+      "title": "Massive Suicide Bombing at Funeral in Northwestern Pakistan Kills Dozens",
       "region": "South Asia",
       "countries": [
         "PAK"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "A suicide bomber detonated an explosive vest at a crowded funeral ceremony in Qambar Khel village, Khyber Pakhtunkhwa province, killing at least 27 people and wounding scores more. The attack occurred amid rising cross-border friction and insurgent violence in Pakistan's northwestern frontier regions.",
+      "synthesis": "A deadly suicide bombing targeted a funeral ceremony in Qambar Khel village within Pakistan's Khyber Pakhtunkhwa province, killing at least 27 people and injuring scores of others. The attack occurred amid escalating cross-border tensions between Islamabad and the Afghan Taliban following separate mining site clashes in Balochistan.",
       "source_urls": [
         "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
         "https://www.cna.com.tw/news/aopl/202612240325.aspx",
-        "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+        "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss"
       ]
     },
     {
       "rank": 10,
-      "title": "Houthi Forces Capture Jabal Arous High Ground Overlooking Taiz City",
-      "region": "Middle East",
+      "title": "South Korean Customs and Administrative Portals Breached in AI-Driven Cyberattacks",
+      "region": "East Asia",
       "countries": [
-        "YEM"
+        "KOR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Houthi Ansarallah forces captured Jabal Arous and adjacent strategic positions in the Jabal Sabr range, securing the highest vantage point overlooking Yemen's besieged city of Taiz. The tactical advance tightened the siege on the provincial capital amid ongoing separate Houthi missile and drone strike campaigns targeting Saudi energy infrastructure.",
+      "synthesis": "South Korean authorities launched urgent security investigations after an automated, AI-powered cyberattack breached the online traveler declaration systems of the customs agency, exposing the passport numbers and personal data of approximately 860,000 individuals. The incident follows a separate administrative portal breach in Japan that compromised data for 300,000 citizens.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5h6saepps26",
-        "https://t.me/AMK_Mapping/42471",
-        "https://t.me/geopolitics_prime/79634",
-        "https://t.me/AMK_Mapping/42425"
+        "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612250127.aspx",
+        "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
       ]
     }
   ],
@@ -231,61 +222,6 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261225-142",
-      "created_at": "2026-12-25T04:36:21.019103+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-26",
-      "target_region": "Eastern Europe",
-      "target_countries": [
-        "UKR",
-        "RUS"
-      ],
-      "prediction": "The Ukrainian General Staff will publish formal operational casualty and violation summaries detailing the expiration of the 48-hour Christmas ceasefire on December 26.",
-      "rationale": "Given the active 48-hour Christmas truce currently underway across the Russia-Ukraine contact line, formal military public-affairs readouts documenting post-ceasefire tactical friction will be released within 24 hours of the truce's conclusion because defense commands routinely compile and publish holiday enforcement tallies.",
-      "metric": "Reuters, AP News, or official Ukrainian General Staff channels will publish a post-ceasefire violation tally by 2026-12-27.",
-      "confidence_score": 0.82,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261225-143",
-      "created_at": "2026-12-25T04:36:21.019103+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-26",
-      "target_region": "Southeast Asia",
-      "target_countries": [
-        "SGP"
-      ],
-      "prediction": "Singaporean authorities will formally file criminal money-laundering and export circumvention charges against data center operator Megaspeed International in court on December 28.",
-      "rationale": "Given that Singaporean judicial authorities have already publicly scheduled the prosecution of Megaspeed for December 28 in connection with illicit Nvidia chip-smuggling schemes, formal court filings will occur as docketed because scheduled criminal arraignments proceed reliably on statutory dates.",
-      "metric": "Channel News Asia or Reuters will confirm the formal filing of charges against Megaspeed by 2026-12-29.",
-      "confidence_score": 0.84,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261225-144",
-      "created_at": "2026-12-25T04:36:21.019103+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-26",
-      "target_region": "Middle East",
-      "target_countries": [
-        "LBN"
-      ],
-      "prediction": "Hezbollah will formally resume its public protest campaigns and highway roadblock demonstrations across Beirut following the conclusion of the 48-hour holiday pause.",
-      "rationale": "Given that Hezbollah's recent suspension of protests was explicitly framed as a temporary tactical pause limited to the Christmas holiday period, street mobilizations will resume because underlying political and sectarian grievances remain unresolved.",
-      "metric": "Al Jazeera or Reuters will report renewed roadblock protests in Beirut by 2026-12-27.",
-      "confidence_score": 0.78,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
       "forecast_id": "FC-20261225-145",
       "created_at": "2026-12-25T04:36:21.019103+00:00",
       "horizon": "1-week",
@@ -339,18 +275,76 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261226-148",
+      "created_at": "2026-12-26T04:33:16.860892+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-27",
+      "target_region": "Eastern Europe / Ukraine",
+      "target_countries": [
+        "UKR",
+        "RUS"
+      ],
+      "prediction": "The Ukrainian General Staff will release an official daily operational update detailing extensive air defense interception metrics and damage assessments following the resumption of Russian ballistic missile strikes on Kyiv and regional energy infrastructure.",
+      "rationale": "Given the recent expiration of the Christmas truce and confirmed Russian ballistic missile salvos targeting Kyiv and Zaporizhzhia, an official military damage and interception summary is expected because military command structures routinely issue post-strike evaluation reports within 24 hours of major aerial engagements.",
+      "metric": "The General Staff of the Armed Forces of Ukraine or official Ukrainian military public affairs channels will publish an operational casualty and missile interception summary explicitly referencing the post-truce strikes by 2026-12-27.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261226-149",
+      "created_at": "2026-12-26T04:33:16.860892+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-27",
+      "target_region": "Caribbean / Cuba",
+      "target_countries": [
+        "CUB",
+        "USA"
+      ],
+      "prediction": "The Cuban Ministry of Foreign Affairs will publish a formal diplomatic statement condemning recent U.S. naval deployments and regime change statements made by Washington officials.",
+      "rationale": "Given active U.S. naval movements near Guantánamo Bay and explicit threats of military action from senior U.S. officials, a formal ministerial condemnation from Havana is expected because sovereign states routinely issue official diplomatic demarches and public rejections within 24 to 48 hours of proximate military posturing.",
+      "metric": "Reuters, AP News, or Al Jazeera will report on an official statement or ministerial protest issued by the Cuban Foreign Ministry regarding U.S. naval movements by 2026-12-27.",
+      "confidence_score": 0.78,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261226-150",
+      "created_at": "2026-12-26T04:33:16.860892+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-27",
+      "target_region": "Middle East / Persian Gulf",
+      "target_countries": [
+        "IRN",
+        "OMN",
+        "USA"
+      ],
+      "prediction": "United Kingdom Maritime Trade Operations (UKMTO) or regional maritime authorities will issue updated navigational warnings or restricted-transit advisories for commercial shipping operating in the Strait of Hormuz and the Gulf of Oman.",
+      "rationale": "Given the recent commercial tanker fires and mine strikes in the Strait of Hormuz alongside heightened U.S.-Iranian naval friction, commercial maritime risk evaluation bodies will issue formal transit caution updates because maritime security agencies routinely adjust regional risk assessments following confirmed kinetic incidents.",
+      "metric": "UKMTO or verified maritime security intelligence wires will publish an official transit caution notice for the Strait of Hormuz by 2026-12-27.",
+      "confidence_score": 0.75,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.8,
-    "mean_brier_score": 0.3129,
-    "total_evaluated": 138,
+    "rolling_accuracy_pct": 42.6,
+    "mean_brier_score": 0.3157,
+    "total_evaluated": 141,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 107,
-        "accuracy_pct": 45.8,
-        "mean_brier": 0.3124
+        "evaluated": 110,
+        "accuracy_pct": 45.5,
+        "mean_brier": 0.3162
       },
       "1-week": {
         "evaluated": 26,
