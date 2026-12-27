@@ -1,168 +1,165 @@
 {
-  "last_updated": "2026-12-27T08:10:44.086200+00:00",
+  "last_updated": "2026-12-27T15:51:26.489297+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Israeli Airstrike Kills Hezbollah Military Chief Bilal Abu Issa Near Beirut",
+      "title": "Israeli Air Strike Eliminates Hezbollah Chief of Staff Bilal Abu Issa",
       "region": "Middle East",
       "countries": [
-        "LBN",
-        "ISR"
+        "ISR",
+        "LBN"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "An Israeli precision airstrike targeted a residential structure south of Beirut in the Mount Lebanon governorate, killing Hezbollah's military chief of staff Bilal Abu Issa alongside at least two other individuals. The strike triggered immediate domestic upheaval, with Hezbollah supporters blockading primary access routes to Rafic Hariri International Airport with burning tires and debris, forcing Middle East Airlines to cancel flights before the Lebanese Army intervened. Concurrently, Israeli warplanes maintained reconnaissance and strike patrols across southern Lebanon and the Bekaa Valley, targeting additional Hezbollah infrastructure in Nabi Chit.",
+      "synthesis": "An Israeli Air Force precision strike in Lebanon eliminated Hezbollah's chief of staff, Bilal Abu Issa, marking a major escalation under the new Israeli government. The targeted killing triggered widespread regional condemnation, massive protests, and sit-ins by Hezbollah supporters that paralyzed access roads to Beirut International Airport. Concurrently, Israel launched a heavy wave of airstrikes targeting Hezbollah subterranean infrastructure and weapons depots across the Beqaa Valley.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
         "https://t.me/osint613/19537",
-        "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+        "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/BellumActaNews/179460"
       ]
     },
     {
       "rank": 2,
-      "title": "U.S. Escalates Military Staging and Maritime Interdiction Operations Around Cuba",
+      "title": "U.S. Military Postures Assets Near Cuba Amid Escalating Tensions",
       "region": "Caribbean / Latin America",
       "countries": [
-        "CUB",
         "USA",
+        "CUB",
         "DOM"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "The United States significantly escalated operational pressure around Cuba, mobilizing over a dozen aerial refueling tankers to Florida bases and staging the expeditionary sea base USS Hershel 'Woody' Williams with 160th SOAR helicopters off the Cuban coast. In coordination with U.S. authorities, the Dominican Republic intercepted and seized a fuel tanker carrying over 70,000 gallons of Cuba-bound diesel at the port of Haina to enforce tightened energy restrictions. Naval Air Station Key West extended its airfield hours indefinitely for operational surge requirements, while Cuban President Miguel Díaz-Canel affirmed military readiness to resist foreign intervention as regional states, including Trinidad and Tobago, evacuated diplomatic staff.",
+      "threat_level": "HIGH",
+      "synthesis": "Tensions between Washington and Havana escalated sharply as the U.S. military positioned aerial refueling tankers in Florida and deployed the expeditionary sea base USS Hershel 'Woody' Williams carrying special operations aviation units near Cuba. The posturing coincides with Dominican authorities intercepting and seizing a Cuba-bound fuel tanker under U.S. operational support, while Cuban President Miguel Díaz-Canel vowed absolute resistance against potential foreign aggression.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
-        "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
-        "https://t.me/geopolitics_prime/79695"
+        "https://t.me/osint613/19535",
+        "https://www.cna.com.tw/news/aopl/202612270026.aspx",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5mnh6ux5j2e"
       ]
     },
     {
       "rank": 3,
-      "title": "Russia Resumes Heavy Ballistic and Drone Barrages Against Ukrainian Energy Infrastructure",
+      "title": "Russian Missile and Drone Barrage Resumes Across Ukraine Following Christmas Truce",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
-        "RUS"
+        "RUS",
+        "POL"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Immediately following the expiration of a 48-hour Christmas ceasefire, Russian forces launched concentrated salvos of Zircon hypersonic missiles, Iskander-M ballistic missiles, and over 70 Geran-class strike drones against Ukrainian infrastructure. Direct kinetic impacts struck Kyiv's Darnytsia Thermal Power Plant (TPP-4), leaving approximately 3,000 apartment complexes and municipal facilities across the capital without heating and potable water amid sub-zero winter temperatures. Ukrainian President Volodymyr Zelenskyy cautioned that Russian forces are stockpiling additional munitions for broader coordinated strikes targeting municipal utilities ahead of the New Year.",
+      "synthesis": "Following the expiration of the temporary Christmas truce, Russian forces launched an intensive multi-wave missile and drone campaign across Ukraine, striking energy substations, the Dnipro Hydroelectric Power Plant, and utility infrastructure in Kyiv that left thousands of residences without heating. Simultaneously, a Russian jet-drone violated Polish airspace, crashing near Hrubieszów and triggering NATO air defense alert scrambles.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612270004.aspx",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku67mg7r22",
-        "https://t.me/militarysummary/33974"
+        "https://t.me/militarysummary/33988",
+        "https://t.me/AMK_Mapping/42573",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5lt2q45b72o"
       ]
     },
     {
       "rank": 4,
-      "title": "NATO Flank Airspace Incursions Surge Following Finnish Cruise Missile Shootdown and Polish Drone Crash",
-      "region": "Europe",
+      "title": "Iran-Linked Maritime Strikes and Houthi Attacks Escalate in Strait of Hormuz and Riyadh",
+      "region": "Middle East",
       "countries": [
-        "FIN",
-        "POL",
-        "MDA",
-        "RUS"
+        "IRN",
+        "YEM",
+        "SAU",
+        "KWT"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Finnish authorities confirmed that an F/A-18 fighter intercepted and downed an armed Russian Kh-101 cruise missile that transited national airspace for roughly 30 minutes toward a domestic weapons depot in Pyhäjärvi, marking Finland's first peacetime missile interception. Polish air defense units subsequently activated emergency protocols after a Russian jet-powered Geran drone violated national airspace and crashed near Hrubieszów, alongside an Il-20 reconnaissance aircraft interception over the Baltic Sea. In parallel, a Russian Geran-5 drone crashed in northern Moldova near the Romanian frontier, heightening concerns over weapon guidance failures and collateral air risks across NATO's eastern frontier.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Maritime hostilities expanded significantly as Iranian forces and Houthi combatants struck multiple commercial tankers and oil assets within the Strait of Hormuz, causing widespread oil spills and sailor fatalities. In parallel, a Houthi missile strike targeting Riyadh resulted in civilian fatalities from falling interception debris, prompting severe diplomatic repercussions from Gulf states.",
       "source_urls": [
-        "https://t.me/war_monitor/48506",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5lt2q45b72o",
-        "https://bsky.app/profile/noelreports.com/post/3n5me3ws5ds2e"
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+        "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/",
+        "https://t.me/geopolitics_prime/79680"
       ]
     },
     {
       "rank": 5,
-      "title": "Sudan Brands Alleged Ethiopian Support for RSF Incursion a 'Declaration of War'",
+      "title": "Sudanese Government Declares Ethiopia's Actions a 'Declaration of War'",
       "region": "East Africa",
       "countries": [
         "SDN",
         "ETH"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Sudanese Foreign Minister Mohieddin Salem formally declared that Ethiopia's alleged operational and staging support for the Rapid Support Forces (RSF) constitutes a direct declaration of war. Sudanese Armed Forces deployed Bayraktar Akıncı combat drones to neutralize an advanced RSF air defense system near Shaybeet following armed incursions across the Ethiopian frontier. The Ethiopian Foreign Ministry denied hosting or assisting hostile elements, urging an immediate bilateral ceasefire and diplomatic engagement through regional mediation mechanisms.",
+      "synthesis": "Sudanese Foreign Minister Mohieddin Salem formally declared that Ethiopian support for the Rapid Support Forces (RSF) constitutes a declaration of war following heavy cross-border clashes near Kurmuk and artillery impacts inside Ethiopian territory. Meanwhile, Addis Ababa denied direct involvement and appealed for an immediate ceasefire.",
       "source_urls": [
         "https://t.me/geopolitics_prime/79745",
         "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-        "https://t.me/ClashReport/111795"
+        "https://t.me/ClashReport/111889"
       ]
     },
     {
       "rank": 6,
-      "title": "Houthi Forces Seize Strategic Positions in Taiz and Strike Cross-Border Targets",
-      "region": "Middle East",
+      "title": "Ukrainian Ballistic Missiles Strike Rostec Plant in Bryansk Region",
+      "region": "Eastern Europe",
       "countries": [
-        "YEM",
-        "SAU",
-        "KWT"
+        "UKR",
+        "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Houthi fighters broke through defensive lines around Taiz in southwestern Yemen, capturing the strategic Cairo Fortress, the Al-Arous summit on Mount Sabir, and southern residential districts, endangering the remaining Saudi-backed loyalist stronghold. In response, Saudi-led coalition aircraft conducted heavy bombardment across the Taiz perimeter and fuel infrastructure at Ras Isa port. Concurrently, falling debris from an intercepted Houthi ballistic missile over Riyadh killed two civilians and injured 24, marking the first conflict fatalities in the Saudi capital since October, while cross-border drone strikes were directed toward Kuwait.",
+      "synthesis": "Ukrainian forces deployed domestic ballistic missiles, including the Sapsan and FP-7 systems, to execute a precision strike against the Elektrodetal manufacturing plant in Karachev, Russia. The facility, located 115 km from the border, produces vital electrical components for Russian Iskander and Kinzhal missile systems.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/79748",
-        "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5jexe5f7y22"
+        "https://bsky.app/profile/noelreports.com/post/3n5nvnualt22e",
+        "https://t.me/osint613/19550",
+        "https://bsky.app/profile/noelreports.com/post/3n5m5yjup4c2e"
       ]
     },
     {
       "rank": 7,
-      "title": "Baghdad Imposes Maximum Security Alert Following Kata'ib Hezbollah Threats to U.S. Embassy",
+      "title": "Iraq Places Security Forces on Maximum Alert Amid Standoff with Kataib Hezbollah",
       "region": "Middle East",
       "countries": [
-        "IRQ",
-        "USA",
-        "KWT"
+        "IRQ"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Iraqi Prime Minister Ali al-Zaidi placed nationwide security commands and the Counter-Terrorism Service on maximum alert, mobilizing armored columns and aerial patrols across Baghdad's International Zone. The alert followed an ultimatum and evacuation warnings issued by Iran-backed militia Kata'ib Hezbollah to personnel near the U.S. Embassy after state security forces arrested several senior commanders, including Khaled Abu Hamid. Although Kata'ib Hezbollah later ordered its combat units to stand down pending political talks, regional friction remains elevated after the group claimed responsibility for strikes against Kuwaiti territory and a U.S. base in Kuwait.",
+      "synthesis": "Iraqi authorities deployed security forces and initiated helicopter patrols across Baghdad, placing the national security apparatus on highest alert following threats issued by Kataib Hezbollah over the arrest of militia members. Prime Minister Ali al-Zaidi's administration reiterated its commitment to monopolizing state arms and securing the Green Zone.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+        "https://www.japantimes.co.jp/news/2026/12/27/world/iraq-alert-militia-threat/",
         "https://t.me/ClashReport/111893",
-        "https://t.me/osint613/19532"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5l2e7xjjs2k"
       ]
     },
     {
       "rank": 8,
-      "title": "Violent Anti-Government Demonstrations and Clashes Erupt in Tel Aviv",
+      "title": "Massive Crowd Crushes During Holiday Aid Distributions in Nigeria Kill Over 40",
+      "region": "West Africa",
+      "countries": [
+        "NGA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Consecutive tragic stampedes occurred during holiday food and charity distribution events in Bauchi and Cross River states in Nigeria, resulting in the deaths of at least 41 women and numerous injuries. The incidents highlight severe socioeconomic distress and acute food insecurity across the country.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+        "https://www.cna.com.tw/news/aopl/202612270002.aspx"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Boko Haram Ambush Kills 56 Chadian Soldiers in Lake Chad Basin",
+      "region": "Central Africa",
+      "countries": [
+        "TCD",
+        "NER"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "A major cross-border attack by Boko Haram militants against a Chadian military patrol in the Lake Chad region near the Niger border left 56 soldiers dead and 145 wounded. The assault represents one of the single deadliest insurgent strikes against Chad's security forces in recent months.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5liggebju22",
+        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Violent Anti-Government Protests Erupt in Tel Aviv Against Incoming Administration",
       "region": "Middle East",
       "countries": [
         "ISR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Violent confrontations erupted on Kaplan Street and major transit arteries in Tel Aviv as thousands of right-wing demonstrators mobilized by former Prime Minister Benjamin Netanyahu clashed with security forces. Protesters breached perimeter barricades, torched a police vehicle, and blocked the Ayalon Highway, prompting riot police to deploy stun grenades and water cannons. The disturbances resulted in 31 police officers wounded and 29 demonstrators arrested, marking the second consecutive weekend of acute civil friction directed against the Eisenkot-led administration.",
+      "synthesis": "Widespread demonstrations mobilized by former Prime Minister Benjamin Netanyahu turned violent in Tel Aviv, resulting in clashes with police that injured 31 officers and led to 29 arrests. Protesters breached highway barricades and set fire to police vehicles in protest against the administration of Gadi Eisenkot.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612270020.aspx",
         "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
-        "https://www.cna.com.tw/news/aopl/202612270020.aspx"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Boko Haram Cross-Border Ambush Inflicts Heavy Casualties on Chadian Army",
-      "region": "West / Central Africa",
-      "countries": [
-        "TCD",
-        "NER"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Boko Haram militants executed a massive coordinated ambush against a Chadian military patrol operating in the Lake Chad basin near the frontier with Niger. Chad's military command confirmed that 56 soldiers were killed and 145 wounded during the intense firefight, with security forces neutralizing an estimated 200 insurgent combatants before the remaining attackers retreated into Nigerien territory. The attack represents one of the deadliest single engagements suffered by Chadian security personnel in recent months, emphasizing sustained insurgent resilience across the Sahel-Lake Chad corridor.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5liggebju22"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "South Korea Commences Detailed Design Phase for Domestic Nuclear Submarine Fleet",
-      "region": "East Asia",
-      "countries": [
-        "KOR",
-        "USA"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "South Korean President Lee Jae-myung announced that the Republic of Korea Navy has formally entered the detailed design and engineering phase for its inaugural class of nuclear-powered attack submarines. To support the propulsion requirements of the new platform, Seoul initiated formal consultations with the United States to negotiate access to enriched reactor fuel within bilateral nuclear cooperation frameworks. The programmatic milestone marks a significant expansion of South Korea's long-range maritime deterrent aimed at countering regional undersea and missile capabilities.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-        "https://www.cna.com.tw/news/aopl/202612260063.aspx",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku7d224p27"
+        "https://www.bbc.co.uk/news/articles/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
       ]
     }
   ],
