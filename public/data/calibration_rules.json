@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26T17:17:52.361853+00:00",
-  "rolling_brier_score": 0.3157,
-  "accuracy_percentage": 42.6,
-  "total_evaluated": 141,
+  "last_updated": "2026-12-27T01:10:48.161726+00:00",
+  "rolling_brier_score": 0.3175,
+  "accuracy_percentage": 42.4,
+  "total_evaluated": 144,
   "rules": [
     {
       "rule_id": "R-001",
@@ -14,8 +14,8 @@
     {
       "rule_id": "R-002",
       "category": "Diplomatic Reaction & Formal Ministerial Protest Latency",
-      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, and retaliatory expulsions typically require 48-72 hours to clear interagency channels and reach public reporting; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, and FC-20261208-082.",
+      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, and retaliatory expulsions typically require 48-72 hours to clear interagency channels and reach public reporting; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks. Do not assume high-level rhetorical or regime threats from adversaries automatically trigger an immediate formal ministerial condemnation within 24 hours.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, FC-20261208-082, and FC-20261226-149.",
       "active": true
     },
     {
@@ -64,7 +64,7 @@
       "rule_id": "R-009",
       "category": "Critical Infrastructure Damage Assessment & Official Reporting Latency",
       "rule": "While initial damage assessments often face severe operational security delays, military intelligence and engineering commands reliably release official evaluation summaries within 24-48 hours when strategic supply routes or critical bridges are targeted and public narrative control is prioritized; however, do not assume formal public-affairs damage readouts will accompany every intercepted kinetic strike or strategic missile salvo, as operational secrecy and protracted damage evaluation frequently delay detailed disclosures.",
-      "learned_from": "FC-20261209-087, FC-20261221-132, FC-20261223-137, and FC-20261224-141.",
+      "learned_from": "FC-20261209-087, FC-20261221-132, FC-20261223-137, FC-20261224-141, and FC-20261226-148.",
       "active": true
     },
     {
@@ -210,8 +210,8 @@
     {
       "rule_id": "R-030",
       "category": "Maritime Advisory and Insurance Rate Adjustment Latency",
-      "rule": "Do not forecast immediate formal adjustments to war-risk insurance premiums, marine advisory notices, or Lloyd's/UKMTO classifications within 24-hour windows following regional maritime attacks; commercial underwriting bodies and advisory councils operate on deliberate risk-assessment cadences rather than instant kinetic reflexes.",
-      "learned_from": "FC-20261218-117.",
+      "rule": "Do not forecast immediate formal adjustments to war-risk insurance premiums, marine advisory notices, or Lloyd's/UKMTO classifications within 24-hour windows following regional maritime attacks; commercial underwriting bodies and advisory councils operate on deliberate risk-assessment cadences rather than instant kinetic reflexes. Even during active naval clashes, maritime security bodies (such as UKMTO) routinely maintain baseline advisories rather than issuing rapid emergency navigation updates.",
+      "learned_from": "FC-20261218-117 and FC-20261226-150.",
       "active": true
     },
     {
@@ -246,7 +246,7 @@
       "rule_id": "R-035",
       "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
       "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
-      "learned_from": "FC-20261219-122, FC-20261220-125, and FC-20261222-134.",
+      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, and FC-20261226-148.",
       "active": true
     },
     {
@@ -267,7 +267,7 @@
       "rule_id": "R-038",
       "category": "Tactical Maritime Kinetic Action vs. Official Flag-State and Regional Transit Advisory Latency",
       "rule": "Distinguish active regional kinetic maritime incidents or missile strikes against commercial vessels from official transit regulatory updates; do not forecast updated maritime transit advisories, naval escort procedures, or formal routing restrictions from flag-state or coastal authorities (such as MARAD, the U.S. State Department, or regional littoral entities) on 24h horizons following tactical strikes, as interagency legal review and macro political agendas routinely crowd out immediate technical maritime notice updates.",
-      "learned_from": "FC-20261220-126 and FC-20261221-131.",
+      "learned_from": "FC-20261220-126, FC-20261221-131, and FC-20261226-150.",
       "active": true
     },
     {
@@ -308,9 +308,9 @@
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 110,
-      "accuracy_pct": 45.5,
-      "mean_brier": 0.3162
+      "evaluated": 113,
+      "accuracy_pct": 45.1,
+      "mean_brier": 0.3184
     },
     "1-week": {
       "evaluated": 26,

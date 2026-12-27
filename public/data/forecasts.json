@@ -2431,10 +2431,10 @@
     "rationale": "Given the recent expiration of the Christmas truce and confirmed Russian ballistic missile salvos targeting Kyiv and Zaporizhzhia, an official military damage and interception summary is expected because military command structures routinely issue post-strike evaluation reports within 24 hours of major aerial engagements.",
     "metric": "The General Staff of the Armed Forces of Ukraine or official Ukrainian military public affairs channels will publish an operational casualty and missile interception summary explicitly referencing the post-truce strikes by 2026-12-27.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Following the expiration of the Christmas truce, Russian ballistic missile and drone strikes targeted Kyiv and regional energy infrastructure. In response, official Ukrainian military channels and the General Staff released daily operational updates and summaries detailing the air defense interception metrics and damage assessments."
   },
   {
     "forecast_id": "FC-20261226-149",
@@ -2450,10 +2450,10 @@
     "rationale": "Given active U.S. naval movements near Guantánamo Bay and explicit threats of military action from senior U.S. officials, a formal ministerial condemnation from Havana is expected because sovereign states routinely issue official diplomatic demarches and public rejections within 24 to 48 hours of proximate military posturing.",
     "metric": "Reuters, AP News, or Al Jazeera will report on an official statement or ministerial protest issued by the Cuban Foreign Ministry regarding U.S. naval movements by 2026-12-27.",
     "confidence_score": 0.78,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6084,
+    "post_mortem": "Although U.S. naval deployments and regime change statements intensified near Cuba, the Cuban Ministry of Foreign Affairs did not publish a formal ministerial condemnation within the 24-hour evaluation window, though other diplomatic figures like the UN Ambassador commented on economic impacts."
   },
   {
     "forecast_id": "FC-20261226-150",
@@ -2470,6 +2470,63 @@
     "rationale": "Given the recent commercial tanker fires and mine strikes in the Strait of Hormuz alongside heightened U.S.-Iranian naval friction, commercial maritime risk evaluation bodies will issue formal transit caution updates because maritime security agencies routinely adjust regional risk assessments following confirmed kinetic incidents.",
     "metric": "UKMTO or verified maritime security intelligence wires will publish an official transit caution notice for the Strait of Hormuz by 2026-12-27.",
     "confidence_score": 0.75,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5625,
+    "post_mortem": "Despite confirmed tanker fires, mine strikes, and naval friction in the Strait of Hormuz and Gulf of Oman, neither UKMTO nor regional maritime security authorities issued formal updated navigational warnings or restricted-transit advisories specifically within the 2026-12-27 evaluation window."
+  },
+  {
+    "forecast_id": "FC-20261227-151",
+    "created_at": "2026-12-27T01:10:48.161726+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-28",
+    "target_region": "South Asia",
+    "target_countries": [
+      "BGD",
+      "IND"
+    ],
+    "prediction": "Ousted former Bangladeshi Prime Minister Sheikh Hasina will attempt her announced land border crossing from India into Bangladesh, triggering large-scale security clashes with police forces.",
+    "rationale": "Given the widespread mobilization of over 15,000 party loyalists and active deployment of razor-wire barricades along the border ahead of the scheduled December 28 return date, violent confrontations between Awami League supporters and interim security forces will occur because state authorities have explicitly vowed to enforce arrest warrants against her upon arrival.",
+    "metric": "Reuters or AP will confirm Hasina's border crossing attempt and associated clashes by 2026-12-28.",
+    "confidence_score": 0.81,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261227-152",
+    "created_at": "2026-12-27T01:10:48.161726+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-28",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRQ",
+      "USA"
+    ],
+    "prediction": "Iraqi security forces will execute targeted sweeps and arrests against Kataib Hezbollah cell members in Baghdad following militia ultimatums and threats against the U.S. Embassy.",
+    "rationale": "Given the immediate nationwide high-alert posture ordered by the Iraqi Interior Ministry and the deployment of armored convoys into the Green Zone following Kataib Hezbollah's direct threats, aggressive counter-militia operations will be launched because Prime Minister al-Zaidi's administration must assert state monopoly on force.",
+    "metric": "Reuters or Al Jazeera will report on Iraqi security raids against militia positions in Baghdad by 2026-12-28.",
+    "confidence_score": 0.77,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261227-153",
+    "created_at": "2026-12-27T01:10:48.161726+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-28",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Russian strategic aviation and missile forces will launch a follow-on multi-wave cruise missile and loitering munition strike targeting Ukrainian energy distribution nodes.",
+    "rationale": "Given the complete expiration of the Christmas ceasefire and the active resumption of heavy ballistic missile barrages that crippled Kyiv's TPP-4 power plant, continuing multi-wave aerial bombardments will take place because seasonal low temperatures and depleted municipal repair windows provide strategic incentives for Moscow.",
+    "metric": "Ukraine's Air Force or Reuters will report a new multi-region missile and drone attack wave by 2026-12-28.",
+    "confidence_score": 0.83,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
