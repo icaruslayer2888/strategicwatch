@@ -1,5 +1,172 @@
 [
   {
+    "timestamp": "2026-12-28T18:31:44.268575+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "United States Conducts Precision Airstrikes on Havana Port, Prompting Cuba to Sever Diplomatic Relations",
+        "region": "Caribbean / North America",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "U.S. Air Force F-35A fighters conducted precision strikes utilizing stand-off munitions against military installations and the La Habana Naval Shipyard in Havana, targeting alleged Cuban offensive drone and missile programs. U.S. President Donald Trump affirmed the operation as 'Phase One' under an updated Monroe Doctrine framework to eliminate foreign-backed weapons platforms. In immediate response, the Cuban government severed all formal diplomatic relations with Washington, expelled American diplomatic personnel, and requested an emergency UN Security Council session alongside Russia and China. Civil aviation authorities, including the FAA and European regulators, instituted extensive airspace bans over Cuba as regional commercial airliners and cruise vessels diverted operations.",
+        "source_urls": [
+          "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+          "https://bsky.app/profile/liveuamap.com/post/3n5qcq3zu3c2w",
+          "https://www.cna.com.tw/news/aopl/202612280317.aspx"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Israel Assassinates Hezbollah Military Chief Bilal Abu Issa in Beirut, Triggering Nationwide Escalation",
+        "region": "Middle East",
+        "countries": [
+          "ISR",
+          "LBN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "An Israeli Air Force precision airstrike eliminated Hezbollah Chief of Staff Mohammad Ali Sharaf (known as Bilal Abu Issa) in the southern suburbs of Beirut. The targeted killing triggered substantial political and security instability across Lebanon, prompting Hezbollah supporters to temporarily barricade highways accessing Beirut's Rafic Hariri International Airport. The Israel Defense Forces subsequently executed dozens of secondary airstrikes across Lebanon's eastern Beqaa Valley, striking underground missile manufacturing facilities and weapons depots near Nabi Chit. Hezbollah leadership and Iranian defense officials pledged severe kinetic retaliation, threatening an expansion of regional cross-border hostilities.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "https://t.me/BellumActaNews/179460",
+          "https://t.me/osint613/19537"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Sudan Declares Ethiopia an Aggressor State Following 5,000-Fighter Cross-Border Offensive",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Sudan's Security and Defense Council officially declared Ethiopia an 'aggressor state' and recalled its ambassador from Addis Ababa following a major cross-border military assault in Gedaref State. Sudanese defense authorities reported that approximately 5,000 fighters accompanied by 500 combat vehicles launched an offensive from Ethiopian territory targeting the Gallabat border crossing in coordination with the Rapid Support Forces (RSF). Sudanese military aircraft and combat drones engaged advancing motorized columns near Kurmuk, destroying advanced air-surveillance radar systems. Ethiopia's Ministry of Foreign Affairs denied direct involvement and called for a negotiated ceasefire, but Sudanese officials characterized the incursions as a formal declaration of war.",
+        "source_urls": [
+          "https://bsky.app/profile/liveuamap.com/post/3n5oeyvy5zs2z",
+          "https://t.me/geopolitics_prime/79745",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Russian Cruise Missile Incursion into Finnish Airspace Acknowledged by Putin",
+        "region": "Northern Europe",
+        "countries": [
+          "RUS",
+          "FIN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russian President Vladimir Putin directly confirmed to Finnish President Alexander Stubb that a Russian Kh-101 cruise missile violated Finnish sovereign airspace during operations targeting Ukraine. The Kremlin attributed the cross-border breach to an unforeseen technical malfunction and navigational deviation, though Russian authorities maintained denials regarding parallel drone penetrations in Eastern Europe. Finnish leadership reaffirmed Russia as its primary strategic threat and registered formal diplomatic communications regarding airspace integrity along NATO's eastern perimeter. The sovereign breach highlights persistent kinetic spillover risks as regional air policing operations intensify along Nordic and Baltic borders.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5qn64srrr2h",
+          "https://bsky.app/profile/liveuamap.com/post/3n5qhhj5hlk2w"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Russian Jet-Powered Drones Crash in Poland and Moldova Amid Mass Aerial Barrage",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "POL",
+          "MDA",
+          "UKR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A Russian Geran-series jet-powered strike drone breached Polish airspace from Ukraine's Volyn region, flying roughly 20 kilometers into NATO territory before crashing near Mientkie-Kolonia in Lublin Voivodeship. Poland's Operational Command triggered localized air-raid sirens, placed regional air defense batteries on high alert, and temporarily halted civil aviation at Rzeszów Airport. Simultaneously, multiple Russian strike UAVs violated Moldovan airspace, resulting in at least one drone detonation near Grozniţa and prompting Romania to scramble Turkish Air Force F-16 interceptors deployed on NATO air-policing rotations. The incidents occurred against the backdrop of sustained multi-wave Russian missile and drone bombardments hitting Ukrainian logistics and energy infrastructure.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42573",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5lt2q45b72o",
+          "https://bsky.app/profile/reuters.com/post/3n5lzitngko2l"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Ukraine Deploys Domestic FP-7 Ballistic and Cruise Missiles in Deep-Rear Strikes on Russian Arms Facilities",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian defense forces conducted deep-rear strike operations across multiple Russian oblasts exclusively utilizing domestically manufactured ballistic and cruise missiles, including the FP-7, Sapsan, and Neptune variants. Confirmed impacts struck the Smolensk Aviation Plant, which manufactures components for Kh-59 cruise missiles, alongside the Rostec-operated Elektrodetal production facility in Karachev, Bryansk, which produces critical micro-connectors for Iskander and Kinzhal systems. Additional overnight drone and missile salvos targeted the Armavir 330 kV power substation in Krasnodar Krai and air defense emplacements near Sochi. President Volodymyr Zelenskyy publicly verified the combat operationalization of the domestic ballistic platforms, signaling expanded independent long-range strike capabilities.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "https://bsky.app/profile/noelreports.com/post/3n5oayjswbc2e",
+          "https://bsky.app/profile/noelreports.com/post/3n5m5yjup4c2e"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Iran Escalates Maritime Interdictions, Mine Warfare, and Drone Clashes Across the Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iranian IRGC and regular naval forces intensified attacks against commercial maritime navigation in the Strait of Hormuz, claiming strikes against two tankers engaged in ship-to-ship transfers and the downing of a U.S. surveillance drone. Commercial vessels sustained direct projectile impacts off Khasab, Oman, while two additional oil tankers ignited after detonating naval mines, resulting in multiple crew fatalities and marine fuel slicks. Iranian Navy officials stated that more than 112 commercial vessels have suffered damage for failing to comply with unilateral Iranian maritime transit protocols. Tehran concurrently unveiled a wartime draft budget expanding armed forces allocations by nearly 13% while reasserting accelerated nuclear enrichment.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5olwekjwg2p",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Houthi Forces Breach Southern Taiz and Kill Two Civilians in Riyadh Missile Strike",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemen's Houthi movement executed a major military offensive into the southern perimeter of Taiz, overrunning loyalist positions to seize Cairo Castle and high ground on Mount Sabir. Concurrently, Houthis launched cross-border ballistic missiles and combat drones into Saudi Arabia, striking an electrical power substation and causing intercept debris to kill two civilians in Riyadh. In retaliation, the Saudi-led coalition conducted intensive airstrikes across Taiz, Marib, and Lahij while tightening naval interdictions against the Houthi-controlled port of Ras Isa. The twin escalations mark the collapse of localized truces and the deadliest cross-border strikes against the Saudi capital since October.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/",
+          "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+          "https://t.me/geopolitics_prime/79748"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "President Trump Declines to Sign U.S. Semiconductor Export Controls Bill, Permitting Law to Take Effect Without Endorsement",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "CHN",
+          "TWN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "U.S. President Donald Trump announced he will refuse to formally sign the Export Controls Modernization Act of 2026, allowing the statutory chip restrictions to enter into law automatically without presidential endorsement. Trump issued statements warning Republican lawmakers that aggressively barring advanced microchip exports risks destabilizing bilateral economic relations with Beijing and heightens cross-strait conflict risks over Taiwan. The statute tightens global enterprise restrictions on AI processors and semiconductor manufacturing equipment, provoking formal diplomatic protests from Beijing and commercial anxieties across Asian and European supply chains.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+          "https://bsky.app/profile/apnews.com/post/3n5oncarfbt2v"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Student-Backed Opposition Candidate Radomir Saicic Wins Serbian Presidential Election",
+        "region": "Balkans / Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Radomir Saicic, the presidential candidate representing Serbia's 'Student List' civic movement, won the country's early presidential election, cementing an institutional political shift following the recent ouster of Aleksandar Vučić. Saicic's victory followed an election cycle overshadowed by deadly explosions at a defense manufacturing plant near Belgrade that claimed 20 lives and spurred allegations of sabotage. Saicic reaffirmed Serbia's diplomatic recognition of Ukrainian territorial integrity while maintaining long-standing political opposition to imposing economic sanctions on Russia. The transition consolidates parliamentary opposition victories and sets the stage for realignment in Balkan foreign policy.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
+          "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "https://t.me/DeepStateUA/24336"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-28T00:34:32.526696+00:00",
     "top_events": [
       {
@@ -4513,172 +4680,6 @@
           "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o",
           "https://www.cna.com.tw/news/aopl/202612170336.aspx",
           "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-19T00:07:15.880517+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Iran Targets Commercial Tankers and US Drones in Strait of Hormuz Escalation",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "USA",
-          "ARE",
-          "IRQ"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Iran's Islamic Revolutionary Guard Corps launched extensive anti-ship missile barrages and set multiple commercial oil tankers ablaze across the Strait of Hormuz, Persian Gulf, and near Iraq's Basra port, alongside shooting down an American drone near Qeshm Island. The single-day maritime strikes represent the heaviest escalation in commercial shipping interdiction since regional hostilities expanded. Tehran concurrently demanded war compensation from regional Arab nations and warned against aiding US naval blockades.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/42146",
-          "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
-          "https://t.me/AMK_Mapping/42091"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Ukrainian Drone and Missile Strikes Target Kerch Bridge and Russian Refineries",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian forces launched a massive combined drone and missile assault targeting the strategic railway span of the Crimean Bridge, resulting in structural damage and temporary transit suspensions. Simultaneous Ukrainian drone strikes hit Russian oil infrastructure, including the Ilsky and Ryazan refineries in Krasnodar and Ryazan regions, continuing an intensified interdiction campaign against Russia's energy network and war economy.",
-        "source_urls": [
-          "https://t.me/militarysummary/33809",
-          "https://bsky.app/profile/noelreports.com/post/3n4xta5nki22z",
-          "https://bsky.app/profile/noelreports.com/post/3n4ucqpnwz22z"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "UN Security Council Adopts Phased Drawdown Resolution for UNIFIL in Lebanon",
-        "region": "Middle East",
-        "countries": [
-          "LBN",
-          "ISR",
-          "FRA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The UN Security Council adopted a French-backed resolution outlining a phased transition and drawdown for UNIFIL peacekeepers in southern Lebanon ahead of mandate expiration. While Beirut cautiously welcomed the measure to avoid an immediate security vacuum, officials expressed alarm over the ongoing absence of a permanent ceasefire and active Israeli military presence across border sectors.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-          "https://t.me/osint613/19077"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Japan Approves Comprehensive Overhaul of National Security Strategy",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "CHN",
-          "PRK"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tokyo's cabinet enacted a sweeping revision of Japan's foundational national security and defense strategy, officially designating China as its primary strategic challenge. The updated policy significantly expands domestic defense expenditures, accelerates drone procurement, lowers restrictions on military equipment exports, and calls for formal assessments regarding the acquisition of nuclear-powered submarines.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-          "https://www.cna.com.tw/news/aopl/202612180264.aspx",
-          "https://www.cna.com.tw/news/aopl/202612180322.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Congress Overrides Presidential Veto to Enact Epstein Transparency Act",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "Both chambers of the U.S. Congress voted by overwhelming bipartisan majorities (including a 415-5 House vote and 98-1 Senate vote) to override President Donald Trump's veto of the Epstein Files Transparency Act II. The rare override successfully enacts legislation mandating the public disclosure of government files related to Jeffrey Epstein without executive signature.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o",
-          "https://www.cna.com.tw/news/aopl/202612180012.aspx",
-          "https://t.me/geopolitics_prime/79318"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Philippine Senate Convicts and Ousts Vice President Sara Duterte",
-        "region": "Asia-Pacific",
-        "countries": [
-          "PHL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Philippine Senate, acting as an impeachment court, convicted Vice President Sara Duterte on charges of possessing unexplained wealth, formally removing her from office. The historic ruling permanently bars Duterte from holding public office, eliminating a major political frontrunner from the upcoming 2028 presidential race.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
-          "https://www.cna.com.tw/news/aopl/202612170266.aspx",
-          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Drones Strike Three Commercial Vessels Near Romanian Territorial Waters",
-        "region": "Europe",
-        "countries": [
-          "ROU",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Two waves of drone attacks struck three commercial cargo ships operating near the Romanian port of Sulina close to the Ukrainian border, including the Panama-flagged tanker Oris Sofi which caught fire. The strikes left one Turkish captain missing and prompted Romania and Turkey to scramble F-16 fighter jets, marking a sharp escalation of maritime kinetic danger adjacent to NATO territory.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-          "https://t.me/militarysummary/33804"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "European Union Regulators Slap TikTok with Record €1.9 Billion Fine",
-        "region": "Europe",
-        "countries": [
-          "DEU",
-          "FRA",
-          "BEL"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "The European Commission imposed a record 1.9 billion euro ($2 billion) fine against TikTok for violating Digital Services Act regulations regarding addictive platform mechanics and minor protection. Regulators mandated immediate operational changes, including removing infinite scroll and autoplay features, prompting TikTok to announce legal challenges.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612170347.aspx"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Magnitude 7.2 Earthquake Strikes Off Hokkaido, Triggering Major Tsunami and Aftershock Advisories",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A powerful preliminary magnitude 7.2 earthquake struck off the coast of eastern Hokkaido near the Kuril Islands, shaking northeastern Japan and triggering tsunami threat alerts from the U.S. Tsunami Warning System. Japanese meteorological authorities subsequently issued a rare advisory warning across multiple prefectures for potential massive subsequent temblors over the coming week.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
-          "https://www.cna.com.tw/news/aopl/202612180347.aspx",
-          "https://t.me/osint613/19105"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Iraqi Security Forces Seize Control of Former Kataib Hezbollah Stronghold",
-        "region": "Middle East",
-        "countries": [
-          "IRQ"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iraqi government security forces entered and asserted formal control over Jurf al-Sakhar, Akashat, and Al-Qaim after fighters from the Iran-backed Kataib Hezbollah militia completed their mandated withdrawal. Prime Minister Ali al-Zaidi's actions mark a direct attempt by Baghdad to curb autonomous non-state armed faction influence across central Iraq.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
-          "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-stronghold-jurf-al-sakhar?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
         ]
       }
     ]
