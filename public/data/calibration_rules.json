@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27T15:51:26.489297+00:00",
-  "rolling_brier_score": 0.3175,
-  "accuracy_percentage": 42.4,
-  "total_evaluated": 144,
+  "last_updated": "2026-12-28T00:34:32.526696+00:00",
+  "rolling_brier_score": 0.3197,
+  "accuracy_percentage": 42.2,
+  "total_evaluated": 147,
   "rules": [
     {
       "rule_id": "R-001",
@@ -28,8 +28,8 @@
     {
       "rule_id": "R-004",
       "category": "Military Command Directives & Tactical Sweep Announcements",
-      "rule": "Do not forecast official defense-ministry announcements of targeted sweep operations, transit-monitoring logs, or tactical orders within 24-48 hours of an incident absent explicit pre-announced briefings; security forces prioritize casualty management and logistics over immediate public disclosures.",
-      "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, FC-20261204-068, FC-20261206-077, FC-20261206-078, and FC-20261207-081.",
+      "rule": "Do not forecast official defense-ministry announcements of targeted sweep operations, transit-monitoring logs, or tactical orders within 24-48 hours of an incident absent explicit pre-announced briefings; security forces prioritize casualty management, defensive readiness postures, and internal force preservation over immediate public disclosures or offensive raids.",
+      "learned_from": "FC-20261127-046, FC-20261127-048, FC-20261202-061/062, FC-20261204-068, FC-20261206-077, FC-20261206-078, FC-20261207-081, and FC-20261227-152.",
       "active": true
     },
     {
@@ -126,8 +126,8 @@
     {
       "rule_id": "R-018",
       "category": "VIP Travel Intent vs. Executed Bilateral Engagement Latency",
-      "rule": "Do not treat reported future travel plans or preliminary scheduling leaks of foreign political figures as sufficient evidence for formal bilateral meetings or published readouts within a tight 24-hour window; verify that meetings are active on official daily schedules or backed by immediate tier-1 wire readouts.",
-      "learned_from": "FC-20261214-104.",
+      "rule": "Do not treat reported future travel plans, exile return intentions, or preliminary scheduling leaks of high-profile political figures as sufficient evidence for immediate cross-border movements or formal bilateral meetings within a tight 24-hour window; verify that transit actions are actively underway or backed by immediate tier-1 wire readouts rather than relying on domestic unrest as a catalyst for immediate border crossings.",
+      "learned_from": "FC-20261214-104 and FC-20261227-151.",
       "active": true
     },
     {
@@ -218,7 +218,7 @@
       "rule_id": "R-031",
       "category": "Sustained Seasonal Infrastructure Campaigns on Multi-Week Horizons",
       "rule": "Recognize that strategic aerial strike campaigns against critical infrastructure (such as seasonal energy grid and logistics bombardments) maintain high operational persistence across multi-week and monthly horizons; when seasonal vulnerabilities and sustained munitions stockpiles align, forecast continuing multi-wave strikes rather than premature operational termination.",
-      "learned_from": "FC-20261120-018.",
+      "learned_from": "FC-20261120-018 and FC-20261227-153.",
       "active": true
     },
     {
@@ -246,7 +246,7 @@
       "rule_id": "R-035",
       "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
       "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
-      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, and FC-20261226-148.",
+      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, FC-20261226-148, and FC-20261227-153.",
       "active": true
     },
     {
@@ -308,9 +308,9 @@
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 113,
-      "accuracy_pct": 45.1,
-      "mean_brier": 0.3184
+      "evaluated": 116,
+      "accuracy_pct": 44.8,
+      "mean_brier": 0.3212
     },
     "1-week": {
       "evaluated": 26,

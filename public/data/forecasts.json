@@ -2489,10 +2489,10 @@
     "rationale": "Given the widespread mobilization of over 15,000 party loyalists and active deployment of razor-wire barricades along the border ahead of the scheduled December 28 return date, violent confrontations between Awami League supporters and interim security forces will occur because state authorities have explicitly vowed to enforce arrest warrants against her upon arrival.",
     "metric": "Reuters or AP will confirm Hasina's border crossing attempt and associated clashes by 2026-12-28.",
     "confidence_score": 0.81,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6561,
+    "post_mortem": "Although violent clashes between political factions and police broke out across Bangladesh ahead of Sheikh Hasina's anticipated return, no actual land border crossing attempt was reported by Reuters, AP, or local media during the forecast window. Hasina remained in India while Bangladeshi authorities reinforced border checkpoints and placed forces on high alert."
   },
   {
     "forecast_id": "FC-20261227-152",
@@ -2508,10 +2508,10 @@
     "rationale": "Given the immediate nationwide high-alert posture ordered by the Iraqi Interior Ministry and the deployment of armored convoys into the Green Zone following Kataib Hezbollah's direct threats, aggressive counter-militia operations will be launched because Prime Minister al-Zaidi's administration must assert state monopoly on force.",
     "metric": "Reuters or Al Jazeera will report on Iraqi security raids against militia positions in Baghdad by 2026-12-28.",
     "confidence_score": 0.77,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5929,
+    "post_mortem": "While Iraqi authorities maintained a heightened alert posture and reinforced Baghdad's International Zone following earlier tensions, Kataib Hezbollah ordered its fighters to stand down. Neither Reuters nor Al Jazeera reported any new targeted security sweeps or raids against militia positions in Baghdad during the forecast window."
   },
   {
     "forecast_id": "FC-20261227-153",
@@ -2527,6 +2527,63 @@
     "rationale": "Given the complete expiration of the Christmas ceasefire and the active resumption of heavy ballistic missile barrages that crippled Kyiv's TPP-4 power plant, continuing multi-wave aerial bombardments will take place because seasonal low temperatures and depleted municipal repair windows provide strategic incentives for Moscow.",
     "metric": "Ukraine's Air Force or Reuters will report a new multi-region missile and drone attack wave by 2026-12-28.",
     "confidence_score": 0.83,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0289,
+    "post_mortem": "Russian forces conducted a major multi-wave aerial assault on December 27 utilizing missiles and loitering munitions across Ukraine. The strikes targeted critical energy infrastructure, including electrical substations across multiple oblasts, facilities in Zaporizhzhia, and the turbine hall of the Dnipro Hydroelectric Power Plant."
+  },
+  {
+    "forecast_id": "FC-20261228-154",
+    "created_at": "2026-12-28T00:34:32.526696+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-29",
+    "target_region": "Middle East",
+    "target_countries": [
+      "LBN",
+      "ISR"
+    ],
+    "prediction": "Hezbollah will execute a coordinated volley of short-range rockets targeting northern Israeli military installations and command posts during the funeral procession for assassinated Chief of Staff Bilal Abu Issa.",
+    "rationale": "Given the massive public mourning and high-level vows of decisive retaliation following the targeted killing of Hezbollah's chief of staff, a tactical kinetic response during or immediately following the funeral mobilization is expected because militant leadership must demonstrate operational continuity and defiance to appease its base.",
+    "metric": "Reuters or AP will report rocket impacts or air defense activations in northern Israel by 2026-12-30.",
+    "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261228-155",
+    "created_at": "2026-12-28T00:34:32.526696+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-29",
+    "target_region": "Latin America / Caribbean",
+    "target_countries": [
+      "CUB",
+      "USA"
+    ],
+    "prediction": "The Cuban Ministry of Foreign Affairs will issue a formal diplomatic note to the United Nations Security Council charging the United States with an imminent act of military aggression.",
+    "rationale": "Given the ongoing U.S. naval asset staging off Key West, active SOUTHCOM exercises, and the recent seizure of a Cuba-bound fuel tanker, Havana will escalate its diplomatic counter-offensive because the regime requires immediate international legal shielding against perceived military intervention.",
+    "metric": "AP or Reuters will confirm the release of a formal Cuban UN demarche regarding U.S. military posturing by 2026-12-30.",
+    "confidence_score": 0.74,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261228-156",
+    "created_at": "2026-12-28T00:34:32.526696+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-29",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The General Staff of the Armed Forces of Ukraine will release verified battle damage assessments confirming successful secondary munitions detonations at the Smolensk Aviation Plant.",
+    "rationale": "Given the confirmed Ukrainian missile strike that ignited extensive fires at the Smolensk component factory, official military public affairs will complete structural evaluations and release photographic confirmation because highlighting domestic long-range strike efficacy serves vital morale and reporting objectives.",
+    "metric": "The Ukrainian General Staff or official OSINT wire services will publish damage verification reports for the Smolensk plant by 2026-12-30.",
+    "confidence_score": 0.72,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

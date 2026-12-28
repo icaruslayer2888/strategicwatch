@@ -1,165 +1,169 @@
 {
-  "last_updated": "2026-12-27T15:51:26.489297+00:00",
+  "last_updated": "2026-12-28T00:34:32.526696+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Israeli Air Strike Eliminates Hezbollah Chief of Staff Bilal Abu Issa",
+      "title": "Israeli Airstrikes Eliminate Hezbollah Chief of Staff and Pound Beqaa Valley",
       "region": "Middle East",
       "countries": [
         "ISR",
         "LBN"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "An Israeli Air Force precision strike in Lebanon eliminated Hezbollah's chief of staff, Bilal Abu Issa, marking a major escalation under the new Israeli government. The targeted killing triggered widespread regional condemnation, massive protests, and sit-ins by Hezbollah supporters that paralyzed access roads to Beirut International Airport. Concurrently, Israel launched a heavy wave of airstrikes targeting Hezbollah subterranean infrastructure and weapons depots across the Beqaa Valley.",
+      "synthesis": "Following an Israeli targeted strike south of Beirut that eliminated Hezbollah's chief of staff, Bilal Abu Issa (Mohammad Ali Sharaf), the Israeli Air Force launched over 20 extensive airstrikes targeting Hezbollah infrastructure, subterranean missile facilities, and weapons depots across Lebanon's Beqaa Valley and Nabi Chit. The escalation triggered protests and temporary roadblocks by Hezbollah supporters near Beirut's international airport, prompting severe travel disruptions and regional condemnations.",
       "source_urls": [
         "https://t.me/osint613/19537",
-        "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "https://t.me/BellumActaNews/179460"
+        "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+        "https://t.me/geoprime/79782"
       ]
     },
     {
       "rank": 2,
-      "title": "U.S. Military Postures Assets Near Cuba Amid Escalating Tensions",
-      "region": "Caribbean / Latin America",
+      "title": "Sudan Formally Declares Ethiopia an Aggressor State Over Cross-Border Assault",
+      "region": "East Africa",
       "countries": [
-        "USA",
-        "CUB",
-        "DOM"
+        "SDN",
+        "ETH",
+        "ARE"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Tensions between Washington and Havana escalated sharply as the U.S. military positioned aerial refueling tankers in Florida and deployed the expeditionary sea base USS Hershel 'Woody' Williams carrying special operations aviation units near Cuba. The posturing coincides with Dominican authorities intercepting and seizing a Cuba-bound fuel tanker under U.S. operational support, while Cuban President Miguel Díaz-Canel vowed absolute resistance against potential foreign aggression.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Sudan's Security and Defense Council formally declared Ethiopia an 'aggressor state' following a major December 25 cross-border attack across the Gallabat crossing in Gedaref state involving 5,000 fighters and 500 combat vehicles. Simultaneously, the Rapid Support Forces (RSF) opened a new front in Gedaref State and seized a key border crossing, backed by Ethiopia and the United Arab Emirates, prompting Sudan to recall its ambassador from Addis Ababa.",
       "source_urls": [
-        "https://t.me/osint613/19535",
-        "https://www.cna.com.tw/news/aopl/202612270026.aspx",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5mnh6ux5j2e"
+        "https://bsky.app/profile/liveuamap.com/post/3n5oeyvy5zs2z",
+        "https://t.me/BellumActaNews/179463",
+        "https://t.me/osint613/19573"
       ]
     },
     {
       "rank": 3,
-      "title": "Russian Missile and Drone Barrage Resumes Across Ukraine Following Christmas Truce",
-      "region": "Eastern Europe",
+      "title": "Trump Declines to Sign Microchip Export Control Bill, Allowing Automatic Enactment",
+      "region": "East Asia",
       "countries": [
-        "UKR",
-        "RUS",
-        "POL"
+        "USA",
+        "CHN",
+        "TWN"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Following the expiration of the temporary Christmas truce, Russian forces launched an intensive multi-wave missile and drone campaign across Ukraine, striking energy substations, the Dnipro Hydroelectric Power Plant, and utility infrastructure in Kyiv that left thousands of residences without heating. Simultaneously, a Russian jet-drone violated Polish airspace, crashing near Hrubieszów and triggering NATO air defense alert scrambles.",
+      "threat_level": "ELEVATED",
+      "synthesis": "US President Donald Trump announced he will refuse to sign the Export Controls Modernization Act of 2026 restricting semiconductor sales to Beijing, arguing the measure would harm bilateral relations, damage American farmers, and make a Chinese military offensive against Taiwan inevitable. However, he allowed the bill to pass into law automatically without his executive signature.",
       "source_urls": [
-        "https://t.me/militarysummary/33988",
-        "https://t.me/AMK_Mapping/42573",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5lt2q45b72o"
+        "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n5oncarfbt2v",
+        "https://bsky.app/profile/liveuamap.com/post/3n5of2sjvts2z"
       ]
     },
     {
       "rank": 4,
-      "title": "Iran-Linked Maritime Strikes and Houthi Attacks Escalate in Strait of Hormuz and Riyadh",
-      "region": "Middle East",
+      "title": "Russian Missile and Drone Barrage Cripples Ukrainian Energy Grid Post-Truce",
+      "region": "Eastern Europe",
       "countries": [
-        "IRN",
-        "YEM",
-        "SAU",
-        "KWT"
+        "UKR",
+        "RUS",
+        "POL",
+        "MDA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Maritime hostilities expanded significantly as Iranian forces and Houthi combatants struck multiple commercial tankers and oil assets within the Strait of Hormuz, causing widespread oil spills and sailor fatalities. In parallel, a Houthi missile strike targeting Riyadh resulted in civilian fatalities from falling interception debris, prompting severe diplomatic repercussions from Gulf states.",
+      "synthesis": "Following the expiration of the Christmas truce, Russian forces launched a massive saturation strike utilizing hundreds of drones, ballistic missiles, and cruise missiles targeting Ukrainian energy substations, the Darnytsia thermal power plant in Kyiv, and logistics facilities in Odesa. The bombardment cut heating and water access to thousands of Kyiv apartment buildings, while stray loitering munitions and electronic warfare redirection resulted in Russian drones crashing into Polish and Moldovan territory.",
       "source_urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-        "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/",
-        "https://t.me/geopolitics_prime/79680"
+        "https://t.me/militarysummary/33988",
+        "https://t.me/AMK_Mapping/42573",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku67mg7r22"
       ]
     },
     {
       "rank": 5,
-      "title": "Sudanese Government Declares Ethiopia's Actions a 'Declaration of War'",
-      "region": "East Africa",
-      "countries": [
-        "SDN",
-        "ETH"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Sudanese Foreign Minister Mohieddin Salem formally declared that Ethiopian support for the Rapid Support Forces (RSF) constitutes a declaration of war following heavy cross-border clashes near Kurmuk and artillery impacts inside Ethiopian territory. Meanwhile, Addis Ababa denied direct involvement and appealed for an immediate ceasefire.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/79745",
-        "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-        "https://t.me/ClashReport/111889"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Ukrainian Ballistic Missiles Strike Rostec Plant in Bryansk Region",
+      "title": "Ukrainian Ballistic Missiles Strike Russian Military-Industrial Plants in Bryansk and Smolensk",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces deployed domestic ballistic missiles, including the Sapsan and FP-7 systems, to execute a precision strike against the Elektrodetal manufacturing plant in Karachev, Russia. The facility, located 115 km from the border, produces vital electrical components for Russian Iskander and Kinzhal missile systems.",
+      "synthesis": "Ukrainian forces deployed domestic ballistic and cruise missiles—including Sapsan and FP-7 systems—to strike strategic military manufacturing facilities inside Russia. Confirmed strikes hit the Elektrodetal defense electronics plant in Karachev (Bryansk region), which manufactures components for Iskander and Kinzhal missiles, and ignited extensive fires at the Smolensk Aviation Plant.",
       "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n5ooh32oqs2e",
         "https://bsky.app/profile/noelreports.com/post/3n5nvnualt22e",
-        "https://t.me/osint613/19550",
-        "https://bsky.app/profile/noelreports.com/post/3n5m5yjup4c2e"
+        "https://t.me/osint613/19550"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "US Military Surge and Naval Posturing Near Cuba Spark Regional Standoff",
+      "region": "Latin America / Caribbean",
+      "countries": [
+        "USA",
+        "CUB",
+        "DOM"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Tensions between Washington and Havana escalated sharply as the U.S. Navy expeditionary sea base USS Hershel 'Woody' Williams operated off the Cuban coast alongside amphibious exercises near Guantanamo Bay and the relocation of over a dozen USAF aerial refueling tankers to Florida. Concurrently, Dominican authorities aided by US agencies intercepted and seized a Cuba-bound fuel tanker carrying over 70,000 gallons of diesel, while Cuban President Miguel Díaz-Canel vowed armed resistance against foreign aggression.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+        "https://t.me/osint613/19535",
+        "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
       ]
     },
     {
       "rank": 7,
-      "title": "Iraq Places Security Forces on Maximum Alert Amid Standoff with Kataib Hezbollah",
+      "title": "Iran Claims US Drone Downing and Tanker Strikes in Strait of Hormuz",
       "region": "Middle East",
       "countries": [
-        "IRQ"
+        "IRN",
+        "USA",
+        "OMN"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi authorities deployed security forces and initiated helicopter patrols across Baghdad, placing the national security apparatus on highest alert following threats issued by Kataib Hezbollah over the arrest of militia members. Prime Minister Ali al-Zaidi's administration reiterated its commitment to monopolizing state arms and securing the Green Zone.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Tehran announced a draft budget raising defense spending to nearly 13% while claiming it shot down a US drone and that naval mines in the Strait of Hormuz set two commercial oil tankers on fire. The Iranian Navy reported that over 112 vessels have sustained damage in the eastern Strait of Hormuz for failing to comply with Iranian passage guidelines, severely escalating maritime transit risks.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/27/world/iraq-alert-militia-threat/",
-        "https://t.me/ClashReport/111893",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5l2e7xjjs2k"
+        "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n5olwekjwg2p",
+        "https://t.me/osint613/19546"
       ]
     },
     {
       "rank": 8,
-      "title": "Massive Crowd Crushes During Holiday Aid Distributions in Nigeria Kill Over 40",
-      "region": "West Africa",
+      "title": "Japan Approves Record ¥13.39 Trillion Defense Budget and Multi-Domain Expansion",
+      "region": "East Asia",
       "countries": [
-        "NGA"
+        "JPN",
+        "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Consecutive tragic stampedes occurred during holiday food and charity distribution events in Bauchi and Cross River states in Nigeria, resulting in the deaths of at least 41 women and numerous injuries. The incidents highlight severe socioeconomic distress and acute food insecurity across the country.",
+      "threat_level": "MODERATE",
+      "synthesis": "The Japanese Cabinet approved a record 13.39 trillion yen ($82.8 billion) military budget for FY 2027–2031—representing a 54% surge over previous spending commitments—focusing on drones, air defense, hypersonics, and new arms factories. Additionally, Tokyo designated 35 additional dual-use civilian airports and seaports for Self-Defense Forces use and agreed to a 57% increase in U.S. host-nation defense support.",
       "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
-        "https://www.cna.com.tw/news/aopl/202612270002.aspx"
+        "https://t.me/osint613/19584",
+        "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
+        "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/"
       ]
     },
     {
       "rank": 9,
-      "title": "Boko Haram Ambush Kills 56 Chadian Soldiers in Lake Chad Basin",
-      "region": "Central Africa",
+      "title": "Student-Backed Opposition Claims Victory in Serbian Presidential Election",
+      "region": "Eastern Europe",
       "countries": [
-        "TCD",
-        "NER"
+        "SRB"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "A major cross-border attack by Boko Haram militants against a Chadian military patrol in the Lake Chad region near the Niger border left 56 soldiers dead and 145 wounded. The assault represents one of the single deadliest insurgent strikes against Chad's security forces in recent months.",
+      "threat_level": "MODERATE",
+      "synthesis": "Polling concluded in Serbia's early presidential contest, where student-backed opposition candidate Radomir Saicic of the 'Student List' movement claimed victory. The election was conducted under heavy public distress following a catastrophic munitions factory explosion earlier in the month that killed 20 people.",
       "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5liggebju22",
-        "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        "https://www.cna.com.tw/news/aopl/202612280007.aspx",
+        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202612270036.aspx"
       ]
     },
     {
       "rank": 10,
-      "title": "Violent Anti-Government Protests Erupt in Tel Aviv Against Incoming Administration",
+      "title": "Houthi Forces Advance into Taiz While Cross-Border Missile Strikes Hit Riyadh",
       "region": "Middle East",
       "countries": [
-        "ISR"
+        "YEM",
+        "SAU"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Widespread demonstrations mobilized by former Prime Minister Benjamin Netanyahu turned violent in Tel Aviv, resulting in clashes with police that injured 31 officers and led to 29 arrests. Protesters breached highway barricades and set fire to police vehicles in protest against the administration of Gadi Eisenkot.",
+      "synthesis": "Houthi (Ansarallah) forces launched extensive drone and ballistic missile barrages, including a strike targeting an electrical power station in Saudi Arabia and a missile attack whose falling debris killed two civilians in Riyadh. Concurrently, Houthi ground forces pushed into the southern outskirts of Taiz, capturing strategic heights on Mount Sabir and intensifying clashes around the long-besieged city.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612270020.aspx",
-        "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
-        "https://www.bbc.co.uk/news/articles/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+        "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n5oefejj732p",
+        "https://t.me/geopolitics_prime/79748"
       ]
     }
   ],
@@ -276,57 +280,57 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261227-151",
-      "created_at": "2026-12-27T01:10:48.161726+00:00",
+      "forecast_id": "FC-20261228-154",
+      "created_at": "2026-12-28T00:34:32.526696+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-28",
-      "target_region": "South Asia",
-      "target_countries": [
-        "BGD",
-        "IND"
-      ],
-      "prediction": "Ousted former Bangladeshi Prime Minister Sheikh Hasina will attempt her announced land border crossing from India into Bangladesh, triggering large-scale security clashes with police forces.",
-      "rationale": "Given the widespread mobilization of over 15,000 party loyalists and active deployment of razor-wire barricades along the border ahead of the scheduled December 28 return date, violent confrontations between Awami League supporters and interim security forces will occur because state authorities have explicitly vowed to enforce arrest warrants against her upon arrival.",
-      "metric": "Reuters or AP will confirm Hasina's border crossing attempt and associated clashes by 2026-12-28.",
-      "confidence_score": 0.81,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261227-152",
-      "created_at": "2026-12-27T01:10:48.161726+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-28",
+      "evaluation_date": "2026-12-29",
       "target_region": "Middle East",
       "target_countries": [
-        "IRQ",
-        "USA"
+        "LBN",
+        "ISR"
       ],
-      "prediction": "Iraqi security forces will execute targeted sweeps and arrests against Kataib Hezbollah cell members in Baghdad following militia ultimatums and threats against the U.S. Embassy.",
-      "rationale": "Given the immediate nationwide high-alert posture ordered by the Iraqi Interior Ministry and the deployment of armored convoys into the Green Zone following Kataib Hezbollah's direct threats, aggressive counter-militia operations will be launched because Prime Minister al-Zaidi's administration must assert state monopoly on force.",
-      "metric": "Reuters or Al Jazeera will report on Iraqi security raids against militia positions in Baghdad by 2026-12-28.",
-      "confidence_score": 0.77,
+      "prediction": "Hezbollah will execute a coordinated volley of short-range rockets targeting northern Israeli military installations and command posts during the funeral procession for assassinated Chief of Staff Bilal Abu Issa.",
+      "rationale": "Given the massive public mourning and high-level vows of decisive retaliation following the targeted killing of Hezbollah's chief of staff, a tactical kinetic response during or immediately following the funeral mobilization is expected because militant leadership must demonstrate operational continuity and defiance to appease its base.",
+      "metric": "Reuters or AP will report rocket impacts or air defense activations in northern Israel by 2026-12-30.",
+      "confidence_score": 0.76,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261227-153",
-      "created_at": "2026-12-27T01:10:48.161726+00:00",
+      "forecast_id": "FC-20261228-155",
+      "created_at": "2026-12-28T00:34:32.526696+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-28",
+      "evaluation_date": "2026-12-29",
+      "target_region": "Latin America / Caribbean",
+      "target_countries": [
+        "CUB",
+        "USA"
+      ],
+      "prediction": "The Cuban Ministry of Foreign Affairs will issue a formal diplomatic note to the United Nations Security Council charging the United States with an imminent act of military aggression.",
+      "rationale": "Given the ongoing U.S. naval asset staging off Key West, active SOUTHCOM exercises, and the recent seizure of a Cuba-bound fuel tanker, Havana will escalate its diplomatic counter-offensive because the regime requires immediate international legal shielding against perceived military intervention.",
+      "metric": "AP or Reuters will confirm the release of a formal Cuban UN demarche regarding U.S. military posturing by 2026-12-30.",
+      "confidence_score": 0.74,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261228-156",
+      "created_at": "2026-12-28T00:34:32.526696+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2026-12-29",
       "target_region": "Eastern Europe",
       "target_countries": [
         "UKR",
         "RUS"
       ],
-      "prediction": "Russian strategic aviation and missile forces will launch a follow-on multi-wave cruise missile and loitering munition strike targeting Ukrainian energy distribution nodes.",
-      "rationale": "Given the complete expiration of the Christmas ceasefire and the active resumption of heavy ballistic missile barrages that crippled Kyiv's TPP-4 power plant, continuing multi-wave aerial bombardments will take place because seasonal low temperatures and depleted municipal repair windows provide strategic incentives for Moscow.",
-      "metric": "Ukraine's Air Force or Reuters will report a new multi-region missile and drone attack wave by 2026-12-28.",
-      "confidence_score": 0.83,
+      "prediction": "The General Staff of the Armed Forces of Ukraine will release verified battle damage assessments confirming successful secondary munitions detonations at the Smolensk Aviation Plant.",
+      "rationale": "Given the confirmed Ukrainian missile strike that ignited extensive fires at the Smolensk component factory, official military public affairs will complete structural evaluations and release photographic confirmation because highlighting domestic long-range strike efficacy serves vital morale and reporting objectives.",
+      "metric": "The Ukrainian General Staff or official OSINT wire services will publish damage verification reports for the Smolensk plant by 2026-12-30.",
+      "confidence_score": 0.72,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -334,15 +338,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.4,
-    "mean_brier_score": 0.3175,
-    "total_evaluated": 144,
+    "rolling_accuracy_pct": 42.2,
+    "mean_brier_score": 0.3197,
+    "total_evaluated": 147,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 113,
-        "accuracy_pct": 45.1,
-        "mean_brier": 0.3184
+        "evaluated": 116,
+        "accuracy_pct": 44.8,
+        "mean_brier": 0.3212
       },
       "1-week": {
         "evaluated": 26,

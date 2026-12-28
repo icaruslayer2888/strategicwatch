@@ -1,5 +1,175 @@
 [
   {
+    "timestamp": "2026-12-28T00:34:32.526696+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Israeli Airstrikes Eliminate Hezbollah Chief of Staff and Pound Beqaa Valley",
+        "region": "Middle East",
+        "countries": [
+          "ISR",
+          "LBN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Following an Israeli targeted strike south of Beirut that eliminated Hezbollah's chief of staff, Bilal Abu Issa (Mohammad Ali Sharaf), the Israeli Air Force launched over 20 extensive airstrikes targeting Hezbollah infrastructure, subterranean missile facilities, and weapons depots across Lebanon's Beqaa Valley and Nabi Chit. The escalation triggered protests and temporary roadblocks by Hezbollah supporters near Beirut's international airport, prompting severe travel disruptions and regional condemnations.",
+        "source_urls": [
+          "https://t.me/osint613/19537",
+          "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+          "https://t.me/geoprime/79782"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Sudan Formally Declares Ethiopia an Aggressor State Over Cross-Border Assault",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH",
+          "ARE"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Sudan's Security and Defense Council formally declared Ethiopia an 'aggressor state' following a major December 25 cross-border attack across the Gallabat crossing in Gedaref state involving 5,000 fighters and 500 combat vehicles. Simultaneously, the Rapid Support Forces (RSF) opened a new front in Gedaref State and seized a key border crossing, backed by Ethiopia and the United Arab Emirates, prompting Sudan to recall its ambassador from Addis Ababa.",
+        "source_urls": [
+          "https://bsky.app/profile/liveuamap.com/post/3n5oeyvy5zs2z",
+          "https://t.me/BellumActaNews/179463",
+          "https://t.me/osint613/19573"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Trump Declines to Sign Microchip Export Control Bill, Allowing Automatic Enactment",
+        "region": "East Asia",
+        "countries": [
+          "USA",
+          "CHN",
+          "TWN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "US President Donald Trump announced he will refuse to sign the Export Controls Modernization Act of 2026 restricting semiconductor sales to Beijing, arguing the measure would harm bilateral relations, damage American farmers, and make a Chinese military offensive against Taiwan inevitable. However, he allowed the bill to pass into law automatically without his executive signature.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5oncarfbt2v",
+          "https://bsky.app/profile/liveuamap.com/post/3n5of2sjvts2z"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Russian Missile and Drone Barrage Cripples Ukrainian Energy Grid Post-Truce",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "POL",
+          "MDA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Following the expiration of the Christmas truce, Russian forces launched a massive saturation strike utilizing hundreds of drones, ballistic missiles, and cruise missiles targeting Ukrainian energy substations, the Darnytsia thermal power plant in Kyiv, and logistics facilities in Odesa. The bombardment cut heating and water access to thousands of Kyiv apartment buildings, while stray loitering munitions and electronic warfare redirection resulted in Russian drones crashing into Polish and Moldovan territory.",
+        "source_urls": [
+          "https://t.me/militarysummary/33988",
+          "https://t.me/AMK_Mapping/42573",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ku67mg7r22"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Ukrainian Ballistic Missiles Strike Russian Military-Industrial Plants in Bryansk and Smolensk",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces deployed domestic ballistic and cruise missiles—including Sapsan and FP-7 systems—to strike strategic military manufacturing facilities inside Russia. Confirmed strikes hit the Elektrodetal defense electronics plant in Karachev (Bryansk region), which manufactures components for Iskander and Kinzhal missiles, and ignited extensive fires at the Smolensk Aviation Plant.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5ooh32oqs2e",
+          "https://bsky.app/profile/noelreports.com/post/3n5nvnualt22e",
+          "https://t.me/osint613/19550"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "US Military Surge and Naval Posturing Near Cuba Spark Regional Standoff",
+        "region": "Latin America / Caribbean",
+        "countries": [
+          "USA",
+          "CUB",
+          "DOM"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Tensions between Washington and Havana escalated sharply as the U.S. Navy expeditionary sea base USS Hershel 'Woody' Williams operated off the Cuban coast alongside amphibious exercises near Guantanamo Bay and the relocation of over a dozen USAF aerial refueling tankers to Florida. Concurrently, Dominican authorities aided by US agencies intercepted and seized a Cuba-bound fuel tanker carrying over 70,000 gallons of diesel, while Cuban President Miguel Díaz-Canel vowed armed resistance against foreign aggression.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+          "https://t.me/osint613/19535",
+          "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Iran Claims US Drone Downing and Tanker Strikes in Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA",
+          "OMN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Tehran announced a draft budget raising defense spending to nearly 13% while claiming it shot down a US drone and that naval mines in the Strait of Hormuz set two commercial oil tankers on fire. The Iranian Navy reported that over 112 vessels have sustained damage in the eastern Strait of Hormuz for failing to comply with Iranian passage guidelines, severely escalating maritime transit risks.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5olwekjwg2p",
+          "https://t.me/osint613/19546"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Japan Approves Record ¥13.39 Trillion Defense Budget and Multi-Domain Expansion",
+        "region": "East Asia",
+        "countries": [
+          "JPN",
+          "USA"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "The Japanese Cabinet approved a record 13.39 trillion yen ($82.8 billion) military budget for FY 2027–2031—representing a 54% surge over previous spending commitments—focusing on drones, air defense, hypersonics, and new arms factories. Additionally, Tokyo designated 35 additional dual-use civilian airports and seaports for Self-Defense Forces use and agreed to a 57% increase in U.S. host-nation defense support.",
+        "source_urls": [
+          "https://t.me/osint613/19584",
+          "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
+          "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Student-Backed Opposition Claims Victory in Serbian Presidential Election",
+        "region": "Eastern Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Polling concluded in Serbia's early presidential contest, where student-backed opposition candidate Radomir Saicic of the 'Student List' movement claimed victory. The election was conducted under heavy public distress following a catastrophic munitions factory explosion earlier in the month that killed 20 people.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612280007.aspx",
+          "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202612270036.aspx"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Houthi Forces Advance into Taiz While Cross-Border Missile Strikes Hit Riyadh",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Houthi (Ansarallah) forces launched extensive drone and ballistic missile barrages, including a strike targeting an electrical power station in Saudi Arabia and a missile attack whose falling debris killed two civilians in Riyadh. Concurrently, Houthi ground forces pushed into the southern outskirts of Taiz, capturing strategic heights on Mount Sabir and intensifying clashes around the long-besieged city.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5oefejj732p",
+          "https://t.me/geopolitics_prime/79748"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-27T15:51:26.489297+00:00",
     "top_events": [
       {
@@ -4509,183 +4679,6 @@
           "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
           "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-stronghold-jurf-al-sakhar?traffic_source=rss",
           "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-18T16:37:02.252083+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Iran Launches Major Maritime Interdiction Campaign Hitting Record Number of Tankers in Persian Gulf and Bab al-Mandeb",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "OMN",
-          "ARE",
-          "IRQ",
-          "DJI"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Iran's Islamic Revolutionary Guard Corps fired dozens of anti-ship cruise missiles and deployed naval mines across the Strait of Hormuz, Persian Gulf, and surrounding waterways, damaging at least eight commercial oil tankers in a single 24-hour period. Concurrently, a commercial oil tanker sustained catastrophic projectile damage and sank off the coast of Djibouti, resulting in seafarer fatalities and missing crew. Tehran issued formal warnings threatening unrestricted strikes against any vessel operating under U.S. naval protection and demanded financial war compensation from neighboring Arab states. The unprecedented operational surge disrupted commercial shipping lanes and drove international Brent crude prices upward toward $90 per barrel.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-          "https://www.japantimes.co.jp/news/2026/12/18/world/iran-eight-tankers-one-day/",
-          "https://t.me/AMK_Mapping/42146",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4usnliusd2c"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Ukrainian Forces Strike Strategic Kerch Bridge Railway Infrastructure in Crimea",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian defense forces executed a coordinated overnight strike utilizing jet-powered and conventional attack drones alongside standoff missiles against the Kerch Strait Bridge. Satellite imagery and regional monitoring confirmed structural impacts and track cratering along the railway arch, forcing Russian occupation authorities to halt commuter and logistics rail traffic across the span. The operation formed part of an expansive deep-strike push that Russian air defense officials reported involved over 340 drones theater-wide. The bridge remains a pivotal military logistical artery linking mainland Russia with defensive networks in occupied Crimea.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "https://bsky.app/profile/reuters.com/post/3n4wqmcofye2p",
-          "https://bsky.app/profile/noelreports.com/post/3n4wpufkbg22z",
-          "https://t.me/AMK_Mapping/42153"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Philippine Senate Convicts and Removes Vice President Sara Duterte from Office",
-        "region": "Southeast Asia",
-        "countries": [
-          "PHL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The Philippine Senate, convened as an impeachment court, voted 15-4 to convict Vice President Sara Duterte on charges centering on unexplained wealth and administrative misconduct. The landmark verdict formally stripped Duterte of executive office and instituted an absolute, permanent disqualification from holding public office in the Philippines. The conviction decisively eliminates Duterte from the upcoming 2028 presidential election, where she had been considered a leading contender. The outcome cements an open institutional rupture between President Ferdinand Marcos Jr.'s administration and the political dynasty of former President Rodrigo Duterte.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
-          "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/",
-          "https://www.cna.com.tw/news/aopl/202612170266.aspx"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Israeli Artillery Strike Kills UN Peacekeepers in Southern Syria, Prompting Diplomatic Friction",
-        "region": "Middle East",
-        "countries": [
-          "SYR",
-          "ISR",
-          "NPL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "An Israeli artillery strike impacted a United Nations Disengagement Observer Force position near Mount Hermon in southern Syria, killing four Nepalese UN peacekeepers and injuring up to 15 others. Syrian authorities and international envoys condemned the strike as an unprovoked incursion, demanding the full withdrawal of Israeli forces operating within the demilitarized buffer zone. Israeli military leadership claimed the incident was an errant strike resulting from an artillery shell veering 1.3 kilometers off-target and announced an internal investigative inquiry. The incident sharply escalated tensions ahead of crucial UN Security Council deliberations concerning peacekeeping operations and buffer enforcement.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612170024.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Congress Overrides Presidential Veto to Enact Epstein Files Transparency Law",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "Both chambers of the United States Congress voted by overwhelming bipartisan supermajorities to override President Donald Trump's veto, enacting the Epstein Files Transparency Act II into law. The final votes—415-5 in the House of Representatives and 98-1 in the Senate—handily surpassed the two-thirds threshold required to defeat executive resistance. The statutory framework compels the Department of Justice and Federal Bureau of Investigation to unseal and publish comprehensive investigative records regarding the late Jeffrey Epstein. The White House had labeled the legislation unconstitutional and threatened further legal challenges regarding privacy and executive authority.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4v6aqfvxa2o"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Japan Revises National Security Documents, Surging Defense Outlays and Studying Nuclear Submarines",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "CHN",
-          "USA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The Japanese cabinet approved comprehensive updates to its three cornerstone national security documents, officially labeling China as Japan's foremost strategic challenge. The revised framework expands Tokyo's five-year defense budget to 66.3 trillion yen and accelerates investments in long-range counterstrike missiles and cross-domain defense. The updated posture also mandates a formal feasibility assessment and a budgetary decision by fiscal year 2027 on procuring nuclear-powered attack submarines. While preserving Japan's Non-Nuclear Principles, the strategy deepens bilateral nuclear deterrence coordination with the United States amid mounting regional flashpoints.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612180322.aspx",
-          "https://www.cna.com.tw/news/aopl/202612180264.aspx",
-          "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-          "https://t.me/geopolitics_prime/79345"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Iraqi Armed Forces Reclaim Control Over Kataib Hezbollah Strongholds",
-        "region": "Middle East",
-        "countries": [
-          "IRQ",
-          "IRN"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Iraqi state security forces moved into and secured strategic positions across Jurf al-Sakhar, Akashat, and Al-Qaim following the enforced withdrawal of the Iran-aligned Kataib Hezbollah militia. Government forces removed militia insignia and established official checkpoints after Prime Minister Ali al-Zaidi declared that autonomous non-state armed actors would no longer be permitted. The redeployment marks one of Baghdad's most direct attempts to rein in Iranian-backed armed factions and assert sovereign command-and-control over disputed security corridors. The move comes as the Iraqi government balances delicate security ties between Washington and Tehran.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
-          "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "European Union Hits TikTok with Landmark €1.9 Billion Regulatory Fine Under Digital Services Act",
-        "region": "Europe",
-        "countries": [
-          "BEL",
-          "CHN"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "European Union digital regulators levied a record 1.9 billion euro fine against ByteDance subsidiary TikTok following an extensive investigation under the Digital Services Act. The Commission ruled that TikTok employed deceptive, addictive design architectures that infringed upon child-safety regulations and harmed the mental health of minors. In addition to the fine, Brussels ordered mandatory system modifications, including the deactivation of infinite scrolling and automated video autoplay. TikTok announced plans to legally challenge the ruling, which represents the largest financial sanction imposed under the bloc's enhanced tech regulatory regime.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n4wztx2n5s2h",
-          "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "https://www.cna.com.tw/news/aopl/202612170347.aspx",
-          "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Russian President Decrees Military Expansion to 2.44 Million as Strike Campaign Batters Ukrainian Energy Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Russian President Vladimir Putin signed an executive decree expanding the authorized strength of the Russian Armed Forces to 2,443,830 personnel, including over 1.55 million active combat troops. Concurrently, Russian aerospace forces conducted mass strike salvos across 15 Ukrainian oblasts utilizing Geran jet-drones, glide-bombs, and cruise missiles. High-profile targets included the DniproHES hydroelectric overpass in Zaporizhzhia, power substations, and critical transport bridges in eastern Ukraine. Russian defense officials asserted the systemic strikes have severely degraded Ukrainian grid output, while Kyiv enforced emergency power rationing and mandatory evacuations in front-line river settlements.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wvqeinlx2c",
-          "https://t.me/militarysummary/33791",
-          "https://t.me/militarysummary/33762",
-          "https://t.me/geopolitics_prime/79319"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "European Union and India Conclude and Sign Landmark Comprehensive Free Trade Agreement",
-        "region": "Europe / South Asia",
-        "countries": [
-          "IND",
-          "BEL"
-        ],
-        "threat_level": "LOW",
-        "synthesis": "India and the European Union officially signed a comprehensive free trade agreement, creating a liberalized bilateral trading market encompassing over two billion consumers. The historic pact dismantles or substantially lowers tariffs on 96.6% of European Union exports to India while significantly reducing commercial barriers for Indian industrial and agricultural sectors. The agreement concluded following years of protracted negotiations and was catalyzed by geopolitical realignments under shifting U.S. tariff policies. European and Indian trade ministers emphasized that the framework strengthens strategic supply-chain resilience and deepens technical cooperation.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "https://www.cna.com.tw/news/aopl/202612170016.aspx",
-          "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-          "https://t.me/ClashReport/111072"
         ]
       }
     ]
