@@ -1,172 +1,178 @@
 {
-  "last_updated": "2026-12-29T10:25:11.001650+00:00",
+  "last_updated": "2026-12-29T18:29:43.327585+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "U.S. Precision Airstrikes on Havana Trigger Complete Severance of U.S.-Cuban Relations",
-      "region": "Latin America / Caribbean",
+      "title": "US Launches Precision Air Strikes on Havana, Prompting Cuba to Sever Diplomatic Relations",
+      "region": "Caribbean / North America",
       "countries": [
-        "CUB",
-        "USA"
+        "USA",
+        "CUB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "U.S. F-35A fighter aircraft conducted precision airstrikes using stand-off munitions against military installations and drone-manufacturing facilities at the La Habana Naval Shipyard in Cuba. In response, Cuban President Miguel Díaz-Canel led mass protests in Havana, categorically rejected U.S. allegations of offensive weapons manufacturing, and formally severed diplomatic relations with Washington. Havana gave American diplomats a 72-to-96-hour window to vacate the country, prompting the deployment of the USS Hershel 'Woody' Williams and Army 160th SOAR units offshore to support contingency evacuation operations.",
+      "synthesis": "United States F-35 fighter aircraft conducted precision airstrikes against naval shipyard facilities and alleged drone production infrastructure in Havana's port area, deploying stand-off munitions and destroying multiple warehouses. President Donald Trump framed the operation as the first phase to dismantle hostile drone and missile capabilities, prompting immediate congressional backlash and threats of War Powers Act challenges from Democratic lawmakers. In response, the Cuban government completely severed diplomatic relations with the United States, placed its armed forces on maximum readiness, ordered American diplomats to depart within 72 to 96 hours, and organized mass state protests in Havana. The strikes triggered widespread airspace closures across the Caribbean, emergency consultations at the United Nations Security Council convened by Russia and China, and formal joint condemnations from regional partners including Brazil, Canada, and Mexico.",
       "source_urls": [
         "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
         "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-        "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-        "https://bsky.app/profile/liveuamap.com/post/3n5qcq3zu3c2w"
+        "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+        "https://bsky.app/profile/reuters.com/post/3n5t4j4kk4s2v"
       ]
     },
     {
       "rank": 2,
-      "title": "Hostilities Intensify in the Strait of Hormuz with Tanker Mine Strikes and Interdictions",
-      "region": "Middle East",
+      "title": "Escalation in Strait of Hormuz: Tankers Struck by Projectiles and Mines as US Destroys Iranian Drone Vessel",
+      "region": "Middle East / Persian Gulf",
       "countries": [
         "IRN",
         "OMN",
+        "QAT",
         "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Maritime security in the Persian Gulf sharply deteriorated as the United Kingdom Maritime Trade Operations (UKMTO) confirmed projectile and naval mine impacts on two commercial tankers transiting near Khasab, Oman. U.S. forces conducted a precision strike destroying an Iranian IRGC naval drone suspected of attempting to deploy naval mines along the international shipping channel. Iranian naval leadership subsequently announced that over 112 transit vessels have been damaged for failing to follow its passage protocols, and Tehran rejected direct talks with Washington until all blockades and sanctions are lifted.",
+      "synthesis": "Multiple commercial vessels sustained damage in the Strait of Hormuz from naval mines and unidentified projectile strikes, including Qatar's Nakilat gas carrier Bu Samra and two crude tankers off the coast of Khasab, Oman. In response to the mining operations, U.S. Central Command deployed aircraft to destroy an Iranian unmanned surface vessel caught attempting to deploy additional sea mines. The maritime security crisis pushed Brent crude oil prices toward $90 per barrel as shipping advisories triggered route diversions and insurance reviews across the Persian Gulf. In East Asia, South Korea's National Assembly authorized an expanded operational perimeter for its Cheonghae anti-piracy naval unit toward the Strait of Hormuz to defend commercial transit.",
       "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
         "https://bsky.app/profile/reuters.com/post/3n5r5bfpzqt2o",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5rcnn3v642k",
-        "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-        "https://t.me/AMK_Mapping/42579"
+        "https://www.cna.com.tw/news/aopl/202612290298.aspx"
       ]
     },
     {
       "rank": 3,
-      "title": "Russian President Putin Acknowledges Cruise Missile Incursion into Finnish Airspace",
-      "region": "Europe",
-      "countries": [
-        "FIN",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Russian President Vladimir Putin held a direct diplomatic communication with Finnish President Alexander Stubb to formally admit and apologize for an unauthorized cruise missile incursion into Finnish airspace that occurred on December 23. Moscow attributed the breach to an equipment malfunction that led to an errant Kh-101 flight path before Finnish forces brought down the projectile. Finnish authorities confirmed receipt of the explanation and announced consultations with NATO allies regarding border airspace posture and monitoring measures.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
-        "https://www.cna.com.tw/news/aopl/202612290018.aspx",
-        "https://bsky.app/profile/apnews.com/post/3n5qn64srrr2h"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Student Movement Candidate Radomir Sačić Wins Serbian Presidential Election",
-      "region": "Europe",
-      "countries": [
-        "SRB"
-      ],
-      "threat_level": "MODERATE",
-      "synthesis": "Student List candidate Radomir Sačić secured victory in Serbia's early presidential contest, consolidating a significant political shift following earlier opposition advances in parliamentary elections. The election followed severe domestic outrage sparked by an industrial munitions plant explosion near Belgrade that caused 20 fatalities and over 1,800 casualties. Following the victory declaration, Sačić reaffirmed Serbia's backing for Ukrainian territorial integrity while maintaining opposition to international economic sanctions on Moscow.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
-        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-        "https://t.me/DeepStateUA/24336"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Israel Eliminates Hezbollah Military Chief of Staff Bilal Abu Issa in Beirut Strike",
-      "region": "Middle East",
-      "countries": [
-        "LBN",
-        "ISR"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "An Israeli Air Force targeted strike in Beirut's southern Dahiyeh district killed Hezbollah's military chief of staff, Mohammad Ali Sharaf (Bilal Abu Issa). Following the strike, the IDF launched more than 20 follow-on airstrikes against underground weapons manufacturing sites and primed rocket positions in eastern Lebanon's Beqaa Valley and Nabi Chit. The killing sparked demonstrations that temporarily shut down transit routes near Beirut International Airport, while Lebanese and Iranian leadership issued warnings of severe regional retaliation.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-        "https://t.me/BellumActaNews/179460",
-        "https://bsky.app/profile/reuters.com/post/3n5nlj5apoa2o"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Ukrainian Ballistic and Cruise Missiles Strike Strategic Russian Arms Plants",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Ukrainian forces deployed domestic Sapsan ballistic missiles and FP-7 cruise missiles to carry out deep-rear kinetic strikes against multiple Russian defense-industrial production facilities. Impacts ignited major fires at the Smolensk Aviation Plant, which manufactures components for Kh-series missiles, and severely damaged workshops at the Elektrodetal electronics factory in Karachev, Bryansk Oblast. Ukrainian President Volodymyr Zelensky confirmed the operational deployment of domestic ballistic systems, highlighting an expanding indigenous capability to target Russian missile supply chains.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-        "https://t.me/war_monitor/48536",
-        "https://bsky.app/profile/noelreports.com/post/3n5oayjswbc2e",
-        "https://t.me/ClashReport/111947"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Heavy Escalation Across Yemen's Taiz and Mokha Fronts Leaves High Casualties",
-      "region": "Middle East",
-      "countries": [
-        "YEM",
-        "SAU"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Fierce combat escalated around the besieged Yemeni city of Taiz as Saudi-backed government forces initiated wide-scale counteroffensives to dislodge Houthi positions across Lahij, Marib, and Jabal Sabr. Houthi forces responded with a barrage of 14 ballistic missiles and strike UAVs into Taiz, resulting in the combat death of Yemeni Major-General Hamdi Shukri. Simultaneously, Saudi-led coalition airstrikes on Houthi-held sites in Mokha and Ras Isa killed at least 15 people and enforced an intensified naval blockade on regional ports.",
-      "source_urls": [
-        "https://reut.rs/3YuQifW",
-        "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
-        "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?",
-        "https://t.me/osint613/19758"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Sudan Designates Ethiopia an Aggressor State Following Gallabat Cross-Border Offensive",
+      "title": "Sudan Declares Ethiopia an Aggressor State Following Large-Scale Cross-Border Offensive",
       "region": "East Africa",
       "countries": [
         "SDN",
         "ETH"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Sudan's Security and Defense Council officially declared Ethiopia an aggressor state and recalled its ambassador from Addis Ababa following an armed border incursion at the Gallabat crossing in Gedaref State. Sudanese defense authorities alleged that an assault force of 5,000 fighters with 500 combat vehicles entered from Ethiopian territory to reinforce Rapid Support Forces (RSF) units. Ethiopian diplomatic officials rejected the accusations and denied providing logistical or military backing to the RSF, while Sudanese armed forces stepped up drone strikes against RSF radar installations.",
+      "synthesis": "Sudan's Security and Defense Council officially declared Ethiopia an aggressor state following an assault in Gedaref State that Khartoum reported involved roughly 5,000 fighters and 500 combat vehicles originating across the Ethiopian border. Concurrently, Rapid Support Forces units opened a multi-axis offensive along the eastern border and seized a strategic crossing, triggering mass civilian displacement toward Blue Nile and eastern provinces. The Sudanese military government recalled its ambassador from Addis Ababa, while Ethiopian authorities denied direct military involvement or coordination with paramilitary formations. The escalation severely strains regional stability across the Horn of Africa as both nations reinforce forward border garrisons.",
       "source_urls": [
         "https://bsky.app/profile/liveuamap.com/post/3n5oeyvy5zs2z",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-        "https://bsky.app/profile/reuters.com/post/3n5og3jmjyp2f",
-        "https://t.me/BellumActaNews/179463"
+        "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+        "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/reuters.com/post/3n5og3jmjyp2f"
       ]
     },
     {
-      "rank": 9,
-      "title": "White House Permits Landmark Semiconductor Export Control Legislation to Enact Without Signature",
-      "region": "North America",
-      "countries": [
-        "USA",
-        "CHN",
-        "TWN"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "U.S. President Donald Trump announced he will permit the Export Controls Modernization Act of 2026 to enter into law without his presidential signature. The legislation establishes strict global restrictions on the transfer of advanced microchips and artificial intelligence hardware. The decision follows intense diplomatic protests from Beijing, market volatility across Asian semiconductor suppliers, and concurrent domestic criminal charges filed in Singapore against distribution network Megaspeed for illicitly routing high-value Nvidia AI chip servers.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n5oncarfbt2v",
-        "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Russia Resumes Mass Aerial Strikes Against Ukrainian Energy Grid and Logistics Bridges",
+      "rank": 4,
+      "title": "Ukraine Deploys Indigenous Sapsan Ballistic Missile in Deep Strikes on Russian Defense Industrial Plants",
       "region": "Eastern Europe",
       "countries": [
         "UKR",
         "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Ending a brief holiday lull, Russian strategic aviation and drone units resumed wide-scale saturation strikes against Ukrainian civilian, power, and logistics infrastructure. Waves of Geran loitering munitions and UMPB glide bombs targeted Dnieper River bridges in Zaporizhzhia and power substations powering Kyiv, causing Ukrenergo to warn of prolonged emergency blackouts. Ukrainian air defense forces reported intercepting over 160 drones out of approximately 200 launched, while multiple errant Russian drones crossed into adjacent airspace over Poland and Moldova.",
+      "synthesis": "The Ukrainian Ministry of Defense confirmed the first operational combat deployment of its domestically developed Sapsan ballistic missile, striking the Elektrodetal defense electronics plant in Karachev, Bryansk region. Additional Ukrainian deep-rear strikes hit the Smolensk Aviation Plant—a primary manufacturing hub for Kh-59 cruise missile components and UMPK glide-bomb guidance packages—as well as the Armavir power substation and air defense positions near Sochi. President Volodymyr Zelensky publicly hailed the operation as a landmark transition establishing Ukraine as an independent producer and operator of strategic ballistic rocketry. The Ukrainian defense procurement agency simultaneously announced plans to significantly scale series production of long-range ballistic systems through 2027.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/",
-        "https://t.me/militarysummary/33988",
-        "https://t.me/AMK_Mapping/42734",
-        "https://bsky.app/profile/noelreports.com/post/3n5pqxbfnws2e"
+        "https://bsky.app/profile/noelreports.com/post/3n5sxnckbbk2e",
+        "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5oledv66a2v",
+        "https://t.me/DeepStateUA/24342"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Putin Apologizes to Finland Over Cruise Missile Airspace Incursion as Helsinki Boosts Air Defenses",
+      "region": "Northern Europe",
+      "countries": [
+        "FIN",
+        "RUS"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Russian President Vladimir Putin issued a rare direct acknowledgment and apology to Finnish President Alexander Stubb, attributing the December 23 Finnish airspace violation by a Kh-101 cruise missile and an An-124 transport plane to a technical malfunction. Finnish Border Guard representatives convened formal working-level consultations with Russian counterparts to review flight telemetry and verify cross-border airspace integrity. In the immediate wake of the breach, Finland finalized an $85 million defense contract to procure advanced drone and low-altitude radar surveillance systems to fortify its eastern perimeter. President Stubb emphasized that while Helsinki noted the technical explanation, Finland remains in active consultation with NATO allies regarding border defense integration.",
+      "source_urls": [
+        "https://bsky.app/profile/noelreports.com/post/3n5tbpej4vc2e",
+        "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n5qn64srrr2h"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Russia and Ukraine Finalize 1,400-Person POW Exchange Ahead of Projected New Year Ceasefire",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS",
+        "BLR",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Kyiv and Moscow, through U.S. and Belarusian mediation channels, finalized protocols to execute a large-scale prisoner-of-war swap involving 700 detainees from each side scheduled across December 30 and 31. U.S. President Donald Trump publicly highlighted the exchange agreement while expressing expectations that both belligerents adhere to a prospective holiday ceasefire framework. However, Ukrainian military intelligence and frontline monitoring units warned that Russian long-range aviation and naval missile carriers were positioned for major pre-ceasefire strike salvos targeting Ukrainian energy and transportation nodes. Tactical clashes and cross-border drone strikes persisted along southern and eastern fronts as technical logistical teams prepared the border handovers in Belarus.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612290348.aspx",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5suv6qe6627",
+        "https://www.cna.com.tw/news/aopl/202612290118.aspx",
+        "https://t.me/militarysummary/34030"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Airstrikes and Explosions Hit Hezbollah Military Facilities in Southern Beirut",
+      "region": "Middle East",
+      "countries": [
+        "LBN",
+        "ISR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Multiple airstrikes and internal facility explosions tore through the southern Beirut suburb of Dahiyeh, targeting infrastructure linked to Hezbollah's military industrial manufacturing and drone assembly. While Lebanese security sources attributed the primary detonations to Israeli Air Force strikes following the elimination of Hezbollah chief of staff Bilal Abu Issa, intelligence reporting also indicated secondary explosions caused by munitions malfunctions at an underground drone site. The strikes disrupted civil flight patterns at Beirut-Rafic Hariri International Airport and spurred emergency bilateral arrangements for Damascus International Airport to serve as a designated commercial diversion backup. Street clashes and sectarian tensions subsequently intensified across central Beirut as partisan demonstrations erupted near government headquarters.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5t6i6rpjn27",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5orrqjrt22o",
+        "https://t.me/BellumActaNews/179573",
+        "https://t.me/geoprime/79879"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Opposition Candidate Radomir Saicic Wins Serbian Presidential Election Following Factory Disaster",
+      "region": "Balkans / Europe",
+      "countries": [
+        "SRB"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "Radomir Saicic, the presidential candidate backed by Serbia's opposition 'Student List' movement, secured victory in the country's snap presidential election, consolidating a major political transition following the ouster of entrenched nationalist leadership. The election occurred in the shadow of a deadly December 12 explosion at the Prva Iskra munitions plant, which became a focal point of domestic political friction and international sabotage allegations. In post-election remarks, Saicic affirmed continued Serbian diplomatic support for Ukrainian territorial sovereignty while reiterating firm opposition to imposing economic sanctions on the Russian Federation. The incoming administration also indicated it is weighing whether to invite international investigators, including Russian technical experts, to inspect the Prva Iskra blast site.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
+        "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+        "https://t.me/DeepStateUA/24336"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Trump Declines to Sign Microchip Export Controls Legislation, Citing US-China Relations and Taiwan Stance",
+      "region": "Indo-Pacific / North America",
+      "countries": [
+        "USA",
+        "CHN",
+        "TWN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump announced that he will refuse to sign the congressional Export Controls Modernization Act of 2026, permitting the strict semiconductor restrictions to enter into law automatically without executive endorsement. Trump defended his decision by asserting that additional unilateral export bans would severely damage bilateral ties with Beijing, harm domestic agricultural trade, and unnecessarily escalate cross-strait flashpoints. His concurrent public remarks referencing Taiwan as part of China drew sharp diplomatic pushback from Taipei and renewed warnings from Beijing affirming Taiwan as an inviolable core interest. The legislative maneuvering prompted anxiety across semiconductor supply chains in Europe and East Asia, coinciding with criminal charges filed in Singapore against Megaspeed International over illicit AI chip diversions.",
+      "source_urls": [
+        "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+        "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612280009.aspx"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Ousted Bangladeshi Leader Sheikh Hasina Turned Back at Border Amid Deadly Nationwide Riots",
+      "region": "South Asia",
+      "countries": [
+        "BGD",
+        "IND"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "Deposed former Bangladeshi Prime Minister Sheikh Hasina attempted to return to Bangladesh from exile in India but was turned back by border security authorities at a fortified checkpoint, having faced an outstanding death sentence from domestic courts. The attempted entry triggered an immediate surge of violent unrest across Bangladesh, resulting in deadly confrontations between rival factions, the killing of a police officer, and the demolition of Awami League party offices in Dhaka. Transitional government officials declared their intention to arrest Hasina immediately should she cross the frontier, while her family confirmed further return attempts are suspended under the current administration. The crisis highlights deepening political instability within Bangladesh and strains bilateral border management mechanisms with New Delhi.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+        "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/"
       ]
     }
   ],
