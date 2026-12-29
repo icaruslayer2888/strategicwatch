@@ -1,5 +1,178 @@
 [
   {
+    "timestamp": "2026-12-29T10:25:11.001650+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "U.S. Precision Airstrikes on Havana Trigger Complete Severance of U.S.-Cuban Relations",
+        "region": "Latin America / Caribbean",
+        "countries": [
+          "CUB",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "U.S. F-35A fighter aircraft conducted precision airstrikes using stand-off munitions against military installations and drone-manufacturing facilities at the La Habana Naval Shipyard in Cuba. In response, Cuban President Miguel Díaz-Canel led mass protests in Havana, categorically rejected U.S. allegations of offensive weapons manufacturing, and formally severed diplomatic relations with Washington. Havana gave American diplomats a 72-to-96-hour window to vacate the country, prompting the deployment of the USS Hershel 'Woody' Williams and Army 160th SOAR units offshore to support contingency evacuation operations.",
+        "source_urls": [
+          "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+          "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+          "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "https://bsky.app/profile/liveuamap.com/post/3n5qcq3zu3c2w"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Hostilities Intensify in the Strait of Hormuz with Tanker Mine Strikes and Interdictions",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Maritime security in the Persian Gulf sharply deteriorated as the United Kingdom Maritime Trade Operations (UKMTO) confirmed projectile and naval mine impacts on two commercial tankers transiting near Khasab, Oman. U.S. forces conducted a precision strike destroying an Iranian IRGC naval drone suspected of attempting to deploy naval mines along the international shipping channel. Iranian naval leadership subsequently announced that over 112 transit vessels have been damaged for failing to follow its passage protocols, and Tehran rejected direct talks with Washington until all blockades and sanctions are lifted.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n5r5bfpzqt2o",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5rcnn3v642k",
+          "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "https://t.me/AMK_Mapping/42579"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russian President Putin Acknowledges Cruise Missile Incursion into Finnish Airspace",
+        "region": "Europe",
+        "countries": [
+          "FIN",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russian President Vladimir Putin held a direct diplomatic communication with Finnish President Alexander Stubb to formally admit and apologize for an unauthorized cruise missile incursion into Finnish airspace that occurred on December 23. Moscow attributed the breach to an equipment malfunction that led to an errant Kh-101 flight path before Finnish forces brought down the projectile. Finnish authorities confirmed receipt of the explanation and announced consultations with NATO allies regarding border airspace posture and monitoring measures.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
+          "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+          "https://bsky.app/profile/apnews.com/post/3n5qn64srrr2h"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Student Movement Candidate Radomir Sačić Wins Serbian Presidential Election",
+        "region": "Europe",
+        "countries": [
+          "SRB"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Student List candidate Radomir Sačić secured victory in Serbia's early presidential contest, consolidating a significant political shift following earlier opposition advances in parliamentary elections. The election followed severe domestic outrage sparked by an industrial munitions plant explosion near Belgrade that caused 20 fatalities and over 1,800 casualties. Following the victory declaration, Sačić reaffirmed Serbia's backing for Ukrainian territorial integrity while maintaining opposition to international economic sanctions on Moscow.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
+          "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "https://t.me/DeepStateUA/24336"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Israel Eliminates Hezbollah Military Chief of Staff Bilal Abu Issa in Beirut Strike",
+        "region": "Middle East",
+        "countries": [
+          "LBN",
+          "ISR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "An Israeli Air Force targeted strike in Beirut's southern Dahiyeh district killed Hezbollah's military chief of staff, Mohammad Ali Sharaf (Bilal Abu Issa). Following the strike, the IDF launched more than 20 follow-on airstrikes against underground weapons manufacturing sites and primed rocket positions in eastern Lebanon's Beqaa Valley and Nabi Chit. The killing sparked demonstrations that temporarily shut down transit routes near Beirut International Airport, while Lebanese and Iranian leadership issued warnings of severe regional retaliation.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+          "https://t.me/BellumActaNews/179460",
+          "https://bsky.app/profile/reuters.com/post/3n5nlj5apoa2o"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Ukrainian Ballistic and Cruise Missiles Strike Strategic Russian Arms Plants",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ukrainian forces deployed domestic Sapsan ballistic missiles and FP-7 cruise missiles to carry out deep-rear kinetic strikes against multiple Russian defense-industrial production facilities. Impacts ignited major fires at the Smolensk Aviation Plant, which manufactures components for Kh-series missiles, and severely damaged workshops at the Elektrodetal electronics factory in Karachev, Bryansk Oblast. Ukrainian President Volodymyr Zelensky confirmed the operational deployment of domestic ballistic systems, highlighting an expanding indigenous capability to target Russian missile supply chains.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "https://t.me/war_monitor/48536",
+          "https://bsky.app/profile/noelreports.com/post/3n5oayjswbc2e",
+          "https://t.me/ClashReport/111947"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Heavy Escalation Across Yemen's Taiz and Mokha Fronts Leaves High Casualties",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Fierce combat escalated around the besieged Yemeni city of Taiz as Saudi-backed government forces initiated wide-scale counteroffensives to dislodge Houthi positions across Lahij, Marib, and Jabal Sabr. Houthi forces responded with a barrage of 14 ballistic missiles and strike UAVs into Taiz, resulting in the combat death of Yemeni Major-General Hamdi Shukri. Simultaneously, Saudi-led coalition airstrikes on Houthi-held sites in Mokha and Ras Isa killed at least 15 people and enforced an intensified naval blockade on regional ports.",
+        "source_urls": [
+          "https://reut.rs/3YuQifW",
+          "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+          "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?",
+          "https://t.me/osint613/19758"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Sudan Designates Ethiopia an Aggressor State Following Gallabat Cross-Border Offensive",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Sudan's Security and Defense Council officially declared Ethiopia an aggressor state and recalled its ambassador from Addis Ababa following an armed border incursion at the Gallabat crossing in Gedaref State. Sudanese defense authorities alleged that an assault force of 5,000 fighters with 500 combat vehicles entered from Ethiopian territory to reinforce Rapid Support Forces (RSF) units. Ethiopian diplomatic officials rejected the accusations and denied providing logistical or military backing to the RSF, while Sudanese armed forces stepped up drone strikes against RSF radar installations.",
+        "source_urls": [
+          "https://bsky.app/profile/liveuamap.com/post/3n5oeyvy5zs2z",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5og3jmjyp2f",
+          "https://t.me/BellumActaNews/179463"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "White House Permits Landmark Semiconductor Export Control Legislation to Enact Without Signature",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN",
+          "TWN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "U.S. President Donald Trump announced he will permit the Export Controls Modernization Act of 2026 to enter into law without his presidential signature. The legislation establishes strict global restrictions on the transfer of advanced microchips and artificial intelligence hardware. The decision follows intense diplomatic protests from Beijing, market volatility across Asian semiconductor suppliers, and concurrent domestic criminal charges filed in Singapore against distribution network Megaspeed for illicitly routing high-value Nvidia AI chip servers.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5oncarfbt2v",
+          "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Russia Resumes Mass Aerial Strikes Against Ukrainian Energy Grid and Logistics Bridges",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Ending a brief holiday lull, Russian strategic aviation and drone units resumed wide-scale saturation strikes against Ukrainian civilian, power, and logistics infrastructure. Waves of Geran loitering munitions and UMPB glide bombs targeted Dnieper River bridges in Zaporizhzhia and power substations powering Kyiv, causing Ukrenergo to warn of prolonged emergency blackouts. Ukrainian air defense forces reported intercepting over 160 drones out of approximately 200 launched, while multiple errant Russian drones crossed into adjacent airspace over Poland and Moldova.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/",
+          "https://t.me/militarysummary/33988",
+          "https://t.me/AMK_Mapping/42734",
+          "https://bsky.app/profile/noelreports.com/post/3n5pqxbfnws2e"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-29T02:09:33.377445+00:00",
     "top_events": [
       {
@@ -4527,169 +4700,6 @@
           "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
           "https://t.me/AMK_Mapping/42209",
           "https://bsky.app/profile/reuters.com/post/3n52brgfshj2o"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-19T16:29:59.568012+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Romanian Air Defense Intercepts and Strikes Commercial Cargo Ships in Black Sea Waters",
-        "region": "Eastern Europe",
-        "countries": [
-          "ROU",
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Romanian authorities reported that Russian drone strikes hit three commercial cargo vessels operating within Romanian territorial waters near the Sulina Canal. The attacks set two ships ablaze, left a Turkish captain missing, and injured a crewman, prompting the scrambling of Romanian F-16 fighter jets. This incident marks a severe escalation of maritime dangers directly adjacent to NATO territorial waters.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "https://t.me/DeepStateUA/24275",
-          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Iraqi Government Forces Seize Strongholds and Dissolve Autonomous PMF Brigades",
-        "region": "Middle East",
-        "countries": [
-          "IRQ",
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Iraqi security forces under Prime Minister Ali al-Zaidi seized control of key militia strongholds, including Jurf al-Sakhar, Akashat, and Al-Qaim, after dissolving three Popular Mobilization Forces brigades affiliated with Kataib Hezbollah. While Kataib Hezbollah leadership formally rejected the 72-hour disarmament ultimatum, central government forces moved in to remove militia flags and establish state authority over former autonomous enclaves.",
-        "source_urls": [
-          "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wwzgkefy2o",
-          "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "US Congress Overrides Presidential Veto on Epstein Transparency Act",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "In a rare bipartisan rebuke, both chambers of the U.S. Congress voted overwhelmingly to override President Donald Trump's veto of the Epstein Files Transparency Act. The legislation legally mandates the public disclosure of government files related to Jeffrey Epstein and establishes enforcement mechanisms permitting victims and state attorneys general to challenge executive withholdings.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
-          "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n4v6fdbxns2q"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Magnitude 7.4 Earthquake Strikes Off Hokkaido, Triggering Megaquake Advisories",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A powerful offshore earthquake initially registered at magnitude 7.2 to 7.4 struck off eastern Hokkaido near the Kuril Islands, shaking northeastern and eastern Japan. The Japan Meteorological Agency subsequently issued a week-long megaquake advisory across adjacent prefectures and municipalities, warning residents to remain vigilant for potentially catastrophic follow-up tremors.",
-        "source_urls": [
-          "https://t.me/BellumActaNews/179320",
-          "https://www.cna.com.tw/news/aopl/202612180347.aspx",
-          "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Japan Approves Sweeping National Security Strategy Overhaul and Defense Expansion",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tokyo's cabinet approved a comprehensive overhaul of its foundational national security strategy, officially designating China as its primary strategic challenge while surging its five-year defense budget to 66.3 trillion yen. The revised documents expand domestic drone manufacturing, lower barriers for defense equipment exports, and introduce formal assessments for acquiring nuclear-powered submarines.",
-        "source_urls": [
-          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-          "https://www.cna.com.tw/news/aopl/202612180264.aspx",
-          "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "UN Security Council Adopts Phased Drawdown for UNIFIL Peacekeepers in Lebanon",
-        "region": "Middle East",
-        "countries": [
-          "LBN",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The United Nations Security Council adopted a resolution outlining a phased transition and drawdown for the 48-year-old UNIFIL peacekeeping mission along the Lebanese-Israeli border. While the formal mandate expires at the end of the year, the compromise permits limited demining and monitoring functions to continue during a structured exit, though Beirut expressed alarm over the lack of a permanent ceasefire.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-          "https://bsky.app/profile/apnews.com/post/3n4wlck5bn722"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Ukrainian Drones Strike Kerch Bridge Railway Span and Russian Oil Refineries",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian forces launched a combined assault utilizing hundreds of drones and missiles against the strategically vital Kerch Bridge, inflicting structural damage on the railway arch and temporarily suspending rail traffic. Concurrently, separate long-range drone strikes targeted the Ilsky oil refinery in Krasnodar Krai and the Rostvertol aviation plant in Rostov-on-Don, sustaining Kyiv's campaign against Russian transport and energy logistics.",
-        "source_urls": [
-          "https://t.me/militarysummary/33796",
-          "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
-          "https://bsky.app/profile/noelreports.com/post/3n4wsiu42fs2z"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "US Administration Advances $7 Billion Arms Package to Israel Amid Escalating Operations",
-        "region": "Middle East",
-        "countries": [
-          "USA",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. administration moved to bypass congressional review to expedite a nearly $7 billion arms transfer package to Israel, including heavy munitions, guided bombs, and air defense interceptors. The move occurred as the IDF initiated expansive ground sweeps across the West Bank and maintained intensive combat operations in Gaza and along northern borders.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-          "https://t.me/ClashReport/111131",
-          "https://www.cna.com.tw/news/aopl/202612190075.aspx"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Philippine Vice President Sara Duterte Impeached and Convicted",
-        "region": "Southeast Asia",
-        "countries": [
-          "PHL"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "In a historic ruling, Philippine Vice President Sara Duterte was convicted and removed from office following legislative impeachment proceedings. The ruling permanently bars the prominent political leader from participating in the upcoming 2028 presidential race, significantly altering the nation's political landscape.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
-          "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
-          "https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Vladimir Putin Signs Decree Increasing Russian Armed Forces End-Strength to 2.44 Million",
-        "region": "Eastern Europe",
-        "countries": [
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Russian President Vladimir Putin signed an executive decree expanding the authorized personnel strength of the Russian Armed Forces to 2,443,830, including over 1.5 million active-duty service members. The expansion underscores Moscow's long-term commitment to sustaining high force levels amidst ongoing attrition on the Ukrainian front lines and escalating strategic posturing toward NATO.",
-        "source_urls": [
-          "https://t.me/militarysummary/33809",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n4wvqeinlx2c",
-          "https://t.me/geopolitics_prime/79319"
         ]
       }
     ]
