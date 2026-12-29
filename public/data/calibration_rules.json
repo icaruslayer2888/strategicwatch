@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-28T18:31:44.268575+00:00",
-  "rolling_brier_score": 0.3197,
-  "accuracy_percentage": 42.2,
-  "total_evaluated": 147,
+  "last_updated": "2026-12-29T02:09:33.377445+00:00",
+  "rolling_brier_score": 0.3243,
+  "accuracy_percentage": 41.3,
+  "total_evaluated": 150,
   "rules": [
     {
       "rule_id": "R-001",
@@ -14,8 +14,8 @@
     {
       "rule_id": "R-002",
       "category": "Diplomatic Reaction & Formal Ministerial Protest Latency",
-      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, and retaliatory expulsions typically require 48-72 hours to clear interagency channels and reach public reporting; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks. Do not assume high-level rhetorical or regime threats from adversaries automatically trigger an immediate formal ministerial condemnation within 24 hours.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, FC-20261208-082, and FC-20261226-149.",
+      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, retaliatory expulsions, and formal multilateral complaints (such as UN Security Council letters charging imminent aggression) typically require 48-72 hours to clear interagency legal channels and reach official distribution; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks. Even when states sever diplomatic relations or announce broad diplomatic counter-offensives following kinetic strikes, do not assume an official UNSC demarche will be transmitted within 24 hours.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, FC-20261208-082, FC-20261226-149, and FC-20261228-155.",
       "active": true
     },
     {
@@ -304,13 +304,27 @@
       "rule": "Political and factional movements often announce temporary, short-duration tactical pauses or holiday freezes in street demonstrations, roadblocks, or public agitations to manage domestic optics and public relations, making short-horizon (24-48h) forecasts of localized protest suspensions highly reliable when backed by factional statements; however, do not assume these temporary holiday pauses translate to permanent terminations of civil unrest.",
       "learned_from": "FC-20261224-140 and FC-20261225-144.",
       "active": true
+    },
+    {
+      "rule_id": "R-044",
+      "category": "High-Profile Funerals, Martyrdom Rites, and Retaliatory Volley Pacing",
+      "rule": "Do not treat high-profile funeral processions, public eulogies, or symbolic mourning assemblies following the assassination of senior military commanders as operational catalysts for immediate coordinated rocket volleys or tactical cross-border barrages within 24-48 hours; militant organizations prioritize internal operational security against follow-on decapitation strikes, command succession, and deliberate force staging over synchronizing kinetic barrages with public funeral schedules.",
+      "learned_from": "FC-20261228-154.",
+      "active": true
+    },
+    {
+      "rule_id": "R-045",
+      "category": "Defense-Industrial Deep Strikes: Official Military Briefings vs. OSINT BDA",
+      "rule": "Distinguish between OSINT or local monitoring group battle damage reporting and official defense ministry or General Staff public affairs briefings following deep strikes on strategic defense-industrial facilities (such as aviation plants); avoid forecasting official military briefings containing structured facility damage evaluations on 24-48h horizons, as military commands enforce operational secrecy and battle damage diagnostics that lag rapid commercial satellite and OSINT photographic disclosures.",
+      "learned_from": "FC-20261228-156.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 116,
-      "accuracy_pct": 44.8,
-      "mean_brier": 0.3212
+      "evaluated": 119,
+      "accuracy_pct": 43.7,
+      "mean_brier": 0.3269
     },
     "1-week": {
       "evaluated": 26,

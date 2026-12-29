@@ -2546,10 +2546,10 @@
     "rationale": "Given the massive public mourning and high-level vows of decisive retaliation following the targeted killing of Hezbollah's chief of staff, a tactical kinetic response during or immediately following the funeral mobilization is expected because militant leadership must demonstrate operational continuity and defiance to appease its base.",
     "metric": "Reuters or AP will report rocket impacts or air defense activations in northern Israel by 2026-12-30.",
     "confidence_score": 0.76,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5776,
+    "post_mortem": "Although Hezbollah held a high-profile funeral procession for Chief of Staff Bilal Abu Issa following his assassination, the intelligence archive and 48h feeds record no coordinated volley of short-range rockets targeting northern Israeli military installations during this timeframe."
   },
   {
     "forecast_id": "FC-20261228-155",
@@ -2565,10 +2565,10 @@
     "rationale": "Given the ongoing U.S. naval asset staging off Key West, active SOUTHCOM exercises, and the recent seizure of a Cuba-bound fuel tanker, Havana will escalate its diplomatic counter-offensive because the regime requires immediate international legal shielding against perceived military intervention.",
     "metric": "AP or Reuters will confirm the release of a formal Cuban UN demarche regarding U.S. military posturing by 2026-12-30.",
     "confidence_score": 0.74,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5476,
+    "post_mortem": "While Cuba severed diplomatic relations with the United States and engaged in extensive diplomatic counter-offensives following U.S. airstrikes, the Cuban Ministry of Foreign Affairs did not issue a formal UN Security Council demarche charging the U.S. with imminent military aggression within the 1-day window."
   },
   {
     "forecast_id": "FC-20261228-156",
@@ -2584,6 +2584,64 @@
     "rationale": "Given the confirmed Ukrainian missile strike that ignited extensive fires at the Smolensk component factory, official military public affairs will complete structural evaluations and release photographic confirmation because highlighting domestic long-range strike efficacy serves vital morale and reporting objectives.",
     "metric": "The Ukrainian General Staff or official OSINT wire services will publish damage verification reports for the Smolensk plant by 2026-12-30.",
     "confidence_score": 0.72,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5184,
+    "post_mortem": "Although Ukrainian strikes targeted the Smolensk Aviation Plant, official reports confirm that verified battle damage assessments and photographic confirmations were released primarily by OSINT networks and regional monitoring groups rather than official General Staff public affairs briefings containing structured plant evaluations."
+  },
+  {
+    "forecast_id": "FC-20261229-157",
+    "created_at": "2026-12-29T02:09:33.377445+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-30",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The Ukrainian Air Force Command or the General Staff of the Armed Forces of Ukraine will publish an official operational summary confirming the combat interception or electronic suppression of incoming Russian long-range strike drones and cruise or ballistic missiles over Ukrainian territory.",
+    "rationale": "Given the observed deployment and staging of Russian strategic bombers alongside ongoing nightly multi-wave Shahed and Geran drone barrages targeting critical infrastructure, Ukrainian integrated air defense units will actively engage aerial targets as required by persistent campaign tempos (R-035). These sustained overnight engagements systematically yield standardized morning public readouts from Ukrainian military authorities detailing defense performance and shoot-down statistics.",
+    "metric": "The Ukrainian Air Force Command or the General Staff of the Armed Forces of Ukraine will publish an official morning communique via their verified Telegram channels or tier-1 wire reporting by 23:59 UTC on 2026-12-30 confirming the destruction or electronic suppression of Russian aerial targets.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261229-158",
+    "created_at": "2026-12-29T02:09:33.377445+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-30",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "OMN",
+      "ARE"
+    ],
+    "prediction": "The United Kingdom Maritime Trade Operations (UKMTO) or commercial maritime security monitors will issue an official incident warning confirming a new kinetic attack, drone strike, mine detonation, or hostile interdiction against commercial shipping transiting the Strait of Hormuz or Gulf of Oman.",
+    "rationale": "Given heightened IRGC naval staging, documented projectile strikes against commercial tankers off Khasab, and explicit Iranian claims of damaging over 112 transit vessels, asymmetric choke-point interdiction operations are actively ongoing (R-034). Contested maritime choke points under wartime posture and active mine deployment reliably generate verified vessel interdictions or kinetic strikes within 24-hour operational cycles.",
+    "metric": "UKMTO, Ambrey, or Reuters will issue an incident advisory or news report by 23:59 UTC on 2026-12-30 documenting an explosion, projectile impact, drone strike, or armed boarding incident involving a commercial vessel in the Strait of Hormuz, Persian Gulf, or Gulf of Oman.",
+    "confidence_score": 0.75,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261229-159",
+    "created_at": "2026-12-29T02:09:33.377445+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-30",
+    "target_region": "Latin America / Caribbean",
+    "target_countries": [
+      "CUB",
+      "USA"
+    ],
+    "prediction": "The United States Department of State or the U.S. Embassy in Havana will issue a formal travel advisory update or official security alert directing the evacuation or ordered departure of non-emergency U.S. government personnel and diplomatic dependents from Cuba.",
+    "rationale": "Given Cuba's official declaration severing diplomatic ties with Washington and imposing a 72-to-96-hour departure deadline following U.S. airstrikes in Havana, administrative evacuation procedures will initiate rapidly (R-020). With forward military evacuation assets already staged offshore, the State Department must issue official ordered departure notices to facilitate the orderly withdrawal of embassy personnel before the diplomatic window closes.",
+    "metric": "The U.S. Department of State (travel.state.gov), the U.S. Embassy in Havana website, or tier-1 news agencies (AP, Reuters) will confirm an official ordered departure or evacuation directive for U.S. diplomatic personnel from Havana by 23:59 UTC on 2026-12-30.",
+    "confidence_score": 0.78,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
