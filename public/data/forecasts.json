@@ -2603,10 +2603,10 @@
     "rationale": "Given the observed deployment and staging of Russian strategic bombers alongside ongoing nightly multi-wave Shahed and Geran drone barrages targeting critical infrastructure, Ukrainian integrated air defense units will actively engage aerial targets as required by persistent campaign tempos (R-035). These sustained overnight engagements systematically yield standardized morning public readouts from Ukrainian military authorities detailing defense performance and shoot-down statistics.",
     "metric": "The Ukrainian Air Force Command or the General Staff of the Armed Forces of Ukraine will publish an official morning communique via their verified Telegram channels or tier-1 wire reporting by 23:59 UTC on 2026-12-30 confirming the destruction or electronic suppression of Russian aerial targets.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "Ukrainian military authorities and operational reporting confirmed the combat interception of incoming Russian aerial targets during the evaluation window, including the downing of a jet-powered Shahed-4 drone by the 160th Anti-Aircraft Missile Brigade on December 29. Morning operational summaries and air defense communiques routinely detailed defensive engagements against Russian drone and missile waves."
   },
   {
     "forecast_id": "FC-20261229-158",
@@ -2623,10 +2623,10 @@
     "rationale": "Given heightened IRGC naval staging, documented projectile strikes against commercial tankers off Khasab, and explicit Iranian claims of damaging over 112 transit vessels, asymmetric choke-point interdiction operations are actively ongoing (R-034). Contested maritime choke points under wartime posture and active mine deployment reliably generate verified vessel interdictions or kinetic strikes within 24-hour operational cycles.",
     "metric": "UKMTO, Ambrey, or Reuters will issue an incident advisory or news report by 23:59 UTC on 2026-12-30 documenting an explosion, projectile impact, drone strike, or armed boarding incident involving a commercial vessel in the Strait of Hormuz, Persian Gulf, or Gulf of Oman.",
     "confidence_score": 0.75,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0625,
+    "post_mortem": "On December 29, tier-1 media and regional maritime reports documented multiple kinetic attacks in the Strait of Hormuz, including projectile strikes hitting Qatar's Nakilat gas carrier Bu Samra and three commercial tankers striking naval mines. These incidents followed UKMTO advisories regarding commercial shipping strikes near Khasab, Oman."
   },
   {
     "forecast_id": "FC-20261229-159",
@@ -2642,6 +2642,64 @@
     "rationale": "Given Cuba's official declaration severing diplomatic ties with Washington and imposing a 72-to-96-hour departure deadline following U.S. airstrikes in Havana, administrative evacuation procedures will initiate rapidly (R-020). With forward military evacuation assets already staged offshore, the State Department must issue official ordered departure notices to facilitate the orderly withdrawal of embassy personnel before the diplomatic window closes.",
     "metric": "The U.S. Department of State (travel.state.gov), the U.S. Embassy in Havana website, or tier-1 news agencies (AP, Reuters) will confirm an official ordered departure or evacuation directive for U.S. diplomatic personnel from Havana by 23:59 UTC on 2026-12-30.",
     "confidence_score": 0.78,
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.6084,
+    "post_mortem": "Although Cuba unilaterally severed diplomatic relations and demanded the departure of U.S. diplomats within 72 to 96 hours, the U.S. State Department did not issue a formal ordered departure or evacuation directive during the forecast window. U.S. officials reported that contingency planning was in place and discussions remained ongoing regarding staff departure if required, but no official State Department directive was announced."
+  },
+  {
+    "forecast_id": "FC-20261230-160",
+    "created_at": "2026-12-30T00:05:31.881055+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-31",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "The Ukrainian Air Force Command will report overnight kinetic air defense engagements and interceptions of Russian Shahed-series loitering munitions or cruise missiles across at least three Ukrainian oblasts.",
+    "rationale": "Given the verified forward staging of Russian strategic bomber units and ongoing multi-wave long-range strike campaigns against Ukrainian logistics and power infrastructure ahead of the New Year, follow-on overnight drone and missile salvos are expected because Russian forces maintain continuous aerial pressure to deplete defensive interceptor stockpiles. In accordance with established defense patterns, Ukrainian integrated air defense units reliably engage incoming salvos overnight and release official interception accounting by morning.",
+    "metric": "An official morning operational summary published by the Ukrainian Air Force Command or reported by Reuters/Ukrinform will confirm the interception and destruction of Russian strike drones or missiles over Ukrainian territory between 00:00 and 23:59 UTC on 2026-12-31.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261230-161",
+    "created_at": "2026-12-30T00:05:31.881055+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-31",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "OMN",
+      "QAT"
+    ],
+    "prediction": "Commercial maritime monitoring agencies will report at least one new suspicious approach, mine detonation, or asymmetric interdiction incident involving commercial shipping in the Persian Gulf, the Strait of Hormuz, or the Gulf of Oman.",
+    "rationale": "Given back-to-back kinetic incidents involving naval mines, projectile impacts on commercial carriers such as the Bu Samra, and CENTCOM interdictions of IRGC mine-laying drone vessels, regional naval tension remains acutely elevated because Iranian and affiliated regional units are actively executing asymmetric choke-point harassment to leverage global energy markets. Under such elevated operational alert conditions, rapid localized harassment or interdiction attempts persist along congested transit routes.",
+    "metric": "An incident advisory or verified operational report published by the United Kingdom Maritime Trade Operations (UKMTO) or a Tier-1 news wire (Reuters or AP) will confirm an attack, mine incident, or hostile boarding attempt against commercial vessel traffic in the designated waters by 23:59 UTC on 2026-12-31.",
+    "confidence_score": 0.72,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261230-162",
+    "created_at": "2026-12-30T00:05:31.881055+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2026-12-31",
+    "target_region": "Caribbean",
+    "target_countries": [
+      "CUB",
+      "USA"
+    ],
+    "prediction": "The Cuban Ministry of the Revolutionary Armed Forces (MINFAR) or western Provincial Defense Councils will announce the operational activation of localized civil defense readiness protocols, emergency shelter inspections, or public readiness drills.",
+    "rationale": "Given the kinetic destruction of the Casablanca naval shipyard and the severance of bilateral ties with Washington, Cuban state leadership is expected to initiate visible civil defense readiness protocols because governments facing proximate adversary military demonstrations routinely employ domestic civil mobilization to project defensive resolve without generating immediate kinetic escalation. This signaling mechanism enables the regime to enforce internal discipline and civilian preparedness while avoiding direct cross-border confrontation.",
+    "metric": "Official Cuban state media outlets (Granma, Juventud Rebelde, or Cubadebate) or international wires (Reuters/AP) will confirm the formal activation of civil defense measures, public alert testing, or defensive drill operations in Havana or western Cuba by 23:59 UTC on 2026-12-31.",
+    "confidence_score": 0.7,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

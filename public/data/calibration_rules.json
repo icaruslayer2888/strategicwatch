@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29T18:29:43.327585+00:00",
-  "rolling_brier_score": 0.3243,
-  "accuracy_percentage": 41.3,
-  "total_evaluated": 150,
+  "last_updated": "2026-12-30T00:05:31.881055+00:00",
+  "rolling_brier_score": 0.3225,
+  "accuracy_percentage": 41.8,
+  "total_evaluated": 153,
   "rules": [
     {
       "rule_id": "R-001",
@@ -14,8 +14,8 @@
     {
       "rule_id": "R-002",
       "category": "Diplomatic Reaction & Formal Ministerial Protest Latency",
-      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, retaliatory expulsions, and formal multilateral complaints (such as UN Security Council letters charging imminent aggression) typically require 48-72 hours to clear interagency legal channels and reach official distribution; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks. Even when states sever diplomatic relations or announce broad diplomatic counter-offensives following kinetic strikes, do not assume an official UNSC demarche will be transmitted within 24 hours.",
-      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, FC-20261208-082, FC-20261226-149, and FC-20261228-155.",
+      "rule": "Formal state demarches, ministerial condemnations, diplomatic protests, retaliatory expulsions, and formal multilateral complaints (such as UN Security Council letters charging imminent aggression) typically require 48-72 hours to clear interagency legal channels and reach official distribution; reserve 24h diplomatic forecasts for pre-scheduled state visits, summits, or announced talks. Even when states sever diplomatic relations or announce broad diplomatic counter-offensives following kinetic strikes, do not assume an official UNSC demarche or formal ordered embassy evacuation directive will be transmitted within 24 hours.",
+      "learned_from": "FC-20261120-020, FC-20261121-025, FC-20261125-038, FC-20261201-060, FC-20261202-063, FC-20261203-066, FC-20261204-069, FC-20261206-076, FC-20261208-082, FC-20261226-149, FC-20261228-155, and FC-20261229-159.",
       "active": true
     },
     {
@@ -133,7 +133,7 @@
     {
       "rule_id": "R-019",
       "category": "Active Frontline Persistence Despite Diplomatic Signaling",
-      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods, tentative ceasefires, or holiday truces; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting formal or informal truce announcements to halt tactical clashes.",
+      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods, tentative ceasefares, or holiday truces; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting formal or informal truce announcements to halt tactical clashes.",
       "learned_from": "FC-20261214-105, FC-20261224-139, and FC-20261225-142.",
       "active": true
     },
@@ -239,14 +239,14 @@
       "rule_id": "R-034",
       "category": "Asymmetric Maritime Choke-Point Enforcement and Kinetic Interdiction",
       "rule": "Forecast rapid tactical execution of asymmetric maritime enforcement actions—including exclusion zone declarations, vessel boardings, and kinetic strikes against commercial shipping—on 24h horizons in contested choke points (such as the Strait of Hormuz) when elevated military alerts and explicit state warnings coincide with naval staging.",
-      "learned_from": "FC-20261219-121 and FC-20261223-136.",
+      "learned_from": "FC-20261219-121, FC-20261223-136, and FC-20261229-158.",
       "active": true
     },
     {
       "rule_id": "R-035",
       "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
       "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
-      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, FC-20261226-148, and FC-20261227-153.",
+      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, FC-20261226-148, FC-20261227-153, and FC-20261229-157.",
       "active": true
     },
     {
@@ -322,9 +322,9 @@
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 119,
-      "accuracy_pct": 43.7,
-      "mean_brier": 0.3269
+      "evaluated": 122,
+      "accuracy_pct": 44.3,
+      "mean_brier": 0.3246
     },
     "1-week": {
       "evaluated": 26,

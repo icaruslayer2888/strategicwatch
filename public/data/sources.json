@@ -4,9 +4,9 @@
     "name": "War on the Rocks",
     "url": "https://warontherocks.com/feed/",
     "category": "Defense Analysis",
-    "last_polled": "2026-12-29T18:29:43.327585+00:00",
+    "last_polled": "2026-12-30T00:05:31.881055+00:00",
     "status": "OK",
-    "article_count": 2
+    "article_count": 3
   },
   {
     "id": "defone",
@@ -58,7 +58,7 @@
     "name": "Chatham House",
     "url": "https://bsky.app/profile/chathamhouse.org/rss",
     "category": "Policy Research",
-    "last_polled": "2026-12-29T18:29:43.327585+00:00",
+    "last_polled": "2026-12-30T00:05:31.881055+00:00",
     "status": "OK",
     "article_count": 12
   },
@@ -112,9 +112,9 @@
     "name": "The War Zone",
     "url": "https://www.twz.com/feed",
     "category": "Military Technology",
-    "last_polled": "2026-12-29T18:29:43.327585+00:00",
+    "last_polled": "2026-12-30T00:05:31.881055+00:00",
     "status": "OK",
-    "article_count": 3
+    "article_count": 5
   },
   {
     "id": "aljazeera",
@@ -166,9 +166,9 @@
     "name": "Liveuamap (Bluesky)",
     "url": "https://bsky.app/profile/liveuamap.com/rss",
     "category": "Conflict Mapping",
-    "last_polled": "2026-12-29T18:29:43.327585+00:00",
+    "last_polled": "2026-12-30T00:05:31.881055+00:00",
     "status": "OK",
-    "article_count": 6
+    "article_count": 5
   },
   {
     "id": "bellingcat",
@@ -220,9 +220,9 @@
     "name": "War Monitor (Telegram)",
     "url": "https://t.me/s/war_monitor",
     "category": "Conflict OSINT",
-    "last_polled": "2026-12-29T18:29:43.327585+00:00",
+    "last_polled": "2026-12-30T00:05:31.881055+00:00",
     "status": "OK",
-    "article_count": 17
+    "article_count": 19
   },
   {
     "id": "tg_geoprime",
@@ -274,9 +274,9 @@
     "name": "BBC World — Africa",
     "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
     "category": "Africa",
-    "last_polled": "2026-12-29T18:29:43.327585+00:00",
+    "last_polled": "2026-12-30T00:05:31.881055+00:00",
     "status": "OK",
-    "article_count": 9
+    "article_count": 8
   },
   {
     "id": "bbc_latam",
