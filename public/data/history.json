@@ -1,5 +1,170 @@
 [
   {
+    "timestamp": "2026-12-30T07:36:16.350623+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Military Conducts Precision Airstrikes on Havana Shipyard and Drone Facilities",
+        "region": "Caribbean / North America",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "U.S. forces launched precision airstrikes utilizing F-35 fighter jets and small-diameter bombs against a naval shipyard and alleged drone and missile facilities in Havana, Cuba. President Trump and national security officials defended the strikes as necessary self-defense under the Monroe Doctrine to neutralize regional offensive drone threats. In response, Cuba severed diplomatic ties with Washington, placed its military on full alert, and ordered U.S. diplomats to evacuate within 72 to 96 hours.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612290004.aspx",
+          "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
+          "https://bsky.app/profile/liveuamap.com/post/3n5qcq3zu3c2w"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "UN Security Council Convenes Emergency Session Amid Global Condemnation of US Strikes on Cuba",
+        "region": "Americas",
+        "countries": [
+          "USA",
+          "CUB",
+          "RUS",
+          "CHN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The UN Security Council convened an emergency session requested by Russia and China to address the U.S. military strikes against Cuba. UN Secretary-General António Guterres and leaders from key allies including France, the UK, and Canada condemned the action as a violation of international law. Meanwhile, incoming U.S. congressional Democrats announced plans to introduce a war powers resolution to block further military hostilities.",
+        "source_urls": [
+          "https://bsky.app/profile/reuters.com/post/3n5t4j4kk4s2v",
+          "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+          "https://t.me/BellumActaNews/179610"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Russia Launches Massive Combined Missile and Drone Strikes Across Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces initiated a large-scale combined missile and drone offensive utilizing strategic bombers, Kinzhal hypersonic missiles, and ballistic systems targeting critical energy infrastructure in Kyiv, Mykolaiv, Kremenchuk, and Kaniv. Ukrainian air defense monitors tracked heavy missile salvos and active interception operations ahead of an anticipated New Year ceasefire and prisoner swap.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42770",
+          "https://t.me/war_monitor/48595",
+          "https://bsky.app/profile/noelreports.com/post/3n5tv7emrjk2e"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Commercial Tankers Struck by Projectiles and Mines in the Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "SAU",
+          "QAT"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple commercial vessels, including a Qatari gas carrier and tankers near Saudi Arabia's Jizan refinery and Oman, were struck by unidentified projectiles and naval mines in the Strait of Hormuz. CENTCOM forces responded by destroying an Iranian unmanned surface vessel attempting to lay mines, while Houthi forces claimed coordinated drone and missile attacks on regional energy sites.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612300165.aspx",
+          "https://t.me/osint613/19762",
+          "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Google Discloses Christmas Cyberattack Compromising Gemini AI Source Code",
+        "region": "United States / Global",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Google confirmed that unauthorized hackers compromised employee credentials over the Christmas holiday to breach a cloud testing environment, successfully exfiltrating source code for advanced Gemini AI models. The significant data breach triggered immediate industry-wide scrutiny and calls for heightened artificial intelligence security governance.",
+        "source_urls": [
+          "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+          "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tvb7uibh2k"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Japanese Cabinet Approves Record $82 Billion FY2027 Defense Budget",
+        "region": "East Asia",
+        "countries": [
+          "JPN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Japan's cabinet formally approved a record 13.39 trillion yen ($82.2 billion) defense budget for fiscal year 2027, accelerating a multi-year buildup program designed to enhance national deterrence and advanced warfare capabilities. Concurrently, North Korean leader Kim Jong Un labeled Japan a top regional threat in his year-end address.",
+        "source_urls": [
+          "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+          "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Vladimir Putin Confirms and Apologizes for Russian Cruise Missile Incursion into Finnish Airspace",
+        "region": "Europe",
+        "countries": [
+          "RUS",
+          "FIN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russian President Vladimir Putin formally acknowledged and apologized to Finnish President Alexander Stubb for a Russian Kh-101 cruise missile breaching Finnish airspace on December 23, attributing the incident to a technical equipment malfunction. Finland announced follow-up security consultations with NATO allies alongside planned radar procurements.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5tbpej4vc2e",
+          "https://t.me/OSINTdefender/21024",
+          "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "US Treasury and Thai Authorities Ground Flights Carrying Stranded IRGC Personnel",
+        "region": "Southeast Asia / Middle East",
+        "countries": [
+          "USA",
+          "THA",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "In a coordinated enforcement action, the U.S. Treasury and Thai officials successfully grounded civil aircraft in Phuket, Thailand, carrying vacationing Islamic Revolutionary Guard Corps (IRGC) members, associates, and relatives. Washington accused the IRGC of utilizing civilian aviation networks to transport weapons, gold, and Quds Force operatives.",
+        "source_urls": [
+          "https://t.me/osint613/19818",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tnnougpq27"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Iraqi Prime Minister Moves to Dissolve Kataib Hezbollah Amid Militia Crackdown",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iraqi Prime Minister Zaydi advanced efforts to disarm and integrate Iran-backed armed groups, specifically targeting Kataib Hezbollah following revelations implicating the militia in attacks on commercial tankers. Despite Iranian opposition and funding increases to block the measure, Iraqi security forces detained key militia leaders.",
+        "source_urls": [
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5u6eq2tft2h",
+          "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php",
+          "https://t.me/osint613/19793"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Pentagon Releases 2026 China Military Power Report Highlighting Nuclear and Naval Expansion",
+        "region": "East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The U.S. Department of Defense published its 2026 China Military Power Report, detailing Beijing's continued nuclear arsenal expansion, naval modernization, and operational preparations for potential Taiwan contingencies. The assessment notes significant growth in China's nuclear-powered attack submarine fleet alongside ongoing gray-zone maritime patrols.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tvoyisg623"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-30T00:05:31.881055+00:00",
     "top_events": [
       {
@@ -4537,182 +4702,6 @@
         "source_urls": [
           "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
           "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-20T19:46:48.178641+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Ukrainian Precision Barrage Severely Damages Kerch Bridge Railway Infrastructure",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian forces executed a coordinated, multi-wave missile and drone assault targeting the Kerch Strait Bridge, scoring over 20 impacts against the railway span and support piers. Satellite imagery and damage reports confirmed deformation along the railway arch, forcing Russian authorities to suspend rail transit connecting mainland Russia to occupied Crimea for demining and inspection. Concurrently, reciprocal Russian drone and missile strikes severed the road overpass at the Dnipro Hydroelectric Station (DniproGES) and damaged key bridges in Zaporizhzhia, significantly impacting river-crossing logistics.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
-          "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "https://t.me/DeepStateUA/24279",
-          "https://t.me/militarysummary/33849"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Escalating Maritime and Energy Strikes Hit Saudi, Iraqi, and Gulf Infrastructure",
-        "region": "Middle East",
-        "countries": [
-          "SAU",
-          "YEM",
-          "IRQ",
-          "IRN"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Yemen's Houthi movement carried out drone and missile attacks against Saudi energy infrastructure, striking a Khazeen gas facility in Jeddah and targeting power installations in Jazan and Riyadh in retaliation for coalition strikes on Ras Isa port. In Iraq, unidentified drone strikes hit two commercial oil tankers berthed at the port of Basra, compounding maritime security alarms across the Persian Gulf. Concurrently, Iran's IRGC launched anti-ship missiles targeting tankers conducting ship-to-ship transfers east of the Strait of Hormuz, forcing several tanker operators to divert operations to western Indian ports.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/79458",
-          "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-          "https://bsky.app/profile/reuters.com/post/3n54clmjexi2l",
-          "https://t.me/AMK_Mapping/42208"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Russian Drones Strike Commercial Cargo Vessels in Romanian Black Sea Waters",
-        "region": "Eastern Europe",
-        "countries": [
-          "ROU",
-          "RUS",
-          "UKR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Romanian President Nicusor Dan confirmed that Russian aerial drones struck three commercial cargo vessels operating inside or adjacent to Romanian territorial waters near the port of Sulina. The strikes set two vessels on fire, leaving one merchant ship captain missing and injuring crew members. Romanian Air Force F-16 fighter jets scrambled to intercept and shot down an intruding drone over the Black Sea, prompting sharp condemnation from European Council President Antonio Costa over escalating Russian kinetic activity near NATO borders.",
-        "source_urls": [
-          "https://cna.com.tw/news/aopl/202612200002.aspx",
-          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
-          "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Senior Iranian Aerospace and Nuclear Specialist Assassinated Near Tehran",
-        "region": "Middle East",
-        "countries": [
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and technical director associated with Iran's Omid satellite and strategic technology sector, was assassinated alongside his driver in a targeted vehicle explosion. The bombing took place in Safadasht, located in Malard County west of Tehran, triggering an immediate security lockdown and state counterintelligence inquiry. Official and IRGC-affiliated media characterized the incident as an orchestrated assassination, intensifying concerns regarding foreign intelligence penetration and targeted operational strikes inside Iran.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-          "https://t.me/osint613/19143",
-          "https://bsky.app/profile/liveuamap.com/post/3n545yrfc7s2z",
-          "https://bsky.app/profile/reuters.com/post/3n543ly2hg32o"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US and Allied Intelligence Link Russian GRU to Lethal Serbian Munitions Plant Sabotage",
-        "region": "Europe",
-        "countries": [
-          "SRB",
-          "RUS",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "United States and allied intelligence agencies formally assessed that Russia's military intelligence directorate (GRU) orchestrated the December 12 sabotage explosion at Serbia's Prva Iskra-Namenska munitions plant. The catastrophic blast at the major European TNT and propellant production facility in Baric killed at least 16 people, injured over 1,800, and caused extensive industrial destruction. Serbian authorities announced plans to seek international investigative support as Western intelligence services warned of expanding Russian hybrid sabotage operations targeting European defense supply chains supplying Ukraine.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
-          "https://cna.com.tw/news/aopl/202612200003.aspx",
-          "https://t.me/DeepStateUA/24276",
-          "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Violent Anti-Government Demonstrations and Riots Erupt Across Israel",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Violent protests and mass civil unrest paralyzed central Tel Aviv following public appeals by opposition leader Benjamin Netanyahu and right-wing political figures to bring down the newly formed government of Prime Minister Gadi Eisenkot. Demonstrators blockaded the Ayalon Highway and set police vehicles ablaze, resulting in injuries to at least 29 police officers and dozens of arrests. Eisenkot affirmed that the governing coalition will not yield to street unrest as his cabinet simultaneously grapples with internal military manpower shortages and contentious Haredi conscription exemption frameworks.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "https://t.me/geopolitics_prime/79411",
-          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-          "https://cna.com.tw/news/aopl/202612200017.aspx"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Mass Hezbollah Protests in Central Beirut Defy State Disarmament Directives",
-        "region": "Middle East",
-        "countries": [
-          "LBN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of Hezbollah supporters rallied outside government headquarters in central Beirut, marking an acute political confrontation with the administration of Prime Minister Nawaf Salam. Hezbollah Secretary-General Naim Qassem delivered an address rejecting government initiatives to disband and disarm non-state armed factions, pledging defiance to the end. Subsequent street clashes, unrest, and localized gunfire across the Lebanese capital left at least one person dead and multiple others injured, severely destabilizing the country's fragile internal security balance.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "https://t.me/BellumActaNews/179351",
-          "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-          "https://bsky.app/profile/reuters.com/post/3n54c2u77ue2o"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Cuba Accelerates Military Mobilization Amid Surging Tensions and US Force Posturing",
-        "region": "Latin America & Caribbean",
-        "countries": [
-          "CUB",
-          "USA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Cuban President Miguel Diaz-Canel placed armed forces on high alert, mobilized reservists, and redistributed arms across provincial defense zones under the 'Guerra de Todo el Pueblo' doctrine, warning that any foreign intervention would face total resistance. The mobilization follows an influx of US Marines and cargo flights to Guantanamo Bay, alongside hardline rhetoric from incoming US administration officials characterizing Havana as a failed state. Concurrently, Cuban UN diplomats expressed conditional openness to bilateral dialogue even as Washington imposed additional financial and energy sanctions against Havana.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-          "https://t.me/osint613/19129",
-          "https://t.me/geopolitics_prime/79410",
-          "https://cna.com.tw/news/aopl/202612200005.aspx"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Catastrophic Coal Mine Explosion in Eastern India Kills Over 50 Workers",
-        "region": "South Asia",
-        "countries": [
-          "IND"
-        ],
-        "threat_level": "MODERATE",
-        "synthesis": "The confirmed death toll from a massive explosion at a coal mine in eastern India reached 50, marking one of the nation's deadliest industrial extraction disasters in recent years. Rescue operations were severely impeded by rapid water inundation and elevated concentrations of toxic gases, prompting the deployment of Indian Army divers to assist recovery efforts. The catastrophe has prompted federal authorities to launch comprehensive safety audits and initiate regulatory reviews of private commercial extraction contracts across the mining sector.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612200069.aspx",
-          "https://www.cna.com.tw/news/aopl/202612190178.aspx",
-          "https://bsky.app/profile/reuters.com/post/3n4zlozpuow2o",
-          "https://bsky.app/profile/reuters.com/post/3n4ysbgvjvi2o"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Japan Enacts Revised Security Strategy with Record ¥66.3 Trillion Defense Budget",
-        "region": "East Asia",
-        "countries": [
-          "JPN",
-          "CHN",
-          "USA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The Japanese cabinet approved comprehensive revisions to three core national security strategy documents, expanding Tokyo's five-year defense expenditures to approximately 66.3 trillion yen. The overhaul prioritizes domestic drone capabilities, counterstrike systems, and loosened restrictions on defense equipment exports to reinforce regional deterrence. The strategic shift elicited sharp formal diplomatic protests from Beijing, which accused Japan of stoking regional militarism, while drawing public support and security reaffirmations from the United States.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/china-protests-japans-new-security-documents/",
-          "https://cna.com.tw/news/aopl/202612200008.aspx",
-          "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-          "https://www.bbc.co.uk/news/articles/c804w4evprzko"
         ]
       }
     ]
