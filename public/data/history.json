@@ -1,5 +1,171 @@
 [
   {
+    "timestamp": "2026-12-30T21:47:21.454639+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Precision Strikes on Havana Spark Diplomatic Severance and Regional Crisis",
+        "region": "Latin America & Caribbean",
+        "countries": [
+          "CUB",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "United States military aircraft executed precision strikes against naval shipyard facilities and drone infrastructure in Havana, prompting Cuban President Miguel Díaz-Canel to formally sever diplomatic relations with Washington. Cuban authorities issued a 72-to-96-hour departure deadline for remaining American diplomatic personnel while placing territorial defense forces on maximum alert. International reactions mounted rapidly, with the UN Security Council convening an emergency session amid formal condemnations from China, Russia, Brazil, Canada, Mexico, and Germany. Incoming congressional leaders in Washington signaled plans to file a War Powers resolution challenging the unilateral executive authorization of the strikes.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+          "https://t.me/BellumActaNews/179610",
+          "https://www.cna.com.tw/news/aopl/202612300319.aspx"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Strait of Hormuz Escalation: Tanker Explosions and Maritime Interdictions",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "QAT",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Commercial maritime operations in the Strait of Hormuz faced severe disruptions following projectile strikes on multiple merchant vessels, including Qatar's gas carrier Bu Samra and two tankers near the coast of Oman. US Central Command executed an airstrike destroying an Iranian naval unmanned surface vessel attempting to deploy sea mines within shipping channels. In response to perceived naval encirclement, Iran's Army Navy announced an operational expansion of maritime surveillance and enforcement into the Gulf of Oman and northern Indian Ocean. The incidents drove crude oil price volatility and prompted South Korea to widen the operational mission perimeter of its naval anti-piracy task force near Hormuz.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+          "https://t.me/geopolitics_prime/79955",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5rcnn3v642k"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Massive Pre-Ceasefire Russian Aerial Bombardment Targets Ukrainian Energy Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian aerospace forces executed a massive combined missile and drone offensive across Ukraine, deploying over 350 loitering munitions, 40 cruise missiles, and 15 ballistic systems against critical utilities. The coordinated strikes inflicted severe damage on generation stations and transmission hubs, disconnecting more than 420,000 households across Kyiv, Kharkiv, Kryvyi Rih, and western oblasts. Ukrainian air defense brigades engaged incoming threats overnight, while Ukrainian deep-strike drone units retaliated against the Khanskaya airbase in Adygea and electrical substations in Kursk. The heavy kinetic exchanges preceded a proposed 48-hour New Year humanitarian ceasefire.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5uv6h4r5s2e",
+          "https://t.me/militarysummary/34079",
+          "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Insurgent Massacre Claims Over 30 Christian Civilians in Northern Mozambique",
+        "region": "Sub-Saharan Africa",
+        "countries": [
+          "MOZ"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Militant insurgents operating in northern Mozambique's Cabo Delgado province executed a coordinated assault resulting in the beheading of more than 30 Christian civilians. Local Catholic ecclesiastical leadership publicly confirmed the atrocity, drawing swift condemnation from regional human rights monitoring bodies. The attack marks a lethal resurgence of extremist violence targeting isolated religious communities despite sustained multinational counter-insurgency deployments. Mozambican security forces deployed tactical reinforcements to rural sectors to prevent follow-on massacres and stem renewed civilian displacement.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Ukraine and Russia Execute Major 1,400-Person POW Swap and Agree to UAE Talks",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "ARE",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Kyiv and Moscow commenced the formal execution of their largest bilateral prisoner exchange to date, exchanging personnel across the Nova Huta border crossing via Belarus. Following diplomatic mediation brokered in Abu Dhabi, each government agreed to repatriate 700 service members in synchronized multi-tranche handovers. Concurrently, communications between Donald Trump and Vladimir Putin yielded preliminary agreement to resume direct peace negotiations in the United Arab Emirates during January. Despite the tactical breakthrough on detainee releases, diplomatic envoys noted that fundamental territorial and security demands remain sharply divergent.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d",
+          "https://t.me/DeepStateUA/24346",
+          "https://t.me/geoprime/79974"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Turkey Dispatches Russian S-400 Batteries Abroad to Pave Path for F-35 Return",
+        "region": "Middle East / Southern Europe",
+        "countries": [
+          "TUR",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Turkish defense officials confirmed that Russian-manufactured S-400 surface-to-air missile batteries have departed Turkish territory for an undisclosed foreign destination. The strategic transfer resolves a contentious multi-year bilateral impasse between Ankara and Washington that previously triggered CAATSA sanctions and Turkey's expulsion from the F-35 Joint Strike Fighter consortium. The physical removal of the Russian hardware fulfills core statutory prerequisites established by the US Congress for defense integration. Turkish defense planners anticipate renewed discussions regarding advanced aerospace procurement and avionics modernization packages.",
+        "source_urls": [
+          "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+          "https://www.cna.com.tw/news/aopl/202612300298.aspx",
+          "https://t.me/ClashReport/112321"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Houthi Forces Strike Saudi Energy Infrastructure Triggering Retaliatory Coalition Raids",
+        "region": "Middle East",
+        "countries": [
+          "SAU",
+          "YEM"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Yemen's Houthi movement launched coordinated ballistic missile and loitering munition salvos targeting Saudi Arabian energy assets, including storage hubs in Najran and Jizan and an Aramco pumping facility near Yanbu. A commercial tanker moored at the Jizan refinery sustained localized damage from an unidentified projectile, prompting civil defense emergency alerts. The Saudi-led coalition responded with extensive air raids across northern and coastal Yemen, striking drone assembly workshops, missile staging points, and launch positions near Taiz and Mocha. The renewed cross-border strikes threaten fragile de-escalation understandings across the southern Arabian Peninsula.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79946",
+          "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+          "https://bsky.app/profile/reuters.com/post/3n5vbwsvm6p2s"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Iraq Confronts Kataib Hezbollah Over Maritime Attacks and Accelerates Disarmament",
+        "region": "Middle East",
+        "countries": [
+          "IRQ",
+          "IRN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Iraqi Prime Minister Ali al-Zaidi rescinded earlier release orders for detained Kataib Hezbollah members after judicial investigations directly implicated the militia in clandestine attacks against oil tankers transiting Iraqi territorial waters. Security services detained 14 senior figures within the paramilitary network while issuing an executive directive enforcing compliance with state disarmament benchmarks ahead of a June 30 statutory deadline. Tehran initiated working-level communications with Baghdad to manage mounting frictions as Iraq signaled intentions to integrate non-compliant militia formations under regular military oversight. The confrontation highlights fracturing relations between Iraq's central executive and Iranian-backed non-state security groups.",
+        "source_urls": [
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5u6eq2tft2h",
+          "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+          "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Major Cyber Intrusions Exfiltrate Google Gemini AI Model Source Code",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Google disclosed a sophisticated cyber intrusion originating over the holiday period that compromised internal cloud testing environments and resulted in the theft of source code for frontier Gemini 4 AI models. Federal law enforcement agencies, led by the FBI, initiated comprehensive forensic investigations to trace the vector of the exfiltrated algorithmic architectures. The compromise coincides with coordinated cyber offensives targeting European financial entities and critical energy software infrastructure across the Netherlands, Belgium, and Italy. Cybersecurity authorities highlighted elevated threat postures as state-linked threat actors increasingly prioritize proprietary artificial intelligence weights and developer pipelines.",
+        "source_urls": [
+          "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+          "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5utfw3ot72b"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Sudan Accuses Ethiopia of Harboring RSF Paramilitaries Following Border Battles",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Sudan's Foreign Ministry formally alleged that Ethiopian authorities permitted Rapid Support Forces (RSF) units to stage cross-border military incursions into eastern Sudan from staging grounds inside Ethiopian territory. Sudanese Armed Forces chief Abdel Fattah al-Burhan categorically rejected negotiation overtures, ordering sustained offensive sweeps that included drone strikes destroying an RSF-operated air surveillance radar near El Galabat. The United Nations voiced urgent alarms over sharp civilian displacements and casualties as border communities fled intensifying clashes along the frontier. The dispute risks internationalizing the Sudanese conflict into a wider regional friction zone across the Horn of Africa.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+          "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+          "https://t.me/ClashReport/112326"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-30T15:45:40.563359+00:00",
     "top_events": [
       {
@@ -4543,167 +4709,6 @@
         "source_urls": [
           "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
           "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T11:30:42.843691+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "US Senate Passes Advanced Semiconductor Export Controls and Supply Chain Tracking Legislation",
-        "region": "North America / East Asia",
-        "countries": [
-          "USA",
-          "TWN",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The US Senate unanimously approved bipartisan legislation enforcing stricter export controls on advanced artificial intelligence chips and mandating rigorous supply chain tracking. The legislative push follows intense congressional scrutiny and compliance controversies involving major semiconductor firms like Nvidia. Beijing immediately warned that it will take reciprocal measures if the restrictions are enacted into law.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
-          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Strait of Hormuz Tanker Attacks and Active Iranian Maritime Interdictions Escalate Regional Energy Crisis",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ARE",
-          "SAU"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Multiple commercial oil tankers and cargo vessels sustained severe damage from strikes, mines, and missile attacks in the Strait of Hormuz and Persian Gulf. The Islamic Revolutionary Guard Corps launched heavy anti-ship missile barrages, while Tehran briefly declared the waterway closed. The maritime escalation has driven Brent crude prices past $90 a barrel and forced tanker operators to shift ship-to-ship transfers to western Indian ports.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-          "https://t.me/geopolitics_prime/79472",
-          "https://t.me/AMK_Mapping/42208"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Ukrainian Precision Strike Campaign Severely Disrupts Kerch Strait Bridge Rail Traffic",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian forces launched successive waves of drone and cruise missile strikes, including FP-5 Flamingo munitions, directly impacting the railway arch and support structures of the Kerch Strait Bridge. The strikes forced a complete shutdown of rail operations and compelled Russian authorities to shift passenger transport to ferries. The disruption severely degrades vital Russian military logistics into occupied Crimea.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n56fqladob2n",
-          "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
-          "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "US Intelligence Links Russian GRU to Deadly Sabotage Explosion at Serbian Munitions Plant",
-        "region": "Eastern Europe / Balkans",
-        "countries": [
-          "USA",
-          "RUS",
-          "SRB"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "US and allied intelligence assessments concluded that the Russian military intelligence service (GRU) orchestrated the December 12 explosion at Serbia's Prva Iskra munitions facility. The blast at the major explosives plant killed 16 people and wounded over 1,800. The attribution heightens international scrutiny regarding aggressive Russian covert sabotage operations targeting European defense manufacturing.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
-          "https://bsky.app/profile/noelreports.com/post/3n522w7mdb22z",
-          "https://cna.com.tw/news/aopl/202612200003.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Malaysia's Unity Government Fractures as Key Coalition Partner Withdraws Support",
-        "region": "Southeast Asia",
-        "countries": [
-          "MYS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Prime Minister Anwar Ibrahim's unity government was severely destabilized after the Barisan Nasional coalition, led by Ahmad Zahid Hamidi, officially withdrew its support and pulled all cabinet ministers from office. The abrupt fracture threatens federal stability and raises the immediate risk of a major cabinet reshuffle or snap parliamentary elections.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n55xocusqz2d",
-          "https://www.cna.com.tw/news/aopl/202612210095.aspx",
-          "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Mass Hezbollah Protests and Armed Clashes Spark Severe Political Turmoil in Beirut",
-        "region": "Middle East",
-        "countries": [
-          "LBN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of Hezbollah supporters flooded central Beirut to protest government efforts to disarm armed groups, leading to violent street clashes and gunfire that left at least one person dead and several injured. Prime Minister Nawaf Salam issued an urgent appeal for national unity to prevent wider sectarian escalation as Hezbollah leaders vowed strict resistance.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612210005.aspx",
-          "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "US Senate Blocks Annual Defense Policy Bill in Historic 65-Year Impasse",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act (NDAA) following a 56-42 procedural vote. The deadlock marks the fourth defeat of the package and threatens to break a 65-year consecutive annual passage streak, driven by partisan disagreements over executive war powers regarding Iran and military spending allocations.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
-          "https://www.cna.com.tw/news/aopl/202612200157.aspx"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Romanian Air Force Intercepts and Downs Drone Over Black Sea After Airspace Violation",
-        "region": "Eastern Europe",
-        "countries": [
-          "ROU",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Romanian F-16 fighter jets intercepted and shot down an unidentified drone over the Black Sea after it breached Romanian territorial airspace. Romanian President Nicușor Dan and European officials directly condemned the intrusion and accompanying attacks on commercial shipping in NATO territorial waters as a dangerous escalation.",
-        "source_urls": [
-          "https://cna.com.tw/news/aopl/202612200002.aspx",
-          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
-          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Targeted Car Bomb Assassination Kills Senior Iranian Space Scientist Near Tehran",
-        "region": "Middle East",
-        "countries": [
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and project director for national satellite programs, was assassinated alongside his driver in a targeted vehicle explosion in Safadasht, west of Tehran. Iranian authorities launched an official investigation, attributing the sophisticated strike to suspected foreign operatives.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
-          "https://t.me/osint613/19143",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Serbian Authorities Arrest Former Prime Minister and Officials on Corruption Charges",
-        "region": "Europe",
-        "countries": [
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Former Serbian Prime Minister Milos Vucevic and eight other senior officials were arrested on corruption allegations following a student movement's election victory over the long-ruling administration. The high-profile arrests signal a major political realignment and anti-corruption crackdown within Serbia's governance structure.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n56gr5kyw62k"
         ]
       }
     ]
