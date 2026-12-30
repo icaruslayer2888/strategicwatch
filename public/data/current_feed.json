@@ -1,164 +1,164 @@
 {
-  "last_updated": "2026-12-30T07:36:16.350623+00:00",
+  "last_updated": "2026-12-30T15:45:40.563359+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Conducts Precision Airstrikes on Havana Shipyard and Drone Facilities",
-      "region": "Caribbean / North America",
+      "title": "U.S. Military Airstrikes on Havana Port and Naval Infrastructure",
+      "region": "Caribbean",
       "countries": [
         "USA",
         "CUB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "U.S. forces launched precision airstrikes utilizing F-35 fighter jets and small-diameter bombs against a naval shipyard and alleged drone and missile facilities in Havana, Cuba. President Trump and national security officials defended the strikes as necessary self-defense under the Monroe Doctrine to neutralize regional offensive drone threats. In response, Cuba severed diplomatic ties with Washington, placed its military on full alert, and ordered U.S. diplomats to evacuate within 72 to 96 hours.",
+      "synthesis": "U.S. military forces executed precision airstrikes targeting naval shipyard warehouses and alleged drone and missile development facilities in Havana. President Trump defended the action under executive authority and the expanded Monroe Doctrine, claiming the strikes neutralized an emerging regional adversary threat. In response, Cuba severed diplomatic relations with Washington, placed its military on full alert, and ordered U.S. diplomats to evacuate within 72 to 96 hours. The military action drew immediate international condemnation from the UN Secretary-General, China, Russia, and several Latin American nations, while sparking domestic political backlash and congressional challenges in the United States.",
       "source_urls": [
         "https://www.cna.com.tw/news/aopl/202612290004.aspx",
-        "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say",
-        "https://bsky.app/profile/liveuamap.com/post/3n5qcq3zu3c2w"
+        "https://t.me/osint613/19768",
+        "https://t.me/BellumActaNews/179610",
+        "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
       ]
     },
     {
       "rank": 2,
-      "title": "UN Security Council Convenes Emergency Session Amid Global Condemnation of US Strikes on Cuba",
-      "region": "Americas",
-      "countries": [
-        "USA",
-        "CUB",
-        "RUS",
-        "CHN"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "The UN Security Council convened an emergency session requested by Russia and China to address the U.S. military strikes against Cuba. UN Secretary-General António Guterres and leaders from key allies including France, the UK, and Canada condemned the action as a violation of international law. Meanwhile, incoming U.S. congressional Democrats announced plans to introduce a war powers resolution to block further military hostilities.",
-      "source_urls": [
-        "https://bsky.app/profile/reuters.com/post/3n5t4j4kk4s2v",
-        "https://www.cna.com.tw/news/aopl/202612300037.aspx",
-        "https://t.me/BellumActaNews/179610"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Russia Launches Massive Combined Missile and Drone Strikes Across Ukraine",
+      "title": "Massive Combined Russian Missile and Drone Strikes Target Ukrainian Energy Grid",
       "region": "Eastern Europe",
       "countries": [
         "RUS",
         "UKR"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian forces initiated a large-scale combined missile and drone offensive utilizing strategic bombers, Kinzhal hypersonic missiles, and ballistic systems targeting critical energy infrastructure in Kyiv, Mykolaiv, Kremenchuk, and Kaniv. Ukrainian air defense monitors tracked heavy missile salvos and active interception operations ahead of an anticipated New Year ceasefire and prisoner swap.",
+      "synthesis": "Russian forces launched a massive, complex combined aerial offensive featuring hundreds of loitering munitions, ballistic missiles, and Kh-101 strategic cruise missiles launched from strategic bombers. The strikes targeted critical power generation and energy infrastructure across multiple Ukrainian regions, including Kyiv, Kharkiv, and Kryvyi Rih, leaving hundreds of thousands of households without power. Concurrently, Ukrainian forces launched retaliatory deep-rear drone and missile strikes against Russian airfields and industrial plants in Adygea, Bryansk, and Kursk.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/42770",
-        "https://t.me/war_monitor/48595",
-        "https://bsky.app/profile/noelreports.com/post/3n5tv7emrjk2e"
+        "https://t.me/militarysummary/34079",
+        "https://t.me/militarysummary/34071",
+        "https://bsky.app/profile/noelreports.com/post/3n5uv6h4r5s2e",
+        "https://bsky.app/profile/noelreports.com/post/3n5vfqft37k2d"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Turkey Removes Russian S-400 Systems to Re-enter F-35 Program",
+      "region": "Middle East / Turkey",
+      "countries": [
+        "TUR",
+        "RUS",
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Turkish officials confirmed that Russian-supplied S-400 air defense systems have been removed from the country and transferred to an undisclosed location. The strategic withdrawal removes a long-standing diplomatic and technical hurdle with Washington, clearing the potential path for Turkey's re-entry into the F-35 joint strike fighter program and anticipated U.S. sanctions relief.",
+      "source_urls": [
+        "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+        "https://www.cna.com.tw/news/aopl/202612300298.aspx",
+        "https://t.me/ClashReport/112321"
       ]
     },
     {
       "rank": 4,
-      "title": "Commercial Tankers Struck by Projectiles and Mines in the Strait of Hormuz",
-      "region": "Middle East",
+      "title": "Putin and Trump Agree to UAE Peace Talks and Major Prisoner Exchange",
+      "region": "Eastern Europe / Middle East",
       "countries": [
-        "IRN",
-        "OMN",
-        "SAU",
-        "QAT"
+        "RUS",
+        "USA",
+        "UKR",
+        "ARE"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Multiple commercial vessels, including a Qatari gas carrier and tankers near Saudi Arabia's Jizan refinery and Oman, were struck by unidentified projectiles and naval mines in the Strait of Hormuz. CENTCOM forces responded by destroying an Iranian unmanned surface vessel attempting to lay mines, while Houthi forces claimed coordinated drone and missile attacks on regional energy sites.",
+      "threat_level": "HIGH",
+      "synthesis": "During a phone call, Russian President Vladimir Putin and U.S. President Donald Trump agreed to resume Ukraine peace talks in the UAE in January with direct U.S. participation. Alongside the diplomatic breakthrough, Moscow and Kyiv initiated a massive, multi-phase prisoner of war exchange involving 1,400 detainees in total, brokered via Belarus and recent talks in Abu Dhabi.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612300165.aspx",
-        "https://t.me/osint613/19762",
-        "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+        "https://t.me/geoprime/79974",
+        "https://www.cna.com.tw/news/aopl/202612300314.aspx",
+        "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d"
       ]
     },
     {
       "rank": 5,
-      "title": "Google Discloses Christmas Cyberattack Compromising Gemini AI Source Code",
-      "region": "United States / Global",
+      "title": "Escalating Tanker Attacks and CENTCOM Interdictions in the Strait of Hormuz",
+      "region": "Middle East",
       "countries": [
-        "USA"
+        "IRN",
+        "USA",
+        "QAT",
+        "SAU"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Google confirmed that unauthorized hackers compromised employee credentials over the Christmas holiday to breach a cloud testing environment, successfully exfiltrating source code for advanced Gemini AI models. The significant data breach triggered immediate industry-wide scrutiny and calls for heightened artificial intelligence security governance.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Maritime security deteriorated sharply in the Persian Gulf as multiple commercial tankers and gas carriers, including Qatar's Bu Samra, were struck by unidentified projectiles and naval mines in the Strait of Hormuz. CENTCOM forces responded dynamically by destroying an Iranian IRGC naval drone attempting to plant mines. Meanwhile, Tehran warned South Korea against expanding naval operations into waters near Iranian shores.",
       "source_urls": [
-        "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
-        "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tvb7uibh2k"
+        "https://t.me/osint613/19762",
+        "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+        "https://t.me/amkmapping/42747",
+        "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
       ]
     },
     {
       "rank": 6,
+      "title": "Google Discloses Major Cyberattack and Theft of Gemini AI Source Code",
+      "region": "North America",
+      "countries": [
+        "USA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Google confirmed that a sophisticated cyberattack over Christmas Eve and Christmas Day compromised employee credentials to breach a cloud testing environment. Hackers successfully exfiltrated proprietary source code for advanced AI models, including Gemini 4 variants, prompting an active federal investigation by the FBI and raising widespread alarms regarding security vulnerabilities in foundational artificial intelligence infrastructure.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/79959",
+        "https://bsky.app/profile/apnews.com/post/3n5utfw3ot72b",
+        "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Sudanese Military Escalates Operations Against RSF Amid Border Tensions with Ethiopia",
+      "region": "East Africa",
+      "countries": [
+        "SDN",
+        "ETH"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Sudan's Armed Forces leader Abdel Fattah al-Burhan categorically rejected peace negotiations with the Rapid Support Forces, vowing total military victory. Khartoum formally accused Ethiopia of allowing its territory to be utilized as a staging ground for RSF incursions, while Sudanese combat drones successfully targeted adversary air surveillance assets near the border.",
+      "source_urls": [
+        "https://t.me/ClashReport/112326",
+        "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+        "https://t.me/ClashReport/112255"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Hezbollah Supporters Stage Disruptive Protests in Beirut Amid Arms Crackdown",
+      "region": "Middle East",
+      "countries": [
+        "LBN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Hezbollah supporters blocked major bridges, streets, and transit routes across Beirut with burning tires and clashed with motorists to protest the referral of an explosives case to the Judicial Council and ongoing government pressure to integrate armed militias. The unrest followed recent blasts at militant facilities and heightened sectarian friction across Lebanon.",
+      "source_urls": [
+        "https://t.me/geoprime/79967",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5t6i6rpjn27"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Japanese Cabinet Approves Record $82 Billion FY2027 Defense Budget",
       "region": "East Asia",
       "countries": [
         "JPN"
       ],
       "threat_level": "MODERATE",
-      "synthesis": "Japan's cabinet formally approved a record 13.39 trillion yen ($82.2 billion) defense budget for fiscal year 2027, accelerating a multi-year buildup program designed to enhance national deterrence and advanced warfare capabilities. Concurrently, North Korean leader Kim Jong Un labeled Japan a top regional threat in his year-end address.",
+      "synthesis": "Japan's cabinet officially approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for fiscal year 2027. The funding package accelerates a five-year military buildup designed to expand long-range counterstrike capabilities and significantly bolster deterrence against regional security threats in East Asia.",
       "source_urls": [
-        "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
-        "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Vladimir Putin Confirms and Apologizes for Russian Cruise Missile Incursion into Finnish Airspace",
-      "region": "Europe",
-      "countries": [
-        "RUS",
-        "FIN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Russian President Vladimir Putin formally acknowledged and apologized to Finnish President Alexander Stubb for a Russian Kh-101 cruise missile breaching Finnish airspace on December 23, attributing the incident to a technical equipment malfunction. Finland announced follow-up security consultations with NATO allies alongside planned radar procurements.",
-      "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5tbpej4vc2e",
-        "https://t.me/OSINTdefender/21024",
-        "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "US Treasury and Thai Authorities Ground Flights Carrying Stranded IRGC Personnel",
-      "region": "Southeast Asia / Middle East",
-      "countries": [
-        "USA",
-        "THA",
-        "IRN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "In a coordinated enforcement action, the U.S. Treasury and Thai officials successfully grounded civil aircraft in Phuket, Thailand, carrying vacationing Islamic Revolutionary Guard Corps (IRGC) members, associates, and relatives. Washington accused the IRGC of utilizing civilian aviation networks to transport weapons, gold, and Quds Force operatives.",
-      "source_urls": [
-        "https://t.me/osint613/19818",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tnnougpq27"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Iraqi Prime Minister Moves to Dissolve Kataib Hezbollah Amid Militia Crackdown",
-      "region": "Middle East",
-      "countries": [
-        "IRQ",
-        "IRN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi Prime Minister Zaydi advanced efforts to disarm and integrate Iran-backed armed groups, specifically targeting Kataib Hezbollah following revelations implicating the militia in attacks on commercial tankers. Despite Iranian opposition and funding increases to block the measure, Iraqi security forces detained key militia leaders.",
-      "source_urls": [
-        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5u6eq2tft2h",
-        "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php",
-        "https://t.me/osint613/19793"
+        "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal"
       ]
     },
     {
       "rank": 10,
-      "title": "Pentagon Releases 2026 China Military Power Report Highlighting Nuclear and Naval Expansion",
-      "region": "East Asia",
+      "title": "Over 30 Christians Beheaded in Northern Mozambique Insurgent Attacks",
+      "region": "Sub-Saharan Africa",
       "countries": [
-        "USA",
-        "CHN"
+        "MOZ"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The U.S. Department of Defense published its 2026 China Military Power Report, detailing Beijing's continued nuclear arsenal expansion, naval modernization, and operational preparations for potential Taiwan contingencies. The assessment notes significant growth in China's nuclear-powered attack submarine fleet alongside ongoing gray-zone maritime patrols.",
+      "threat_level": "CRITICAL",
+      "synthesis": "Local ecclesiastical authorities confirmed that Islamist insurgents beheaded more than 30 Christians during coordinated attacks in northern Mozambique. The brutal massacre drew widespread international condemnation and highlighted the persistent, uncontained threat posed by regional extremist groups in Cabo Delgado.",
       "source_urls": [
-        "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tvoyisg623"
+        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
       ]
     }
   ],

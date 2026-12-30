@@ -1,5 +1,170 @@
 [
   {
+    "timestamp": "2026-12-30T15:45:40.563359+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "U.S. Military Airstrikes on Havana Port and Naval Infrastructure",
+        "region": "Caribbean",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "U.S. military forces executed precision airstrikes targeting naval shipyard warehouses and alleged drone and missile development facilities in Havana. President Trump defended the action under executive authority and the expanded Monroe Doctrine, claiming the strikes neutralized an emerging regional adversary threat. In response, Cuba severed diplomatic relations with Washington, placed its military on full alert, and ordered U.S. diplomats to evacuate within 72 to 96 hours. The military action drew immediate international condemnation from the UN Secretary-General, China, Russia, and several Latin American nations, while sparking domestic political backlash and congressional challenges in the United States.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612290004.aspx",
+          "https://t.me/osint613/19768",
+          "https://t.me/BellumActaNews/179610",
+          "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Combined Russian Missile and Drone Strikes Target Ukrainian Energy Grid",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a massive, complex combined aerial offensive featuring hundreds of loitering munitions, ballistic missiles, and Kh-101 strategic cruise missiles launched from strategic bombers. The strikes targeted critical power generation and energy infrastructure across multiple Ukrainian regions, including Kyiv, Kharkiv, and Kryvyi Rih, leaving hundreds of thousands of households without power. Concurrently, Ukrainian forces launched retaliatory deep-rear drone and missile strikes against Russian airfields and industrial plants in Adygea, Bryansk, and Kursk.",
+        "source_urls": [
+          "https://t.me/militarysummary/34079",
+          "https://t.me/militarysummary/34071",
+          "https://bsky.app/profile/noelreports.com/post/3n5uv6h4r5s2e",
+          "https://bsky.app/profile/noelreports.com/post/3n5vfqft37k2d"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Turkey Removes Russian S-400 Systems to Re-enter F-35 Program",
+        "region": "Middle East / Turkey",
+        "countries": [
+          "TUR",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Turkish officials confirmed that Russian-supplied S-400 air defense systems have been removed from the country and transferred to an undisclosed location. The strategic withdrawal removes a long-standing diplomatic and technical hurdle with Washington, clearing the potential path for Turkey's re-entry into the F-35 joint strike fighter program and anticipated U.S. sanctions relief.",
+        "source_urls": [
+          "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+          "https://www.cna.com.tw/news/aopl/202612300298.aspx",
+          "https://t.me/ClashReport/112321"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Putin and Trump Agree to UAE Peace Talks and Major Prisoner Exchange",
+        "region": "Eastern Europe / Middle East",
+        "countries": [
+          "RUS",
+          "USA",
+          "UKR",
+          "ARE"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "During a phone call, Russian President Vladimir Putin and U.S. President Donald Trump agreed to resume Ukraine peace talks in the UAE in January with direct U.S. participation. Alongside the diplomatic breakthrough, Moscow and Kyiv initiated a massive, multi-phase prisoner of war exchange involving 1,400 detainees in total, brokered via Belarus and recent talks in Abu Dhabi.",
+        "source_urls": [
+          "https://t.me/geoprime/79974",
+          "https://www.cna.com.tw/news/aopl/202612300314.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Escalating Tanker Attacks and CENTCOM Interdictions in the Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA",
+          "QAT",
+          "SAU"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Maritime security deteriorated sharply in the Persian Gulf as multiple commercial tankers and gas carriers, including Qatar's Bu Samra, were struck by unidentified projectiles and naval mines in the Strait of Hormuz. CENTCOM forces responded dynamically by destroying an Iranian IRGC naval drone attempting to plant mines. Meanwhile, Tehran warned South Korea against expanding naval operations into waters near Iranian shores.",
+        "source_urls": [
+          "https://t.me/osint613/19762",
+          "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+          "https://t.me/amkmapping/42747",
+          "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Google Discloses Major Cyberattack and Theft of Gemini AI Source Code",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Google confirmed that a sophisticated cyberattack over Christmas Eve and Christmas Day compromised employee credentials to breach a cloud testing environment. Hackers successfully exfiltrated proprietary source code for advanced AI models, including Gemini 4 variants, prompting an active federal investigation by the FBI and raising widespread alarms regarding security vulnerabilities in foundational artificial intelligence infrastructure.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79959",
+          "https://bsky.app/profile/apnews.com/post/3n5utfw3ot72b",
+          "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Sudanese Military Escalates Operations Against RSF Amid Border Tensions with Ethiopia",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Sudan's Armed Forces leader Abdel Fattah al-Burhan categorically rejected peace negotiations with the Rapid Support Forces, vowing total military victory. Khartoum formally accused Ethiopia of allowing its territory to be utilized as a staging ground for RSF incursions, while Sudanese combat drones successfully targeted adversary air surveillance assets near the border.",
+        "source_urls": [
+          "https://t.me/ClashReport/112326",
+          "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+          "https://t.me/ClashReport/112255"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Hezbollah Supporters Stage Disruptive Protests in Beirut Amid Arms Crackdown",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Hezbollah supporters blocked major bridges, streets, and transit routes across Beirut with burning tires and clashed with motorists to protest the referral of an explosives case to the Judicial Council and ongoing government pressure to integrate armed militias. The unrest followed recent blasts at militant facilities and heightened sectarian friction across Lebanon.",
+        "source_urls": [
+          "https://t.me/geoprime/79967",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5t6i6rpjn27"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Japanese Cabinet Approves Record $82 Billion FY2027 Defense Budget",
+        "region": "East Asia",
+        "countries": [
+          "JPN"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Japan's cabinet officially approved a record 13.39 trillion yen ($82.2 billion) defense budget proposal for fiscal year 2027. The funding package accelerates a five-year military buildup designed to expand long-range counterstrike capabilities and significantly bolster deterrence against regional security threats in East Asia.",
+        "source_urls": [
+          "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Over 30 Christians Beheaded in Northern Mozambique Insurgent Attacks",
+        "region": "Sub-Saharan Africa",
+        "countries": [
+          "MOZ"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Local ecclesiastical authorities confirmed that Islamist insurgents beheaded more than 30 Christians during coordinated attacks in northern Mozambique. The brutal massacre drew widespread international condemnation and highlighted the persistent, uncontained threat posed by regional extremist groups in Cabo Delgado.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-30T07:36:16.350623+00:00",
     "top_events": [
       {
@@ -4539,169 +4704,6 @@
         "synthesis": "Former Serbian Prime Minister Milos Vucevic and eight other senior officials were arrested on corruption allegations following a student movement's election victory over the long-ruling administration. The high-profile arrests signal a major political realignment and anti-corruption crackdown within Serbia's governance structure.",
         "source_urls": [
           "https://bsky.app/profile/apnews.com/post/3n56gr5kyw62k"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T03:55:06.000074+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Strait of Hormuz Tanker Attacks and Port Closures Escalate Regional Energy Crisis",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "SAU",
-          "IRQ"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Multiple oil tankers and cargo ships have been struck by missiles and drones in the Persian Gulf and Strait of Hormuz, causing fires and severe supply disruptions. Iran's IRGC claimed multiple anti-ship missile strikes targeting commercial shipping while closing government offices nationwide due to acute natural gas shortages. Simultaneously, Houthi forces launched drone and missile strikes targeting critical Saudi energy infrastructure in Jeddah and Jazan, prompting retaliatory coalition strikes on Sanaa.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/42245",
-          "https://t.me/AMK_Mapping/42243",
-          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n553m5ucmm25"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Ukrainian Cruise Missile and Drone Strikes Sever Kerch Strait Bridge Railway",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian forces launched successive multi-wave drone and FP-5 Flamingo cruise missile strikes against the Kerch Strait bridge linking Russia to occupied Crimea. The heavy bombardments severely damaged the railway arch and span, leading to a complete shutdown of rail traffic and interrupting vital Russian logistical supply lines.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
-          "https://bsky.app/profile/noelreports.com/post/3n54mkpz3u227",
-          "https://t.me/DeepStateUA/24279",
-          "https://t.me/osint613/19128"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "US Senate Blocks Historic $1.15T Defense Bill Over Iran War Powers Impasse",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The US Senate failed to pass the $1.15 trillion National Defense Authorization Act after a 56-42 cloture vote, threatening to break a 65-year streak of consecutive annual defense policy enactments. The legislative deadlock stems from sharp bipartisan disagreements over statutory restrictions on executive war powers regarding Iran.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b",
-          "https://t.me/geoprime/79454"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Mass Hezbollah Protests in Beirut Turn Deadly Amid Escalating Government Standoff",
-        "region": "Middle East",
-        "countries": [
-          "LBN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Over 150,000 Hezbollah supporters flooded central Beirut to protest government efforts to disband armed groups and resist disarmament. Street disturbances and gunfire following the rally left one person dead and multiple injured, prompting Lebanese Prime Minister Nawaf Salam to issue urgent appeals for national calm.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/21/hezbollah-rally-beirut/",
-          "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-          "https://t.me/BellumActaNews/179351"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Intelligence Links Russian GRU to Deadly Serbian Explosives Factory Sabotage",
-        "region": "Eastern Europe",
-        "countries": [
-          "SRB",
-          "RUS",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "US and allied intelligence assessments concluded that Russia's military intelligence service (GRU) orchestrated the December 12 explosions at Serbia's Prva Iskra munitions plant. The catastrophic blasts at the major TNT manufacturing facility resulted in at least 16 fatalities and over 1,800 injuries, intensifying scrutiny on Russian hybrid sabotage across Europe.",
-        "source_urls": [
-          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/",
-          "https://bsky.app/profile/reuters.com/post/3n52ebpqn432l",
-          "https://t.me/DeepStateUA/24276"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "US Senate Passes Advanced AI Chip Export Control Legislation",
-        "region": "North America",
-        "countries": [
-          "USA",
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The US Senate unanimously approved bipartisan export control legislation to restrict advanced artificial intelligence semiconductor shipments to foreign adversaries. The legislative push was accelerated by growing national security scrutiny surrounding unauthorized technology transfers and compliance controversies involving major tech firms.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k",
-          "https://www.cna.com.tw/news/aopl/202612210002.aspx"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Assassination of Iranian Space Scientist Hossein Shahrabi Farahani Near Tehran",
-        "region": "Middle East",
-        "countries": [
-          "IRN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Dr. Hossein Shahrabi Farahani, a prominent Iranian aerospace scientist and Omid satellite project director, was killed alongside his driver in a targeted car bombing in Safadasht, west of Tehran. Iranian state media characterized the incident as an assassination operation amidst rising regional covert warfare.",
-        "source_urls": [
-          "https://t.me/osint613/19143",
-          "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n542otzrzl2o"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Romanian F-16s Intercept and Shoot Down Drone Over Black Sea After Maritime Strikes",
-        "region": "Eastern Europe",
-        "countries": [
-          "ROU",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Romanian F-16 fighter jets intercepted and shot down a drone over the Black Sea after multiple commercial cargo vessels were struck by Russian drones within Romanian territorial waters. Romanian and European officials condemned the attacks as a dangerous escalation near NATO maritime boundaries.",
-        "source_urls": [
-          "https://cna.com.tw/news/aopl/202612200002.aspx",
-          "https://bsky.app/profile/noelreports.com/post/3n4zywq7uok2z",
-          "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Violent Anti-Government Protests Erupt in Tel Aviv Against Eisenkot Coalition",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of demonstrators blocked Tel Aviv's Ayalon highway and clashed with security forces in widespread protests against Prime Minister Gadi Eisenkot's newly formed government. The unrest left dozens injured and police vehicles ablaze following calls by former leaders to mobilize against the administration.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify",
-          "https://t.me/geopolitics_prime/79411",
-          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Deadly Clashes in Bangladesh Leave Seven Dead Amid Ousted PM Hasina Return Threat",
-        "region": "South Asia",
-        "countries": [
-          "BGD"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Security forces in central Bangladesh opened fire on demonstrators blocking highways, leaving at least seven people dead and over 60 injured predominantly with gunshot wounds. The violent unrest erupted as supporters of ousted Prime Minister Sheikh Hasina mobilized ahead of her anticipated return from exile.",
-        "source_urls": [
-          "https://bsky.app/profile/apnews.com/post/3n537dm65t722",
-          "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
         ]
       }
     ]
