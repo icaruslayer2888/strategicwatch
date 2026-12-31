@@ -1,41 +1,43 @@
 {
-  "last_updated": "2026-12-31T10:10:38.683984+00:00",
+  "last_updated": "2026-12-31T18:23:29.539179+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Precision Strikes Target Havana Shipyard and Drone Infrastructure",
-      "region": "Caribbean / Cuba",
+      "title": "US Military Precision Strikes Target Havana Shipyard and Military Facilities in Cuba",
+      "region": "Caribbean",
       "countries": [
         "USA",
         "CUB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The United States conducted precision military airstrikes utilizing F-35 fighters and 32 Small Diameter Bombs against the La Habana Naval Shipyard in Cuba, targeting facilities allegedly used for developing and storing unmanned systems. Washington defended the operation under Article II powers and an expanded Monroe Doctrine, while Havana severed diplomatic ties, placed its military on a wartime alert, and strongly rejected US rationales. International reaction was sharply divided, with key European allies questioning the legality of the strikes at an emergency UN Security Council session while regional allies at the Mar-a-Lago Shield of the Americas summit voiced support.",
+      "synthesis": "The United States military launched precision airstrikes utilizing F-35 fighters and Small Diameter Bombs against four facilities at Havana's La Habana Naval Shipyard, which Washington alleged were used to develop unmanned systems. President Trump and Secretary of State Marco Rubio defended the action under an expanded Monroe Doctrine, while Cuban President Miguel Díaz-Canel rejected the justification as fabricated. The strikes drew sharp international condemnation, UN Security Council debates, and emergency airspace warnings from Spain.",
       "source_urls": [
         "https://t.me/osint613/19869",
-        "https://www.cna.com.tw/news/aopl/202612300319.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n5t4j4kk4s2v"
+        "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+        "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tncb2q4p26"
       ]
     },
     {
       "rank": 2,
-      "title": "Massive End-of-Year Russian Air Assault and 48-Hour Ukraine Ceasefire",
+      "title": "Massive Russian End-of-Year Missile and Drone Assault Strikes Ukrainian Infrastructure",
       "region": "Eastern Europe",
       "countries": [
         "RUS",
         "UKR"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a massive end-of-year strike campaign across Ukraine involving roughly 15 ballistic missiles, 40 cruise missiles, and 350 drones, severely disrupting power, heating, and water grids across multiple regions. Directly following these bombardments, a negotiated 48-hour New Year ceasefire took effect between Moscow and Kyiv. Concurrently, Presidents Trump and Putin agreed to resume comprehensive peace talks in the UAE in January.",
+      "synthesis": "Russian forces executed a massive end-of-year combined strike campaign across Ukraine, utilizing approximately 15 ballistic missiles, 40 cruise missiles, and 350 drones targeting vital energy grid installations, dams, and electrical substations in Kyiv, Kryvyi Rih, Kharkiv, and Lviv. The bombardments knocked out power across at least eight regions, leaving hundreds of thousands of households without electricity and forcing emergency generation cutbacks.",
       "source_urls": [
         "https://t.me/militarysummary/34087",
-        "https://www.cna.com.tw/news/aopl/202612310131.aspx",
-        "https://t.me/geoprime/79974"
+        "https://bsky.app/profile/noelreports.com/post/3n5uv6h4r5s2e",
+        "https://t.me/AMK_Mapping/42770",
+        "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 3,
-      "title": "Naval Mine Explosions and Kinetic Escalation in the Strait of Hormuz",
+      "title": "Strait of Hormuz Maritime Escalation and Tanker Strikes",
       "region": "Middle East",
       "countries": [
         "IRN",
@@ -43,102 +45,88 @@
         "ARE"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Seven oil tankers caught fire after striking naval mines in the Strait of Hormuz, bringing total affected vessels to 13 over two nights following unauthorized entries into restricted waters. The maritime incidents occurred amid heightened military alerts and US preparations for potential strike options against Iran. Meanwhile, Iranian leadership expressed full readiness for war and questioned its continued NPT membership after Western nations failed to condemn strikes on nuclear sites.",
+      "synthesis": "Maritime security deteriorated sharply in the Strait of Hormuz and Gulf of Oman as multiple oil tankers caught fire after striking drifting naval mines following unauthorized transits into restricted waters. Concurrently, Houthi forces launched multi-target drone and missile strikes against energy infrastructure in Riyadh, Abha, Jeddah, and Jizan, while Iran expanded its naval surveillance operations to counter potential U.S. blockades.",
       "source_urls": [
         "https://t.me/geopolitics_prime/80003",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5wh5q2imi22",
-        "https://t.me/ClashReport/112388"
+        "https://t.me/geopolitics_prime/80011",
+        "https://t.me/osint613/19842",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5wh5q2imi22"
       ]
     },
     {
       "rank": 4,
-      "title": "Tragic Avalanche Buries Kashmir Village Leaving Dozens Feared Dead",
-      "region": "South Asia",
-      "countries": [
-        "IND",
-        "PAK"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A massive avalanche buried the isolated village of GG Sheikh in Gurez, Indian-administered Kashmir, following the heaviest snowfall in decades, leaving roughly 60 villagers feared dead. Emergency search and rescue operations faced severe obstructions due to blocked access routes and extreme hazardous weather conditions.",
-      "source_urls": [
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xgnzvaby2i",
-        "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-        "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "US Enacts Sweeping Ban on Chinese Vehicles and Semiconductor Controls",
-      "region": "North America / East Asia",
-      "countries": [
-        "USA",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "President Trump signed legislation formally prohibiting Chinese automobiles from entering the US market to protect domestic industries and national security. Concurrently, new US export restrictions targeting advanced artificial intelligence semiconductors and chipmaking equipment took effect, prompting Beijing to vow firm defense of its tech and automotive sectors.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
-        "https://t.me/osint613/19899"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Turkey Confirms S-400 Removal and Demands US Sanctions Relief",
-      "region": "Middle East / Turkey",
+      "title": "Turkey Confirms Removal of S-400 Systems and Seeks F-35 Reintegration",
+      "region": "Middle East / Europe",
       "countries": [
         "TUR",
+        "RUS",
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Turkey's Defense Ministry confirmed that Russian-made S-400 air defense systems have been removed from the country, paving the way for potential re-entry into the F-35 fighter program and normalization of defense cooperation. Ankara formally urged Washington to lift associated sanctions and export controls following the divestment.",
+      "synthesis": "Turkey officially confirmed that its Russian-made S-400 long-range air defense systems have been removed from the country, though their final destination remains undisclosed. Ankara formally urged Washington to lift CAATSA sanctions and export restrictions, clearing the primary political hurdle for Turkey's anticipated re-entry into the F-35 fighter jet program.",
       "source_urls": [
-        "https://t.me/ClashReport/112398",
-        "https://bsky.app/profile/reuters.com/post/3n5xdlvzm2723",
+        "https://t.me/OSINTdefender/21033",
+        "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
         "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
       ]
     },
     {
-      "rank": 7,
-      "title": "US Executive Order Imposes Total Remittance Ban on Somalia",
-      "region": "Horn of Africa",
-      "countries": [
-        "USA",
-        "SOM"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "President Trump signed an executive order barring all remittance and money transfers routed to Somalia from or through the United States. The measure threatens severe economic instability for Somalia, where diaspora remittances constitute roughly a quarter of national GDP.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Major 350-for-350 Prisoner Swap Executed Between Russia and Ukraine",
+      "rank": 5,
+      "title": "Russia and Ukraine Initiate 48-Hour New Year Ceasefire and 700-Person POW Swap",
       "region": "Eastern Europe",
       "countries": [
         "RUS",
         "UKR",
         "BLR"
       ],
-      "threat_level": "MODERATE",
-      "synthesis": "Russia and Ukraine executed a major bilateral prisoner exchange involving 350 service members from each side at the Nova Huta border crossing via Belarus. The transfer marked part of a wider series of end-of-year POW releases coordinated between the warring nations.",
+      "threat_level": "HIGH",
+      "synthesis": "Russian and Ukrainian forces commenced a temporary 48-hour New Year ceasefire alongside a major multi-stage prisoner of war exchange involving 700 personnel executed at the Nova Huta border crossing via Belarus. Additionally, both sides agreed on coordinated humanitarian aid deliveries to occupied Kherson regions, even as broader diplomatic frameworks for permanent talks remain under discussion for January in Abu Dhabi.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d",
-        "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d",
-        "https://t.me/DeepStateUA/24346"
+        "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+        "https://bsky.app/profile/apnews.com/post/3n5xqhnl6mo2v",
+        "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d"
       ]
     },
     {
-      "rank": 9,
-      "title": "Google Discloses Significant Cyber Breach Involving Gemini AI Source Code",
+      "rank": 6,
+      "title": "Massive Himalayan Avalanche Buries Village in Kashmir, Causing Over 60 Fatalities",
+      "region": "South Asia",
+      "countries": [
+        "IND"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A massive avalanche triggered by the heaviest winter snowfall in decades buried a remote mountain village in the Gurez Valley of Indian-administered Kashmir. Local authorities and emergency response teams confirmed at least 65 fatalities, making it one of the deadliest natural disasters in the territory in recent years while rescue operations remained severely hampered by blocked access routes.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202612310317.aspx",
+        "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir",
+        "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "US Enacts Sweeping Ban on Chinese Vehicles and Announces 15% Copper Tariff",
+      "region": "North America / Asia",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "U.S. President Donald Trump signed legislation prohibiting Chinese automobiles from entering the U.S. market for a minimum of 15 years, citing national security concerns and domestic industrial protection. Concurrently, the administration enacted a 15% import tariff on refined copper, sparking global metal price rallies and drawing retaliatory vows from Beijing.",
+      "source_urls": [
+        "https://bsky.app/profile/apnews.com/post/3n5xsf2ic6p2j",
+        "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+        "https://t.me/osint613/19899"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Google Discloses Christmas Cyberattack Compromising Gemini AI Source Code",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Google confirmed that hackers compromised employee credentials in a Christmas cyberattack to breach a cloud testing environment, successfully exfiltrating source code for advanced Gemini AI models. The incident prompted federal law enforcement investigations and heightened security scrutiny across foundational AI development firms.",
+      "synthesis": "Google confirmed that threat actors compromised employee credentials to breach a cloud testing environment between December 24 and 25, successfully stealing proprietary source code for advanced Gemini AI models. Google engaged the FBI to investigate the significant intellectual property breach amid heightened global cyber risks to AI infrastructure.",
       "source_urls": [
         "https://t.me/geopolitics_prime/79959",
         "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
@@ -146,18 +134,33 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "Fatal Tourist Bus Crash in Eastern Turkey Kills 23",
-      "region": "Middle East / Turkey",
+      "rank": 9,
+      "title": "Trump Signs Executive Order Banning Remittances to Somalia",
+      "region": "Horn of Africa",
       "countries": [
-        "TUR"
+        "USA",
+        "SOM"
       ],
       "threat_level": "HIGH",
-      "synthesis": "A tourist bus slipped on icy mountain roads and plunged down a deep slope in Erzurum province's Tortum district, resulting in 23 fatalities and 25 injuries. Emergency response teams were deployed to handle the severe winter transport disaster.",
+      "synthesis": "U.S. President Donald Trump signed an executive order barring all remittance and money transfers routed to Somalia from or through the United States. The sudden financial restriction threatens acute economic instability for Somalia, where diaspora remittances comprise approximately 25 percent of the national GDP.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612310247.aspx",
-        "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-        "https://bsky.app/profile/apnews.com/post/3n5wzruiequ2s"
+        "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Hezbollah Supporters Stage Roadblocks and Protests Across Beirut Against State Decisions",
+      "region": "Middle East",
+      "countries": [
+        "LBN"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "Hezbollah-aligned supporters erected burning barricades, ignited fires, and blocked major transit arteries across Beirut—including the airport highway and roads near the Central Bank and Lebanese judicial authorities—in protests against recent government administrative and security decisions regarding militia investigations.",
+      "source_urls": [
+        "https://t.me/osint613/19947",
+        "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank",
+        "https://t.me/geoprime/79967"
       ]
     }
   ],
