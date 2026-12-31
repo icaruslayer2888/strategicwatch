@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2026-12-31T10:10:38.683984+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Military Precision Strikes Target Havana Shipyard and Drone Infrastructure",
+        "region": "Caribbean / Cuba",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The United States conducted precision military airstrikes utilizing F-35 fighters and 32 Small Diameter Bombs against the La Habana Naval Shipyard in Cuba, targeting facilities allegedly used for developing and storing unmanned systems. Washington defended the operation under Article II powers and an expanded Monroe Doctrine, while Havana severed diplomatic ties, placed its military on a wartime alert, and strongly rejected US rationales. International reaction was sharply divided, with key European allies questioning the legality of the strikes at an emergency UN Security Council session while regional allies at the Mar-a-Lago Shield of the Americas summit voiced support.",
+        "source_urls": [
+          "https://t.me/osint613/19869",
+          "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5t4j4kk4s2v"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive End-of-Year Russian Air Assault and 48-Hour Ukraine Ceasefire",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a massive end-of-year strike campaign across Ukraine involving roughly 15 ballistic missiles, 40 cruise missiles, and 350 drones, severely disrupting power, heating, and water grids across multiple regions. Directly following these bombardments, a negotiated 48-hour New Year ceasefire took effect between Moscow and Kyiv. Concurrently, Presidents Trump and Putin agreed to resume comprehensive peace talks in the UAE in January.",
+        "source_urls": [
+          "https://t.me/militarysummary/34087",
+          "https://www.cna.com.tw/news/aopl/202612310131.aspx",
+          "https://t.me/geoprime/79974"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Naval Mine Explosions and Kinetic Escalation in the Strait of Hormuz",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "SAU",
+          "ARE"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Seven oil tankers caught fire after striking naval mines in the Strait of Hormuz, bringing total affected vessels to 13 over two nights following unauthorized entries into restricted waters. The maritime incidents occurred amid heightened military alerts and US preparations for potential strike options against Iran. Meanwhile, Iranian leadership expressed full readiness for war and questioned its continued NPT membership after Western nations failed to condemn strikes on nuclear sites.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/80003",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5wh5q2imi22",
+          "https://t.me/ClashReport/112388"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Tragic Avalanche Buries Kashmir Village Leaving Dozens Feared Dead",
+        "region": "South Asia",
+        "countries": [
+          "IND",
+          "PAK"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A massive avalanche buried the isolated village of GG Sheikh in Gurez, Indian-administered Kashmir, following the heaviest snowfall in decades, leaving roughly 60 villagers feared dead. Emergency search and rescue operations faced severe obstructions due to blocked access routes and extreme hazardous weather conditions.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xgnzvaby2i",
+          "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+          "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US Enacts Sweeping Ban on Chinese Vehicles and Semiconductor Controls",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "President Trump signed legislation formally prohibiting Chinese automobiles from entering the US market to protect domestic industries and national security. Concurrently, new US export restrictions targeting advanced artificial intelligence semiconductors and chipmaking equipment took effect, prompting Beijing to vow firm defense of its tech and automotive sectors.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+          "https://t.me/osint613/19899"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "Turkey Confirms S-400 Removal and Demands US Sanctions Relief",
+        "region": "Middle East / Turkey",
+        "countries": [
+          "TUR",
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Turkey's Defense Ministry confirmed that Russian-made S-400 air defense systems have been removed from the country, paving the way for potential re-entry into the F-35 fighter program and normalization of defense cooperation. Ankara formally urged Washington to lift associated sanctions and export controls following the divestment.",
+        "source_urls": [
+          "https://t.me/ClashReport/112398",
+          "https://bsky.app/profile/reuters.com/post/3n5xdlvzm2723",
+          "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "US Executive Order Imposes Total Remittance Ban on Somalia",
+        "region": "Horn of Africa",
+        "countries": [
+          "USA",
+          "SOM"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "President Trump signed an executive order barring all remittance and money transfers routed to Somalia from or through the United States. The measure threatens severe economic instability for Somalia, where diaspora remittances constitute roughly a quarter of national GDP.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+          "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Major 350-for-350 Prisoner Swap Executed Between Russia and Ukraine",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR",
+          "BLR"
+        ],
+        "threat_level": "MODERATE",
+        "synthesis": "Russia and Ukraine executed a major bilateral prisoner exchange involving 350 service members from each side at the Nova Huta border crossing via Belarus. The transfer marked part of a wider series of end-of-year POW releases coordinated between the warring nations.",
+        "source_urls": [
+          "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d",
+          "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d",
+          "https://t.me/DeepStateUA/24346"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Google Discloses Significant Cyber Breach Involving Gemini AI Source Code",
+        "region": "North America",
+        "countries": [
+          "USA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Google confirmed that hackers compromised employee credentials in a Christmas cyberattack to breach a cloud testing environment, successfully exfiltrating source code for advanced Gemini AI models. The incident prompted federal law enforcement investigations and heightened security scrutiny across foundational AI development firms.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/79959",
+          "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+          "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Fatal Tourist Bus Crash in Eastern Turkey Kills 23",
+        "region": "Middle East / Turkey",
+        "countries": [
+          "TUR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A tourist bus slipped on icy mountain roads and plunged down a deep slope in Erzurum province's Tortum district, resulting in 23 fatalities and 25 injuries. Emergency response teams were deployed to handle the severe winter transport disaster.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612310247.aspx",
+          "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+          "https://bsky.app/profile/apnews.com/post/3n5wzruiequ2s"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-30T21:47:21.454639+00:00",
     "top_events": [
       {
@@ -4387,170 +4551,6 @@
   },
   {
     "timestamp": "2026-12-22T02:32:56.325216+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Ukrainian Precision Strikes Sever Kerch Strait Bridge Railway Span",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian forces launched successive multi-wave drone and cruise missile attacks utilizing FP-5 Flamingo missiles against the Kerch Strait Bridge. The strikes inflicted severe structural damage on the railway arch and support structures, resulting in a complete halt to rail traffic and forcing alternative ferry operations.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n56s4kzjrc2i",
-          "https://t.me/militarysummary/33865",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
-          "https://t.me/DeepStateUA/24279"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "US Senate Passes Advanced Semiconductor Export Controls Following Compliance Review",
-        "region": "North America / East Asia",
-        "countries": [
-          "USA",
-          "CHN",
-          "SGP"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate unanimously passed bipartisan legislation enforcing stricter export controls on advanced artificial intelligence chips and manufacturing equipment. The legislative action follows investigative findings regarding unauthorized transshipments and regulatory loopholes involving foreign entities.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n575x4cuht2f",
-          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Targeted Strike in Southern Iraq Kills Pro-Iranian Militia Commander and Iranian Nationals",
-        "region": "Middle East",
-        "countries": [
-          "IRQ",
-          "IRN",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A suspected U.S. drone strike targeted a vehicle along the Baghdad-Basra highway in Iraq's Dhi Qar province, killing four individuals. The casualties included Abu Salah al-Halafi, a commander in an umbrella group of pro-Iranian militias, alongside two Iranian nationals.",
-        "source_urls": [
-          "https://t.me/osint613/19227",
-          "https://t.me/BellumActaNews/179375",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n572u4mziz25"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Strait of Hormuz Tanker Attacks and Maritime Disruption Escalate",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ARE",
-          "SAU",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Multiple commercial oil tankers and cargo vessels suffered explosions and fires after striking naval mines or encountering projectile attacks in the Persian Gulf and Strait of Hormuz. Iranian authorities concurrently asserted temporary restrictions while officials in Tehran remained defiant against mounting economic pressure.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/79472",
-          "https://t.me/AMK_Mapping/42245",
-          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Defense Authorization Bill Fails in Senate Over Iran War Powers Standoff",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate failed to pass the $1.15 trillion annual defense authorization act amid sharp partisan disputes over statutory restrictions on executive war powers regarding Iran. The impasse threatens to break a decades-long streak of consecutive annual defense policy enactments.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-64-year-streak",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Malaysia's Governing Coalition Fractures Following Barisan Nasional Withdrawal",
-        "region": "Southeast Asia",
-        "countries": [
-          "MYS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Malaysia's political stability faced acute strain after the Barisan Nasional coalition announced its withdrawal of support from Prime Minister Anwar Ibrahim's unity government. The move triggered ministerial resignations and forced a major cabinet reshuffle.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612210095.aspx",
-          "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612210288.aspx"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Massive Protests and Unrest Erupt in Tel Aviv Following Government Formation",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of demonstrators blocked major highways and clashed with security forces in Tel Aviv in widespread protests organized against Prime Minister Gadi Eisenkot's newly formed governing coalition. The unrest resulted in dozens of injuries and arrests.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-          "https://t.me/geopolitics_prime/79411"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Poland's Security Agency Foils Russian GRU-Ordered Sabotage Plot",
-        "region": "Eastern Europe",
-        "countries": [
-          "POL",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Poland's Internal Security Agency arrested four Polish nationals on espionage charges for executing a Russian military intelligence (GRU) plot to commit arson targeting military aid warehouses intended for Ukraine.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i",
-          "https://t.me/AMK_Mapping/42278",
-          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Hezbollah Supporters Clash with Security Forces in Central Beirut",
-        "region": "Middle East",
-        "countries": [
-          "LBN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of Hezbollah supporters staged mass demonstrations in central Beirut protesting government disarmament demands. Subsequent unrest and gunfire near government headquarters resulted in fatalities and heightened sectarian tensions.",
-        "source_urls": [
-          "https://t.me/osint613/19233",
-          "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-          "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "China Confirms Three MERS-CoV Cases and Formally Notifies WHO",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Chinese health authorities confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one fatality, and formally notified the World Health Organization, prompting heightened regional biosurveillance.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
-          "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-21T20:47:03.531207+00:00",
     "top_events": [
       {
         "rank": 1,

@@ -1,165 +1,163 @@
 {
-  "last_updated": "2026-12-30T21:47:21.454639+00:00",
+  "last_updated": "2026-12-31T10:10:38.683984+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Precision Strikes on Havana Spark Diplomatic Severance and Regional Crisis",
-      "region": "Latin America & Caribbean",
+      "title": "US Military Precision Strikes Target Havana Shipyard and Drone Infrastructure",
+      "region": "Caribbean / Cuba",
       "countries": [
-        "CUB",
-        "USA"
+        "USA",
+        "CUB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "United States military aircraft executed precision strikes against naval shipyard facilities and drone infrastructure in Havana, prompting Cuban President Miguel Díaz-Canel to formally sever diplomatic relations with Washington. Cuban authorities issued a 72-to-96-hour departure deadline for remaining American diplomatic personnel while placing territorial defense forces on maximum alert. International reactions mounted rapidly, with the UN Security Council convening an emergency session amid formal condemnations from China, Russia, Brazil, Canada, Mexico, and Germany. Incoming congressional leaders in Washington signaled plans to file a War Powers resolution challenging the unilateral executive authorization of the strikes.",
+      "synthesis": "The United States conducted precision military airstrikes utilizing F-35 fighters and 32 Small Diameter Bombs against the La Habana Naval Shipyard in Cuba, targeting facilities allegedly used for developing and storing unmanned systems. Washington defended the operation under Article II powers and an expanded Monroe Doctrine, while Havana severed diplomatic ties, placed its military on a wartime alert, and strongly rejected US rationales. International reaction was sharply divided, with key European allies questioning the legality of the strikes at an emergency UN Security Council session while regional allies at the Mar-a-Lago Shield of the Americas summit voiced support.",
       "source_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
-        "https://t.me/BellumActaNews/179610",
-        "https://www.cna.com.tw/news/aopl/202612300319.aspx"
+        "https://t.me/osint613/19869",
+        "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n5t4j4kk4s2v"
       ]
     },
     {
       "rank": 2,
-      "title": "Strait of Hormuz Escalation: Tanker Explosions and Maritime Interdictions",
-      "region": "Middle East",
-      "countries": [
-        "IRN",
-        "OMN",
-        "QAT",
-        "USA"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Commercial maritime operations in the Strait of Hormuz faced severe disruptions following projectile strikes on multiple merchant vessels, including Qatar's gas carrier Bu Samra and two tankers near the coast of Oman. US Central Command executed an airstrike destroying an Iranian naval unmanned surface vessel attempting to deploy sea mines within shipping channels. In response to perceived naval encirclement, Iran's Army Navy announced an operational expansion of maritime surveillance and enforcement into the Gulf of Oman and northern Indian Ocean. The incidents drove crude oil price volatility and prompted South Korea to widen the operational mission perimeter of its naval anti-piracy task force near Hormuz.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-        "https://t.me/geopolitics_prime/79955",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5rcnn3v642k"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "Massive Pre-Ceasefire Russian Aerial Bombardment Targets Ukrainian Energy Infrastructure",
+      "title": "Massive End-of-Year Russian Air Assault and 48-Hour Ukraine Ceasefire",
       "region": "Eastern Europe",
       "countries": [
         "RUS",
         "UKR"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Russian aerospace forces executed a massive combined missile and drone offensive across Ukraine, deploying over 350 loitering munitions, 40 cruise missiles, and 15 ballistic systems against critical utilities. The coordinated strikes inflicted severe damage on generation stations and transmission hubs, disconnecting more than 420,000 households across Kyiv, Kharkiv, Kryvyi Rih, and western oblasts. Ukrainian air defense brigades engaged incoming threats overnight, while Ukrainian deep-strike drone units retaliated against the Khanskaya airbase in Adygea and electrical substations in Kursk. The heavy kinetic exchanges preceded a proposed 48-hour New Year humanitarian ceasefire.",
+      "synthesis": "Russian forces launched a massive end-of-year strike campaign across Ukraine involving roughly 15 ballistic missiles, 40 cruise missiles, and 350 drones, severely disrupting power, heating, and water grids across multiple regions. Directly following these bombardments, a negotiated 48-hour New Year ceasefire took effect between Moscow and Kyiv. Concurrently, Presidents Trump and Putin agreed to resume comprehensive peace talks in the UAE in January.",
       "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5uv6h4r5s2e",
-        "https://t.me/militarysummary/34079",
-        "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Insurgent Massacre Claims Over 30 Christian Civilians in Northern Mozambique",
-      "region": "Sub-Saharan Africa",
-      "countries": [
-        "MOZ"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Militant insurgents operating in northern Mozambique's Cabo Delgado province executed a coordinated assault resulting in the beheading of more than 30 Christian civilians. Local Catholic ecclesiastical leadership publicly confirmed the atrocity, drawing swift condemnation from regional human rights monitoring bodies. The attack marks a lethal resurgence of extremist violence targeting isolated religious communities despite sustained multinational counter-insurgency deployments. Mozambican security forces deployed tactical reinforcements to rural sectors to prevent follow-on massacres and stem renewed civilian displacement.",
-      "source_urls": [
-        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Ukraine and Russia Execute Major 1,400-Person POW Swap and Agree to UAE Talks",
-      "region": "Eastern Europe",
-      "countries": [
-        "UKR",
-        "RUS",
-        "ARE",
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Kyiv and Moscow commenced the formal execution of their largest bilateral prisoner exchange to date, exchanging personnel across the Nova Huta border crossing via Belarus. Following diplomatic mediation brokered in Abu Dhabi, each government agreed to repatriate 700 service members in synchronized multi-tranche handovers. Concurrently, communications between Donald Trump and Vladimir Putin yielded preliminary agreement to resume direct peace negotiations in the United Arab Emirates during January. Despite the tactical breakthrough on detainee releases, diplomatic envoys noted that fundamental territorial and security demands remain sharply divergent.",
-      "source_urls": [
-        "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d",
-        "https://t.me/DeepStateUA/24346",
+        "https://t.me/militarysummary/34087",
+        "https://www.cna.com.tw/news/aopl/202612310131.aspx",
         "https://t.me/geoprime/79974"
       ]
     },
     {
+      "rank": 3,
+      "title": "Naval Mine Explosions and Kinetic Escalation in the Strait of Hormuz",
+      "region": "Middle East",
+      "countries": [
+        "IRN",
+        "SAU",
+        "ARE"
+      ],
+      "threat_level": "CRITICAL",
+      "synthesis": "Seven oil tankers caught fire after striking naval mines in the Strait of Hormuz, bringing total affected vessels to 13 over two nights following unauthorized entries into restricted waters. The maritime incidents occurred amid heightened military alerts and US preparations for potential strike options against Iran. Meanwhile, Iranian leadership expressed full readiness for war and questioned its continued NPT membership after Western nations failed to condemn strikes on nuclear sites.",
+      "source_urls": [
+        "https://t.me/geopolitics_prime/80003",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5wh5q2imi22",
+        "https://t.me/ClashReport/112388"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Tragic Avalanche Buries Kashmir Village Leaving Dozens Feared Dead",
+      "region": "South Asia",
+      "countries": [
+        "IND",
+        "PAK"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A massive avalanche buried the isolated village of GG Sheikh in Gurez, Indian-administered Kashmir, following the heaviest snowfall in decades, leaving roughly 60 villagers feared dead. Emergency search and rescue operations faced severe obstructions due to blocked access routes and extreme hazardous weather conditions.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xgnzvaby2i",
+        "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+        "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "US Enacts Sweeping Ban on Chinese Vehicles and Semiconductor Controls",
+      "region": "North America / East Asia",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "President Trump signed legislation formally prohibiting Chinese automobiles from entering the US market to protect domestic industries and national security. Concurrently, new US export restrictions targeting advanced artificial intelligence semiconductors and chipmaking equipment took effect, prompting Beijing to vow firm defense of its tech and automotive sectors.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
+        "https://t.me/osint613/19899"
+      ]
+    },
+    {
       "rank": 6,
-      "title": "Turkey Dispatches Russian S-400 Batteries Abroad to Pave Path for F-35 Return",
-      "region": "Middle East / Southern Europe",
+      "title": "Turkey Confirms S-400 Removal and Demands US Sanctions Relief",
+      "region": "Middle East / Turkey",
       "countries": [
         "TUR",
-        "RUS",
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Turkish defense officials confirmed that Russian-manufactured S-400 surface-to-air missile batteries have departed Turkish territory for an undisclosed foreign destination. The strategic transfer resolves a contentious multi-year bilateral impasse between Ankara and Washington that previously triggered CAATSA sanctions and Turkey's expulsion from the F-35 Joint Strike Fighter consortium. The physical removal of the Russian hardware fulfills core statutory prerequisites established by the US Congress for defense integration. Turkish defense planners anticipate renewed discussions regarding advanced aerospace procurement and avionics modernization packages.",
+      "synthesis": "Turkey's Defense Ministry confirmed that Russian-made S-400 air defense systems have been removed from the country, paving the way for potential re-entry into the F-35 fighter program and normalization of defense cooperation. Ankara formally urged Washington to lift associated sanctions and export controls following the divestment.",
       "source_urls": [
-        "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
-        "https://www.cna.com.tw/news/aopl/202612300298.aspx",
-        "https://t.me/ClashReport/112321"
+        "https://t.me/ClashReport/112398",
+        "https://bsky.app/profile/reuters.com/post/3n5xdlvzm2723",
+        "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
       ]
     },
     {
       "rank": 7,
-      "title": "Houthi Forces Strike Saudi Energy Infrastructure Triggering Retaliatory Coalition Raids",
-      "region": "Middle East",
+      "title": "US Executive Order Imposes Total Remittance Ban on Somalia",
+      "region": "Horn of Africa",
       "countries": [
-        "SAU",
-        "YEM"
+        "USA",
+        "SOM"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Yemen's Houthi movement launched coordinated ballistic missile and loitering munition salvos targeting Saudi Arabian energy assets, including storage hubs in Najran and Jizan and an Aramco pumping facility near Yanbu. A commercial tanker moored at the Jizan refinery sustained localized damage from an unidentified projectile, prompting civil defense emergency alerts. The Saudi-led coalition responded with extensive air raids across northern and coastal Yemen, striking drone assembly workshops, missile staging points, and launch positions near Taiz and Mocha. The renewed cross-border strikes threaten fragile de-escalation understandings across the southern Arabian Peninsula.",
+      "synthesis": "President Trump signed an executive order barring all remittance and money transfers routed to Somalia from or through the United States. The measure threatens severe economic instability for Somalia, where diaspora remittances constitute roughly a quarter of national GDP.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/79946",
-        "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-        "https://bsky.app/profile/reuters.com/post/3n5vbwsvm6p2s"
+        "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
       ]
     },
     {
       "rank": 8,
-      "title": "Iraq Confronts Kataib Hezbollah Over Maritime Attacks and Accelerates Disarmament",
-      "region": "Middle East",
+      "title": "Major 350-for-350 Prisoner Swap Executed Between Russia and Ukraine",
+      "region": "Eastern Europe",
       "countries": [
-        "IRQ",
-        "IRN"
+        "RUS",
+        "UKR",
+        "BLR"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Iraqi Prime Minister Ali al-Zaidi rescinded earlier release orders for detained Kataib Hezbollah members after judicial investigations directly implicated the militia in clandestine attacks against oil tankers transiting Iraqi territorial waters. Security services detained 14 senior figures within the paramilitary network while issuing an executive directive enforcing compliance with state disarmament benchmarks ahead of a June 30 statutory deadline. Tehran initiated working-level communications with Baghdad to manage mounting frictions as Iraq signaled intentions to integrate non-compliant militia formations under regular military oversight. The confrontation highlights fracturing relations between Iraq's central executive and Iranian-backed non-state security groups.",
+      "threat_level": "MODERATE",
+      "synthesis": "Russia and Ukraine executed a major bilateral prisoner exchange involving 350 service members from each side at the Nova Huta border crossing via Belarus. The transfer marked part of a wider series of end-of-year POW releases coordinated between the warring nations.",
       "source_urls": [
-        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5u6eq2tft2h",
-        "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-        "https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-integrate-iran-backed-nujaba-units-as-tensions-with-tehran-rise.php"
+        "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d",
+        "https://bsky.app/profile/noelreports.com/post/3n5vfizpsns2d",
+        "https://t.me/DeepStateUA/24346"
       ]
     },
     {
       "rank": 9,
-      "title": "Major Cyber Intrusions Exfiltrate Google Gemini AI Model Source Code",
+      "title": "Google Discloses Significant Cyber Breach Involving Gemini AI Source Code",
       "region": "North America",
       "countries": [
         "USA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Google disclosed a sophisticated cyber intrusion originating over the holiday period that compromised internal cloud testing environments and resulted in the theft of source code for frontier Gemini 4 AI models. Federal law enforcement agencies, led by the FBI, initiated comprehensive forensic investigations to trace the vector of the exfiltrated algorithmic architectures. The compromise coincides with coordinated cyber offensives targeting European financial entities and critical energy software infrastructure across the Netherlands, Belgium, and Italy. Cybersecurity authorities highlighted elevated threat postures as state-linked threat actors increasingly prioritize proprietary artificial intelligence weights and developer pipelines.",
+      "synthesis": "Google confirmed that hackers compromised employee credentials in a Christmas cyberattack to breach a cloud testing environment, successfully exfiltrating source code for advanced Gemini AI models. The incident prompted federal law enforcement investigations and heightened security scrutiny across foundational AI development firms.",
       "source_urls": [
+        "https://t.me/geopolitics_prime/79959",
         "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
-        "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n5utfw3ot72b"
+        "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/"
       ]
     },
     {
       "rank": 10,
-      "title": "Sudan Accuses Ethiopia of Harboring RSF Paramilitaries Following Border Battles",
-      "region": "East Africa",
+      "title": "Fatal Tourist Bus Crash in Eastern Turkey Kills 23",
+      "region": "Middle East / Turkey",
       "countries": [
-        "SDN",
-        "ETH"
+        "TUR"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Sudan's Foreign Ministry formally alleged that Ethiopian authorities permitted Rapid Support Forces (RSF) units to stage cross-border military incursions into eastern Sudan from staging grounds inside Ethiopian territory. Sudanese Armed Forces chief Abdel Fattah al-Burhan categorically rejected negotiation overtures, ordering sustained offensive sweeps that included drone strikes destroying an RSF-operated air surveillance radar near El Galabat. The United Nations voiced urgent alarms over sharp civilian displacements and casualties as border communities fled intensifying clashes along the frontier. The dispute risks internationalizing the Sudanese conflict into a wider regional friction zone across the Horn of Africa.",
+      "synthesis": "A tourist bus slipped on icy mountain roads and plunged down a deep slope in Erzurum province's Tortum district, resulting in 23 fatalities and 25 injuries. Emergency response teams were deployed to handle the severe winter transport disaster.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-        "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
-        "https://t.me/ClashReport/112326"
+        "https://www.cna.com.tw/news/aopl/202612310247.aspx",
+        "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+        "https://bsky.app/profile/apnews.com/post/3n5wzruiequ2s"
       ]
     }
   ],
@@ -276,18 +274,37 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261230-160",
-      "created_at": "2026-12-30T00:05:31.881055+00:00",
+      "forecast_id": "FC-20261231-163",
+      "created_at": "2026-12-31T10:10:38.683984+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-31",
+      "evaluation_date": "2027-01-01",
+      "target_region": "Middle East",
+      "target_countries": [
+        "ISR",
+        "IRN"
+      ],
+      "prediction": "The Israeli military will maintain heightened defense readiness postures and conduct localized aerial reconnaissance patrols over northern sectors without initiating a large-scale offensive strike within the initial 24 hours following the New Year transition.",
+      "rationale": "Given ongoing high-level threats and active naval mining in the Strait of Hormuz, battle damage assessments and political clearance requirements enforce standard operational pauses. Therefore, follow-on kinetic escalation will experience a brief tactical lag before commands authorize new major strikes.",
+      "metric": "Reuters or AP will confirm no major Israeli air campaign against Iran has commenced by 2027-01-02.",
+      "confidence_score": 0.78,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20261231-164",
+      "created_at": "2026-12-31T10:10:38.683984+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2027-01-01",
       "target_region": "Eastern Europe",
       "target_countries": [
         "UKR",
         "RUS"
       ],
-      "prediction": "The Ukrainian Air Force Command will report overnight kinetic air defense engagements and interceptions of Russian Shahed-series loitering munitions or cruise missiles across at least three Ukrainian oblasts.",
-      "rationale": "Given the verified forward staging of Russian strategic bomber units and ongoing multi-wave long-range strike campaigns against Ukrainian logistics and power infrastructure ahead of the New Year, follow-on overnight drone and missile salvos are expected because Russian forces maintain continuous aerial pressure to deplete defensive interceptor stockpiles. In accordance with established defense patterns, Ukrainian integrated air defense units reliably engage incoming salvos overnight and release official interception accounting by morning.",
-      "metric": "An official morning operational summary published by the Ukrainian Air Force Command or reported by Reuters/Ukrinform will confirm the interception and destruction of Russian strike drones or missiles over Ukrainian territory between 00:00 and 23:59 UTC on 2026-12-31.",
+      "prediction": "Frontline combat units across active sectors in Ukraine and Russia will continue localized artillery exchanges and reconnaissance drone flights immediately upon the expiration of the 48-hour New Year ceasefire.",
+      "rationale": "Given that historical contact line engagements and tactical drone operations persist reliably despite temporary holiday truces, front-line units will resume full tactical friction immediately upon the cessation window. Therefore, active contact line engagements will restart without delay.",
+      "metric": "ISW or liveuamap reports will confirm resumption of active artillery and drone engagements along the frontline by 2027-01-02.",
       "confidence_score": 0.82,
       "status": "PENDING",
       "actual_outcome": null,
@@ -295,39 +312,19 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261230-161",
-      "created_at": "2026-12-30T00:05:31.881055+00:00",
+      "forecast_id": "FC-20261231-165",
+      "created_at": "2026-12-31T10:10:38.683984+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2026-12-31",
-      "target_region": "Middle East",
-      "target_countries": [
-        "IRN",
-        "OMN",
-        "QAT"
-      ],
-      "prediction": "Commercial maritime monitoring agencies will report at least one new suspicious approach, mine detonation, or asymmetric interdiction incident involving commercial shipping in the Persian Gulf, the Strait of Hormuz, or the Gulf of Oman.",
-      "rationale": "Given back-to-back kinetic incidents involving naval mines, projectile impacts on commercial carriers such as the Bu Samra, and CENTCOM interdictions of IRGC mine-laying drone vessels, regional naval tension remains acutely elevated because Iranian and affiliated regional units are actively executing asymmetric choke-point harassment to leverage global energy markets. Under such elevated operational alert conditions, rapid localized harassment or interdiction attempts persist along congested transit routes.",
-      "metric": "An incident advisory or verified operational report published by the United Kingdom Maritime Trade Operations (UKMTO) or a Tier-1 news wire (Reuters or AP) will confirm an attack, mine incident, or hostile boarding attempt against commercial vessel traffic in the designated waters by 23:59 UTC on 2026-12-31.",
-      "confidence_score": 0.72,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261230-162",
-      "created_at": "2026-12-30T00:05:31.881055+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2026-12-31",
+      "evaluation_date": "2027-01-01",
       "target_region": "Caribbean",
       "target_countries": [
         "CUB",
         "USA"
       ],
-      "prediction": "The Cuban Ministry of the Revolutionary Armed Forces (MINFAR) or western Provincial Defense Councils will announce the operational activation of localized civil defense readiness protocols, emergency shelter inspections, or public readiness drills.",
-      "rationale": "Given the kinetic destruction of the Casablanca naval shipyard and the severance of bilateral ties with Washington, Cuban state leadership is expected to initiate visible civil defense readiness protocols because governments facing proximate adversary military demonstrations routinely employ domestic civil mobilization to project defensive resolve without generating immediate kinetic escalation. This signaling mechanism enables the regime to enforce internal discipline and civilian preparedness while avoiding direct cross-border confrontation.",
-      "metric": "Official Cuban state media outlets (Granma, Juventud Rebelde, or Cubadebate) or international wires (Reuters/AP) will confirm the formal activation of civil defense measures, public alert testing, or defensive drill operations in Havana or western Cuba by 23:59 UTC on 2026-12-31.",
-      "confidence_score": 0.7,
+      "prediction": "Cuban state media and military commands will broadcast domestic civil defense mobilization drills and patriotic readiness messaging in response to recent US airstrikes without executing kinetic retaliatory counter-strikes.",
+      "rationale": "Given that targeted states facing proximate adversary military action activate visible civil defense protocols and readiness signaling as immediate deterrents while avoiding hasty counter-attacks, Cuban forces will prioritize defensive posture reinforcement. Therefore, civil defense mobilization broadcasts will occur while cross-border kinetic retaliation remains paused.",
+      "metric": "Reuters or AP will report on official Cuban civil defense readiness broadcasts or drills by 2027-01-02.",
+      "confidence_score": 0.75,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -335,15 +332,15 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 41.8,
-    "mean_brier_score": 0.3225,
-    "total_evaluated": 153,
+    "rolling_accuracy_pct": 42.9,
+    "mean_brier_score": 0.3176,
+    "total_evaluated": 156,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 122,
-        "accuracy_pct": 44.3,
-        "mean_brier": 0.3246
+        "evaluated": 125,
+        "accuracy_pct": 45.6,
+        "mean_brier": 0.3185
       },
       "1-week": {
         "evaluated": 26,

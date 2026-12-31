@@ -2661,10 +2661,10 @@
     "rationale": "Given the verified forward staging of Russian strategic bomber units and ongoing multi-wave long-range strike campaigns against Ukrainian logistics and power infrastructure ahead of the New Year, follow-on overnight drone and missile salvos are expected because Russian forces maintain continuous aerial pressure to deplete defensive interceptor stockpiles. In accordance with established defense patterns, Ukrainian integrated air defense units reliably engage incoming salvos overnight and release official interception accounting by morning.",
     "metric": "An official morning operational summary published by the Ukrainian Air Force Command or reported by Reuters/Ukrinform will confirm the interception and destruction of Russian strike drones or missiles over Ukrainian territory between 00:00 and 23:59 UTC on 2026-12-31.",
     "confidence_score": 0.82,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0324,
+    "post_mortem": "The Ukrainian Air Force Command reported extensive overnight aerial combat and interceptions of Russian drones and missiles across multiple oblasts during the large-scale New Year's Eve strike campaigns. Official operational summaries and monitoring groups confirmed widespread kinetic air defense engagements across Ukrainian territory."
   },
   {
     "forecast_id": "FC-20261230-161",
@@ -2681,10 +2681,10 @@
     "rationale": "Given back-to-back kinetic incidents involving naval mines, projectile impacts on commercial carriers such as the Bu Samra, and CENTCOM interdictions of IRGC mine-laying drone vessels, regional naval tension remains acutely elevated because Iranian and affiliated regional units are actively executing asymmetric choke-point harassment to leverage global energy markets. Under such elevated operational alert conditions, rapid localized harassment or interdiction attempts persist along congested transit routes.",
     "metric": "An incident advisory or verified operational report published by the United Kingdom Maritime Trade Operations (UKMTO) or a Tier-1 news wire (Reuters or AP) will confirm an attack, mine incident, or hostile boarding attempt against commercial vessel traffic in the designated waters by 23:59 UTC on 2026-12-31.",
     "confidence_score": 0.72,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.0784,
+    "post_mortem": "Commercial maritime monitoring agencies and Tier-1 wires confirmed multiple asymmetric incidents in the Strait of Hormuz, including seven oil tankers striking naval mines and catching fire. This followed sustained regional choke-point harassment and naval mine-laying activities in the Persian Gulf."
   },
   {
     "forecast_id": "FC-20261230-162",
@@ -2700,6 +2700,63 @@
     "rationale": "Given the kinetic destruction of the Casablanca naval shipyard and the severance of bilateral ties with Washington, Cuban state leadership is expected to initiate visible civil defense readiness protocols because governments facing proximate adversary military demonstrations routinely employ domestic civil mobilization to project defensive resolve without generating immediate kinetic escalation. This signaling mechanism enables the regime to enforce internal discipline and civilian preparedness while avoiding direct cross-border confrontation.",
     "metric": "Official Cuban state media outlets (Granma, Juventud Rebelde, or Cubadebate) or international wires (Reuters/AP) will confirm the formal activation of civil defense measures, public alert testing, or defensive drill operations in Havana or western Cuba by 23:59 UTC on 2026-12-31.",
     "confidence_score": 0.7,
+    "status": "EVALUATED",
+    "actual_outcome": 1,
+    "brier_score": 0.09,
+    "post_mortem": "Following U.S. F-35 precision strikes on the Casablanca naval shipyard in Havana and the severance of bilateral ties, the Cuban government activated wartime postures and civil defense protocols. State media and regional reports confirmed widespread internal mobilization and defensive readiness measures across western Cuba."
+  },
+  {
+    "forecast_id": "FC-20261231-163",
+    "created_at": "2026-12-31T10:10:38.683984+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2027-01-01",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ISR",
+      "IRN"
+    ],
+    "prediction": "The Israeli military will maintain heightened defense readiness postures and conduct localized aerial reconnaissance patrols over northern sectors without initiating a large-scale offensive strike within the initial 24 hours following the New Year transition.",
+    "rationale": "Given ongoing high-level threats and active naval mining in the Strait of Hormuz, battle damage assessments and political clearance requirements enforce standard operational pauses. Therefore, follow-on kinetic escalation will experience a brief tactical lag before commands authorize new major strikes.",
+    "metric": "Reuters or AP will confirm no major Israeli air campaign against Iran has commenced by 2027-01-02.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261231-164",
+    "created_at": "2026-12-31T10:10:38.683984+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2027-01-01",
+    "target_region": "Eastern Europe",
+    "target_countries": [
+      "UKR",
+      "RUS"
+    ],
+    "prediction": "Frontline combat units across active sectors in Ukraine and Russia will continue localized artillery exchanges and reconnaissance drone flights immediately upon the expiration of the 48-hour New Year ceasefire.",
+    "rationale": "Given that historical contact line engagements and tactical drone operations persist reliably despite temporary holiday truces, front-line units will resume full tactical friction immediately upon the cessation window. Therefore, active contact line engagements will restart without delay.",
+    "metric": "ISW or liveuamap reports will confirm resumption of active artillery and drone engagements along the frontline by 2027-01-02.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20261231-165",
+    "created_at": "2026-12-31T10:10:38.683984+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2027-01-01",
+    "target_region": "Caribbean",
+    "target_countries": [
+      "CUB",
+      "USA"
+    ],
+    "prediction": "Cuban state media and military commands will broadcast domestic civil defense mobilization drills and patriotic readiness messaging in response to recent US airstrikes without executing kinetic retaliatory counter-strikes.",
+    "rationale": "Given that targeted states facing proximate adversary military action activate visible civil defense protocols and readiness signaling as immediate deterrents while avoiding hasty counter-attacks, Cuban forces will prioritize defensive posture reinforcement. Therefore, civil defense mobilization broadcasts will occur while cross-border kinetic retaliation remains paused.",
+    "metric": "Reuters or AP will report on official Cuban civil defense readiness broadcasts or drills by 2027-01-02.",
+    "confidence_score": 0.75,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,

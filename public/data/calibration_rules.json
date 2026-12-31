@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T21:47:21.454639+00:00",
-  "rolling_brier_score": 0.3225,
-  "accuracy_percentage": 41.8,
-  "total_evaluated": 153,
+  "last_updated": "2026-12-31T10:10:38.683984+00:00",
+  "rolling_brier_score": 0.3176,
+  "accuracy_percentage": 42.9,
+  "total_evaluated": 156,
   "rules": [
     {
       "rule_id": "R-001",
@@ -239,21 +239,21 @@
       "rule_id": "R-034",
       "category": "Asymmetric Maritime Choke-Point Enforcement and Kinetic Interdiction",
       "rule": "Forecast rapid tactical execution of asymmetric maritime enforcement actions—including exclusion zone declarations, vessel boardings, and kinetic strikes against commercial shipping—on 24h horizons in contested choke points (such as the Strait of Hormuz) when elevated military alerts and explicit state warnings coincide with naval staging.",
-      "learned_from": "FC-20261219-121, FC-20261223-136, and FC-20261229-158.",
+      "learned_from": "FC-20261219-121, FC-20261223-136, FC-20261229-158, and FC-20261230-161.",
       "active": true
     },
     {
       "rule_id": "R-035",
       "category": "Theater-Wide Aerial Attack Waves and Integrated Air Defense Persistence",
       "rule": "During active long-range aerial campaigns, project ongoing overnight kinetic air defense interceptions and engagement reports across affected regional defense sectors on 24h horizons; high-volume loitering munition and cruise missile salvos reliably trigger immediate interception responses and subsequent public military defense summaries.",
-      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, FC-20261226-148, FC-20261227-153, and FC-20261229-157.",
+      "learned_from": "FC-20261219-122, FC-20261220-125, FC-20261222-134, FC-20261226-148, FC-20261227-153, FC-20261229-157, and FC-20261230-160.",
       "active": true
     },
     {
       "rule_id": "R-036",
       "category": "Sovereign Perimeter Civil Defense Mobilization and Readiness Signaling",
       "rule": "Anticipate that states facing proximate adversary military drills or naval demonstrations will activate visible civil defense readiness protocols—such as air-raid siren testing, public shelter checks, and localized drills near sensitive enclaves—within 24-hour windows as immediate, low-escalation deterrent signaling.",
-      "learned_from": "FC-20261219-123.",
+      "learned_from": "FC-20261219-123 and FC-20261230-162.",
       "active": true
     },
     {
@@ -322,9 +322,9 @@
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 122,
-      "accuracy_pct": 44.3,
-      "mean_brier": 0.3246
+      "evaluated": 125,
+      "accuracy_pct": 45.6,
+      "mean_brier": 0.3185
     },
     "1-week": {
       "evaluated": 26,
