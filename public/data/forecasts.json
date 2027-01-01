@@ -2862,5 +2862,26 @@
     "actual_outcome": null,
     "brier_score": null,
     "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20270101-171",
+    "created_at": "2027-01-01T15:34:27.744329+00:00",
+    "horizon": "1-week",
+    "evaluation_date": "2027-01-08",
+    "target_region": "Middle East",
+    "target_countries": [
+      "IRN",
+      "USA",
+      "QAT",
+      "TUR"
+    ],
+    "prediction": "Regional foreign ministers visiting Tehran will formally announce a coordinated diplomatic mediation framework intended to establish maritime de-escalation corridors in the Strait of Hormuz.",
+    "rationale": "Given active regional shuttle diplomacy by top diplomats from Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan attempting to break the U.S.-Iran stalemate, a formal working-level diplomatic framework is expected because all littoral and regional stakeholders face severe economic risks from ongoing tanker mine explosions and oil price surges.",
+    "metric": "Reuters or AP will confirm the announcement of a regional diplomatic mediation framework involving Iran by 2027-01-08.",
+    "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
   }
 ]

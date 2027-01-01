@@ -1,5 +1,168 @@
 [
   {
+    "timestamp": "2027-01-01T15:34:27.744329+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Military Precision Strikes Target Naval Facilities in Havana, Cuba",
+        "region": "Latin America / Caribbean",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "The United States military executed precision airstrikes on December 28 targeting production and storage facilities at Cuba's La Habana Naval Shipyard allegedly used for unmanned weapons. President Trump invoked the Cold War-era Communist Control Act and directed the DOJ to target entities linked to Cuba's government. In response, Cuban President Miguel Díaz-Canel condemned the aggression, while regional leaders and international observers expressed acute concern over the escalation in the Western Hemisphere.",
+        "source_urls": [
+          "https://t.me/osint613/19869",
+          "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
+          "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "Massive Russian End-of-Year Missile and Drone Campaign Cripples Ukrainian Energy Infrastructure",
+        "region": "Eastern Europe",
+        "countries": [
+          "RUS",
+          "UKR"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Russian forces launched a massive end-of-year strike campaign utilizing approximately 15 ballistic missiles, 40 cruise missiles, and 350 drones targeting key Ukrainian energy infrastructure, including the Kaniv and Kremenchuk dams. The intense bombardments knocked out power across eight regions and forced Ukraine to curtail nuclear generation. Despite the strikes, a temporary 48-hour holiday ceasefire took effect, accompanied by a major 700-person prisoner-of-war exchange between Kyiv and Moscow.",
+        "source_urls": [
+          "https://t.me/militarysummary/34087",
+          "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Strait of Hormuz Maritime Incidents and Tanker Mine Explosions",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "SAU",
+          "OMN"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple commercial oil tankers caught fire after striking sea mines in the eastern Strait of Hormuz following unauthorized entries into restricted waters. The Iranian Revolutionary Guard Corps (IRGC) and Iranian naval authorities claimed responsibility for targeting violating vessels as U.S. and regional tensions reached a fever pitch. The maritime disruptions triggered a surge in global oil prices exceeding 5 percent amid mounting fears of an expanded regional conflict.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/80003",
+          "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
+          "https://www.cna.com.tw/news/aopl/202612310264.aspx"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Massive Himalayan Avalanche Buries Village in Indian-Administered Kashmir",
+        "region": "South Asia",
+        "countries": [
+          "IND",
+          "PAK"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Triggered by the region's heaviest snowfall in decades, a massive avalanche completely engulfed the remote village of GG Sheikh in the Gurez Valley of Indian-administered Kashmir. Local officials and emergency responders confirmed at least 65 fatalities, making it one of the deadliest natural disasters in the territory in recent years. Severe weather and severed telecommunications heavily hampered rescue and relief operations.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202612310317.aspx",
+          "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir",
+          "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "US Enacts Sweeping 15-Year Ban on Chinese-Linked Connected Vehicles",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "U.S. President Donald Trump signed the Connected Vehicle Security Act, implementing a statutory ban preventing Chinese-manufactured connected vehicles from entering the domestic market through at least 2042. Beijing strongly condemned the measure as protectionist and harmful to consumers, vowing to implement prompt retaliatory countermeasures and defend its domestic automotive sector.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010090.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5zgnorxzu2o",
+          "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "US Escalates North American Trade War with 35% Tariffs on Canadian Autos",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CAN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The U.S. administration escalated bilateral trade friction by increasing import tariffs on Canadian passenger vehicles and automotive components from 25 percent to 35 percent. Canadian Prime Minister Mark Carney denounced the tariff hike as unjustified under USMCA guidelines, intensifying strains across integrated North American manufacturing supply chains and prompting threats of reciprocal economic retaliation.",
+        "source_urls": [
+          "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+          "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+          "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Turkey Confirms Relinquishment of Russian S-400 Air Defense Systems",
+        "region": "Middle East / Europe",
+        "countries": [
+          "TUR",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "Turkey's Defense Ministry confirmed that its Russian-supplied S-400 long-range air defense batteries have been completely removed from Turkish territory, though the exact recipient nation was withheld. Ankara formally urged the United States to lift CAATSA defense sanctions and restore Turkey's access to the F-35 fighter jet program following the compliance move, which Washington tentatively welcomed.",
+        "source_urls": [
+          "https://t.me/OSINTdefender/21033",
+          "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
+          "https://t.me/ClashReport/112398"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Mass Protests and Violence Erupt in Beirut Amid Government Disarmament Measures",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Severe domestic instability gripped Lebanon as Hezbollah supporters staged massive protests, blocked major highways and the Beirut airport road, and clashed directly with security forces. Hand grenades and stone-throwing injured at least 24 security personnel and 10 Lebanese soldiers in Beirut, reflecting intense political friction over state efforts to implement disarmament initiatives and refer sensitive explosive cases to the Judicial Council.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5yh4hveop2v",
+          "https://t.me/osint613/19947"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "France's National Secure Titles Agency (ANTS) Shut Down Following Massive Cyberattack",
+        "region": "Europe",
+        "countries": [
+          "FRA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "France's National Agency for Secure Titles took its digital portal offline after suffering a sophisticated cyberattack in which threat actors allegedly compromised over 100 million citizen identity records. The breach paralyzed critical civil registry services and impacted national identity documents, passports, and driver's licenses, underscoring widening digital vulnerabilities across European critical infrastructure.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010015.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a",
+          "https://bsky.app/profile/reuters.com/post/3n5viwnno7z2f"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Pakistan Border Clashes Leave Scores of Casualties Across Two Provinces",
+        "region": "South Asia",
+        "countries": [
+          "PAK"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Pakistani security forces reported heavy engagements in volatile border regions, including an insurgent drone attack on a Balochistan border outpost. Multi-provincial clashes resulted in the deaths of 23 Pakistani military personnel and 45 insurgents, highlighting persistent, high-intensity militant activity and stretched security counter-operations across the country.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+          "https://bsky.app/profile/reuters.com/post/3n5y4qq436s2q"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2027-01-01T06:17:05.157805+00:00",
     "top_events": [
       {
@@ -4551,170 +4714,6 @@
           "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
           "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
           "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-22T17:22:57.647552+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "IRGC Ballistic Missile Attack on U.S. Patriot Installation in Kuwait",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "KWT",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Iran's Islamic Revolutionary Guard Corps fired ground-to-ground ballistic missiles targeting a Patriot air defense installation at Kuwait's Ali Al-Salem Air Base, triggering nationwide sirens and severe regional alarm. Tehran stated the strike was retaliation for an alleged U.S. airspace violation and failed incursion near Iran's Jask region. Kuwaiti authorities and international observers strongly condemned the attack as a major escalation involving Gulf states and U.S. military assets. The strike coincides with a surge in regional maritime and aerial friction across the Persian Gulf and Strait of Hormuz.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ot2vn5f2w",
-          "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-its-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-          "https://t.me/geoprime/79550"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "U.S. Congress Passes Strict Semiconductor and AI Export Control Legislation",
-        "region": "Global",
-        "countries": [
-          "USA",
-          "CHN",
-          "TWN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate and House passed comprehensive export-control legislation designed to restrict China and foreign subsidiaries from acquiring advanced artificial intelligence chips and semiconductor manufacturing equipment. The legislative push was fueled by hearings involving Nvidia and closed loopholes regarding foreign cloud compute access. Beijing strongly condemned the measures and warned of retaliatory countermeasures, including potential rare earth export restrictions, while European officials expressed concern over extraterritorial economic impacts.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612220084.aspx",
-          "https://bsky.app/profile/apnews.com/post/3n57jintue622",
-          "https://bsky.app/profile/reuters.com/post/3n54ste3nwc2o"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Ukrainian Armed Forces Conduct First Combat Strike with Domestic FP-7 Ballistic Missile",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Ukrainian President Volodymyr Zelenskyy confirmed the first successful combat deployment of the domestically developed FP-7 ballistic missile against a Russian military base in occupied Kherson Oblast. The strike occurred alongside ongoing Ukrainian drone and missile operations that disabled the railway section of the Kerch Strait Bridge and targeted logistics hubs. The milestone highlights Ukraine's expanding indigenous long-range strike capabilities amid intensive Russian aerial bombardment of critical infrastructure.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n5axzbsqrk2n",
-          "https://t.me/ClashReport/111402",
-          "https://bsky.app/profile/noelreports.com/post/3n57jfictj22i"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Assassination of Iranian Chemical Weapons Project Leader West of Tehran",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Reza Shahrabi Farahani, head of Iran's chemical weapons project and leader of Peyman Pajhoh Sina Chemical Industries, was assassinated in a car bomb explosion west of Tehran. Iranian authorities and intelligence sources blamed the targeted killing on foreign operators, vowing severe retaliation. The assassination coincides with heightened domestic political turmoil in Israel and intense diplomatic coordination between Israeli and U.S. leadership regarding regional security.",
-        "source_urls": [
-          "https://t.me/osint613/19255",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57xwfiiwh2y",
-          "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Malaysia's Unity Government Fractures as Barisan Nasional Withdraws Support",
-        "region": "Southeast Asia",
-        "countries": [
-          "MYS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Malaysia's political stability faced acute crisis after the Barisan Nasional coalition, led by Ahmad Zahid Hamidi, officially withdrew its support for Prime Minister Anwar Ibrahim's unity government and pulled all cabinet ministers. The sudden fracture forced a cabinet reshuffle, with Anwar stepping in as interior minister and appointing Defense Minister Khaled Nordin as deputy prime minister, while threatening federal stability and governance.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612220251.aspx",
-          "https://www.cna.com.tw/news/aopl/202612210095.aspx",
-          "https://www.cna.com.tw/news/aopl/202612210288.aspx"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Poland Detains Four Suspected of Russian GRU Sabotage and Arson Plots",
-        "region": "Europe",
-        "countries": [
-          "POL",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Poland's Internal Security Agency thwarted a series of coordinated sabotage operations, detaining four Polish nationals linked to Russian GRU-directed arson plots targeting military aid warehouses and logistical hubs in Gdańsk. European investigators and Eurojust officials noted the attacks fit an expanding pattern of Russian hybrid warfare and subversion across European territory, while Moscow categorically dismissed involvement.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-          "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i",
-          "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Strait of Hormuz and Fujairah Anchorage Commercial Tanker Strikes and Fires",
-        "region": "Middle East",
-        "countries": [
-          "ARE",
-          "IRN",
-          "SAU"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Multiple commercial oil and LNG tankers—including vessels near the Fujairah anchorage, Khor Fakkan, and the Strait of Hormuz—sustained damage and caught fire following missile and mine incidents. Iranian authorities and regional groups asserted strict enforcement of maritime restrictions amid escalating U.S. blockades and naval standoffs. The incidents drove a sharp rise in Brent crude prices and triggered urgent marine risk warnings.",
-        "source_urls": [
-          "https://t.me/osint613/19301",
-          "https://t.me/geoprime/79546",
-          "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "US Senate Rejects $1.15 Trillion National Defense Authorization Act in Historic Impasse",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate failed to pass the $1.15 trillion annual defense policy bill amid intense partisan friction and Democratic opposition over executive war powers concerning Iran. The deadlock marks the fourth consecutive defeat for the legislation this month, threatening to break a 65-year streak of annual defense policy enactments and stalling critical military funding and procurement authorizations.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "China Confirms MERS-CoV Cases and Notifies World Health Organization",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Chinese health authorities confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one fatality, in northwest China's Urumqi region and formally notified the World Health Organization. While international health bodies advised against implementing travel restrictions at this stage, regional biosurveillance and epidemiological monitoring were significantly heightened.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
-          "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "Israeli Prime Minister Eisenkot Travels to Florida for High-Level Bilateral Talks with Trump",
-        "region": "Middle East",
-        "countries": [
-          "ISR",
-          "USA"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "Newly installed Israeli Prime Minister Gadi Eisenkot arrived in Florida for his first formal bilateral meeting with U.S. President Donald Trump. Discussions are centered heavily on strategic coordination regarding Iran's nuclear program and regional security architecture, following intense domestic controversies in Israel over halted military strike plans and governance disputes with former PM Benjamin Netanyahu.",
-        "source_urls": [
-          "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ufhwa6h2o"
         ]
       }
     ]
