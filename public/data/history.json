@@ -1,5 +1,169 @@
 [
   {
+    "timestamp": "2027-01-01T21:57:15.607216+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "Multiple Oil Tankers Suffer Mine Explosions and Fires in Strait of Hormuz Amid Acute Regional Tensions",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "OMN",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Between December 31 and January 1, multiple commercial oil tankers caught fire after striking naval mines or sustaining strikes in restricted waters near the Strait of Hormuz and Ghanam Island. Iranian naval forces claimed that the targeted vessels were transiting without automated identification systems and confirmed anti-ship missile activity around Bandar Abbas. Concurrently, U.S. Central Command maintained high surveillance while denying initiating strikes in southern Iran, even as crude oil markets surged over 5% in response to escalating maritime interdiction risks.",
+        "source_urls": [
+          "https://t.me/osint613/20009",
+          "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
+          "https://t.me/AMK_Mapping/42877"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "US Evacuates Citizens and Invokes 1954 Communist Control Act Following Airstrikes on Cuba",
+        "region": "Americas / Caribbean",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Following recent U.S. airstrikes against Havana, the U.S. Embassy in Cuba advised American citizens to maintain low profiles and began coordinating departure operations. President Donald Trump directed the Department of Justice to enforce the 1954 Communist Control Act against entities and organizations associated with Cuba's government. In response, former Cuban President Raúl Castro and President Miguel Díaz-Canel delivered defiant national addresses urging domestic cohesion, while Cuban authorities permitted international media to inspect the bombed manufacturing plant to dispute U.S. claims of offensive missile and drone development.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/apnews.com/post/3n62l4m7qru2g"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "UK Evacuates Iran Embassy Staff Amid Elevated Military Readiness and Regional De-Escalation Talks",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "USA",
+          "ISR",
+          "GBR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The United Kingdom temporarily withdrew its diplomatic staff from Tehran on January 1, citing worsening regional security conditions. While Israeli defense forces heightened readiness and opened civilian shelters, President Donald Trump clarified that direct military strikes on Iran are not currently imminent. Simultaneously, foreign ministers from Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan prepared emergency diplomatic missions to Tehran in an attempt to defuse the standoff.",
+        "source_urls": [
+          "https://t.me/OSINTdefender/21035",
+          "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Ukraine and Russia Complete 700-POW Swap Amid Reciprocal Ceasefire Violations and Deep Strikes",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Moscow and Kyiv concluded a large-scale exchange of 700 prisoners of war mediated by international partners across the Ukraine-Belarus border. Despite the formally agreed 48-hour New Year ceasefire, both belligerents reported severe violations, including Russian drone and artillery strikes that killed six Ukrainian civilians and struck an administrative building in Zaporizhzhia. Additionally, Ukrainian forces deployed domestic FP-7 ballistic missiles and conducted long-range strikes against Russian military logistics, including the railway arch of the Crimean Bridge in Kerch.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+          "https://bsky.app/profile/noelreports.com/post/3n62hgklb622d",
+          "https://bsky.app/profile/noelreports.com/post/3n627vhpbw22d"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Catastrophic Avalanches Kill Over 70 People Across Remote Villages in Indian Kashmir",
+        "region": "South Asia",
+        "countries": [
+          "IND"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A sequence of massive winter avalanches triggered by the region's heaviest snowfall in decades completely buried isolated mountain hamlets, including Gund Gul Sheikh in the Gurez Valley along the Line of Control. Indian authorities confirmed at least 72 deaths with dozens of residents still unaccounted for beneath heavy snow drifts. Emergency search and rescue efforts remain severely hampered due to downed telecommunications lines and blocked transport corridors.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701020004.aspx",
+          "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "US Imposes 35% Tariff on Canadian Automotive Imports Prompting Countermeasure Warnings",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CAN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The United States formally elevated import tariffs on Canadian-manufactured passenger vehicles and automotive components from 25% to 35%, significantly straining cross-border supply chains. The executive trade action expands duties across parts previously exempt under North American trade pacts. Canadian Prime Minister Mark Carney denounced the tariff spike as unjustified under the USMCA and announced that Ottawa will initiate reciprocal retaliatory countermeasures.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5yoobitke2g"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Yemen's Houthis Deploy Drifting Red Sea Mines and Launch Ballistic Strike Toward Riyadh",
+        "region": "Middle East",
+        "countries": [
+          "YEM",
+          "SAU"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Saudi-led coalition detected and neutralized at least 26 drifting naval mines placed by Ansarallah in the southern Red Sea, establishing severe new hazards for commercial transit. Concurrently, Houthi forces issued a public evacuation warning for Riyadh's Al-Majdoul Commercial Tower before launching a ballistic missile toward the Saudi capital. Additional Houthi drone and missile strikes struck energy and transport infrastructure across Jizan, Abha, and Jeddah.",
+        "source_urls": [
+          "https://t.me/AMK_Mapping/42828",
+          "https://t.me/geopolitics_prime/80019",
+          "https://t.me/geopolitics_prime/80011"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "US Signs Connected Vehicle Security Act Banning Chinese Vehicles Through 2042",
+        "region": "North America / East Asia",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "President Donald Trump signed the Connected Vehicle Security Act, establishing a statutory 15-year ban on Chinese-manufactured connected vehicles and related software systems entering the U.S. market through at least 2042. The signing was accompanied by new legislative semiconductor controls tightening export restrictions on advanced AI hardware. Beijing's Ministry of Commerce condemned the ban as discriminatory protectionism and pledged targeted economic countermeasures.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010090.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n62hoe7eye2o",
+          "https://bsky.app/profile/reuters.com/post/3n5zgnorxzu2o"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "Violent Clashes Between Hezbollah Demonstrators and Lebanese Security Forces Injure 24 Troops",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Protests in Beirut orchestrated by Hezbollah supporters escalated into violent confrontations with internal security forces, resulting in at least 24 wounded military personnel. Rioters threw hand grenades and blocked key transportation arteries, including the primary access highway to Rafik Hariri International Airport and roads surrounding the Central Bank. The demonstrations were triggered by the Lebanese cabinet's decision to refer an explosives-trafficking investigation to the Judicial Council and pursue disarmament steps.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5yh4hveop2v",
+          "https://t.me/osint613/19947"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Massive Cyberattack Forces Offline French National Secure Titles Agency",
+        "region": "Europe",
+        "countries": [
+          "FRA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "France's National Agency for Secure Titles (ANTS) shut down its central digital portal and administrative verification systems following a catastrophic cyber penetration. Threat actors claimed to have compromised over 100 million citizen records, covering vital documents including biometric identity cards, national passports, and driver's licenses. French cyber defense authorities launched emergency containment measures while public registry services remain frozen nationwide.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010015.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2027-01-01T15:34:27.744329+00:00",
     "top_events": [
       {
@@ -4547,173 +4711,6 @@
           "https://t.me/BellumActaNews/179410",
           "https://bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
           "https://t.me/osint613/19243"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-23T03:03:54.230610+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Russian Mass Hypersonic and Cruise Missile Barrage on Kyiv and Odesa Energy Grid",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Russian forces launched a massive aerial bombardment targeting Kyiv with at least 31 missiles, including Zircon hypersonic and Kh-22 cruise missiles that hit the Kyiv Hydroelectric Power Plant, CHP-5, and waste facilities. Concurrently, Oniks missiles struck Odesa port infrastructure and vessels, while strategic bombers executed follow-on Kh-101 cruise missile strikes. The attacks caused widespread critical infrastructure damage and casualties ahead of anticipated holiday ceasefires.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/42337",
-          "https://t.me/war_monitor/48438",
-          "https://bsky.app/profile/noelreports.com/post/3n5c4c37eks26"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "Ansarallah Strikes Strategic Saudi Energy and Military Facilities in Deep-Range Missile Assault",
-        "region": "Middle East",
-        "countries": [
-          "YEM",
-          "SAU"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ansarallah forces executed deep-range ballistic missile and drone strikes hitting the Sadara Petrochemical Plant in Al Jubail over 1,200 km away, causing significant structural damage. Additional attacks targeted an Aramco facility in Riyadh, the Othmaniya gas plant, the port of Jazan, and military infrastructure. The coordinated assault underscores severely escalating regional maritime and energy transit security risks.",
-        "source_urls": [
-          "https://t.me/AMK_Mapping/42343",
-          "https://t.me/osint613/19265",
-          "https://bsky.app/profile/reuters.com/post/3n56amf6uyi2f"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "IRGC Vows Retaliation After Four Iranians Killed in Iraq Strike",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "IRQ",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "The Iranian Islamic Revolutionary Guard Corps vowed a decisive and severe response against the United States after a targeted drone strike on the Baghdad-Basra highway in Iraq's Dhi Qar province killed four people, including three Iranian nationals and an Iraqi militia commander. The strike and subsequent threats sharply escalate bilateral kinetic friction and risks to regional US assets.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-          "https://t.me/BellumActaNews/179406",
-          "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "US Congress Passes Strict Chip Control Legislation and Global Trade Retaliation",
-        "region": "Global",
-        "countries": [
-          "USA",
-          "CHN",
-          "JPN",
-          "TWN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate and House passed comprehensive legislation tightening export controls on advanced AI chips and manufacturing equipment to curb foreign adversary access, including overseas subsidiaries of Chinese tech giants. The bill drew sharp criticism and threats of retaliatory countermeasures from Beijing, the European Union, and Japan over sovereignty and semiconductor supply chain stability.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n5cgq65ofb2p",
-          "https://www.cna.com.tw/news/aopl/202612220084.aspx",
-          "https://www.cna.com.tw/news/aopl/202612220198.aspx"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "Ukraine Successfully Deploys Domestically Developed FP-7 Ballistic Missile",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "President Volodymyr Zelenskyy announced the first fully successful combat deployment of Ukraine's domestically manufactured FP-7 ballistic missile, which struck a Russian military target and command post in occupied territory. This milestone coincides with ongoing Ukrainian drone and missile strikes targeting the Kerch Bridge railway arch and logistics nodes.",
-        "source_urls": [
-          "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
-          "https://t.me/ClashReport/111402",
-          "https://bsky.app/profile/noelreports.com/post/3n57jfictj22i"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "US Approves $12 Billion Ballistic Warning System Sale to Saudi Arabia",
-        "region": "Middle East",
-        "countries": [
-          "USA",
-          "SAU"
-        ],
-        "threat_level": "ELEVATED",
-        "synthesis": "The U.S. State Department notified Congress of a major $12 billion foreign military sale to Saudi Arabia, providing advanced ballistic missile warning satellites and secure communications equipment. The defense package aims to integrate regional air defenses across the Gulf against Iranian and proxy missile capabilities.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-          "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57tzthtiz2c"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Polish Security Agency Arrests Four Nationals for Russian GRU Sabotage Plots",
-        "region": "Europe",
-        "countries": [
-          "POL",
-          "RUS",
-          "SRB"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Poland's Internal Security Agency arrested four Polish nationals executing a Russian GRU-directed sabotage campaign involving arson attacks against logistics warehouses storing aid for Ukraine in Gdańsk. Concurrently, European investigators are probing ties between Russian military intelligence and a fatal munitions factory explosion in Serbia that killed 20 people.",
-        "source_urls": [
-          "https://bsky.app/profile/csis.org/post/3n5bx3iglhj26",
-          "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-          "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Trump Meets Israeli PM Eisenkot at Mar-a-Lago to Coordinate Iran and Gaza Strategy",
-        "region": "Middle East / United States",
-        "countries": [
-          "USA",
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "In his first overseas visit as prime minister, Israel's Gadi Eisenkot met with U.S. President Donald Trump in Florida to discuss regional security, Iran, and Gaza disarming efforts via the Board of Peace. Trump stated there are no immediate plans for offensive military action against Iran and expressed that Israel no longer requires U.S. financial aid, while former PM Netanyahu publicly criticized halted strike plans.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-          "https://t.me/geopolitics_prime/79571",
-          "https://www.cna.com.tw/news/aopl/202612220298.aspx"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Malaysia Governing Coalition Fractures as Barisan Nasional Withdraws Support",
-        "region": "Southeast Asia",
-        "countries": [
-          "MYS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Prime Minister Anwar Ibrahim's unity government faced severe instability after the Barisan Nasional coalition formally withdrew its support and pulled all cabinet ministers. The political crisis triggered an emergency cabinet reshuffle, with the Prime Minister assuming interim responsibilities amid heightened political friction in Kuala Lumpur.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612220251.aspx",
-          "https://www.cna.com.tw/news/aopl/202612210288.aspx",
-          "https://www.cna.com.tw/news/aopl/202612210095.aspx"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "WHO Confirms MERS-CoV Cases in Northwest China and Initiates Biosurveillance",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "China's health authorities confirmed three cases of Middle East Respiratory Syndrome coronavirus (MERS-CoV)—including one fatality—in Urumqi and formally notified the World Health Organization. While health agencies have not recommended international travel restrictions, the unusual cluster has triggered heightened epidemiological monitoring.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
-          "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
         ]
       }
     ]

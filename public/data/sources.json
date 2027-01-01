@@ -31,9 +31,9 @@
     "name": "Foreign Policy",
     "url": "https://foreignpolicy.com/feed/",
     "category": "Geopolitics",
-    "last_polled": "2027-01-01T15:34:27.744329+00:00",
+    "last_polled": "2027-01-01T21:57:15.607216+00:00",
     "status": "OK",
-    "article_count": 13
+    "article_count": 10
   },
   {
     "id": "diplomat",
@@ -85,9 +85,9 @@
     "name": "Breaking Defense",
     "url": "https://breakingdefense.com/feed/",
     "category": "Defense Industry",
-    "last_polled": "2027-01-01T15:34:27.744329+00:00",
+    "last_polled": "2027-01-01T21:57:15.607216+00:00",
     "status": "OK",
-    "article_count": 7
+    "article_count": 3
   },
   {
     "id": "csis",
@@ -139,7 +139,7 @@
     "name": "AP News (Bluesky)",
     "url": "https://bsky.app/profile/apnews.com/rss",
     "category": "World News",
-    "last_polled": "2027-01-01T15:34:27.744329+00:00",
+    "last_polled": "2027-01-01T21:57:15.607216+00:00",
     "status": "OK",
     "article_count": 30
   },
@@ -193,9 +193,9 @@
     "name": "OSINTdefender (Telegram)",
     "url": "https://t.me/s/osintdefender",
     "category": "OSINT Breaking",
-    "last_polled": "2027-01-01T15:34:27.744329+00:00",
+    "last_polled": "2027-01-01T21:57:15.607216+00:00",
     "status": "OK",
-    "article_count": 6
+    "article_count": 5
   },
   {
     "id": "tg_clashreport",
@@ -247,7 +247,7 @@
     "name": "AMK Mapping (Telegram)",
     "url": "https://t.me/s/AMK_Mapping",
     "category": "Conflict Mapping",
-    "last_polled": "2027-01-01T15:34:27.744329+00:00",
+    "last_polled": "2027-01-01T21:57:15.607216+00:00",
     "status": "OK",
     "article_count": 18
   },
@@ -301,7 +301,7 @@
     "name": "Focus Taiwan (CNA)",
     "url": "https://feeds.feedburner.com/rsscna/intworld",
     "category": "Taiwan / Indo-Pacific",
-    "last_polled": "2027-01-01T15:34:27.744329+00:00",
+    "last_polled": "2027-01-01T21:57:15.607216+00:00",
     "status": "OK",
     "article_count": 20
   },

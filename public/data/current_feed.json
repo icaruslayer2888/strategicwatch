@@ -1,162 +1,163 @@
 {
-  "last_updated": "2027-01-01T15:34:27.744329+00:00",
+  "last_updated": "2027-01-01T21:57:15.607216+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Precision Strikes Target Naval Facilities in Havana, Cuba",
-      "region": "Latin America / Caribbean",
+      "title": "Multiple Oil Tankers Suffer Mine Explosions and Fires in Strait of Hormuz Amid Acute Regional Tensions",
+      "region": "Middle East",
       "countries": [
-        "USA",
-        "CUB"
+        "IRN",
+        "OMN",
+        "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The United States military executed precision airstrikes on December 28 targeting production and storage facilities at Cuba's La Habana Naval Shipyard allegedly used for unmanned weapons. President Trump invoked the Cold War-era Communist Control Act and directed the DOJ to target entities linked to Cuba's government. In response, Cuban President Miguel Díaz-Canel condemned the aggression, while regional leaders and international observers expressed acute concern over the escalation in the Western Hemisphere.",
+      "synthesis": "Between December 31 and January 1, multiple commercial oil tankers caught fire after striking naval mines or sustaining strikes in restricted waters near the Strait of Hormuz and Ghanam Island. Iranian naval forces claimed that the targeted vessels were transiting without automated identification systems and confirmed anti-ship missile activity around Bandar Abbas. Concurrently, U.S. Central Command maintained high surveillance while denying initiating strikes in southern Iran, even as crude oil markets surged over 5% in response to escalating maritime interdiction risks.",
       "source_urls": [
-        "https://t.me/osint613/19869",
-        "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
-        "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/"
+        "https://t.me/osint613/20009",
+        "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
+        "https://t.me/AMK_Mapping/42877"
       ]
     },
     {
       "rank": 2,
-      "title": "Massive Russian End-of-Year Missile and Drone Campaign Cripples Ukrainian Energy Infrastructure",
-      "region": "Eastern Europe",
+      "title": "US Evacuates Citizens and Invokes 1954 Communist Control Act Following Airstrikes on Cuba",
+      "region": "Americas / Caribbean",
       "countries": [
-        "RUS",
-        "UKR"
+        "USA",
+        "CUB"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces launched a massive end-of-year strike campaign utilizing approximately 15 ballistic missiles, 40 cruise missiles, and 350 drones targeting key Ukrainian energy infrastructure, including the Kaniv and Kremenchuk dams. The intense bombardments knocked out power across eight regions and forced Ukraine to curtail nuclear generation. Despite the strikes, a temporary 48-hour holiday ceasefire took effect, accompanied by a major 700-person prisoner-of-war exchange between Kyiv and Moscow.",
+      "threat_level": "HIGH",
+      "synthesis": "Following recent U.S. airstrikes against Havana, the U.S. Embassy in Cuba advised American citizens to maintain low profiles and began coordinating departure operations. President Donald Trump directed the Department of Justice to enforce the 1954 Communist Control Act against entities and organizations associated with Cuba's government. In response, former Cuban President Raúl Castro and President Miguel Díaz-Canel delivered defiant national addresses urging domestic cohesion, while Cuban authorities permitted international media to inspect the bombed manufacturing plant to dispute U.S. claims of offensive missile and drone development.",
       "source_urls": [
-        "https://t.me/militarysummary/34087",
-        "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+        "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+        "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/apnews.com/post/3n62l4m7qru2g"
       ]
     },
     {
       "rank": 3,
-      "title": "Strait of Hormuz Maritime Incidents and Tanker Mine Explosions",
+      "title": "UK Evacuates Iran Embassy Staff Amid Elevated Military Readiness and Regional De-Escalation Talks",
       "region": "Middle East",
       "countries": [
         "IRN",
-        "SAU",
-        "OMN"
+        "USA",
+        "ISR",
+        "GBR"
       ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Multiple commercial oil tankers caught fire after striking sea mines in the eastern Strait of Hormuz following unauthorized entries into restricted waters. The Iranian Revolutionary Guard Corps (IRGC) and Iranian naval authorities claimed responsibility for targeting violating vessels as U.S. and regional tensions reached a fever pitch. The maritime disruptions triggered a surge in global oil prices exceeding 5 percent amid mounting fears of an expanded regional conflict.",
+      "threat_level": "HIGH",
+      "synthesis": "The United Kingdom temporarily withdrew its diplomatic staff from Tehran on January 1, citing worsening regional security conditions. While Israeli defense forces heightened readiness and opened civilian shelters, President Donald Trump clarified that direct military strikes on Iran are not currently imminent. Simultaneously, foreign ministers from Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan prepared emergency diplomatic missions to Tehran in an attempt to defuse the standoff.",
       "source_urls": [
-        "https://t.me/geopolitics_prime/80003",
-        "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
-        "https://www.cna.com.tw/news/aopl/202612310264.aspx"
+        "https://t.me/OSINTdefender/21035",
+        "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Massive Himalayan Avalanche Buries Village in Indian-Administered Kashmir",
-      "region": "South Asia",
+      "title": "Ukraine and Russia Complete 700-POW Swap Amid Reciprocal Ceasefire Violations and Deep Strikes",
+      "region": "Eastern Europe",
       "countries": [
-        "IND",
-        "PAK"
+        "UKR",
+        "RUS"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Triggered by the region's heaviest snowfall in decades, a massive avalanche completely engulfed the remote village of GG Sheikh in the Gurez Valley of Indian-administered Kashmir. Local officials and emergency responders confirmed at least 65 fatalities, making it one of the deadliest natural disasters in the territory in recent years. Severe weather and severed telecommunications heavily hampered rescue and relief operations.",
+      "synthesis": "Moscow and Kyiv concluded a large-scale exchange of 700 prisoners of war mediated by international partners across the Ukraine-Belarus border. Despite the formally agreed 48-hour New Year ceasefire, both belligerents reported severe violations, including Russian drone and artillery strikes that killed six Ukrainian civilians and struck an administrative building in Zaporizhzhia. Additionally, Ukrainian forces deployed domestic FP-7 ballistic missiles and conducted long-range strikes against Russian military logistics, including the railway arch of the Crimean Bridge in Kerch.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612310317.aspx",
-        "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir",
-        "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
+        "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+        "https://bsky.app/profile/noelreports.com/post/3n62hgklb622d",
+        "https://bsky.app/profile/noelreports.com/post/3n627vhpbw22d"
       ]
     },
     {
       "rank": 5,
-      "title": "US Enacts Sweeping 15-Year Ban on Chinese-Linked Connected Vehicles",
+      "title": "Catastrophic Avalanches Kill Over 70 People Across Remote Villages in Indian Kashmir",
+      "region": "South Asia",
+      "countries": [
+        "IND"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A sequence of massive winter avalanches triggered by the region's heaviest snowfall in decades completely buried isolated mountain hamlets, including Gund Gul Sheikh in the Gurez Valley along the Line of Control. Indian authorities confirmed at least 72 deaths with dozens of residents still unaccounted for beneath heavy snow drifts. Emergency search and rescue efforts remain severely hampered due to downed telecommunications lines and blocked transport corridors.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202701020004.aspx",
+        "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "US Imposes 35% Tariff on Canadian Automotive Imports Prompting Countermeasure Warnings",
+      "region": "North America",
+      "countries": [
+        "USA",
+        "CAN"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The United States formally elevated import tariffs on Canadian-manufactured passenger vehicles and automotive components from 25% to 35%, significantly straining cross-border supply chains. The executive trade action expands duties across parts previously exempt under North American trade pacts. Canadian Prime Minister Mark Carney denounced the tariff spike as unjustified under the USMCA and announced that Ottawa will initiate reciprocal retaliatory countermeasures.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n5yoobitke2g"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Yemen's Houthis Deploy Drifting Red Sea Mines and Launch Ballistic Strike Toward Riyadh",
+      "region": "Middle East",
+      "countries": [
+        "YEM",
+        "SAU"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Saudi-led coalition detected and neutralized at least 26 drifting naval mines placed by Ansarallah in the southern Red Sea, establishing severe new hazards for commercial transit. Concurrently, Houthi forces issued a public evacuation warning for Riyadh's Al-Majdoul Commercial Tower before launching a ballistic missile toward the Saudi capital. Additional Houthi drone and missile strikes struck energy and transport infrastructure across Jizan, Abha, and Jeddah.",
+      "source_urls": [
+        "https://t.me/AMK_Mapping/42828",
+        "https://t.me/geopolitics_prime/80019",
+        "https://t.me/geopolitics_prime/80011"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "US Signs Connected Vehicle Security Act Banning Chinese Vehicles Through 2042",
       "region": "North America / East Asia",
       "countries": [
         "USA",
         "CHN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump signed the Connected Vehicle Security Act, implementing a statutory ban preventing Chinese-manufactured connected vehicles from entering the domestic market through at least 2042. Beijing strongly condemned the measure as protectionist and harmful to consumers, vowing to implement prompt retaliatory countermeasures and defend its domestic automotive sector.",
+      "synthesis": "President Donald Trump signed the Connected Vehicle Security Act, establishing a statutory 15-year ban on Chinese-manufactured connected vehicles and related software systems entering the U.S. market through at least 2042. The signing was accompanied by new legislative semiconductor controls tightening export restrictions on advanced AI hardware. Beijing's Ministry of Commerce condemned the ban as discriminatory protectionism and pledged targeted economic countermeasures.",
       "source_urls": [
         "https://www.cna.com.tw/news/aopl/202701010090.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n5zgnorxzu2o",
-        "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        "https://bsky.app/profile/reuters.com/post/3n62hoe7eye2o",
+        "https://bsky.app/profile/reuters.com/post/3n5zgnorxzu2o"
       ]
     },
     {
-      "rank": 6,
-      "title": "US Escalates North American Trade War with 35% Tariffs on Canadian Autos",
-      "region": "North America",
-      "countries": [
-        "USA",
-        "CAN"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "The U.S. administration escalated bilateral trade friction by increasing import tariffs on Canadian passenger vehicles and automotive components from 25 percent to 35 percent. Canadian Prime Minister Mark Carney denounced the tariff hike as unjustified under USMCA guidelines, intensifying strains across integrated North American manufacturing supply chains and prompting threats of reciprocal economic retaliation.",
-      "source_urls": [
-        "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
-        "https://www.cna.com.tw/news/aopl/202701010043.aspx",
-        "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Turkey Confirms Relinquishment of Russian S-400 Air Defense Systems",
-      "region": "Middle East / Europe",
-      "countries": [
-        "TUR",
-        "RUS",
-        "USA"
-      ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Turkey's Defense Ministry confirmed that its Russian-supplied S-400 long-range air defense batteries have been completely removed from Turkish territory, though the exact recipient nation was withheld. Ankara formally urged the United States to lift CAATSA defense sanctions and restore Turkey's access to the F-35 fighter jet program following the compliance move, which Washington tentatively welcomed.",
-      "source_urls": [
-        "https://t.me/OSINTdefender/21033",
-        "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
-        "https://t.me/ClashReport/112398"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Mass Protests and Violence Erupt in Beirut Amid Government Disarmament Measures",
+      "rank": 9,
+      "title": "Violent Clashes Between Hezbollah Demonstrators and Lebanese Security Forces Injure 24 Troops",
       "region": "Middle East",
       "countries": [
         "LBN"
       ],
       "threat_level": "HIGH",
-      "synthesis": "Severe domestic instability gripped Lebanon as Hezbollah supporters staged massive protests, blocked major highways and the Beirut airport road, and clashed directly with security forces. Hand grenades and stone-throwing injured at least 24 security personnel and 10 Lebanese soldiers in Beirut, reflecting intense political friction over state efforts to implement disarmament initiatives and refer sensitive explosive cases to the Judicial Council.",
+      "synthesis": "Protests in Beirut orchestrated by Hezbollah supporters escalated into violent confrontations with internal security forces, resulting in at least 24 wounded military personnel. Rioters threw hand grenades and blocked key transportation arteries, including the primary access highway to Rafik Hariri International Airport and roads surrounding the Central Bank. The demonstrations were triggered by the Lebanese cabinet's decision to refer an explosives-trafficking investigation to the Judicial Council and pursue disarmament steps.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+        "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
         "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5yh4hveop2v",
         "https://t.me/osint613/19947"
       ]
     },
     {
-      "rank": 9,
-      "title": "France's National Secure Titles Agency (ANTS) Shut Down Following Massive Cyberattack",
+      "rank": 10,
+      "title": "Massive Cyberattack Forces Offline French National Secure Titles Agency",
       "region": "Europe",
       "countries": [
         "FRA"
       ],
       "threat_level": "HIGH",
-      "synthesis": "France's National Agency for Secure Titles took its digital portal offline after suffering a sophisticated cyberattack in which threat actors allegedly compromised over 100 million citizen identity records. The breach paralyzed critical civil registry services and impacted national identity documents, passports, and driver's licenses, underscoring widening digital vulnerabilities across European critical infrastructure.",
+      "synthesis": "France's National Agency for Secure Titles (ANTS) shut down its central digital portal and administrative verification systems following a catastrophic cyber penetration. Threat actors claimed to have compromised over 100 million citizen records, covering vital documents including biometric identity cards, national passports, and driver's licenses. French cyber defense authorities launched emergency containment measures while public registry services remain frozen nationwide.",
       "source_urls": [
         "https://www.cna.com.tw/news/aopl/202701010015.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a",
-        "https://bsky.app/profile/reuters.com/post/3n5viwnno7z2f"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Pakistan Border Clashes Leave Scores of Casualties Across Two Provinces",
-      "region": "South Asia",
-      "countries": [
-        "PAK"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Pakistani security forces reported heavy engagements in volatile border regions, including an insurgent drone attack on a Balochistan border outpost. Multi-provincial clashes resulted in the deaths of 23 Pakistani military personnel and 45 insurgents, highlighting persistent, high-intensity militant activity and stretched security counter-operations across the country.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
-        "https://bsky.app/profile/reuters.com/post/3n5y4qq436s2q"
+        "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a"
       ]
     }
   ],
