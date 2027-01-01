@@ -1,69 +1,116 @@
 {
-  "last_updated": "2026-12-31T18:23:29.539179+00:00",
+  "last_updated": "2027-01-01T06:17:05.157805+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "US Military Precision Strikes Target Havana Shipyard and Military Facilities in Cuba",
-      "region": "Caribbean",
+      "title": "US Imposes 35% Tariff on Canadian Autos and Escalates Bilateral Trade Dispute",
+      "region": "North America",
+      "countries": [
+        "USA",
+        "CAN"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "The United States escalated its ongoing trade conflict with Canada by raising import tariffs on passenger vehicles and automotive components from 25% to 35%. Canadian Prime Minister Carney strongly denounced the tariff increase as unjustified under the USMCA framework and signaled imminent retaliatory countermeasures. The move intensifies supply chain disruptions across the tightly integrated North American automotive manufacturing sector.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+        "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "https://bsky.app/profile/reuters.com/post/3n5yoobitke2g"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "US Military Strikes Target Havana and Prompt Wartime Posturing in Cuba",
+      "region": "Latin America & Caribbean",
       "countries": [
         "USA",
         "CUB"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "The United States military launched precision airstrikes utilizing F-35 fighters and Small Diameter Bombs against four facilities at Havana's La Habana Naval Shipyard, which Washington alleged were used to develop unmanned systems. President Trump and Secretary of State Marco Rubio defended the action under an expanded Monroe Doctrine, while Cuban President Miguel Díaz-Canel rejected the justification as fabricated. The strikes drew sharp international condemnation, UN Security Council debates, and emergency airspace warnings from Spain.",
+      "synthesis": "U.S. military forces executed precision airstrikes targeting naval and manufacturing facilities in Havana, citing unverified threats from unmanned systems. In response, Cuban President Miguel Díaz-Canel declared a wartime posture, deploying military vehicles across the capital and rejecting foreign coercion. Concurrently, US intelligence reports and independent analysts have cast doubt on assertions that Cuba was developing offensive strike capabilities against the American mainland.",
       "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/31/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+        "https://t.me/osint613/19976",
         "https://t.me/osint613/19869",
-        "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
-        "https://www.cna.com.tw/news/aopl/202612300037.aspx",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5tncb2q4p26"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "Massive Russian End-of-Year Missile and Drone Assault Strikes Ukrainian Infrastructure",
-      "region": "Eastern Europe",
-      "countries": [
-        "RUS",
-        "UKR"
-      ],
-      "threat_level": "CRITICAL",
-      "synthesis": "Russian forces executed a massive end-of-year combined strike campaign across Ukraine, utilizing approximately 15 ballistic missiles, 40 cruise missiles, and 350 drones targeting vital energy grid installations, dams, and electrical substations in Kyiv, Kryvyi Rih, Kharkiv, and Lviv. The bombardments knocked out power across at least eight regions, leaving hundreds of thousands of households without electricity and forcing emergency generation cutbacks.",
-      "source_urls": [
-        "https://t.me/militarysummary/34087",
-        "https://bsky.app/profile/noelreports.com/post/3n5uv6h4r5s2e",
-        "https://t.me/AMK_Mapping/42770",
-        "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xt5zcfyl2i"
       ]
     },
     {
       "rank": 3,
-      "title": "Strait of Hormuz Maritime Escalation and Tanker Strikes",
+      "title": "Strait of Hormuz Maritime Attacks and Naval Mine Incidents Spark Energy Spike",
       "region": "Middle East",
       "countries": [
         "IRN",
         "SAU",
-        "ARE"
+        "OMN",
+        "USA"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Maritime security deteriorated sharply in the Strait of Hormuz and Gulf of Oman as multiple oil tankers caught fire after striking drifting naval mines following unauthorized transits into restricted waters. Concurrently, Houthi forces launched multi-target drone and missile strikes against energy infrastructure in Riyadh, Abha, Jeddah, and Jizan, while Iran expanded its naval surveillance operations to counter potential U.S. blockades.",
+      "synthesis": "Multiple oil tankers suffered explosions and caught fire after striking naval mines in the Strait of Hormuz, bringing the total number of damaged commercial vessels to 13 over two nights. The kinetic maritime disruptions, coupled with Houthi missile and drone strikes targeting Saudi infrastructure in Riyadh and Jizan, triggered a more than 5% surge in global oil prices. US CENTCOM and regional forces remain on heightened alert amid escalating threats of broader conflict.",
       "source_urls": [
         "https://t.me/geopolitics_prime/80003",
+        "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
         "https://t.me/geopolitics_prime/80011",
-        "https://t.me/osint613/19842",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5wh5q2imi22"
+        "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
       ]
     },
     {
       "rank": 4,
-      "title": "Turkey Confirms Removal of S-400 Systems and Seeks F-35 Reintegration",
-      "region": "Middle East / Europe",
+      "title": "Russia and Ukraine Execute Massive 700-Person POW Swap Amid New Year Truce Violations",
+      "region": "Eastern Europe",
+      "countries": [
+        "UKR",
+        "RUS",
+        "BLR"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "Russia and Ukraine completed a major two-day exchange involving 700 prisoners of war at the Belarus border while actively trading accusations of violating the 48-hour holiday ceasefire. Despite the temporary lull, heavy kinetic friction persisted as Russian strategic missile and drone bombardments targeted Ukrainian energy grids and major cities, while Ukrainian forces executed long-range strikes against military assets inside Russian territory.",
+      "source_urls": [
+        "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+        "https://www.cna.com.tw/news/aopl/202701010112.aspx",
+        "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Massive Himalayan Avalanche Buries Village in Indian-Administered Kashmir",
+      "region": "South Asia",
+      "countries": [
+        "IND",
+        "PAK"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "A catastrophic avalanche triggered by decades-heavy snowfall engulfed the remote village of Gund Gul Sheikh in the Gurez valley of Indian-administered Kashmir, leaving at least 60 to 65 people dead. Extreme weather conditions and blocked mountain passes severely hindered disaster recovery and emergency rescue operations in the heavily militarized border region.",
+      "source_urls": [
+        "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "https://www.cna.com.tw/news/aopl/202612310317.aspx",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xgnzvaby2i"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "French National Identity Agency Portal Shut Down Following Massive Cyber Data Breach",
+      "region": "Europe",
+      "countries": [
+        "FRA"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "France's National Agency for Secure Titles (ANTS) suspended digital portal services after a massive cyberattack compromised records belonging to over 100 million citizens. The breach severely impacted critical identity infrastructure, affecting national ID cards, passports, and driver's licenses, and underscored escalating cyber vulnerabilities across European administrative networks.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202701010015.aspx",
+        "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Turkiye Confirms Removal of Russian S-400 Systems to Seek F-35 Reintegration",
+      "region": "Middle East",
       "countries": [
         "TUR",
         "RUS",
         "USA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Turkey officially confirmed that its Russian-made S-400 long-range air defense systems have been removed from the country, though their final destination remains undisclosed. Ankara formally urged Washington to lift CAATSA sanctions and export restrictions, clearing the primary political hurdle for Turkey's anticipated re-entry into the F-35 fighter jet program.",
+      "threat_level": "ELEVATED",
+      "synthesis": "The Turkish Defense Ministry confirmed that Russian-made S-400 long-range air defense batteries have been completely removed from Turkish territory. Ankara formally urged Washington to lift CAATSA defense sanctions and restore its access to the F-35 fighter jet acquisition program following the strategic divestment.",
       "source_urls": [
         "https://t.me/OSINTdefender/21033",
         "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
@@ -71,96 +118,49 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Russia and Ukraine Initiate 48-Hour New Year Ceasefire and 700-Person POW Swap",
-      "region": "Eastern Europe",
-      "countries": [
-        "RUS",
-        "UKR",
-        "BLR"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Russian and Ukrainian forces commenced a temporary 48-hour New Year ceasefire alongside a major multi-stage prisoner of war exchange involving 700 personnel executed at the Nova Huta border crossing via Belarus. Additionally, both sides agreed on coordinated humanitarian aid deliveries to occupied Kherson regions, even as broader diplomatic frameworks for permanent talks remain under discussion for January in Abu Dhabi.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-        "https://bsky.app/profile/apnews.com/post/3n5xqhnl6mo2v",
-        "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Massive Himalayan Avalanche Buries Village in Kashmir, Causing Over 60 Fatalities",
-      "region": "South Asia",
-      "countries": [
-        "IND"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "A massive avalanche triggered by the heaviest winter snowfall in decades buried a remote mountain village in the Gurez Valley of Indian-administered Kashmir. Local authorities and emergency response teams confirmed at least 65 fatalities, making it one of the deadliest natural disasters in the territory in recent years while rescue operations remained severely hampered by blocked access routes.",
-      "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202612310317.aspx",
-        "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir",
-        "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "US Enacts Sweeping Ban on Chinese Vehicles and Announces 15% Copper Tariff",
-      "region": "North America / Asia",
-      "countries": [
-        "USA",
-        "CHN"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump signed legislation prohibiting Chinese automobiles from entering the U.S. market for a minimum of 15 years, citing national security concerns and domestic industrial protection. Concurrently, the administration enacted a 15% import tariff on refined copper, sparking global metal price rallies and drawing retaliatory vows from Beijing.",
-      "source_urls": [
-        "https://bsky.app/profile/apnews.com/post/3n5xsf2ic6p2j",
-        "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-        "https://t.me/osint613/19899"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "Google Discloses Christmas Cyberattack Compromising Gemini AI Source Code",
-      "region": "North America",
-      "countries": [
-        "USA"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "Google confirmed that threat actors compromised employee credentials to breach a cloud testing environment between December 24 and 25, successfully stealing proprietary source code for advanced Gemini AI models. Google engaged the FBI to investigate the significant intellectual property breach amid heightened global cyber risks to AI infrastructure.",
-      "source_urls": [
-        "https://t.me/geopolitics_prime/79959",
-        "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
-        "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Trump Signs Executive Order Banning Remittances to Somalia",
-      "region": "Horn of Africa",
-      "countries": [
-        "USA",
-        "SOM"
-      ],
-      "threat_level": "HIGH",
-      "synthesis": "U.S. President Donald Trump signed an executive order barring all remittance and money transfers routed to Somalia from or through the United States. The sudden financial restriction threatens acute economic instability for Somalia, where diaspora remittances comprise approximately 25 percent of the national GDP.",
-      "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Hezbollah Supporters Stage Roadblocks and Protests Across Beirut Against State Decisions",
+      "title": "Hezbollah Supporters Stage Violent Protests and Roadblocks Across Beirut",
       "region": "Middle East",
       "countries": [
         "LBN"
       ],
-      "threat_level": "ELEVATED",
-      "synthesis": "Hezbollah-aligned supporters erected burning barricades, ignited fires, and blocked major transit arteries across Beirut—including the airport highway and roads near the Central Bank and Lebanese judicial authorities—in protests against recent government administrative and security decisions regarding militia investigations.",
+      "threat_level": "HIGH",
+      "synthesis": "Protesters aligned with Hezbollah erected burning barricades and blocked major thoroughfares in Beirut—including highways leading to Rafik Hariri International Airport—to protest government disarmament initiatives and the referral of an explosives-laden truck case to the Judicial Council. Clashes during the demonstrations resulted in hand grenade attacks that wounded at least 10 Lebanese soldiers.",
       "source_urls": [
+        "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5ywruc2jj2h",
         "https://t.me/osint613/19947",
-        "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank",
-        "https://t.me/geoprime/79967"
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5yh4hveop2v"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "US Enacts 15-Year Statutory Ban on Chinese Connected Vehicles",
+      "region": "North America",
+      "countries": [
+        "USA",
+        "CHN"
+      ],
+      "threat_level": "ELEVATED",
+      "synthesis": "U.S. President Donald Trump signed the Connected Vehicle Security Act, implementing a 15-year statutory ban prohibiting Chinese-manufactured connected vehicles from entering the U.S. market through 2042. Beijing's Foreign Ministry strongly condemned the measure, arguing it harms American consumers without advancing domestic industrial competitiveness.",
+      "source_urls": [
+        "https://www.cna.com.tw/news/aopl/202701010090.aspx",
+        "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "https://t.me/osint613/19899"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Sudanese Military Reports Capture of Ethiopian Officers Amid Escalating Border Clashes",
+      "region": "East Africa",
+      "countries": [
+        "SDN",
+        "ETH"
+      ],
+      "threat_level": "HIGH",
+      "synthesis": "The Sudanese Armed Forces reported capturing Ethiopian officers and soldiers allegedly fighting alongside the Rapid Support Forces (RSF) during intense cross-border clashes. The incident triggered severe diplomatic fallout, with Khartoum accusing Addis Ababa of permitting its territory to be used as a staging ground for militant incursions and drone attacks.",
+      "source_urls": [
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ymmiynkw2v",
+        "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
       ]
     }
   ],
@@ -222,54 +222,19 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261225-145",
-      "created_at": "2026-12-25T04:36:21.019103+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2027-01-01",
-      "target_region": "East Asia",
+      "forecast_id": "FC-20270101-166",
+      "created_at": "2027-01-01T06:17:05.157805+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2027-01-02",
+      "target_region": "Middle East",
       "target_countries": [
-        "MYS",
-        "IDN"
+        "IRN",
+        "ISR",
+        "USA"
       ],
-      "prediction": "UMNO will convene its extraordinary general assembly on January 9 to formally determine its coalition alignment and party leadership structure following recent federal political strains.",
-      "rationale": "Given that Malaysian King Sultan Ibrahim's intervention and ongoing coalition friction prompted UMNO leadership to officially schedule an extraordinary general assembly for January 9, the party caucus will convene as planned because internal institutional mechanisms are already in motion.",
-      "metric": "Channel News Asia or Reuters will publish reports covering the UMNO general assembly proceedings by 2027-01-10.",
-      "confidence_score": 0.81,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261225-146",
-      "created_at": "2026-12-25T04:36:21.019103+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2027-01-01",
-      "target_region": "Eastern Europe",
-      "target_countries": [
-        "UKR"
-      ],
-      "prediction": "The Ukrainian government will disburse additional domestic defense procurement contracts funded by the final 2026 EU financial tranches specifically earmarked for unmanned systems development.",
-      "rationale": "Given that Ukraine recently received the final €8.4 billion portion of its 2026 EU defense loan package with 60 percent allocated for unmanned systems, defense agencies will rapidly award serial production contracts because operational attrition maintains constant demand for drone replenishment.",
-      "metric": "NOELreports or Kyiv Independent will report new domestic drone procurement contract allocations by 2027-01-02.",
-      "confidence_score": 0.75,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261225-147",
-      "created_at": "2026-12-25T04:36:21.019103+00:00",
-      "horizon": "1-week",
-      "evaluation_date": "2027-01-01",
-      "target_region": "Latin America",
-      "target_countries": [
-        "CHL"
-      ],
-      "prediction": "Anglo American will announce a further extension of the operational suspension at its Los Bronces copper mine following ongoing environmental investigations and manager detentions.",
-      "rationale": "Given that Anglo American already extended the Los Bronces suspension by 15 days amid intense criminal investigations into toxic river contamination in Santiago, regulatory pressure and ongoing remediation audits will compel management to maintain the stoppage because legal compliance requires fully cleared drainage infrastructure.",
-      "metric": "Reuters or Bloomberg will report an extension of the Los Bronces mine suspension by 2027-01-02.",
+      "prediction": "Iranian state media will broadcast formal military warnings regarding naval defense drills in the Gulf of Oman following CENTCOM asset repositioning.",
+      "rationale": "Given ongoing kinetic friction and active naval mine detonations in the Strait of Hormuz, Iranian maritime commands will issue official navigational warnings and broadcast defense posture updates within 24 hours because military authorities routinely signal tactical readiness in response to regional carrier and tanker deployments.",
+      "metric": "Reuters or AP will report on official Iranian naval drill announcements or navigational warnings by 2027-01-02.",
       "confidence_score": 0.76,
       "status": "PENDING",
       "actual_outcome": null,
@@ -277,57 +242,81 @@
       "post_mortem": null
     },
     {
-      "forecast_id": "FC-20261231-163",
-      "created_at": "2026-12-31T10:10:38.683984+00:00",
+      "forecast_id": "FC-20270101-167",
+      "created_at": "2027-01-01T06:17:05.157805+00:00",
       "horizon": "1-day",
-      "evaluation_date": "2027-01-01",
-      "target_region": "Middle East",
-      "target_countries": [
-        "ISR",
-        "IRN"
-      ],
-      "prediction": "The Israeli military will maintain heightened defense readiness postures and conduct localized aerial reconnaissance patrols over northern sectors without initiating a large-scale offensive strike within the initial 24 hours following the New Year transition.",
-      "rationale": "Given ongoing high-level threats and active naval mining in the Strait of Hormuz, battle damage assessments and political clearance requirements enforce standard operational pauses. Therefore, follow-on kinetic escalation will experience a brief tactical lag before commands authorize new major strikes.",
-      "metric": "Reuters or AP will confirm no major Israeli air campaign against Iran has commenced by 2027-01-02.",
-      "confidence_score": 0.78,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261231-164",
-      "created_at": "2026-12-31T10:10:38.683984+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2027-01-01",
-      "target_region": "Eastern Europe",
-      "target_countries": [
-        "UKR",
-        "RUS"
-      ],
-      "prediction": "Frontline combat units across active sectors in Ukraine and Russia will continue localized artillery exchanges and reconnaissance drone flights immediately upon the expiration of the 48-hour New Year ceasefire.",
-      "rationale": "Given that historical contact line engagements and tactical drone operations persist reliably despite temporary holiday truces, front-line units will resume full tactical friction immediately upon the cessation window. Therefore, active contact line engagements will restart without delay.",
-      "metric": "ISW or liveuamap reports will confirm resumption of active artillery and drone engagements along the frontline by 2027-01-02.",
-      "confidence_score": 0.82,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20261231-165",
-      "created_at": "2026-12-31T10:10:38.683984+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2027-01-01",
-      "target_region": "Caribbean",
+      "evaluation_date": "2027-01-02",
+      "target_region": "Latin America",
       "target_countries": [
         "CUB",
         "USA"
       ],
-      "prediction": "Cuban state media and military commands will broadcast domestic civil defense mobilization drills and patriotic readiness messaging in response to recent US airstrikes without executing kinetic retaliatory counter-strikes.",
-      "rationale": "Given that targeted states facing proximate adversary military action activate visible civil defense protocols and readiness signaling as immediate deterrents while avoiding hasty counter-attacks, Cuban forces will prioritize defensive posture reinforcement. Therefore, civil defense mobilization broadcasts will occur while cross-border kinetic retaliation remains paused.",
-      "metric": "Reuters or AP will report on official Cuban civil defense readiness broadcasts or drills by 2027-01-02.",
-      "confidence_score": 0.75,
+      "prediction": "The US Department of State will issue updated consular evacuation directives for remaining private US nationals in Havana following the recent activation of the Communist Control Act.",
+      "rationale": "Given the presidential memo directing aggressive enforcement and active extraction planning, the US Embassy in Havana will publish formal departure assistance instructions within 24 hours because interagency safety protocols mandate rapid communication channels following direct military strikes.",
+      "metric": "State Department consular notices will confirm updated departure instructions for US citizens in Cuba by 2027-01-02.",
+      "confidence_score": 0.74,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20270101-168",
+      "created_at": "2027-01-01T06:17:05.157805+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2027-01-02",
+      "target_region": "North America",
+      "target_countries": [
+        "USA",
+        "CAN"
+      ],
+      "prediction": "Canadian trade officials will announce scheduled retaliatory tariff countermeasures against specific US manufacturing sectors in response to the 35% automotive tariff increase.",
+      "rationale": "Given Prime Minister Carney's immediate denunciation of the automotive tariff hike, Ottawa will release a preliminary list of targeted US goods for retaliatory levies within 24 hours because trade ministries execute pre-drafted countermeasures rapidly upon threshold tariff escalations.",
+      "metric": "A tier-1 wire service will confirm Canadian government publication of retaliatory tariff targets by 2027-01-02.",
+      "confidence_score": 0.71,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20270101-169",
+      "created_at": "2027-01-01T06:17:05.157805+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2027-01-08",
+      "target_region": "Middle East",
+      "target_countries": [
+        "QAT",
+        "TUR",
+        "SAU",
+        "EGY",
+        "PAK",
+        "IRN"
+      ],
+      "prediction": "Delegations comprising foreign ministers from Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan will arrive in Tehran to initiate formal mediation talks with Iranian leadership.",
+      "rationale": "Given pre-scheduled regional diplomatic visits announced to break the U.S.-Iran stalemate, ministerial delegations will conduct formal diplomatic meetings in Tehran within the week because participating states face acute economic incentives to prevent full-scale regional conflict.",
+      "metric": "Reuters, AP, or Al Jazeera will confirm the arrival or meetings of regional foreign ministers in Tehran by 2027-01-08.",
+      "confidence_score": 0.81,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20270101-170",
+      "created_at": "2027-01-01T06:17:05.157805+00:00",
+      "horizon": "1-week",
+      "evaluation_date": "2027-01-08",
+      "target_region": "Eastern Europe",
+      "target_countries": [
+        "UKR",
+        "RUS",
+        "ARE"
+      ],
+      "prediction": "Russian and Ukrainian negotiating teams will convene in Abu Dhabi for renewed preliminary peace and humanitarian talks under international mediation.",
+      "rationale": "Given Kremlin disclosures pointing to early January talks in the UAE following the holiday ceasefire windows, diplomatic delegations will initiate discussions in Abu Dhabi within the week because both parties have established working contact channels backed by prisoner swap frameworks.",
+      "metric": "A tier-1 wire service will verify the convening of Russia-Ukraine talks in Abu Dhabi by 2027-01-08.",
+      "confidence_score": 0.78,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -335,20 +324,20 @@
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 42.9,
-    "mean_brier_score": 0.3176,
-    "total_evaluated": 156,
+    "rolling_accuracy_pct": 43.8,
+    "mean_brier_score": 0.3147,
+    "total_evaluated": 162,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 125,
-        "accuracy_pct": 45.6,
-        "mean_brier": 0.3185
+        "evaluated": 128,
+        "accuracy_pct": 46.9,
+        "mean_brier": 0.3121
       },
       "1-week": {
-        "evaluated": 26,
-        "accuracy_pct": 30.8,
-        "mean_brier": 0.3314
+        "evaluated": 29,
+        "accuracy_pct": 31.0,
+        "mean_brier": 0.3418
       },
       "1-month": {
         "evaluated": 5,

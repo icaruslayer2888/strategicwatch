@@ -1,5 +1,172 @@
 [
   {
+    "timestamp": "2027-01-01T06:17:05.157805+00:00",
+    "top_events": [
+      {
+        "rank": 1,
+        "title": "US Imposes 35% Tariff on Canadian Autos and Escalates Bilateral Trade Dispute",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CAN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The United States escalated its ongoing trade conflict with Canada by raising import tariffs on passenger vehicles and automotive components from 25% to 35%. Canadian Prime Minister Carney strongly denounced the tariff increase as unjustified under the USMCA framework and signaled imminent retaliatory countermeasures. The move intensifies supply chain disruptions across the tightly integrated North American automotive manufacturing sector.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010043.aspx",
+          "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "https://bsky.app/profile/reuters.com/post/3n5yoobitke2g"
+        ]
+      },
+      {
+        "rank": 2,
+        "title": "US Military Strikes Target Havana and Prompt Wartime Posturing in Cuba",
+        "region": "Latin America & Caribbean",
+        "countries": [
+          "USA",
+          "CUB"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "U.S. military forces executed precision airstrikes targeting naval and manufacturing facilities in Havana, citing unverified threats from unmanned systems. In response, Cuban President Miguel Díaz-Canel declared a wartime posture, deploying military vehicles across the capital and rejecting foreign coercion. Concurrently, US intelligence reports and independent analysts have cast doubt on assertions that Cuba was developing offensive strike capabilities against the American mainland.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/31/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "https://t.me/osint613/19976",
+          "https://t.me/osint613/19869",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xt5zcfyl2i"
+        ]
+      },
+      {
+        "rank": 3,
+        "title": "Strait of Hormuz Maritime Attacks and Naval Mine Incidents Spark Energy Spike",
+        "region": "Middle East",
+        "countries": [
+          "IRN",
+          "SAU",
+          "OMN",
+          "USA"
+        ],
+        "threat_level": "CRITICAL",
+        "synthesis": "Multiple oil tankers suffered explosions and caught fire after striking naval mines in the Strait of Hormuz, bringing the total number of damaged commercial vessels to 13 over two nights. The kinetic maritime disruptions, coupled with Houthi missile and drone strikes targeting Saudi infrastructure in Riyadh and Jizan, triggered a more than 5% surge in global oil prices. US CENTCOM and regional forces remain on heightened alert amid escalating threats of broader conflict.",
+        "source_urls": [
+          "https://t.me/geopolitics_prime/80003",
+          "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
+          "https://t.me/geopolitics_prime/80011",
+          "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+        ]
+      },
+      {
+        "rank": 4,
+        "title": "Russia and Ukraine Execute Massive 700-Person POW Swap Amid New Year Truce Violations",
+        "region": "Eastern Europe",
+        "countries": [
+          "UKR",
+          "RUS",
+          "BLR"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Russia and Ukraine completed a major two-day exchange involving 700 prisoners of war at the Belarus border while actively trading accusations of violating the 48-hour holiday ceasefire. Despite the temporary lull, heavy kinetic friction persisted as Russian strategic missile and drone bombardments targeted Ukrainian energy grids and major cities, while Ukrainian forces executed long-range strikes against military assets inside Russian territory.",
+        "source_urls": [
+          "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+          "https://www.cna.com.tw/news/aopl/202701010112.aspx",
+          "https://bsky.app/profile/noelreports.com/post/3n5xe2j4a2c2d"
+        ]
+      },
+      {
+        "rank": 5,
+        "title": "Massive Himalayan Avalanche Buries Village in Indian-Administered Kashmir",
+        "region": "South Asia",
+        "countries": [
+          "IND",
+          "PAK"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "A catastrophic avalanche triggered by decades-heavy snowfall engulfed the remote village of Gund Gul Sheikh in the Gurez valley of Indian-administered Kashmir, leaving at least 60 to 65 people dead. Extreme weather conditions and blocked mountain passes severely hindered disaster recovery and emergency rescue operations in the heavily militarized border region.",
+        "source_urls": [
+          "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "https://www.cna.com.tw/news/aopl/202612310317.aspx",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5xgnzvaby2i"
+        ]
+      },
+      {
+        "rank": 6,
+        "title": "French National Identity Agency Portal Shut Down Following Massive Cyber Data Breach",
+        "region": "Europe",
+        "countries": [
+          "FRA"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "France's National Agency for Secure Titles (ANTS) suspended digital portal services after a massive cyberattack compromised records belonging to over 100 million citizens. The breach severely impacted critical identity infrastructure, affecting national ID cards, passports, and driver's licenses, and underscored escalating cyber vulnerabilities across European administrative networks.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010015.aspx",
+          "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a"
+        ]
+      },
+      {
+        "rank": 7,
+        "title": "Turkiye Confirms Removal of Russian S-400 Systems to Seek F-35 Reintegration",
+        "region": "Middle East",
+        "countries": [
+          "TUR",
+          "RUS",
+          "USA"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "The Turkish Defense Ministry confirmed that Russian-made S-400 long-range air defense batteries have been completely removed from Turkish territory. Ankara formally urged Washington to lift CAATSA defense sanctions and restore its access to the F-35 fighter jet acquisition program following the strategic divestment.",
+        "source_urls": [
+          "https://t.me/OSINTdefender/21033",
+          "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+          "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/"
+        ]
+      },
+      {
+        "rank": 8,
+        "title": "Hezbollah Supporters Stage Violent Protests and Roadblocks Across Beirut",
+        "region": "Middle East",
+        "countries": [
+          "LBN"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "Protesters aligned with Hezbollah erected burning barricades and blocked major thoroughfares in Beirut—including highways leading to Rafik Hariri International Airport—to protest government disarmament initiatives and the referral of an explosives-laden truck case to the Judicial Council. Clashes during the demonstrations resulted in hand grenade attacks that wounded at least 10 Lebanese soldiers.",
+        "source_urls": [
+          "https://bsky.app/profile/thestudyofwar.bsky.social/post/3n5ywruc2jj2h",
+          "https://t.me/osint613/19947",
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5yh4hveop2v"
+        ]
+      },
+      {
+        "rank": 9,
+        "title": "US Enacts 15-Year Statutory Ban on Chinese Connected Vehicles",
+        "region": "North America",
+        "countries": [
+          "USA",
+          "CHN"
+        ],
+        "threat_level": "ELEVATED",
+        "synthesis": "U.S. President Donald Trump signed the Connected Vehicle Security Act, implementing a 15-year statutory ban prohibiting Chinese-manufactured connected vehicles from entering the U.S. market through 2042. Beijing's Foreign Ministry strongly condemned the measure, arguing it harms American consumers without advancing domestic industrial competitiveness.",
+        "source_urls": [
+          "https://www.cna.com.tw/news/aopl/202701010090.aspx",
+          "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "https://t.me/osint613/19899"
+        ]
+      },
+      {
+        "rank": 10,
+        "title": "Sudanese Military Reports Capture of Ethiopian Officers Amid Escalating Border Clashes",
+        "region": "East Africa",
+        "countries": [
+          "SDN",
+          "ETH"
+        ],
+        "threat_level": "HIGH",
+        "synthesis": "The Sudanese Armed Forces reported capturing Ethiopian officers and soldiers allegedly fighting alongside the Rapid Support Forces (RSF) during intense cross-border clashes. The incident triggered severe diplomatic fallout, with Khartoum accusing Addis Ababa of permitting its territory to be used as a staging ground for militant incursions and drone attacks.",
+        "source_urls": [
+          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5ymmiynkw2v",
+          "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
+        ]
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-31T18:23:29.539179+00:00",
     "top_events": [
       {
@@ -4548,170 +4715,6 @@
           "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
           "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
           "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n57ufhwa6h2o"
-        ]
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-22T09:49:25.457878+00:00",
-    "top_events": [
-      {
-        "rank": 1,
-        "title": "Ukrainian Precision Strikes Sever Kerch Strait Bridge Railway Span",
-        "region": "Eastern Europe",
-        "countries": [
-          "UKR",
-          "RUS"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Ukrainian forces launched successive multi-wave drone and cruise missile attacks utilizing FP-5 Flamingo missiles against the Kerch Strait Bridge. The strikes inflicted severe structural damage on the railway arch and support structures, resulting in a complete halt to rail traffic and forcing alternative ferry operations.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n56s4kzjrc2i",
-          "https://t.me/militarysummary/33865",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n554ruywtr2o",
-          "https://t.me/DeepStateUA/24279"
-        ]
-      },
-      {
-        "rank": 2,
-        "title": "US Senate Passes Advanced Semiconductor Export Controls Following Compliance Review",
-        "region": "North America / East Asia",
-        "countries": [
-          "USA",
-          "CHN",
-          "SGP"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate unanimously passed bipartisan legislation enforcing stricter export controls on advanced artificial intelligence chips and manufacturing equipment. The legislative action follows investigative findings regarding unauthorized transshipments and regulatory loopholes involving foreign entities.",
-        "source_urls": [
-          "https://bsky.app/profile/reuters.com/post/3n575x4cuht2f",
-          "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-          "https://bsky.app/profile/apnews.com/post/3n55a7jq7zl2k"
-        ]
-      },
-      {
-        "rank": 3,
-        "title": "Targeted Strike in Southern Iraq Kills Pro-Iranian Militia Commander and Iranian Nationals",
-        "region": "Middle East",
-        "countries": [
-          "IRQ",
-          "IRN",
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "A suspected U.S. drone strike targeted a vehicle along the Baghdad-Basra highway in Iraq's Dhi Qar province, killing four individuals. The casualties included Abu Salah al-Halafi, a commander in an umbrella group of pro-Iranian militias, alongside two Iranian nationals.",
-        "source_urls": [
-          "https://t.me/osint613/19227",
-          "https://t.me/BellumActaNews/179375",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n572u4mziz25"
-        ]
-      },
-      {
-        "rank": 4,
-        "title": "Strait of Hormuz Tanker Attacks and Maritime Disruption Escalate",
-        "region": "Middle East",
-        "countries": [
-          "IRN",
-          "ARE",
-          "SAU",
-          "USA"
-        ],
-        "threat_level": "CRITICAL",
-        "synthesis": "Multiple commercial oil tankers and cargo vessels suffered explosions and fires after striking naval mines or encountering projectile attacks in the Persian Gulf and Strait of Hormuz. Iranian authorities concurrently asserted temporary restrictions while officials in Tehran remained defiant against mounting economic pressure.",
-        "source_urls": [
-          "https://t.me/geopolitics_prime/79472",
-          "https://t.me/AMK_Mapping/42245",
-          "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss"
-        ]
-      },
-      {
-        "rank": 5,
-        "title": "US Defense Authorization Bill Fails in Senate Over Iran War Powers Standoff",
-        "region": "North America",
-        "countries": [
-          "USA"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "The U.S. Senate failed to pass the $1.15 trillion annual defense authorization act amid sharp partisan disputes over statutory restrictions on executive war powers regarding Iran. The impasse threatens to break a decades-long streak of consecutive annual defense policy enactments.",
-        "source_urls": [
-          "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-64-year-streak",
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n53okwgctv2b"
-        ]
-      },
-      {
-        "rank": 6,
-        "title": "Malaysia's Governing Coalition Fractures Following Barisan Nasional Withdrawal",
-        "region": "Southeast Asia",
-        "countries": [
-          "MYS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Malaysia's political stability faced acute strain after the Barisan Nasional coalition announced its withdrawal of support from Prime Minister Anwar Ibrahim's unity government. The move triggered ministerial resignations and forced a major cabinet reshuffle.",
-        "source_urls": [
-          "https://www.cna.com.tw/news/aopl/202612210095.aspx",
-          "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-          "https://www.cna.com.tw/news/aopl/202612210288.aspx"
-        ]
-      },
-      {
-        "rank": 7,
-        "title": "Massive Protests and Unrest Erupt in Tel Aviv Following Government Formation",
-        "region": "Middle East",
-        "countries": [
-          "ISR"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of demonstrators blocked major highways and clashed with security forces in Tel Aviv in widespread protests organized against Prime Minister Gadi Eisenkot's newly formed governing coalition. The unrest resulted in dozens of injuries and arrests.",
-        "source_urls": [
-          "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-          "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-          "https://t.me/geopolitics_prime/79411"
-        ]
-      },
-      {
-        "rank": 8,
-        "title": "Poland's Security Agency Foils Russian GRU-Ordered Sabotage Plot",
-        "region": "Eastern Europe",
-        "countries": [
-          "POL",
-          "RUS"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Poland's Internal Security Agency arrested four Polish nationals on espionage charges for executing a Russian military intelligence (GRU) plot to commit arson targeting military aid warehouses intended for Ukraine.",
-        "source_urls": [
-          "https://bsky.app/profile/noelreports.com/post/3n56em2lfhk2i",
-          "https://t.me/AMK_Mapping/42278",
-          "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast/"
-        ]
-      },
-      {
-        "rank": 9,
-        "title": "Hezbollah Supporters Clash with Security Forces in Central Beirut",
-        "region": "Middle East",
-        "countries": [
-          "LBN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Tens of thousands of Hezbollah supporters staged mass demonstrations in central Beirut protesting government disarmament demands. Subsequent unrest and gunfire near government headquarters resulted in fatalities and heightened sectarian tensions.",
-        "source_urls": [
-          "https://t.me/osint613/19233",
-          "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-          "https://www.japantimes.co.jp/news/2026/12/21/world/hezbollah-rally-beirut/"
-        ]
-      },
-      {
-        "rank": 10,
-        "title": "China Confirms Three MERS-CoV Cases and Formally Notifies WHO",
-        "region": "East Asia",
-        "countries": [
-          "CHN"
-        ],
-        "threat_level": "HIGH",
-        "synthesis": "Chinese health authorities confirmed three cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one fatality, and formally notified the World Health Organization, prompting heightened regional biosurveillance.",
-        "source_urls": [
-          "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n565cgccn42b",
-          "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
         ]
       }
     ]

@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-31T18:23:29.539179+00:00",
-  "rolling_brier_score": 0.3176,
-  "accuracy_percentage": 42.9,
-  "total_evaluated": 156,
+  "last_updated": "2027-01-01T06:17:05.157805+00:00",
+  "rolling_brier_score": 0.3147,
+  "accuracy_percentage": 43.8,
+  "total_evaluated": 162,
   "rules": [
     {
       "rule_id": "R-001",
       "category": "Post-Kinetic Retaliation & Theater Escalation Lag",
-      "rule": "Avoid forecasting follow-on kinetic strikes, novel theater expansions, or major posture announcements within 24-48 hours of an initial engagement unless explicit operational mobilization or official warnings are already underway; battle damage assessments and political clearance enforce pauses.",
-      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, FC-20261124-036, FC-20261207-080, and FC-20261222-133.",
+      "rule": "Avoid forecasting follow-on kinetic strikes, novel theater expansions, or major offensive posture announcements within 24-48 hours of an initial engagement unless explicit operational mobilization or official warnings are already underway; battle damage assessments, political clearance, and defensive readiness postures enforce deliberate operational pauses.",
+      "learned_from": "FC-20261120-016, FC-20261120-019, FC-20261124-034, FC-20261124-036, FC-20261207-080, FC-20261222-133, and FC-20261231-163.",
       "active": true
     },
     {
@@ -133,8 +133,8 @@
     {
       "rule_id": "R-019",
       "category": "Active Frontline Persistence Despite Diplomatic Signaling",
-      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods, tentative ceasefares, or holiday truces; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting formal or informal truce announcements to halt tactical clashes.",
-      "learned_from": "FC-20261214-105, FC-20261224-139, and FC-20261225-142.",
+      "rule": "Active contact line engagements, artillery exchanges, and tactical drone strikes persist reliably during holiday periods, and frontline combat operations resume instantaneously upon the formal expiration of temporary or holiday ceasefires; rely on granular front-line OSINT and mapping feeds to project ongoing kinetic friction rather than expecting formal or informal truce announcements to produce durable tactical halts.",
+      "learned_from": "FC-20261214-105, FC-20261224-139, FC-20261225-142, and FC-20261231-164.",
       "active": true
     },
     {
@@ -252,8 +252,8 @@
     {
       "rule_id": "R-036",
       "category": "Sovereign Perimeter Civil Defense Mobilization and Readiness Signaling",
-      "rule": "Anticipate that states facing proximate adversary military drills or naval demonstrations will activate visible civil defense readiness protocols—such as air-raid siren testing, public shelter checks, and localized drills near sensitive enclaves—within 24-hour windows as immediate, low-escalation deterrent signaling.",
-      "learned_from": "FC-20261219-123 and FC-20261230-162.",
+      "rule": "Anticipate that states facing proximate adversary military drills, naval demonstrations, or recent cross-border strikes will activate visible civil defense readiness protocols—such as air-raid siren testing, public shelter checks, civil defense media broadcasts, and localized armored vehicle staging near sensitive enclaves—within 24-hour windows as immediate, low-escalation deterrent signaling while avoiding immediate cross-border kinetic retaliation.",
+      "learned_from": "FC-20261219-123, FC-20261230-162, and FC-20261231-165.",
       "active": true
     },
     {
@@ -318,18 +318,39 @@
       "rule": "Distinguish between OSINT or local monitoring group battle damage reporting and official defense ministry or General Staff public affairs briefings following deep strikes on strategic defense-industrial facilities (such as aviation plants); avoid forecasting official military briefings containing structured facility damage evaluations on 24-48h horizons, as military commands enforce operational secrecy and battle damage diagnostics that lag rapid commercial satellite and OSINT photographic disclosures.",
       "learned_from": "FC-20261228-156.",
       "active": true
+    },
+    {
+      "rule_id": "R-046",
+      "category": "Party Congress and Coalition Conclave Scheduling Slippage",
+      "rule": "Do not forecast definitive convening dates or formal resolutions of extraordinary party general assemblies, coalition alignment congresses, or leadership conclaves on 1-week horizons based on tentative party timelines; party leadership routinely postpones scheduled assemblies and formal coalition votes to accommodate protracted internal horse-trading, delegate disputes, and backroom negotiations.",
+      "learned_from": "FC-20261225-145.",
+      "active": true
+    },
+    {
+      "rule_id": "R-047",
+      "category": "Wartime Defense Procurement Execution and Serial Production Cadence",
+      "rule": "When dedicated sovereign defense funding tranches or foreign military assistance allocations are formally enacted, anticipate continuous execution and public verification of domestic defense-industrial contracts—especially for serial unmanned systems and missile manufacturing—across 1-week horizons, as wartime executive directives prioritize rapid domestic industrial capital disbursement over peacetime bureaucratic delay.",
+      "learned_from": "FC-20261225-146.",
+      "active": true
+    },
+    {
+      "rule_id": "R-048",
+      "category": "Extractive Asset Suspension Extensions vs. Corporate Disclosure Cadence",
+      "rule": "Avoid forecasting formal corporate wire disclosures or regulatory filings announcing extended operational suspensions at major extractive facilities (such as mineral and copper mines) on 1-week horizons absent explicit statutory filing deadlines or ongoing environmental enforcement orders; commercial operators frequently absorb localized disruptions, conduct unannounced phased work, or allow temporary suspension windows to expire without public statements, while financial media attention shifts to macro trade and tariff developments.",
+      "learned_from": "FC-20261225-147.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 125,
-      "accuracy_pct": 45.6,
-      "mean_brier": 0.3185
+      "evaluated": 128,
+      "accuracy_pct": 46.9,
+      "mean_brier": 0.3121
     },
     "1-week": {
-      "evaluated": 26,
-      "accuracy_pct": 30.8,
-      "mean_brier": 0.3314
+      "evaluated": 29,
+      "accuracy_pct": 31.0,
+      "mean_brier": 0.3418
     },
     "1-month": {
       "evaluated": 5,
