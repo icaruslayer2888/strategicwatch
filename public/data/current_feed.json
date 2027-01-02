@@ -1,163 +1,166 @@
 {
-  "last_updated": "2027-01-01T21:57:15.607216+00:00",
+  "last_updated": "2027-01-02T16:45:02.730347+00:00",
   "top_events": [
     {
       "rank": 1,
-      "title": "Multiple Oil Tankers Suffer Mine Explosions and Fires in Strait of Hormuz Amid Acute Regional Tensions",
+      "title": "US and Israeli Forces Launch Massive Joint Strikes on Iranian Nuclear and Leadership Sites",
       "region": "Middle East",
       "countries": [
-        "IRN",
-        "OMN",
-        "USA"
+        "USA",
+        "ISR",
+        "IRN"
       ],
       "threat_level": "CRITICAL",
-      "synthesis": "Between December 31 and January 1, multiple commercial oil tankers caught fire after striking naval mines or sustaining strikes in restricted waters near the Strait of Hormuz and Ghanam Island. Iranian naval forces claimed that the targeted vessels were transiting without automated identification systems and confirmed anti-ship missile activity around Bandar Abbas. Concurrently, U.S. Central Command maintained high surveillance while denying initiating strikes in southern Iran, even as crude oil markets surged over 5% in response to escalating maritime interdiction risks.",
+      "synthesis": "The US and Israel launched a massive, coordinated air campaign striking 159 locations across 27 Iranian provinces, including uranium enrichment facilities at Natanz and Fordo, military sites, and targets associated with Supreme Leader Mojtaba Khamenei. Iranian health authorities reported over 160 fatalities nationwide, while President Trump and CENTCOM vowed that operations would continue until Iran's nuclear ambitions are permanently denied.",
       "source_urls": [
-        "https://t.me/osint613/20009",
-        "https://bsky.app/profile/reuters.com/post/3n5x5q56g3z2q",
-        "https://t.me/AMK_Mapping/42877"
+        "https://www.cna.com.tw/news/aopl/202701020209.aspx",
+        "https://bsky.app/profile/apnews.com/post/3n63sss6itc2s",
+        "https://t.me/osint613/20286"
       ]
     },
     {
       "rank": 2,
-      "title": "US Evacuates Citizens and Invokes 1954 Communist Control Act Following Airstrikes on Cuba",
-      "region": "Americas / Caribbean",
+      "title": "Iran Launches Wide-Ranging Retaliatory Ballistic and Drone Barrages Across Middle East",
+      "region": "Middle East",
       "countries": [
-        "USA",
-        "CUB"
+        "IRN",
+        "ARE",
+        "SAU",
+        "QAT",
+        "BHR"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Following recent U.S. airstrikes against Havana, the U.S. Embassy in Cuba advised American citizens to maintain low profiles and began coordinating departure operations. President Donald Trump directed the Department of Justice to enforce the 1954 Communist Control Act against entities and organizations associated with Cuba's government. In response, former Cuban President Raúl Castro and President Miguel Díaz-Canel delivered defiant national addresses urging domestic cohesion, while Cuban authorities permitted international media to inspect the bombed manufacturing plant to dispute U.S. claims of offensive missile and drone development.",
+      "threat_level": "CRITICAL",
+      "synthesis": "In response to coalition air raids, Iran mounted extensive retaliatory missile and drone attacks under 'Operation Fajr', targeting US diplomatic facilities, military bases, and Gulf state infrastructure. The UAE Ministry of Defence reported intercepting 21 ballistic missiles, 6 cruise missiles, and 75 drones, while explosions and infrastructure impacts were recorded in Saudi Arabia, Qatar, Bahrain, and Iraq.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "https://bsky.app/profile/apnews.com/post/3n62l4m7qru2g"
+        "https://bsky.app/profile/noelreports.com/post/3n6553mswys2d",
+        "https://t.me/ClashReport/112850",
+        "https://t.me/ClashReport/112615"
       ]
     },
     {
       "rank": 3,
-      "title": "UK Evacuates Iran Embassy Staff Amid Elevated Military Readiness and Regional De-Escalation Talks",
+      "title": "Strait of Hormuz Shipping Halts as IRGC Navy Declares Maritime Exclusion Zone",
       "region": "Middle East",
       "countries": [
         "IRN",
         "USA",
-        "ISR",
-        "GBR"
+        "ARE",
+        "OMN"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The United Kingdom temporarily withdrew its diplomatic staff from Tehran on January 1, citing worsening regional security conditions. While Israeli defense forces heightened readiness and opened civilian shelters, President Donald Trump clarified that direct military strikes on Iran are not currently imminent. Simultaneously, foreign ministers from Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan prepared emergency diplomatic missions to Tehran in an attempt to defuse the standoff.",
+      "threat_level": "CRITICAL",
+      "synthesis": "The US military suspended security escort services for commercial shipping through the Strait of Hormuz following the outbreak of active hostilities with Iran. Concurrently, the IRGC Navy declared a 20-mile maritime exclusion zone and claimed strikes on multiple oil and gas carriers in the Persian Gulf and Gulf of Oman.",
       "source_urls": [
-        "https://t.me/OSINTdefender/21035",
-        "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-        "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
+        "https://www.japantimes.co.jp/business/2027/01/02/economy/hormuz-shipping-halts-iran-us-attacks/",
+        "https://t.me/ClashReport/112841",
+        "https://bsky.app/profile/reuters.com/post/3n64cl4qvuq2p"
       ]
     },
     {
       "rank": 4,
-      "title": "Ukraine and Russia Complete 700-POW Swap Amid Reciprocal Ceasefire Violations and Deep Strikes",
-      "region": "Eastern Europe",
+      "title": "Iran Strikes British RAF Akrotiri Base in Cyprus, Triggering European Defense Deployment",
+      "region": "Europe / Eastern Mediterranean",
       "countries": [
-        "UKR",
-        "RUS"
+        "IRN",
+        "GBR",
+        "CYP",
+        "FRA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Moscow and Kyiv concluded a large-scale exchange of 700 prisoners of war mediated by international partners across the Ukraine-Belarus border. Despite the formally agreed 48-hour New Year ceasefire, both belligerents reported severe violations, including Russian drone and artillery strikes that killed six Ukrainian civilians and struck an administrative building in Zaporizhzhia. Additionally, Ukrainian forces deployed domestic FP-7 ballistic missiles and conducted long-range strikes against Russian military logistics, including the railway arch of the Crimean Bridge in Kerch.",
+      "threat_level": "CRITICAL",
+      "synthesis": "The IRGC claimed missile and aerial strikes targeting the UK's RAF Akrotiri airbase in Cyprus, prompting local civilian evacuation orders and air defense activations. In response, French President Emmanuel Macron ordered the air defense frigate Forbin to the eastern Mediterranean to provide defensive coverage for the island.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-        "https://bsky.app/profile/noelreports.com/post/3n62hgklb622d",
-        "https://bsky.app/profile/noelreports.com/post/3n627vhpbw22d"
+        "https://t.me/ClashReport/112845",
+        "https://bsky.app/profile/reuters.com/post/3n653ysnfw72o",
+        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n6522o665v2k"
       ]
     },
     {
       "rank": 5,
-      "title": "Catastrophic Avalanches Kill Over 70 People Across Remote Villages in Indian Kashmir",
-      "region": "South Asia",
+      "title": "CENTCOM Deploys GBU-43/B MOAB Against IRGC Outpost on Farsi Island",
+      "region": "Middle East",
       "countries": [
-        "IND"
+        "USA",
+        "IRN"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "A sequence of massive winter avalanches triggered by the region's heaviest snowfall in decades completely buried isolated mountain hamlets, including Gund Gul Sheikh in the Gurez Valley along the Line of Control. Indian authorities confirmed at least 72 deaths with dozens of residents still unaccounted for beneath heavy snow drifts. Emergency search and rescue efforts remain severely hampered due to downed telecommunications lines and blocked transport corridors.",
+      "threat_level": "CRITICAL",
+      "synthesis": "US Central Command deployed a GBU-43/B Massive Ordnance Air Blast (MOAB) munition against IRGC naval command facilities located on Farsi Island in the Persian Gulf. The strike marked the first combat deployment of the heavy ordnance in the renewed conflict, aimed at degrading Iranian asymmetric maritime staging points.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202701020004.aspx",
-        "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
+        "https://t.me/OSINTdefender/21046",
+        "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-strikng-an-irgc-island-outpost-in-the-persian-gulf",
+        "https://bsky.app/profile/apnews.com/post/3n63wzsb3tt2t"
       ]
     },
     {
       "rank": 6,
-      "title": "US Imposes 35% Tariff on Canadian Automotive Imports Prompting Countermeasure Warnings",
+      "title": "US Imposes 35% Tariff on Canadian Auto Imports and 15% on Refined Copper",
       "region": "North America",
       "countries": [
         "USA",
         "CAN"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "The United States formally elevated import tariffs on Canadian-manufactured passenger vehicles and automotive components from 25% to 35%, significantly straining cross-border supply chains. The executive trade action expands duties across parts previously exempt under North American trade pacts. Canadian Prime Minister Mark Carney denounced the tariff spike as unjustified under the USMCA and announced that Ottawa will initiate reciprocal retaliatory countermeasures.",
+      "threat_level": "ELEVATED",
+      "synthesis": "The Trump administration escalated trade friction by raising import tariffs on Canadian passenger vehicles and automotive components from 25% to 35%, prompting retaliation warnings from Ottawa. Concurrently, a new 15% tariff on refined copper imports took effect in the United States, driving international market volatility.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-        "https://www.cna.com.tw/news/aopl/202701010043.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n5yoobitke2g"
+        "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+        "https://www.cna.com.tw/news/aopl/202701010025.aspx",
+        "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
       ]
     },
     {
       "rank": 7,
-      "title": "Yemen's Houthis Deploy Drifting Red Sea Mines and Launch Ballistic Strike Toward Riyadh",
-      "region": "Middle East",
+      "title": "Massive Winter Avalanches Bury Villages in Indian-Administered Kashmir",
+      "region": "South Asia",
       "countries": [
-        "YEM",
-        "SAU"
+        "IND",
+        "PAK"
       ],
       "threat_level": "HIGH",
-      "synthesis": "The Saudi-led coalition detected and neutralized at least 26 drifting naval mines placed by Ansarallah in the southern Red Sea, establishing severe new hazards for commercial transit. Concurrently, Houthi forces issued a public evacuation warning for Riyadh's Al-Majdoul Commercial Tower before launching a ballistic missile toward the Saudi capital. Additional Houthi drone and missile strikes struck energy and transport infrastructure across Jizan, Abha, and Jeddah.",
+      "synthesis": "Extreme winter storms triggered catastrophic avalanches that buried mountain villages in the Gurez valley of Indian-controlled Kashmir. Rescue teams and Indian Air Force units mobilized to search for survivors, with confirmed fatalities surpassing 72 amid severed communications and blocked infrastructure.",
       "source_urls": [
-        "https://t.me/AMK_Mapping/42828",
-        "https://t.me/geopolitics_prime/80019",
-        "https://t.me/geopolitics_prime/80011"
+        "https://bsky.app/profile/apnews.com/post/3n64y3x5wpi2h",
+        "https://www.cna.com.tw/news/aopl/202701020004.aspx",
+        "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
       ]
     },
     {
       "rank": 8,
-      "title": "US Signs Connected Vehicle Security Act Banning Chinese Vehicles Through 2042",
-      "region": "North America / East Asia",
+      "title": "Storm Eric Leaves 550,000 Households Without Power Across France",
+      "region": "Western Europe",
       "countries": [
-        "USA",
-        "CHN"
+        "FRA"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "President Donald Trump signed the Connected Vehicle Security Act, establishing a statutory 15-year ban on Chinese-manufactured connected vehicles and related software systems entering the U.S. market through at least 2042. The signing was accompanied by new legislative semiconductor controls tightening export restrictions on advanced AI hardware. Beijing's Ministry of Commerce condemned the ban as discriminatory protectionism and pledged targeted economic countermeasures.",
+      "threat_level": "ELEVATED",
+      "synthesis": "An unprecedented winter storm designated Storm Eric lashed France with heavy rain, snow, and severe winds, leaving over 550,000 households without electricity and causing widespread infrastructure disruptions and structural damage.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202701010090.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n62hoe7eye2o",
-        "https://bsky.app/profile/reuters.com/post/3n5zgnorxzu2o"
+        "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
       ]
     },
     {
       "rank": 9,
-      "title": "Violent Clashes Between Hezbollah Demonstrators and Lebanese Security Forces Injure 24 Troops",
-      "region": "Middle East",
+      "title": "Zaporizhzhia Nuclear Power Plant Loses External Power Following Shelling",
+      "region": "Eastern Europe",
       "countries": [
-        "LBN"
+        "UKR",
+        "RUS"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "Protests in Beirut orchestrated by Hezbollah supporters escalated into violent confrontations with internal security forces, resulting in at least 24 wounded military personnel. Rioters threw hand grenades and blocked key transportation arteries, including the primary access highway to Rafik Hariri International Airport and roads surrounding the Central Bank. The demonstrations were triggered by the Lebanese cabinet's decision to refer an explosives-trafficking investigation to the Judicial Council and pursue disarmament steps.",
+      "threat_level": "CRITICAL",
+      "synthesis": "The Zaporizhzhia Nuclear Power Plant lost external power following Russian shelling amidst the expiration of the temporary New Year ceasefire. Plant operators Energoatom were forced to switch temporarily to emergency diesel generators to maintain vital cooling functions.",
       "source_urls": [
-        "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-        "https://bsky.app/profile/faytuksnetwork.bsky.social/post/3n5yh4hveop2v",
-        "https://t.me/osint613/19947"
+        "https://bsky.app/profile/noelreports.com/post/3n64yhjdjj22d",
+        "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
       ]
     },
     {
       "rank": 10,
-      "title": "Massive Cyberattack Forces Offline French National Secure Titles Agency",
-      "region": "Europe",
+      "title": "UK Enforces Landmark Generational Tobacco Ban",
+      "region": "Western Europe",
       "countries": [
-        "FRA"
+        "GBR"
       ],
-      "threat_level": "HIGH",
-      "synthesis": "France's National Agency for Secure Titles (ANTS) shut down its central digital portal and administrative verification systems following a catastrophic cyber penetration. Threat actors claimed to have compromised over 100 million citizen records, covering vital documents including biometric identity cards, national passports, and driver's licenses. French cyber defense authorities launched emergency containment measures while public registry services remain frozen nationwide.",
+      "threat_level": "LOW",
+      "synthesis": "The United Kingdom officially enacted Europe's first permanent generational smoking ban, prohibiting the commercial sale of tobacco products to anyone born on or after January 1, 2009, as part of a sweeping public health initiative.",
       "source_urls": [
-        "https://www.cna.com.tw/news/aopl/202701010015.aspx",
-        "https://bsky.app/profile/reuters.com/post/3n5xyudsxto2a"
+        "https://www.cna.com.tw/news/aopl/202701010200.aspx",
+        "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
       ]
     }
   ],
@@ -213,64 +216,6 @@
       "rationale": "Given the recent inclusion of 47 international entities—including firms in Singapore, Indonesia, and Japan—for routing advanced AI chips, enhanced regulatory enforcement is expected because the administration aims to close compliance loopholes before executive policy reviews.",
       "metric": "Federal Register or Reuters will publish the updated Commerce Department export control rules by 2027-01-19.",
       "confidence_score": 0.74,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20270101-166",
-      "created_at": "2027-01-01T06:17:05.157805+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2027-01-02",
-      "target_region": "Middle East",
-      "target_countries": [
-        "IRN",
-        "ISR",
-        "USA"
-      ],
-      "prediction": "Iranian state media will broadcast formal military warnings regarding naval defense drills in the Gulf of Oman following CENTCOM asset repositioning.",
-      "rationale": "Given ongoing kinetic friction and active naval mine detonations in the Strait of Hormuz, Iranian maritime commands will issue official navigational warnings and broadcast defense posture updates within 24 hours because military authorities routinely signal tactical readiness in response to regional carrier and tanker deployments.",
-      "metric": "Reuters or AP will report on official Iranian naval drill announcements or navigational warnings by 2027-01-02.",
-      "confidence_score": 0.76,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20270101-167",
-      "created_at": "2027-01-01T06:17:05.157805+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2027-01-02",
-      "target_region": "Latin America",
-      "target_countries": [
-        "CUB",
-        "USA"
-      ],
-      "prediction": "The US Department of State will issue updated consular evacuation directives for remaining private US nationals in Havana following the recent activation of the Communist Control Act.",
-      "rationale": "Given the presidential memo directing aggressive enforcement and active extraction planning, the US Embassy in Havana will publish formal departure assistance instructions within 24 hours because interagency safety protocols mandate rapid communication channels following direct military strikes.",
-      "metric": "State Department consular notices will confirm updated departure instructions for US citizens in Cuba by 2027-01-02.",
-      "confidence_score": 0.74,
-      "status": "PENDING",
-      "actual_outcome": null,
-      "brier_score": null,
-      "post_mortem": null
-    },
-    {
-      "forecast_id": "FC-20270101-168",
-      "created_at": "2027-01-01T06:17:05.157805+00:00",
-      "horizon": "1-day",
-      "evaluation_date": "2027-01-02",
-      "target_region": "North America",
-      "target_countries": [
-        "USA",
-        "CAN"
-      ],
-      "prediction": "Canadian trade officials will announce scheduled retaliatory tariff countermeasures against specific US manufacturing sectors in response to the 35% automotive tariff increase.",
-      "rationale": "Given Prime Minister Carney's immediate denunciation of the automotive tariff hike, Ottawa will release a preliminary list of targeted US goods for retaliatory levies within 24 hours because trade ministries execute pre-drafted countermeasures rapidly upon threshold tariff escalations.",
-      "metric": "A tier-1 wire service will confirm Canadian government publication of retaliatory tariff targets by 2027-01-02.",
-      "confidence_score": 0.71,
       "status": "PENDING",
       "actual_outcome": null,
       "brier_score": null,
@@ -339,18 +284,75 @@
       "actual_outcome": null,
       "brier_score": null,
       "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20270102-172",
+      "created_at": "2027-01-02T16:45:02.730347+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2027-01-03",
+      "target_region": "North America",
+      "target_countries": [
+        "USA"
+      ],
+      "prediction": "The United States House of Representatives will officially introduce a formal war powers resolution or articles of impeachment targeting the executive branch over unauthorized military strikes against Iran.",
+      "rationale": "Given the immediate bipartisan pushback and announced 100-hour legislative agendas following the unilateral launch of strikes against Iran, congressional action is expected because lawmakers are scheduled to convene on Sunday to challenge White House war authorities.",
+      "metric": "Reuters, AP, or Bloomberg will confirm the formal filing or introduction of the war powers resolution or impeachment articles by 2027-01-03.",
+      "confidence_score": 0.82,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20270102-173",
+      "created_at": "2027-01-02T16:45:02.730347+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2027-01-03",
+      "target_region": "Europe / Middle East",
+      "target_countries": [
+        "BEL",
+        "IRN"
+      ],
+      "prediction": "The European Union Council will issue a formal ministerial-level declaration condemning regional retaliatory strikes and urging immediate cessation of hostilities following emergency foreign policy consultations.",
+      "rationale": "Given that EU foreign policy chief Kaja Kallas convened an emergency videoconference of foreign ministers following the widening Middle East conflict and attacks on European bases in Cyprus, formal ministerial conclusions are expected because the bloc requires an official diplomatic baseline after direct security threats to member states.",
+      "metric": "Reuters or AP will publish the official text of the EU ministerial condemnation or council conclusions regarding the Middle East escalation by 2027-01-03.",
+      "confidence_score": 0.78,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
+    },
+    {
+      "forecast_id": "FC-20270102-174",
+      "created_at": "2027-01-02T16:45:02.730347+00:00",
+      "horizon": "1-day",
+      "evaluation_date": "2027-01-03",
+      "target_region": "Middle East",
+      "target_countries": [
+        "ARE",
+        "SAU",
+        "QAT"
+      ],
+      "prediction": "Gulf Cooperation Council (GCC) member states will jointly issue formal airspace and maritime security directives restricting non-essential commercial transit across regional waters and airports.",
+      "rationale": "Given that Iranian ballistic missile and drone barrages have inflicted casualties and caused widespread flight disruptions and port suspensions across the UAE, Saudi Arabia, and Qatar, coordinated regional defensive notices are expected because sovereign authorities must formalize airspace and shipping protections following direct kinetic impacts.",
+      "metric": "AP, Reuters, or Bloomberg will report the issuance of joint GCC or national civil aviation/maritime transit restrictions by 2027-01-03.",
+      "confidence_score": 0.8,
+      "status": "PENDING",
+      "actual_outcome": null,
+      "brier_score": null,
+      "post_mortem": null
     }
   ],
   "accuracy_metrics": {
-    "rolling_accuracy_pct": 43.8,
-    "mean_brier_score": 0.3147,
-    "total_evaluated": 162,
+    "rolling_accuracy_pct": 43.0,
+    "mean_brier_score": 0.3189,
+    "total_evaluated": 165,
     "evaluation_window": "90 days",
     "by_horizon": {
       "1-day": {
-        "evaluated": 128,
-        "accuracy_pct": 46.9,
-        "mean_brier": 0.3121
+        "evaluated": 131,
+        "accuracy_pct": 45.8,
+        "mean_brier": 0.3174
       },
       "1-week": {
         "evaluated": 29,

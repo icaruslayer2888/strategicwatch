@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-01T21:57:15.607216+00:00",
-  "rolling_brier_score": 0.3147,
-  "accuracy_percentage": 43.8,
-  "total_evaluated": 162,
+  "last_updated": "2027-01-02T16:45:02.730347+00:00",
+  "rolling_brier_score": 0.3189,
+  "accuracy_percentage": 43.0,
+  "total_evaluated": 165,
   "rules": [
     {
       "rule_id": "R-001",
@@ -339,13 +339,34 @@
       "rule": "Avoid forecasting formal corporate wire disclosures or regulatory filings announcing extended operational suspensions at major extractive facilities (such as mineral and copper mines) on 1-week horizons absent explicit statutory filing deadlines or ongoing environmental enforcement orders; commercial operators frequently absorb localized disruptions, conduct unannounced phased work, or allow temporary suspension windows to expire without public statements, while financial media attention shifts to macro trade and tariff developments.",
       "learned_from": "FC-20261225-147.",
       "active": true
+    },
+    {
+      "rule_id": "R-049",
+      "category": "Active Kinetic Escalation vs. Pre-Scheduled Military Exercise Reporting Latency",
+      "rule": "During active multi-state kinetic strikes and high-intensity combat operations, do not forecast media announcements or formal official reports of routine military exercises or drills in regional waters or sectors; active theaters consume public reporting bandwidth and operational focus entirely, crowding out routine exercise press releases.",
+      "learned_from": "FC-20270101-166.",
+      "active": true
+    },
+    {
+      "rule_id": "R-050",
+      "category": "Consular Travel Advisories vs. Formal Evacuation Order Publication Latency",
+      "rule": "Do not treat baseline consular travel warnings or advisories for expatriates to maintain low profiles or consider departure as precursors to formal, updated state-department evacuation directives or mandatory exit orders within 24h windows; formal consular clearance requires deliberate interagency review that routinely lags general threat signaling.",
+      "learned_from": "FC-20270101-167.",
+      "active": true
+    },
+    {
+      "rule_id": "R-051",
+      "category": "Macro Trade Condemnations vs. Granular Sectoral Retaliation Schedules",
+      "rule": "While executive or ministerial leaders frequently issue fierce public condemnations and immediate political threats of trade retaliation following sweeping tariff or economic policy hikes, do not forecast the immediate publication of detailed sectoral target lists or official countermeasure schedules within 24-48 hours; trade ministries require extended interagency vetting and stakeholder consultation before finalizing formal retaliatory dockets.",
+      "learned_from": "FC-20270101-168.",
+      "active": true
     }
   ],
   "horizon_metrics": {
     "1-day": {
-      "evaluated": 128,
-      "accuracy_pct": 46.9,
-      "mean_brier": 0.3121
+      "evaluated": 131,
+      "accuracy_pct": 45.8,
+      "mean_brier": 0.3174
     },
     "1-week": {
       "evaluated": 29,

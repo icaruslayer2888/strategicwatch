@@ -2777,10 +2777,10 @@
     "rationale": "Given ongoing kinetic friction and active naval mine detonations in the Strait of Hormuz, Iranian maritime commands will issue official navigational warnings and broadcast defense posture updates within 24 hours because military authorities routinely signal tactical readiness in response to regional carrier and tanker deployments.",
     "metric": "Reuters or AP will report on official Iranian naval drill announcements or navigational warnings by 2027-01-02.",
     "confidence_score": 0.76,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5776,
+    "post_mortem": "While the IRGC Navy engaged in combat operations and declared a 20-mile maritime exclusion zone amidst major US-Israeli strikes, neither Reuters nor the Associated Press reported on official Iranian naval defense drill announcements in the Gulf of Oman during the forecast window. Operational activity shifted entirely to active kinetic strikes and counterattacks rather than scheduled military exercises."
   },
   {
     "forecast_id": "FC-20270101-167",
@@ -2796,10 +2796,10 @@
     "rationale": "Given the presidential memo directing aggressive enforcement and active extraction planning, the US Embassy in Havana will publish formal departure assistance instructions within 24 hours because interagency safety protocols mandate rapid communication channels following direct military strikes.",
     "metric": "State Department consular notices will confirm updated departure instructions for US citizens in Cuba by 2027-01-02.",
     "confidence_score": 0.74,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5476,
+    "post_mortem": "Prior to the forecast creation on January 1, the US Embassy had advised Americans in Cuba to maintain a low profile and consider departure. However, no updated consular directives or formal evacuation instructions were published by the State Department between January 1 at 06:17 UTC and January 2."
   },
   {
     "forecast_id": "FC-20270101-168",
@@ -2815,10 +2815,10 @@
     "rationale": "Given Prime Minister Carney's immediate denunciation of the automotive tariff hike, Ottawa will release a preliminary list of targeted US goods for retaliatory levies within 24 hours because trade ministries execute pre-drafted countermeasures rapidly upon threshold tariff escalations.",
     "metric": "A tier-1 wire service will confirm Canadian government publication of retaliatory tariff targets by 2027-01-02.",
     "confidence_score": 0.71,
-    "status": "PENDING",
-    "actual_outcome": null,
-    "brier_score": null,
-    "post_mortem": null
+    "status": "EVALUATED",
+    "actual_outcome": 0,
+    "brier_score": 0.5041,
+    "post_mortem": "Although Canadian Prime Minister Mark Carney strongly condemned the 35% auto tariff hike and pledged retaliatory countermeasures, Canadian trade officials did not publish an official list or schedule of targeted US manufacturing sectors by January 2. Tier-1 news coverage confirmed rising economic pressure and political threats of retaliation, but no concrete countermeasure targets were formally released."
   },
   {
     "forecast_id": "FC-20270101-169",
@@ -2879,6 +2879,63 @@
     "rationale": "Given active regional shuttle diplomacy by top diplomats from Qatar, Turkey, Saudi Arabia, Egypt, and Pakistan attempting to break the U.S.-Iran stalemate, a formal working-level diplomatic framework is expected because all littoral and regional stakeholders face severe economic risks from ongoing tanker mine explosions and oil price surges.",
     "metric": "Reuters or AP will confirm the announcement of a regional diplomatic mediation framework involving Iran by 2027-01-08.",
     "confidence_score": 0.76,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20270102-172",
+    "created_at": "2027-01-02T16:45:02.730347+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2027-01-03",
+    "target_region": "North America",
+    "target_countries": [
+      "USA"
+    ],
+    "prediction": "The United States House of Representatives will officially introduce a formal war powers resolution or articles of impeachment targeting the executive branch over unauthorized military strikes against Iran.",
+    "rationale": "Given the immediate bipartisan pushback and announced 100-hour legislative agendas following the unilateral launch of strikes against Iran, congressional action is expected because lawmakers are scheduled to convene on Sunday to challenge White House war authorities.",
+    "metric": "Reuters, AP, or Bloomberg will confirm the formal filing or introduction of the war powers resolution or impeachment articles by 2027-01-03.",
+    "confidence_score": 0.82,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20270102-173",
+    "created_at": "2027-01-02T16:45:02.730347+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2027-01-03",
+    "target_region": "Europe / Middle East",
+    "target_countries": [
+      "BEL",
+      "IRN"
+    ],
+    "prediction": "The European Union Council will issue a formal ministerial-level declaration condemning regional retaliatory strikes and urging immediate cessation of hostilities following emergency foreign policy consultations.",
+    "rationale": "Given that EU foreign policy chief Kaja Kallas convened an emergency videoconference of foreign ministers following the widening Middle East conflict and attacks on European bases in Cyprus, formal ministerial conclusions are expected because the bloc requires an official diplomatic baseline after direct security threats to member states.",
+    "metric": "Reuters or AP will publish the official text of the EU ministerial condemnation or council conclusions regarding the Middle East escalation by 2027-01-03.",
+    "confidence_score": 0.78,
+    "status": "PENDING",
+    "actual_outcome": null,
+    "brier_score": null,
+    "post_mortem": null
+  },
+  {
+    "forecast_id": "FC-20270102-174",
+    "created_at": "2027-01-02T16:45:02.730347+00:00",
+    "horizon": "1-day",
+    "evaluation_date": "2027-01-03",
+    "target_region": "Middle East",
+    "target_countries": [
+      "ARE",
+      "SAU",
+      "QAT"
+    ],
+    "prediction": "Gulf Cooperation Council (GCC) member states will jointly issue formal airspace and maritime security directives restricting non-essential commercial transit across regional waters and airports.",
+    "rationale": "Given that Iranian ballistic missile and drone barrages have inflicted casualties and caused widespread flight disruptions and port suspensions across the UAE, Saudi Arabia, and Qatar, coordinated regional defensive notices are expected because sovereign authorities must formalize airspace and shipping protections following direct kinetic impacts.",
+    "metric": "AP, Reuters, or Bloomberg will report the issuance of joint GCC or national civil aviation/maritime transit restrictions by 2027-01-03.",
+    "confidence_score": 0.8,
     "status": "PENDING",
     "actual_outcome": null,
     "brier_score": null,
